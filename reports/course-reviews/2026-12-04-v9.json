@@ -1,0 +1,2402 @@
+{
+ "date": "2026-12-04",
+ "version": "V9",
+ "scope": "GMTK和GDC公开视频扩充；用户PDF支持的系统策划专项重构",
+ "videoVerification": "通过官方YouTube频道上传目录、GDC官方专题播放列表与逐条oEmbed标题、作者及链接元信息核验；不等于所有地区均可观看，不声称完整观看所有讲座。",
+ "newVideoCount": {
+  "gmtk": 30,
+  "gdc": 65
+ },
+ "totalResources": {
+  "total": 182,
+  "gmtk": 48,
+  "gdc": 96,
+  "vault": 19
+ },
+ "newRoleCoverage": {
+  "系统策划": 35,
+  "数值策划": 14,
+  "战斗策划": 15,
+  "关卡策划": 23,
+  "玩法策划": 29,
+  "任务策划": 14,
+  "剧情/文案策划": 17,
+  "技术策划": 14,
+  "角色原画": 3,
+  "场景原画": 9,
+  "3D角色": 4,
+  "3D场景/道具": 3,
+  "地编": 13,
+  "灯光": 4,
+  "绑定": 5,
+  "动画": 12,
+  "特效": 5,
+  "游戏UI/UX": 16,
+  "技术美术": 19,
+  "客户端开发": 22,
+  "服务端开发": 1,
+  "引擎/工具开发": 11,
+  "QA测试": 13,
+  "游戏音频": 6,
+  "CG/过场动画": 5,
+  "游戏数据分析": 13,
+  "运营/发行": 13,
+  "项目管理": 16
+ },
+ "videos": [
+  {
+   "id": "NlAFWaa9UQo",
+   "kind": "gmtk",
+   "title": "The Secrets Behind THAT Cyberpunk 2077 Montage",
+   "focus": "赛博朋克过场蒙太奇中的镜头、节奏与信息压缩",
+   "roles": [
+    "CG/过场动画",
+    "剧情/文案策划",
+    "动画"
+   ],
+   "practice": "将一个角色经历拆成6个镜头，制作20秒Animatic，对齐情绪变化。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=NlAFWaa9UQo",
+   "playlist": "Uploads from Game Maker's Toolkit",
+   "playlistUrl": "https://www.youtube.com/playlist?list=UUqJ-Xo29CKyLTjn6z2XwYAw",
+   "author": "Game Maker's Toolkit",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GMTK"
+  },
+  {
+   "id": "cIbCxbrBCys",
+   "kind": "gmtk",
+   "title": "How Rockstar fit an entire city into PlayStation 2 memory",
+   "focus": "城市开放世界在有限内存下的内容组织",
+   "roles": [
+    "引擎/工具开发",
+    "客户端开发",
+    "技术美术",
+    "地编"
+   ],
+   "practice": "选一段原创场景，标资源生命周期、内存预算和可延迟加载项。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=cIbCxbrBCys",
+   "playlist": "Uploads from Game Maker's Toolkit",
+   "playlistUrl": "https://www.youtube.com/playlist?list=UUqJ-Xo29CKyLTjn6z2XwYAw",
+   "author": "Game Maker's Toolkit",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GMTK"
+  },
+  {
+   "id": "l7xXW0EbK4g",
+   "kind": "gmtk",
+   "title": "The World Design of Hollow Knight: Silksong",
+   "focus": "探索类游戏的世界布局与路径组织",
+   "roles": [
+    "关卡策划",
+    "地编",
+    "玩法策划",
+    "系统策划"
+   ],
+   "practice": "绘制区域连接与能力门槛图，说明回环如何支持探索。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=l7xXW0EbK4g",
+   "playlist": "Uploads from Game Maker's Toolkit",
+   "playlistUrl": "https://www.youtube.com/playlist?list=UUqJ-Xo29CKyLTjn6z2XwYAw",
+   "author": "Game Maker's Toolkit",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GMTK"
+  },
+  {
+   "id": "JZ9GRFD-mSc",
+   "kind": "gmtk",
+   "title": "How Games Do Destruction",
+   "focus": "游戏中的破坏系统与可交互反馈",
+   "roles": [
+    "技术策划",
+    "战斗策划",
+    "技术美术",
+    "特效",
+    "客户端开发"
+   ],
+   "practice": "设计一种可破坏物件，区分状态、碰撞、反馈和性能限制。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=JZ9GRFD-mSc",
+   "playlist": "Uploads from Game Maker's Toolkit",
+   "playlistUrl": "https://www.youtube.com/playlist?list=UUqJ-Xo29CKyLTjn6z2XwYAw",
+   "author": "Game Maker's Toolkit",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GMTK"
+  },
+  {
+   "id": "uuXrwA9nzM8",
+   "kind": "gmtk",
+   "title": "How I Made Word Play",
+   "focus": "单人制作词语游戏的规则、迭代和成品过程",
+   "roles": [
+    "玩法策划",
+    "系统策划",
+    "项目管理",
+    "游戏UI/UX"
+   ],
+   "practice": "做一页文字机制原型，记录实现决策、测试和范围取舍。",
+   "level": "入门",
+   "url": "https://www.youtube.com/watch?v=uuXrwA9nzM8",
+   "playlist": "Uploads from Game Maker's Toolkit",
+   "playlistUrl": "https://www.youtube.com/playlist?list=UUqJ-Xo29CKyLTjn6z2XwYAw",
+   "author": "Game Maker's Toolkit",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GMTK"
+  },
+  {
+   "id": "29kb8ouCGLA",
+   "kind": "gmtk",
+   "title": "How I got my demo ready for Steam Next Fest",
+   "focus": "Steam新品节前的Demo准备与展示",
+   "roles": [
+    "运营/发行",
+    "项目管理",
+    "QA测试",
+    "玩法策划"
+   ],
+   "practice": "制定Demo发布前检查表，含开场体验、核心流程、反馈收集和版本。",
+   "level": "入门",
+   "url": "https://www.youtube.com/watch?v=29kb8ouCGLA",
+   "playlist": "Uploads from Game Maker's Toolkit",
+   "playlistUrl": "https://www.youtube.com/playlist?list=UUqJ-Xo29CKyLTjn6z2XwYAw",
+   "author": "Game Maker's Toolkit",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GMTK"
+  },
+  {
+   "id": "9K7zYN6_-2I",
+   "kind": "gmtk",
+   "title": "Blue Prince: Can a random puzzle game actually work?",
+   "focus": "随机组合与谜题可解性的冲突",
+   "roles": [
+    "玩法策划",
+    "数值策划",
+    "关卡策划",
+    "系统策划"
+   ],
+   "practice": "对同一谜题构造3种随机初态，检查可解性与信息提示。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=9K7zYN6_-2I",
+   "playlist": "Uploads from Game Maker's Toolkit",
+   "playlistUrl": "https://www.youtube.com/playlist?list=UUqJ-Xo29CKyLTjn6z2XwYAw",
+   "author": "Game Maker's Toolkit",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GMTK"
+  },
+  {
+   "id": "0m60QbT85Tc",
+   "kind": "gmtk",
+   "title": "How to find amazing game ideas",
+   "focus": "挖掘可验证的游戏创意",
+   "roles": [
+    "玩法策划",
+    "系统策划",
+    "项目管理"
+   ],
+   "practice": "构思3个玩法假设，为每个确定一个可快速验证的最小原型。",
+   "level": "入门",
+   "url": "https://www.youtube.com/watch?v=0m60QbT85Tc",
+   "playlist": "Uploads from Game Maker's Toolkit",
+   "playlistUrl": "https://www.youtube.com/playlist?list=UUqJ-Xo29CKyLTjn6z2XwYAw",
+   "author": "Game Maker's Toolkit",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GMTK"
+  },
+  {
+   "id": "5ycSvC0ZM0k",
+   "kind": "gmtk",
+   "title": "What it's like to release a game on Steam",
+   "focus": "独立游戏在Steam发布的实际流程与体验",
+   "roles": [
+    "运营/发行",
+    "项目管理",
+    "游戏数据分析"
+   ],
+   "practice": "整理发布前后工作清单和2项可观测目标，不把单个案例当市场普遍结论。",
+   "level": "入门",
+   "url": "https://www.youtube.com/watch?v=5ycSvC0ZM0k",
+   "playlist": "Uploads from Game Maker's Toolkit",
+   "playlistUrl": "https://www.youtube.com/playlist?list=UUqJ-Xo29CKyLTjn6z2XwYAw",
+   "author": "Game Maker's Toolkit",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GMTK"
+  },
+  {
+   "id": "zk3S3o1qOHo",
+   "kind": "gmtk",
+   "title": "Balatro's 'Cursed' Design Problem",
+   "focus": "Balatro设计中的规则组合、收益与策略问题",
+   "roles": [
+    "数值策划",
+    "系统策划",
+    "玩法策划"
+   ],
+   "practice": "构建简化牌组的组合收益矩阵，测试支配策略和约束。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=zk3S3o1qOHo",
+   "playlist": "Uploads from Game Maker's Toolkit",
+   "playlistUrl": "https://www.youtube.com/playlist?list=UUqJ-Xo29CKyLTjn6z2XwYAw",
+   "author": "Game Maker's Toolkit",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GMTK"
+  },
+  {
+   "id": "gkvyYTSKTQY",
+   "kind": "gmtk",
+   "title": "Super Mario's Invisible Difficulty Settings",
+   "focus": "不显眼的难度适配和玩家学习",
+   "roles": [
+    "数值策划",
+    "关卡策划",
+    "战斗策划",
+    "QA测试"
+   ],
+   "practice": "设计两种不改变核心规则的难度辅助，并比较失败反馈。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=gkvyYTSKTQY",
+   "playlist": "Uploads from Game Maker's Toolkit",
+   "playlistUrl": "https://www.youtube.com/playlist?list=UUqJ-Xo29CKyLTjn6z2XwYAw",
+   "author": "Game Maker's Toolkit",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GMTK"
+  },
+  {
+   "id": "GtYDhcVTNxo",
+   "kind": "gmtk",
+   "title": "How Jusant Makes Rock-Climbing More Immersive",
+   "focus": "Jusant攀爬体验的操作、空间及沉浸",
+   "roles": [
+    "战斗策划",
+    "关卡策划",
+    "动画",
+    "游戏音频",
+    "玩法策划"
+   ],
+   "practice": "录制一段原创移动原型，标输入、动作节拍、环境反馈与体力变化。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=GtYDhcVTNxo",
+   "playlist": "Uploads from Game Maker's Toolkit",
+   "playlistUrl": "https://www.youtube.com/playlist?list=UUqJ-Xo29CKyLTjn6z2XwYAw",
+   "author": "Game Maker's Toolkit",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GMTK"
+  },
+  {
+   "id": "pvOqTunOQB8",
+   "kind": "gmtk",
+   "title": "How Nintendo Designed Ultrahand",
+   "focus": "复杂物体交互系统与可组合机制",
+   "roles": [
+    "系统策划",
+    "玩法策划",
+    "技术策划",
+    "客户端开发"
+   ],
+   "practice": "为3类可组合对象定义属性、约束、事件与3个边界测试。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=pvOqTunOQB8",
+   "playlist": "Uploads from Game Maker's Toolkit",
+   "playlistUrl": "https://www.youtube.com/playlist?list=UUqJ-Xo29CKyLTjn6z2XwYAw",
+   "author": "Game Maker's Toolkit",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GMTK"
+  },
+  {
+   "id": "PeDNuITuJPA",
+   "kind": "gmtk",
+   "title": "A puzzle game where you decipher languages",
+   "focus": "语言解谜中符号、信息推断与玩法",
+   "roles": [
+    "玩法策划",
+    "剧情/文案策划",
+    "任务策划",
+    "关卡策划"
+   ],
+   "practice": "做一个原创5符号解码谜题，记录线索次序和误解。",
+   "level": "入门",
+   "url": "https://www.youtube.com/watch?v=PeDNuITuJPA",
+   "playlist": "Uploads from Game Maker's Toolkit",
+   "playlistUrl": "https://www.youtube.com/playlist?list=UUqJ-Xo29CKyLTjn6z2XwYAw",
+   "author": "Game Maker's Toolkit",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GMTK"
+  },
+  {
+   "id": "TdWFzpgnljs",
+   "kind": "gmtk",
+   "title": "How to Make a Good 2D Camera",
+   "focus": "2D相机的跟随、视野和玩家可读性",
+   "roles": [
+    "客户端开发",
+    "战斗策划",
+    "关卡策划",
+    "游戏UI/UX"
+   ],
+   "practice": "在原创场景比较死区、跟随平滑和前视量，记录遮挡与边界。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=TdWFzpgnljs",
+   "playlist": "Uploads from Game Maker's Toolkit",
+   "playlistUrl": "https://www.youtube.com/playlist?list=UUqJ-Xo29CKyLTjn6z2XwYAw",
+   "author": "Game Maker's Toolkit",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GMTK"
+  },
+  {
+   "id": "I7q363Ic26o",
+   "kind": "gmtk",
+   "title": "The 3 Types of Detective Game",
+   "focus": "侦探玩法的推理结构与信息组织",
+   "roles": [
+    "任务策划",
+    "剧情/文案策划",
+    "玩法策划"
+   ],
+   "practice": "设计证据、假设与验证三类信息的任务图，测试错误推断。",
+   "level": "入门",
+   "url": "https://www.youtube.com/watch?v=I7q363Ic26o",
+   "playlist": "Uploads from Game Maker's Toolkit",
+   "playlistUrl": "https://www.youtube.com/playlist?list=UUqJ-Xo29CKyLTjn6z2XwYAw",
+   "author": "Game Maker's Toolkit",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GMTK"
+  },
+  {
+   "id": "9gf2MT-IOsg",
+   "kind": "gmtk",
+   "title": "The Genius AI Behind The Sims",
+   "focus": "Sims角色自主行为与系统关系",
+   "roles": [
+    "系统策划",
+    "技术策划",
+    "客户端开发",
+    "数值策划"
+   ],
+   "practice": "用状态、需求权重与行为规则建三个Agent小样，观察涌现结果。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=9gf2MT-IOsg",
+   "playlist": "Uploads from Game Maker's Toolkit",
+   "playlistUrl": "https://www.youtube.com/playlist?list=UUqJ-Xo29CKyLTjn6z2XwYAw",
+   "author": "Game Maker's Toolkit",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GMTK"
+  },
+  {
+   "id": "2G84mU3WPaE",
+   "kind": "gmtk",
+   "title": "Don't make this assumption about your players (Developing 10)",
+   "focus": "逆向验证设计师对玩家行为的假设",
+   "roles": [
+    "系统策划",
+    "玩法策划",
+    "游戏UI/UX",
+    "QA测试",
+    "游戏数据分析"
+   ],
+   "practice": "为一个交互设置无提示盲测，区分观察事实和自身假设。",
+   "level": "入门",
+   "url": "https://www.youtube.com/watch?v=2G84mU3WPaE",
+   "playlist": "Uploads from Game Maker's Toolkit",
+   "playlistUrl": "https://www.youtube.com/playlist?list=UUqJ-Xo29CKyLTjn6z2XwYAw",
+   "author": "Game Maker's Toolkit",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GMTK"
+  },
+  {
+   "id": "iIOIT3dCy5w",
+   "kind": "gmtk",
+   "title": "How To Think Like A Game Designer",
+   "focus": "游戏设计中的分析、提问与方案比较",
+   "roles": [
+    "系统策划",
+    "玩法策划",
+    "关卡策划",
+    "项目管理"
+   ],
+   "practice": "围绕一个体验问题写两种不同机制及各自验证条件。",
+   "level": "入门",
+   "url": "https://www.youtube.com/watch?v=iIOIT3dCy5w",
+   "playlist": "Uploads from Game Maker's Toolkit",
+   "playlistUrl": "https://www.youtube.com/playlist?list=UUqJ-Xo29CKyLTjn6z2XwYAw",
+   "author": "Game Maker's Toolkit",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GMTK"
+  },
+  {
+   "id": "akeVPZLZejY",
+   "kind": "gmtk",
+   "title": "How I make puzzles for my indie magnet game (Developing 9)",
+   "focus": "磁力谜题原型的规则、教学与逐步构造",
+   "roles": [
+    "玩法策划",
+    "关卡策划",
+    "技术策划"
+   ],
+   "practice": "用一种原创交互规则制作教学、变化和组合三个小谜题。",
+   "level": "入门",
+   "url": "https://www.youtube.com/watch?v=akeVPZLZejY",
+   "playlist": "Uploads from Game Maker's Toolkit",
+   "playlistUrl": "https://www.youtube.com/playlist?list=UUqJ-Xo29CKyLTjn6z2XwYAw",
+   "author": "Game Maker's Toolkit",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GMTK"
+  },
+  {
+   "id": "xi8ZT2h8z9k",
+   "kind": "gmtk",
+   "title": "How Neon White Lets You Speedrun Speedrunning",
+   "focus": "竞速与重玩机制中的路线、反馈及成绩目标",
+   "roles": [
+    "关卡策划",
+    "数值策划",
+    "玩法策划",
+    "系统策划"
+   ],
+   "practice": "给一个关卡设置入门、熟练与最优路线，记录计时和反馈节奏。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=xi8ZT2h8z9k",
+   "playlist": "Uploads from Game Maker's Toolkit",
+   "playlistUrl": "https://www.youtube.com/playlist?list=UUqJ-Xo29CKyLTjn6z2XwYAw",
+   "author": "Game Maker's Toolkit",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GMTK"
+  },
+  {
+   "id": "LvnlvB9n6ic",
+   "kind": "gmtk",
+   "title": "The World Design of Elden Ring",
+   "focus": "开放世界的发现、路线和区域连接",
+   "roles": [
+    "关卡策划",
+    "地编",
+    "场景原画",
+    "玩法策划"
+   ],
+   "practice": "标一段公开地图观察中的地标、区域连接、风险和探索奖励。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=LvnlvB9n6ic",
+   "playlist": "Uploads from Game Maker's Toolkit",
+   "playlistUrl": "https://www.youtube.com/playlist?list=UUqJ-Xo29CKyLTjn6z2XwYAw",
+   "author": "Game Maker's Toolkit",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GMTK"
+  },
+  {
+   "id": "H63Bqex1Urs",
+   "kind": "gmtk",
+   "title": "How To Combine Video Game Genres",
+   "focus": "不同游戏类型规则和体验的融合",
+   "roles": [
+    "系统策划",
+    "玩法策划",
+    "战斗策划"
+   ],
+   "practice": "挑两种类型的机制，设计组合规则并指出冲突与检验方法。",
+   "level": "入门",
+   "url": "https://www.youtube.com/watch?v=H63Bqex1Urs",
+   "playlist": "Uploads from Game Maker's Toolkit",
+   "playlistUrl": "https://www.youtube.com/playlist?list=UUqJ-Xo29CKyLTjn6z2XwYAw",
+   "author": "Game Maker's Toolkit",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GMTK"
+  },
+  {
+   "id": "lfJ-vGXX9ag",
+   "kind": "gmtk",
+   "title": "Making Hitman 3's Best Level",
+   "focus": "关卡开发案例中的空间、路径与设计过程",
+   "roles": [
+    "关卡策划",
+    "地编",
+    "任务策划",
+    "项目管理"
+   ],
+   "practice": "将一个原创潜入场景设计为正门、支路与任务节点，做三路径走查。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=lfJ-vGXX9ag",
+   "playlist": "Uploads from Game Maker's Toolkit",
+   "playlistUrl": "https://www.youtube.com/playlist?list=UUqJ-Xo29CKyLTjn6z2XwYAw",
+   "author": "Game Maker's Toolkit",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GMTK"
+  },
+  {
+   "id": "Zrf1cou_yVo",
+   "kind": "gmtk",
+   "title": "How Video Game Economies are Designed",
+   "focus": "游戏经济中的资源流动、交换及调节",
+   "roles": [
+    "系统策划",
+    "数值策划",
+    "游戏数据分析",
+    "运营/发行"
+   ],
+   "practice": "绘制产出—库存—消耗图，比较7日资源结余及一项调节方案。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=Zrf1cou_yVo",
+   "playlist": "Uploads from Game Maker's Toolkit",
+   "playlistUrl": "https://www.youtube.com/playlist?list=UUqJ-Xo29CKyLTjn6z2XwYAw",
+   "author": "Game Maker's Toolkit",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GMTK"
+  },
+  {
+   "id": "ep_9RtAbwog",
+   "kind": "gmtk",
+   "title": "How to make a good platforming character (Developing 6)",
+   "focus": "平台动作角色的控制与调参",
+   "roles": [
+    "战斗策划",
+    "客户端开发",
+    "动画",
+    "关卡策划"
+   ],
+   "practice": "用相同测试场比较角色加速度、跳跃高度和落地容错的变化。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=ep_9RtAbwog",
+   "playlist": "Uploads from Game Maker's Toolkit",
+   "playlistUrl": "https://www.youtube.com/playlist?list=UUqJ-Xo29CKyLTjn6z2XwYAw",
+   "author": "Game Maker's Toolkit",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GMTK"
+  },
+  {
+   "id": "6HZuSzlN2eI",
+   "kind": "gmtk",
+   "title": "The Power of Invisible Choices",
+   "focus": "不显式标注的选择、反馈和行动后果",
+   "roles": [
+    "系统策划",
+    "任务策划",
+    "剧情/文案策划",
+    "玩法策划"
+   ],
+   "practice": "做两条由行为触发而非菜单选择的路径，检查后果可辨与公平。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=6HZuSzlN2eI",
+   "playlist": "Uploads from Game Maker's Toolkit",
+   "playlistUrl": "https://www.youtube.com/playlist?list=UUqJ-Xo29CKyLTjn6z2XwYAw",
+   "author": "Game Maker's Toolkit",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GMTK"
+  },
+  {
+   "id": "-GV814cWiAw",
+   "kind": "gmtk",
+   "title": "Can we Improve Tutorials for Complex Games?",
+   "focus": "复杂游戏教程中的信息顺序和理解负担",
+   "roles": [
+    "系统策划",
+    "游戏UI/UX",
+    "关卡策划",
+    "QA测试"
+   ],
+   "practice": "把5项规则拆成逐步解锁的教学任务，盲测首个成功行为。",
+   "level": "入门",
+   "url": "https://www.youtube.com/watch?v=-GV814cWiAw",
+   "playlist": "Uploads from Game Maker's Toolkit",
+   "playlistUrl": "https://www.youtube.com/playlist?list=UUqJ-Xo29CKyLTjn6z2XwYAw",
+   "author": "Game Maker's Toolkit",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GMTK"
+  },
+  {
+   "id": "4Bv45aPMGyI",
+   "kind": "gmtk",
+   "title": "The Power of Video Game HUDs",
+   "focus": "HUD信息优先级、可视性和玩家决策",
+   "roles": [
+    "游戏UI/UX",
+    "系统策划",
+    "战斗策划",
+    "客户端开发"
+   ],
+   "practice": "设计两套HUD布置，在同一战斗任务中记录误读和完成时间。",
+   "level": "入门",
+   "url": "https://www.youtube.com/watch?v=4Bv45aPMGyI",
+   "playlist": "Uploads from Game Maker's Toolkit",
+   "playlistUrl": "https://www.youtube.com/playlist?list=UUqJ-Xo29CKyLTjn6z2XwYAw",
+   "author": "Game Maker's Toolkit",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GMTK"
+  },
+  {
+   "id": "1ypOUn6rThM",
+   "kind": "gmtk",
+   "title": "This Psychological Trick Makes Rewards Backfire",
+   "focus": "外在奖励可能反过来损害玩家内在动机",
+   "roles": [
+    "系统策划",
+    "数值策划",
+    "运营/发行",
+    "玩法策划"
+   ],
+   "practice": "提出一套非强迫的奖励机制，比较玩家目标、自由选择和退出成本。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=1ypOUn6rThM",
+   "playlist": "Uploads from Game Maker's Toolkit",
+   "playlistUrl": "https://www.youtube.com/playlist?list=UUqJ-Xo29CKyLTjn6z2XwYAw",
+   "author": "Game Maker's Toolkit",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GMTK"
+  },
+  {
+   "id": "0IUaGQhlPwo",
+   "kind": "gdc",
+   "title": "Darkest Dungeon: A Design Postmortem",
+   "focus": "Darkest Dungeon的系统、风险和设计决策复盘",
+   "roles": [
+    "系统策划",
+    "玩法策划",
+    "数值策划",
+    "项目管理"
+   ],
+   "practice": "绘制风险、资源、压力的关联图，提出一个有代价的调整。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=0IUaGQhlPwo",
+   "playlist": "Game Industry Postmortems",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbbiX2uwspn0xiYb8_P_cTAr",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "7rqfbvnO_H0",
+   "kind": "gdc",
+   "title": "Slay the Spire: Metrics Driven Design and Balance",
+   "focus": "Slay the Spire的指标驱动设计与平衡",
+   "roles": [
+    "数值策划",
+    "系统策划",
+    "游戏数据分析",
+    "QA测试"
+   ],
+   "practice": "定义牌组使用率、胜率、样本分层与调整护栏，用模拟数据复算。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=7rqfbvnO_H0",
+   "playlist": "Game Design 101",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbbjN6TTMo6toJfByWpKvEDH",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "fl9V0U2SGeI",
+   "kind": "gdc",
+   "title": "Three Statistical Tests Every Game Developer Should Know",
+   "focus": "游戏开发中基础统计检验的适用性",
+   "roles": [
+    "游戏数据分析",
+    "数值策划",
+    "QA测试",
+    "系统策划"
+   ],
+   "practice": "用模拟两组数据写明检验前提、指标、样本、效果量及不确定性。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=fl9V0U2SGeI",
+   "playlist": "Game Design 101",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbbjN6TTMo6toJfByWpKvEDH",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "d8QAVGeEj-U",
+   "kind": "gdc",
+   "title": "Rules of the Game: Five Techniques from Quite Inventive Designers",
+   "focus": "以规则设计方法组织多种可玩机制",
+   "roles": [
+    "玩法策划",
+    "系统策划",
+    "战斗策划"
+   ],
+   "practice": "从讲座讨论的方法选两种，设计纸面规则并记录失败例。",
+   "level": "入门",
+   "url": "https://www.youtube.com/watch?v=d8QAVGeEj-U",
+   "playlist": "Game Design 101",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbbjN6TTMo6toJfByWpKvEDH",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "4RlpMhBKNr0",
+   "kind": "gdc",
+   "title": "Level Design Workshop: Designing Celeste",
+   "focus": "Celeste关卡制作与难度学习流程",
+   "roles": [
+    "关卡策划",
+    "玩法策划",
+    "游戏UI/UX"
+   ],
+   "practice": "设计3段逐步增加约束的原创平台白盒，标示玩家学习目标。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=4RlpMhBKNr0",
+   "playlist": "Game Design 101",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbbjN6TTMo6toJfByWpKvEDH",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "Q1Tczf8vxCM",
+   "kind": "gdc",
+   "title": "Stop Getting Lost: Make Cognitive Maps, Not Levels",
+   "focus": "认知地图和空间认知的设计方法",
+   "roles": [
+    "关卡策划",
+    "地编",
+    "场景原画",
+    "游戏UI/UX"
+   ],
+   "practice": "画地标、连接、回环及玩家认知路线，对照首次进入的盲测。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=Q1Tczf8vxCM",
+   "playlist": "Game Design 101",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbbjN6TTMo6toJfByWpKvEDH",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "CTBor4rhnQs",
+   "kind": "gdc",
+   "title": "Designing Radically Non-Linear Single Player Levels",
+   "focus": "非线性单机关卡的路径选择与结构",
+   "roles": [
+    "关卡策划",
+    "任务策划",
+    "玩法策划",
+    "地编"
+   ],
+   "practice": "制作主路加两条可选支路，比较发现成本、回归和目标。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=CTBor4rhnQs",
+   "playlist": "Game Design 101",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbbjN6TTMo6toJfByWpKvEDH",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "kX8Jn3XPoWQ",
+   "kind": "gdc",
+   "title": "Taking an Axe to God of War Gameplay",
+   "focus": "God of War玩法战斗的重构与取舍",
+   "roles": [
+    "战斗策划",
+    "玩法策划",
+    "动画",
+    "技术策划"
+   ],
+   "practice": "写出3C目标、动作时序与攻击反馈测试，比较两种方案。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=kX8Jn3XPoWQ",
+   "playlist": "Game Design 101",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbbjN6TTMo6toJfByWpKvEDH",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "ul1MSQ8aW00",
+   "kind": "gdc",
+   "title": "Board Game Design Day: Balancing Mechanics for Your Card Game's Unique Power Curve",
+   "focus": "卡牌游戏能力曲线及机制平衡",
+   "roles": [
+    "数值策划",
+    "系统策划",
+    "玩法策划"
+   ],
+   "practice": "建卡牌费用、效果与收益模型，测试低、中、高费用可选策略。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=ul1MSQ8aW00",
+   "playlist": "Game Design 101",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbbjN6TTMo6toJfByWpKvEDH",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "urijgWXLYck",
+   "kind": "gdc",
+   "title": "Rewards in Video Games",
+   "focus": "奖励与行为动机的设计关系",
+   "roles": [
+    "系统策划",
+    "数值策划",
+    "运营/发行"
+   ],
+   "practice": "区分即时与长期奖励，检查激励是否挤压玩家自主选择。",
+   "level": "入门",
+   "url": "https://www.youtube.com/watch?v=urijgWXLYck",
+   "playlist": "Game Design 101",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbbjN6TTMo6toJfByWpKvEDH",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "VdqhHKjepiE",
+   "kind": "gdc",
+   "title": "RimWorld: Contrarian, Ridiculous, and Impossible Game Design Methods",
+   "focus": "RimWorld系统设计中的局部规则与复杂结果",
+   "roles": [
+    "系统策划",
+    "玩法策划",
+    "技术策划",
+    "剧情/文案策划"
+   ],
+   "practice": "用三个互相作用的局部规则做小模型，记录不同初态产生的行为。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=VdqhHKjepiE",
+   "playlist": "Game Design 101",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbbjN6TTMo6toJfByWpKvEDH",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "b2l2ZxNhCSg",
+   "kind": "gdc",
+   "title": "The Loner: Why Some People Play MMOs Alone",
+   "focus": "MMO独自游戏者的动机与社交设计",
+   "roles": [
+    "系统策划",
+    "游戏UI/UX",
+    "运营/发行",
+    "游戏数据分析"
+   ],
+   "practice": "比较单人、合作、旁观三种需求，设计可选社交入口。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=b2l2ZxNhCSg",
+   "playlist": "Game Design 101",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbbjN6TTMo6toJfByWpKvEDH",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "LR4OxNfzTvU",
+   "kind": "gdc",
+   "title": "Choice Architecture, Player Expression, and Narrative Design in Fallout: New Vegas",
+   "focus": "Fallout New Vegas的选择结构、表达及叙事",
+   "roles": [
+    "任务策划",
+    "剧情/文案策划",
+    "系统策划"
+   ],
+   "practice": "设计2项有实际后果的角色选择、共享节点及状态记录。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=LR4OxNfzTvU",
+   "playlist": "Game Design 101",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbbjN6TTMo6toJfByWpKvEDH",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "HZft_U4Fc-U",
+   "kind": "gdc",
+   "title": "Narrative Sorcery: Coherent Storytelling in an Open World",
+   "focus": "开放世界叙事一致性与信息组织",
+   "roles": [
+    "剧情/文案策划",
+    "任务策划",
+    "关卡策划"
+   ],
+   "practice": "给三个独立任务设计共同世界规则、前置和顺序异常处理。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=HZft_U4Fc-U",
+   "playlist": "Craft the Perfect Narrative",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbYD6zfuWTwz2nTfvKOZBWMe",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "nAkH86__g0o",
+   "kind": "gdc",
+   "title": "10 Key Quest Design Lessons from 'The Witcher 3' and 'Cyberpunk 2077'",
+   "focus": "The Witcher 3与Cyberpunk 2077任务设计经验",
+   "roles": [
+    "任务策划",
+    "剧情/文案策划",
+    "关卡策划"
+   ],
+   "practice": "制作一个3节点、2路线的任务简报，标任务意图、条件及验收。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=nAkH86__g0o",
+   "playlist": "Craft the Perfect Narrative",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbYD6zfuWTwz2nTfvKOZBWMe",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "t7VkrExQwSo",
+   "kind": "gdc",
+   "title": "Environment Design as Visual Storytelling: Theory and Practice",
+   "focus": "环境设计作为视觉叙事的原则与实践",
+   "roles": [
+    "场景原画",
+    "地编",
+    "关卡策划",
+    "剧情/文案策划"
+   ],
+   "practice": "用非文字道具和场景痕迹设计一段故事，标发现顺序。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=t7VkrExQwSo",
+   "playlist": "Craft the Perfect Narrative",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbYD6zfuWTwz2nTfvKOZBWMe",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "549J0eHE88k",
+   "kind": "gdc",
+   "title": "Building Narrative Games with Yarn Spinner",
+   "focus": "Yarn Spinner叙事工具及游戏对白工作流",
+   "roles": [
+    "剧情/文案策划",
+    "任务策划",
+    "技术策划",
+    "客户端开发"
+   ],
+   "practice": "制作三个对白节点、两个选择、一个条件变量和分支测试。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=549J0eHE88k",
+   "playlist": "Craft the Perfect Narrative",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbYD6zfuWTwz2nTfvKOZBWMe",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "qX5-2D8SP5A",
+   "kind": "gdc",
+   "title": "Writing Modular Characters for System-Driven Games",
+   "focus": "系统驱动游戏中的模块化角色文本",
+   "roles": [
+    "剧情/文案策划",
+    "系统策划",
+    "任务策划"
+   ],
+   "practice": "编写角色属性、语气和状态模板，测试5种组合避免文本矛盾。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=qX5-2D8SP5A",
+   "playlist": "Craft the Perfect Narrative",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbYD6zfuWTwz2nTfvKOZBWMe",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "--3meejDM-U",
+   "kind": "gdc",
+   "title": "The Burden of Proof: Narrative Deduction Mechanics for Detective Games",
+   "focus": "侦探游戏中的证明、信息与叙事推理机制",
+   "roles": [
+    "任务策划",
+    "剧情/文案策划",
+    "玩法策划"
+   ],
+   "practice": "设计证据卡、嫌疑假设、反证与错误推理的反馈。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=--3meejDM-U",
+   "playlist": "Craft the Perfect Narrative",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbYD6zfuWTwz2nTfvKOZBWMe",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "QaGu9tGCNbI",
+   "kind": "gdc",
+   "title": "Sparking Curiosity-Driven Exploration Through Narrative in 'Outer Wilds'",
+   "focus": "Outer Wilds依靠叙事推动好奇心探索",
+   "roles": [
+    "关卡策划",
+    "剧情/文案策划",
+    "任务策划",
+    "玩法策划"
+   ],
+   "practice": "构造三条可互相指向的线索，验证探索目标而非固定路线任务。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=QaGu9tGCNbI",
+   "playlist": "Craft the Perfect Narrative",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbYD6zfuWTwz2nTfvKOZBWMe",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "H1oNuKChsdU",
+   "kind": "gdc",
+   "title": "Low Poly Modeling: Style Through Economy",
+   "focus": "低面数模型中的轮廓、风格及资源效率",
+   "roles": [
+    "3D场景/道具",
+    "3D角色",
+    "技术美术"
+   ],
+   "practice": "制作同一原创道具的两个面数预算版本，比较轮廓和材质。",
+   "level": "入门",
+   "url": "https://www.youtube.com/watch?v=H1oNuKChsdU",
+   "playlist": "Art & Graphic Design",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTba88_D6lbTYwUa2YooFoUYe",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "wavnKZNSYqU",
+   "kind": "gdc",
+   "title": "Between Tech and Art: The Vegetation of Horizon Zero Dawn",
+   "focus": "Horizon Zero Dawn植被制作中艺术与技术协作",
+   "roles": [
+    "地编",
+    "3D场景/道具",
+    "技术美术",
+    "场景原画"
+   ],
+   "practice": "搭三种植被区域规则，标实例密度、材质预算和视觉差异。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=wavnKZNSYqU",
+   "playlist": "Art & Graphic Design",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTba88_D6lbTYwUa2YooFoUYe",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "9vEfH9SJ9mY",
+   "kind": "gdc",
+   "title": "Building Beauclair in The Witcher 3: Wild Hunt - Blood and Wine",
+   "focus": "Witcher 3城市环境的场景制作",
+   "roles": [
+    "场景原画",
+    "地编",
+    "3D场景/道具",
+    "关卡策划"
+   ],
+   "practice": "拆解城市风格参考、街道层级、模块与地标，设计原创街区套件。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=9vEfH9SJ9mY",
+   "playlist": "Art & Graphic Design",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTba88_D6lbTYwUa2YooFoUYe",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "L27Qb20AYmc",
+   "kind": "gdc",
+   "title": "Environment Design as Spatial Cinematography: Theory and Practice",
+   "focus": "空间电影语言在环境设计中的运用",
+   "roles": [
+    "场景原画",
+    "灯光",
+    "地编",
+    "CG/过场动画",
+    "关卡策划"
+   ],
+   "practice": "同一原创灰模设置3个机位，比较构图、遮挡与视觉引导。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=L27Qb20AYmc",
+   "playlist": "Art & Graphic Design",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTba88_D6lbTYwUa2YooFoUYe",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "lA5HG8Q4sKg",
+   "kind": "gdc",
+   "title": "Creating Compelling Characters: Insights from a Panel of Character Concept Artists",
+   "focus": "角色概念艺术家分享角色造型与设计判断",
+   "roles": [
+    "角色原画",
+    "3D角色",
+    "动画"
+   ],
+   "practice": "为一个原创角色制作3种剪影、身份关键词及模型可行性说明。",
+   "level": "入门",
+   "url": "https://www.youtube.com/watch?v=lA5HG8Q4sKg",
+   "playlist": "Art & Graphic Design",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTba88_D6lbTYwUa2YooFoUYe",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "l9NX06mvp2E",
+   "kind": "gdc",
+   "title": "Creating the Art of ABZU",
+   "focus": "ABZU的艺术方向、环境和视觉体验",
+   "roles": [
+    "场景原画",
+    "灯光",
+    "地编",
+    "技术美术"
+   ],
+   "practice": "从公开画面提取配色、空间层级及动势，做原创水下气氛小稿。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=l9NX06mvp2E",
+   "playlist": "Art & Graphic Design",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTba88_D6lbTYwUa2YooFoUYe",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "gdBACyIOCtc",
+   "kind": "gdc",
+   "title": "3D Toon Rendering in 'Hi-Fi RUSH'",
+   "focus": "Hi-Fi RUSH的3D卡通渲染方法",
+   "roles": [
+    "技术美术",
+    "3D角色",
+    "特效",
+    "灯光"
+   ],
+   "practice": "在简单模型上比较色带、轮廓、阴影与真实PBR的差异。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=gdBACyIOCtc",
+   "playlist": "Art & Graphic Design",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTba88_D6lbTYwUa2YooFoUYe",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "qbkb8ap7vts",
+   "kind": "gdc",
+   "title": "Can We Do It with Particles?: VFX Learnings from 'Returnal'",
+   "focus": "Returnal实时粒子与特效设计经验",
+   "roles": [
+    "特效",
+    "技术美术",
+    "战斗策划"
+   ],
+   "practice": "制作一个预警、命中、消散效果并记录粒子数量和过绘。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=qbkb8ap7vts",
+   "playlist": "Art & Graphic Design",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTba88_D6lbTYwUa2YooFoUYe",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "-L2JvngkkWw",
+   "kind": "gdc",
+   "title": "Visual Effects Bootcamp: Artistic Principles of VFX",
+   "focus": "实时特效的艺术原则、形状与观看层级",
+   "roles": [
+    "特效",
+    "角色原画",
+    "技术美术",
+    "动画"
+   ],
+   "practice": "画形状、动势、明度、时序四栏参考，做强弱两套原创特效草图。",
+   "level": "入门",
+   "url": "https://www.youtube.com/watch?v=-L2JvngkkWw",
+   "playlist": "Art & Graphic Design",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTba88_D6lbTYwUa2YooFoUYe",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "2QRCwY382ck",
+   "kind": "gdc",
+   "title": "Repopulating the Earth: Character Production on Horizon Zero Dawn",
+   "focus": "Horizon Zero Dawn角色制作流程案例",
+   "roles": [
+    "3D角色",
+    "角色原画",
+    "绑定",
+    "技术美术"
+   ],
+   "practice": "拆分角色资产的设计、建模、材质、绑定、引擎及预算交接。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=2QRCwY382ck",
+   "playlist": "Art & Graphic Design",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTba88_D6lbTYwUa2YooFoUYe",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "sVntwsrjNe4",
+   "kind": "gdc",
+   "title": "The Rain World Animation Process",
+   "focus": "Rain World生物动作与动画生成流程",
+   "roles": [
+    "动画",
+    "绑定",
+    "技术策划",
+    "客户端开发"
+   ],
+   "practice": "为原创生物建立关节、步态、地面接触及异常姿态测试。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=sVntwsrjNe4",
+   "playlist": "Animation Artistry",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbbHAJT7OdK5mv-idhlLOTl0",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "KLjTU0yKS00",
+   "kind": "gdc",
+   "title": "IK Rig: Procedural Pose Animation",
+   "focus": "IK Rig与程序化姿态动画",
+   "roles": [
+    "绑定",
+    "动画",
+    "技术美术",
+    "客户端开发"
+   ],
+   "practice": "用简单骨架测试FK和IK、极向、目标位置及极限角度。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=KLjTU0yKS00",
+   "playlist": "Animation Artistry",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbbHAJT7OdK5mv-idhlLOTl0",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "chf3REzAjgI",
+   "kind": "gdc",
+   "title": "Behind the Scenes of the Cinematic Dialogues in The Witcher 3: Wild Hunt",
+   "focus": "The Witcher 3电影化对白制作幕后",
+   "roles": [
+    "CG/过场动画",
+    "剧情/文案策划",
+    "动画",
+    "任务策划"
+   ],
+   "practice": "建立对白节拍、镜头、表情动作和音频时点清单。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=chf3REzAjgI",
+   "playlist": "Animation Artistry",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbbHAJT7OdK5mv-idhlLOTl0",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "7t0hLZd_8Z4",
+   "kind": "gdc",
+   "title": "Animation Bootcamp: The First Person Animation of Overwatch",
+   "focus": "Overwatch第一人称动画制作",
+   "roles": [
+    "动画",
+    "战斗策划",
+    "绑定",
+    "客户端开发"
+   ],
+   "practice": "制作持物动作的预备、使用及恢复段，检验第一人称遮挡。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=7t0hLZd_8Z4",
+   "playlist": "Animation Artistry",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbbHAJT7OdK5mv-idhlLOTl0",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "XjMKbElVNmg",
+   "kind": "gdc",
+   "title": "Freeform Animation Rigging: Evolving the Animation Pipeline",
+   "focus": "自由形式绑定和动画制作管线",
+   "roles": [
+    "绑定",
+    "动画",
+    "技术美术",
+    "引擎/工具开发"
+   ],
+   "practice": "为一个可变形部件设计控制器和命名、测试姿态、交接说明。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=XjMKbElVNmg",
+   "playlist": "Animation Artistry",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbbHAJT7OdK5mv-idhlLOTl0",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "BYyv4KTegJI",
+   "kind": "gdc",
+   "title": "Inertialization: High-Performance Animation Transitions in Gears of War",
+   "focus": "惯性化动画过渡及运行性能",
+   "roles": [
+    "动画",
+    "客户端开发",
+    "引擎/工具开发",
+    "技术美术"
+   ],
+   "practice": "比较简单动画过渡和带惯性平滑的变化，记录帧时和突变。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=BYyv4KTegJI",
+   "playlist": "Animation Artistry",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbbHAJT7OdK5mv-idhlLOTl0",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "ueEmiDM94IE",
+   "kind": "gdc",
+   "title": "It IS Rocket Science! The Physics of Rocket League Detailed",
+   "focus": "Rocket League的物理系统及工程实践",
+   "roles": [
+    "客户端开发",
+    "战斗策划",
+    "引擎/工具开发"
+   ],
+   "practice": "在最小物理场建立碰撞、速度与力的测试条件，记录重复结果。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=ueEmiDM94IE",
+   "playlist": "Everything Programming",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbaw1l65rE0Gv6_B9ctOzYyW",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "EUTE1SoOGrk",
+   "kind": "gdc",
+   "title": "The Illusion of Motion: Making Magic with Textures in the Vertex Shader",
+   "focus": "顶点Shader和纹理产生运动效果",
+   "roles": [
+    "技术美术",
+    "特效",
+    "引擎/工具开发"
+   ],
+   "practice": "制作一个利用时间、噪声或纹理控制顶点位移的材质，并测试边界。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=EUTE1SoOGrk",
+   "playlist": "Everything Programming",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbaw1l65rE0Gv6_B9ctOzYyW",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "wt2yYnBRD3U",
+   "kind": "gdc",
+   "title": "Sand Rendering in Journey",
+   "focus": "Journey沙面渲染案例",
+   "roles": [
+    "技术美术",
+    "灯光",
+    "地编",
+    "引擎/工具开发"
+   ],
+   "practice": "以原创沙地材质做反射、粗糙度和形态差异对照，记录参数。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=wt2yYnBRD3U",
+   "playlist": "Everything Programming",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbaw1l65rE0Gv6_B9ctOzYyW",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "KRJkBxKv1VM",
+   "kind": "gdc",
+   "title": "Creating a Tools Pipeline for Horizon: Zero Dawn",
+   "focus": "Horizon Zero Dawn工具管线搭建",
+   "roles": [
+    "引擎/工具开发",
+    "技术美术",
+    "技术策划",
+    "项目管理"
+   ],
+   "practice": "规划一个批量资产校验工具的输入、输出、预览、错误与计时。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=KRJkBxKv1VM",
+   "playlist": "Everything Programming",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbaw1l65rE0Gv6_B9ctOzYyW",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "gm7K68663rA",
+   "kind": "gdc",
+   "title": "Goal-Oriented Action Planning: Ten Years of AI Programming",
+   "focus": "目标导向行动规划AI的长周期实践",
+   "roles": [
+    "客户端开发",
+    "技术策划",
+    "战斗策划",
+    "系统策划"
+   ],
+   "practice": "为NPC设计目标、前置条件和行动成本，测试两种目标冲突。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=gm7K68663rA",
+   "playlist": "Everything Programming",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbaw1l65rE0Gv6_B9ctOzYyW",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "X673tOi8pU8",
+   "kind": "gdc",
+   "title": "Automated Testing of Gameplay Features in 'Sea of Thieves'",
+   "focus": "Sea of Thieves玩法功能自动化测试",
+   "roles": [
+    "QA测试",
+    "客户端开发",
+    "服务端开发",
+    "引擎/工具开发"
+   ],
+   "practice": "将一项互动功能拆正常、异常、重试用例，并自动化执行一组。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=X673tOi8pU8",
+   "playlist": "Everything Programming",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbaw1l65rE0Gv6_B9ctOzYyW",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "Qq_xX1JCreI",
+   "kind": "gdc",
+   "title": "AI Arborist: Proper Cultivation and Care for Your Behavior Trees",
+   "focus": "行为树的组织、维护和可调试性",
+   "roles": [
+    "技术策划",
+    "客户端开发",
+    "战斗策划",
+    "引擎/工具开发"
+   ],
+   "practice": "绘制Selector/Sequence结构和黑板字段，模拟不可达及退出。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=Qq_xX1JCreI",
+   "playlist": "Everything Programming",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbaw1l65rE0Gv6_B9ctOzYyW",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "__5whYgSTV0",
+   "kind": "gdc",
+   "title": "Tales from the Trenches: AI Disaster Stories",
+   "focus": "AI制作故障及设计诊断案例",
+   "roles": [
+    "客户端开发",
+    "QA测试",
+    "技术策划",
+    "战斗策划"
+   ],
+   "practice": "列一个AI失败场景，构造可重复日志、原因假设和回归。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=__5whYgSTV0",
+   "playlist": "Everything Programming",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbaw1l65rE0Gv6_B9ctOzYyW",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "LWFzPP8ZbdU",
+   "kind": "gdc",
+   "title": "Noise-Based RNG",
+   "focus": "噪声驱动随机数与可复现生成",
+   "roles": [
+    "数值策划",
+    "引擎/工具开发",
+    "技术美术",
+    "客户端开发"
+   ],
+   "practice": "比较固定种子的不同随机序列或布局，检验可复现性和分布。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=LWFzPP8ZbdU",
+   "playlist": "Everything Programming",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbaw1l65rE0Gv6_B9ctOzYyW",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "KDhKyIZd3O8",
+   "kind": "gdc",
+   "title": "Marvel's Spider-Man: A Technical Postmortem",
+   "focus": "Marvel Spider-Man的技术制作复盘",
+   "roles": [
+    "引擎/工具开发",
+    "客户端开发",
+    "技术美术",
+    "项目管理"
+   ],
+   "practice": "画资源加载、系统依赖、性能与风险复盘的原创架构示意。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=KDhKyIZd3O8",
+   "playlist": "Everything Programming",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbaw1l65rE0Gv6_B9ctOzYyW",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "N-dPDsLTrTE",
+   "kind": "gdc",
+   "title": "Tunes of the Kingdom: Evolving Physics and Sounds for ‘The Legend of Zelda: Tears of the Kingdom’",
+   "focus": "Tears of the Kingdom物理互动与声音的协同",
+   "roles": [
+    "游戏音频",
+    "技术策划",
+    "系统策划",
+    "客户端开发"
+   ],
+   "practice": "将3种物体碰撞速度映射声音参数，比较物理状态和反馈。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=N-dPDsLTrTE",
+   "playlist": "The Sound of (Game) Music",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTba3PxtehxiIWzxmGJ7om3vT",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "cY7JAkOayQM",
+   "kind": "gdc",
+   "title": "'Stray Gods': The Challenges of Creating an Interactive Musical",
+   "focus": "互动音乐剧Stray Gods的分支音乐及制作难题",
+   "roles": [
+    "游戏音频",
+    "剧情/文案策划",
+    "CG/过场动画",
+    "任务策划"
+   ],
+   "practice": "设计两条不同歌词/情绪路径及同步音乐过渡条件。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=cY7JAkOayQM",
+   "playlist": "The Sound of (Game) Music",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTba3PxtehxiIWzxmGJ7om3vT",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "uX9rjMZARVg",
+   "kind": "gdc",
+   "title": "Immersing with Music: Approaches to Musical Storytelling in 'Cyberpunk 2077'",
+   "focus": "Cyberpunk 2077的音乐叙事和沉浸策略",
+   "roles": [
+    "游戏音频",
+    "剧情/文案策划",
+    "CG/过场动画"
+   ],
+   "practice": "为一个原创场景写音乐动机、进入/退出、情绪和声音层级表。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=uX9rjMZARVg",
+   "playlist": "The Sound of (Game) Music",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTba3PxtehxiIWzxmGJ7om3vT",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "BrUQdd96qzk",
+   "kind": "gdc",
+   "title": "An Interactive Sound Dystopia: Real-Time Audio Processing in NieR:Automata",
+   "focus": "NieR:Automata实时音频处理",
+   "roles": [
+    "游戏音频",
+    "客户端开发",
+    "技术美术"
+   ],
+   "practice": "以可授权音源制作实时滤波或变调示例，记录状态和频段。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=BrUQdd96qzk",
+   "playlist": "The Sound of (Game) Music",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTba3PxtehxiIWzxmGJ7om3vT",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "13jP9am-MK8",
+   "kind": "gdc",
+   "title": "What Was That Noise: Mastering Creative UI Sound Design with Intention",
+   "focus": "UI声音设计中的意图与可识别反馈",
+   "roles": [
+    "游戏音频",
+    "游戏UI/UX",
+    "系统策划"
+   ],
+   "practice": "制作确认、取消、错误三类短音并盲听辨认测试。",
+   "level": "入门",
+   "url": "https://www.youtube.com/watch?v=13jP9am-MK8",
+   "playlist": "Uploads from GDC Festival of Gaming",
+   "playlistUrl": "https://www.youtube.com/playlist?list=UU0JB7TSe49lg56u6qH8y_MQ",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "g0da1KBHZW0",
+   "kind": "gdc",
+   "title": "'Root': A Usability Postmortem",
+   "focus": "Root游戏可用性复盘",
+   "roles": [
+    "游戏UI/UX",
+    "QA测试",
+    "系统策划"
+   ],
+   "practice": "对一个复杂规则界面写任务脚本、观察负担和改善方案。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=g0da1KBHZW0",
+   "playlist": "UX Talks",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbbPWYLXCk8rnb32Y7WWnrzf",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "WGRpglQ87XE",
+   "kind": "gdc",
+   "title": "Research Methods to Improve Live Game Retention, D1 to D100",
+   "focus": "长周期游戏留存的用户研究方法",
+   "roles": [
+    "游戏数据分析",
+    "运营/发行",
+    "系统策划",
+    "游戏UI/UX"
+   ],
+   "practice": "划分新手及长线玩家，提出留存假设、指标窗口及访谈方案。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=WGRpglQ87XE",
+   "playlist": "UX Talks",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbbPWYLXCk8rnb32Y7WWnrzf",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "t3nx0sMi-5A",
+   "kind": "gdc",
+   "title": "Changing Navigation Mid-Flight: 'War Dragons', a UX Redesign on Mobile",
+   "focus": "War Dragons移动端导航改版及UX",
+   "roles": [
+    "游戏UI/UX",
+    "系统策划",
+    "游戏数据分析"
+   ],
+   "practice": "用低保真移动原型比较旧新导航路径、返回、状态与误点。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=t3nx0sMi-5A",
+   "playlist": "UX Talks",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbbPWYLXCk8rnb32Y7WWnrzf",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "x4G8UNiE560",
+   "kind": "gdc",
+   "title": "Designing Text UX for Effortless Reading",
+   "focus": "文本阅读体验与可访问性设计",
+   "roles": [
+    "游戏UI/UX",
+    "剧情/文案策划",
+    "QA测试"
+   ],
+   "practice": "准备不同字号、对比、行距、长文本和字幕样例，进行阅读测试。",
+   "level": "入门",
+   "url": "https://www.youtube.com/watch?v=x4G8UNiE560",
+   "playlist": "UX Talks",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbbPWYLXCk8rnb32Y7WWnrzf",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "JyuR2fKvQ20",
+   "kind": "gdc",
+   "title": "To Err is to Play: Human Error and Game Design",
+   "focus": "人类错误如何与游戏设计交互",
+   "roles": [
+    "QA测试",
+    "游戏UI/UX",
+    "系统策划",
+    "玩法策划"
+   ],
+   "practice": "为典型误操作设计撤消、预警和安全恢复，并记录同伴测试。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=JyuR2fKvQ20",
+   "playlist": "UX Talks",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbbPWYLXCk8rnb32Y7WWnrzf",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "7Q6MkcrpXYI",
+   "kind": "gdc",
+   "title": "A Practical Guide for Doing Ethical Player Testing",
+   "focus": "玩家测试的伦理及研究流程",
+   "roles": [
+    "QA测试",
+    "游戏数据分析",
+    "游戏UI/UX",
+    "项目管理"
+   ],
+   "practice": "制定知情同意、匿名数据和退出规则的用户测试计划。",
+   "level": "入门",
+   "url": "https://www.youtube.com/watch?v=7Q6MkcrpXYI",
+   "playlist": "UX Talks",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbbPWYLXCk8rnb32Y7WWnrzf",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "1h4M7zDPg1Y",
+   "kind": "gdc",
+   "title": "The Vertical Slice Challenge",
+   "focus": "垂直切片的范围、展示和验证",
+   "roles": [
+    "项目管理",
+    "玩法策划",
+    "系统策划",
+    "技术策划"
+   ],
+   "practice": "为一个原创小项目定义垂直切片目标、非目标、验收和依赖。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=1h4M7zDPg1Y",
+   "playlist": "Market Your Game",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbZkUdVQD0zM3QEyoHhrl_1U",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "UrdZhnA-PaI",
+   "kind": "gdc",
+   "title": "Great Level Design is a Studio-Wide Effort",
+   "focus": "优秀关卡设计的全团队协作",
+   "roles": [
+    "关卡策划",
+    "地编",
+    "项目管理",
+    "场景原画"
+   ],
+   "practice": "为白盒向美术和程序移交设计要求、风险、评审及完成条件。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=UrdZhnA-PaI",
+   "playlist": "The Business of Games",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbb7jHP_KptSl8BnAkBiaMU1",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "-jM9Tx6AVIE",
+   "kind": "gdc",
+   "title": "The Marketing Money Talk: How to Budget Your Indie Game's Promotion Campaign",
+   "focus": "独立游戏推广预算的结构与决策",
+   "roles": [
+    "运营/发行",
+    "项目管理",
+    "游戏数据分析"
+   ],
+   "practice": "用虚构预算制定渠道、成本、试验目标、停止条件和复盘。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=-jM9Tx6AVIE",
+   "playlist": "Market Your Game",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbZkUdVQD0zM3QEyoHhrl_1U",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "h1ivZzEyNFY",
+   "kind": "gdc",
+   "title": "Steam Platform 2026: How Valve is Helping Game Developers Succeed on PC Gaming",
+   "focus": "Valve关于Steam平台和PC开发者的分享",
+   "roles": [
+    "运营/发行",
+    "项目管理",
+    "游戏数据分析"
+   ],
+   "practice": "区分商店页、愿望单、玩家反馈和发布节点，核对当前Steam文档。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=h1ivZzEyNFY",
+   "playlist": "The Business of Games",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbb7jHP_KptSl8BnAkBiaMU1",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "p5plb-zU5F8",
+   "kind": "gdc",
+   "title": "Brawl Stars': Learnings from the Removal of Loot Boxes",
+   "focus": "Brawl Stars去除战利品箱后的产品设计经验",
+   "roles": [
+    "系统策划",
+    "数值策划",
+    "运营/发行",
+    "游戏数据分析"
+   ],
+   "practice": "提出透明的成长资源分配及公平性指标，记录方案与风险。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=p5plb-zU5F8",
+   "playlist": "The Business of Games",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbb7jHP_KptSl8BnAkBiaMU1",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "wUQ1hFp1_Zs",
+   "kind": "gdc",
+   "title": "Cross-Platform Game Development: 10 Lessons from Mobile to PC & Console",
+   "focus": "移动端到PC与主机的跨平台开发经验",
+   "roles": [
+    "客户端开发",
+    "QA测试",
+    "技术美术",
+    "项目管理",
+    "运营/发行"
+   ],
+   "practice": "制作跨平台适配矩阵，列输入、性能、UI、测试及发布依赖。",
+   "level": "进阶",
+   "url": "https://www.youtube.com/watch?v=wUQ1hFp1_Zs",
+   "playlist": "The Business of Games",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbb7jHP_KptSl8BnAkBiaMU1",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "Bp0-lfjDDFk",
+   "kind": "gdc",
+   "title": "Growing an Internet Cult: 'Cult of the Lamb's' Social Strategy",
+   "focus": "Cult of the Lamb社交媒体及社区传播策略",
+   "roles": [
+    "运营/发行",
+    "项目管理",
+    "游戏数据分析"
+   ],
+   "practice": "设计一周原创内容日历、目标受众及互动评价指标。",
+   "level": "入门",
+   "url": "https://www.youtube.com/watch?v=Bp0-lfjDDFk",
+   "playlist": "Market Your Game",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbZkUdVQD0zM3QEyoHhrl_1U",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  },
+  {
+   "id": "fATEHq4Zv_Y",
+   "kind": "gdc",
+   "title": "30 Minute Steam Page Makeovers",
+   "focus": "Steam商店页的内容改进与用户感知",
+   "roles": [
+    "运营/发行",
+    "游戏UI/UX",
+    "场景原画"
+   ],
+   "practice": "制作原创商店页结构与两种宣传素材，明确卖点、测试和画面规范。",
+   "level": "入门",
+   "url": "https://www.youtube.com/watch?v=fATEHq4Zv_Y",
+   "playlist": "The Business of Games",
+   "playlistUrl": "https://www.youtube.com/playlist?list=PL2e4mYbwSTbb7jHP_KptSl8BnAkBiaMU1",
+   "author": "GDC Festival of Gaming",
+   "checkedAt": "2026-12-04",
+   "sourceStatus": "官方专题播放列表、YouTube oEmbed元信息与发布者核验通过",
+   "authorUrl": "https://www.youtube.com/@GDCFestivalofGaming"
+  }
+ ],
+ "systemCurriculum": {
+  "bookSources": [
+   {
+    "title": "《游戏设计进阶：一种系统方法》",
+    "author": "Michael Sellers",
+    "kind": "用户提供的核心PDF",
+    "reading": "第2章 p48、52、60、66、76；第4章 p124；第5章 p168；第6章 p190；第7章 p213、219、229、233、241、252；第8章 p261、273、280；第9章 p288；第10章 p312、334、340（中文版印刷页，实查选页）",
+    "use": "理解动态整体而非静态功能：部分、循环、整体；资源流、强化/平衡循环、涌现；把体验、成本收益、平衡和迭代连接到详细设计。"
+   },
+   {
+    "title": "Game Design Workshop, 5th Edition",
+    "author": "Tracy Fullerton",
+    "kind": "用户提供的补充PDF",
+    "reading": "第5章 Working with System Dynamics，书内 p134–167（PDF第167–200页，核查选页）",
+    "use": "对象、属性、行为、关系；系统可能性空间、经济、涌现、信息/控制/反馈与实际试玩调优。"
+   },
+   {
+    "title": "《游戏设计艺术》第3版",
+    "author": "Jesse Schell",
+    "kind": "用户提供的补充PDF",
+    "reading": "第8章原型与迭代、第12章机制、第13章平衡、第15章界面（PDF目录定位）",
+    "use": "以可验证的体验问题为设计起点，结合反馈、可用性、挑战、选择和经济平衡。作为补充章节索引，不冒充逐页精读。"
+   }
+  ],
+  "role": "系统策划",
+  "studioHours": 32,
+  "projectHours": 16,
+  "fullPathHours": 80,
+  "deliverable": "一份系统设计GDD、整体/多层循环图、对象属性与状态决策表、资源经济及双策略模拟、可玩或可核验原型、配置接口与两轮测试迭代证据",
+  "project": {
+   "brief": "原创「远征营地」任务奖励—资源兑换—设施成长系统",
+   "scope": "一个小型可玩或可交互原型；两个相互作用的循环、至少3类资源、3种以上明确状态、2条可比较策略、5级或5阶段成长、两次测试；用Excel与预制基础工程完成，不制作完整商业游戏。",
+   "acceptance": "系统目标和GDD一致；资源收支可复算，两种策略/边界可核验；任务奖励与兑换升级可走通，失败不扣费、重复不多发，配有配置调参、完整状态和两轮验证证据。"
+  },
+  "modules": [
+   {
+    "module": "整体体验与系统边界",
+    "software": "Figma / Excel / Draw.io / Word",
+    "book": "Sellers 第5章 p168、第6章 p190；Fullerton 第5章 p134–137",
+    "lessons": [
+     {
+      "theme": "从整体体验定义系统目标",
+      "output": "系统定位与体验目标卡",
+      "feature": "Figma FigJam便签、Excel需求目标与证据列",
+      "work": "选择一项原创营地成长功能，写玩家目标、体验承诺、系统目的、非目标，链接至少2条真实系统策划JD；以可观察行为区分体验目标与功能列表。",
+      "concept": "整体体验目标先于功能拆分。系统是运行中的相互作用，而不是菜单或功能清单；要先解释它在产品中为什么存在。",
+      "reading": "Sellers 第5章 p168；第6章 p190"
+     },
+     {
+      "theme": "拆解产品层级与系统边界",
+      "output": "父系统与子系统边界图",
+      "feature": "Draw.io分组、容器、跨边界箭头",
+      "work": "将任务、营地、制作、背包、成长分别标为节点，确定本模块输入、输出、外部依赖和归属；至少画两条跨系统的数据或事件。",
+      "concept": "从整体、循环和部分间反复切换，既避免堆功能也避免脱离母系统的局部优化。",
+      "reading": "Sellers 第7章 p252；Fullerton 第5章 p134–137"
+     },
+     {
+      "theme": "玩家需求和心智模型",
+      "output": "玩家旅程与信息假设卡",
+      "feature": "Figma旅程、体验记录与Excel假设表",
+      "work": "选择新手和熟练玩家两组，分别写意图、所见状态、可能预测、操作和反馈；标有证据/待验证假设，观察同伴操作而非替玩家答题。",
+      "concept": "游戏内部状态与玩家理解并不相同；设计者需要让玩家用反馈修正自己的判断。",
+      "reading": "Sellers 第4章 p124；第7章 p219"
+     },
+     {
+      "theme": "确定最小范围和可验证成功标准",
+      "output": "一页概念简报与验收清单",
+      "feature": "Word标题/链接、Excel需求ID和完成定义",
+      "work": "写高层愿景、产品描述、所设计子系统的目标、3项必要功能和2项明确不做项；把体验目标转成可核查的完成率、时间或错误次数，标阈值是教学假设。",
+      "concept": "概念文档保持高层方向与其他详细文档的连接；先确定问题和验收，再分解实现。",
+      "reading": "Sellers 第6章 p190；第7章 p252"
+     }
+    ],
+    "videos": [
+     "https://www.youtube.com/watch?v=iIOIT3dCy5w",
+     "https://www.youtube.com/watch?v=b2l2ZxNhCSg"
+    ]
+   },
+   {
+    "module": "循环结构与系统架构",
+    "software": "Draw.io / Excel / Figma",
+    "book": "Sellers 第2章 p52、60、76；第7章 p219、229、233、241、252",
+    "lessons": [
+     {
+      "theme": "玩家交互循环与核心循环",
+      "output": "玩家-系统循环图",
+      "feature": "Draw.io有向连线/泳道、时间轴",
+      "work": "从玩家当前意图出发画行动→游戏状态变化→可感知反馈→新判断；标输入、输出和失败重试；用一项原型行为验证闭环。",
+      "concept": "核心循环不只是奖励链，而是玩家意图和系统反馈相互改变的过程。",
+      "reading": "Sellers 第4章 p124；第7章 p219"
+     },
+     {
+      "theme": "四种循环与不同时间尺度",
+      "output": "多层循环和系统依赖图",
+      "feature": "Draw.io嵌套容器、Excel时间尺度表",
+      "work": "分别画内部模型、玩家判断、玩家与游戏交互、设计者通过测试调整系统的关系；补充秒级操作、单局、日常成长三类尺度，标各自输入/输出。",
+      "concept": "玩家模型、实际系统及设计者观察属于不同层级；把它们混作一张静态流程图会掩盖重要因果关系。",
+      "reading": "Sellers 第7章 p213、219、252"
+     },
+     {
+      "theme": "引擎型、经济型与生态型循环",
+      "output": "三类资源循环比较图",
+      "feature": "Draw.io资源箭头/正负影响、Excel库存与转换表",
+      "work": "基于营地的材料、耐久、设施能力建立3个小模型：同资源强化或平衡、跨资源交换强化、跨资源相互制约；标清循环目标、来源/去向与延迟。",
+      "concept": "区分资源是否在同一类型内流动、交换后是否增益或维持稳定；模型名称不等同游戏技术引擎。",
+      "reading": "Sellers 第7章 p229、233、241"
+     },
+     {
+      "theme": "强化、平衡、延迟与涌现",
+      "output": "因果回路与风险假设图",
+      "feature": "Draw.io因果回路正负号、Excel递推",
+      "work": "设计设施能力↑→资源产出↑→设施升级↑的强化回路，再设计维护消耗或容量上限约束；固定步数比较两套参数，观察滚雪球、停滞与意外结果。",
+      "concept": "强化循环会放大小差异，平衡循环可以抑制偏离；简单局部交互可能产生未显式编排的整体行为。符号代表影响方向，不等同好坏。",
+      "reading": "Sellers 第2章 p60、66、76；Fullerton 第5章 p154、159"
+     }
+    ],
+    "videos": [
+     "https://www.youtube.com/watch?v=9gf2MT-IOsg",
+     "https://www.youtube.com/watch?v=VdqhHKjepiE"
+    ]
+   },
+   {
+    "module": "对象、资源与规则状态",
+    "software": "Excel / Draw.io / Figma",
+    "book": "Sellers 第2章 p52；第8章 p261、273、280；Fullerton 第5章 p135–137",
+    "lessons": [
+     {
+      "theme": "对象、属性、行为与关系",
+      "output": "系统对象字典与关系图",
+      "feature": "Excel结构化表/数据验证/唯一ID、Draw.io关系连接",
+      "work": "建立营地设施、背包、道具、任务四类对象；每类至少3个属性、2个行为、依赖关系、所有者及默认值；标示哪些属性会随行动变化。",
+      "concept": "一个对象的静态描述不足以定义系统。需说明对象能做什么、状态如何变化，以及它与其他对象的关系。",
+      "reading": "Sellers 第8章 p261；Fullerton 第5章 p135–137"
+     },
+     {
+      "theme": "来源、库存、消耗、转换与判定",
+      "output": "资源流与转换契约",
+      "feature": "Draw.io资源流图、Excel货币/材料字段和单位",
+      "work": "以材料、行动点、设施耐久为例，标资源来源、存储、消耗、兑换比例与资格判定；记录库存守恒检查、上下限、转换失败和单位。",
+      "concept": "资源流让系统可模拟；转换和判定将玩家动作与资源变化联系起来。不能只写一个获得途径列表。",
+      "reading": "Sellers 第2章 p52；第7章 p229、233"
+     },
+     {
+      "theme": "规则决策表与状态迁移",
+      "output": "状态机和决策表",
+      "feature": "Draw.io状态图、Excel Enum/IF/数据验证",
+      "work": "定义未解锁、可用、执行中、可领取、已领取等适用状态；每条迁移写事件、条件、修改属性、反馈与失败规则；测试非法跳转和重复点击。",
+      "concept": "局部行为应在明确状态、条件与边界下发生；把详细设计写成可供程序实现和测试的逻辑，而非含糊描述。",
+      "reading": "Sellers 第8章 p261、280"
+     },
+     {
+      "theme": "局部规则、复合变化及异常",
+      "output": "异常与涌现测试矩阵",
+      "feature": "Excel条件组合/场景表、Draw.io关系图",
+      "work": "用4个对象各自的规则模拟3条行动序列，观察组合后状态变化；测试重复领取、材料不足、满库存、离开重入四类异常，指定拒绝、反馈或回滚。",
+      "concept": "简单规则组合可能出现意外结果；应先运行系统、检查边界，再根据观察修正而非预设所有结果。",
+      "reading": "Sellers 第8章 p273；Fullerton 第5章 p154、167"
+     }
+    ],
+    "videos": [
+     "https://www.youtube.com/watch?v=pvOqTunOQB8",
+     "https://www.youtube.com/watch?v=qX5-2D8SP5A"
+    ]
+   },
+   {
+    "module": "资源经济、成长与动态平衡",
+    "software": "Excel / Google Sheets（选用） / Draw.io",
+    "book": "Sellers 第7章 p229、233、241；第9章 p288；第10章 p312、334、340",
+    "lessons": [
+     {
+      "theme": "资源流量、存量和经济瓶颈",
+      "output": "资源收支与库存模型",
+      "feature": "Excel SUMIFS / 递推 / 条件格式",
+      "work": "为材料、行动点、耐久建立日初值、流入、流出、转换、日末值；模拟7日并逐日核对不为负，指出资源堆积、枯竭及瓶颈所在。",
+      "concept": "经济不是单纯奖励或价格表，而是资源及价值的动态交换；库存和流量必须区分。",
+      "reading": "Sellers 第7章 p233；第10章 p334"
+     },
+     {
+      "theme": "成长阶段与成本收益关系",
+      "output": "能力-成本曲线及进程模型",
+      "feature": "Excel绝对引用、分段函数、折线图",
+      "work": "设计5级设施成长，列升级成本、产出能力、所需任务次数、时间及新增选择；绘成本与收益曲线，对照低频/高频玩家的到达节奏。",
+      "concept": "成本与收益需保持关联，使能力成长对玩家有可理解的价值；增长曲线必须回到体验目标。",
+      "reading": "Sellers 第10章 p312；第9章 p288"
+     },
+     {
+      "theme": "多策略模拟：强化、平衡与延迟",
+      "output": "双策略7日模拟和敏感性对照",
+      "feature": "Excel数据表/递推公式、图表与参数单元格",
+      "work": "固定初始条件，比较立即消费和投资设施两条策略；分别改变收益、维护成本和产出延迟，记录每日期末资源、能力及可用行动，保留原始参数。",
+      "concept": "评价动态平衡要观察系统运行结果及玩家可能的选择空间，不要求所有策略数值相等。",
+      "reading": "Sellers 第7章 p229、233、241；第9章 p288"
+     },
+     {
+      "theme": "识别套利、通胀、停滞与支配策略",
+      "output": "平衡诊断与改动验收报告",
+      "feature": "Excel情景分析/条件格式、资源转换矩阵",
+      "work": "构造A→B→A兑换及极端产消情景，检查无限资源或无代价优势；提出一处成本、冷却或上限调整，复测正常路径、极端情况和新手可达性。",
+      "concept": "过强强化会累积无意义资源，过强制约会使玩家缺少选择；防套利不能以消灭所有有效选择为代价。",
+      "reading": "Sellers 第7章 p241；第9章 p288；第10章 p334"
+     }
+    ],
+    "videos": [
+     "https://www.youtube.com/watch?v=Zrf1cou_yVo",
+     "https://www.youtube.com/watch?v=7rqfbvnO_H0",
+     "https://www.youtube.com/watch?v=ul1MSQ8aW00"
+    ]
+   },
+   {
+    "module": "玩家交互、心智模型与功能原型",
+    "software": "Figma / Axure（选用） / OBS",
+    "book": "Sellers 第4章 p124；第7章 p219；Fullerton 第5章 p156–161",
+    "lessons": [
+     {
+      "theme": "从规则映射玩家任务与信息架构",
+      "output": "系统信息架构和用户流程",
+      "feature": "Figma Frame/Auto Layout、Draw.io泳道",
+      "work": "将营地操作目标映射为入口、查看材料、选择设施、确认、结果和返回；标系统数据、玩家看到的数据、可操作条件和错误提示。",
+      "concept": "界面不只是显示全部属性；设计需提供足够信息支持玩家行动和预测结果。",
+      "reading": "Sellers 第4章 p124；Fullerton 第5章关于信息与控制"
+     },
+     {
+      "theme": "核心操作、反馈和认知负荷",
+      "output": "可点击低保真原型",
+      "feature": "Figma Prototype On Click/Overlay/Back、Axure交互（选用）",
+      "work": "制作查看、兑换、升级三段交互，标明价格、库存、预期收益、消耗与结果；比较一次直接呈现和逐步披露，保留主流程及返回。",
+      "concept": "玩家通过可感知反馈学习系统；界面反馈与系统内部状态改变要一致。",
+      "reading": "Sellers 第7章 p219；Fullerton 第5章 p159"
+     },
+     {
+      "theme": "状态组件、异常反馈及非强迫选择",
+      "output": "多状态原型与异常说明",
+      "feature": "Figma Variants/Component Properties、条件跳转",
+      "work": "给可升级、材料不足、库存满、不可用、操作中和成功建立组件状态；允许取消、查看原因及安全返回，重复点击不误导；列2种真实可选策略。",
+      "concept": "有意义的选择要求信息充足，操作可行，反馈可理解，不能只靠诱导点击或奖励强迫玩家。",
+      "reading": "Sellers 第4章 p124；第9章 p288"
+     },
+     {
+      "theme": "玩家观察与低保真迭代",
+      "output": "匿名盲测报告及原型改版",
+      "feature": "Figma可点击原型、OBS/Excel观察表",
+      "work": "准备无引导任务，让2名同伴完成查看材料和升级选择；记录首次点击、时间、错误、预测差异与反馈，修正一处流程并复测。",
+      "concept": "实际玩家的理解是系统设计的观察对象。通过试玩判断原先关于心智模型的假设是否成立。",
+      "reading": "Fullerton 第5章 p167；Sellers 第10章 p340"
+     }
+    ],
+    "videos": [
+     "https://www.youtube.com/watch?v=4Bv45aPMGyI",
+     "https://www.youtube.com/watch?v=g0da1KBHZW0",
+     "https://www.youtube.com/watch?v=-GV814cWiAw"
+    ]
+   },
+   {
+    "module": "配置数据、事件接口与研发落地",
+    "software": "Excel / CSV / UE5.9 Blueprint / DataTable",
+    "book": "Sellers 第8章 p261、280（字段与详细设计）；实现方法为岗位教学转化",
+    "lessons": [
+     {
+      "theme": "配置Schema和系统接口定义",
+      "output": "数据字段与接口规格表",
+      "feature": "Excel结构化表、数据验证、CSV导出",
+      "work": "规定物品ID、设施ID、资源类型、升级成本、产出/维护、状态、默认值、单位、范围、引用关系；制作3条合法和2条错误记录，标服务端/客户端职责。",
+      "concept": "书籍的对象、属性、值、行为逐项定义对接实际开发：把资源和规则拆成能验证、可迭代的配置契约。",
+      "reading": "Sellers 第8章 p261、280"
+     },
+     {
+      "theme": "从表格到UE数据驱动样例",
+      "output": "可调DataTable配置工程",
+      "feature": "UE User Defined Struct、DataTable Import/Reimport、Get Data Table Row",
+      "work": "以准备好的UE5.9课堂工程导入3种资源/设施数据，查表展示不同成长值；缺行、错误值使用明确的拒绝和提示，记录导入日志。",
+      "concept": "教研转化：表格承接详细设计，使策划可以调参验证，避免把规则与常量硬编码到每个蓝图。",
+      "reading": "Sellers 第8章 p280；UE 5.9 Data Driven Gameplay Elements（官方章节）"
+     },
+     {
+      "theme": "事件链、事务及状态一致性",
+      "output": "运行中的最小功能模块",
+      "feature": "Blueprint Event Dispatcher / Branch / Function / SaveGame",
+      "work": "实现领取任务材料→检查条件→扣除成本→升级设施→更新UI事件；校验资源非负、失败不扣费、重复领取不多发、保存与恢复，画调用顺序。",
+      "concept": "将行为规则与状态变化一致地实现成运行系统，确保玩家反馈对应真实结果。课堂采用本地单机模拟，不将蓝图样例当生产交易服务。",
+      "reading": "Sellers 第8章 p261、280；Fullerton 第5章 p136–137"
+     },
+     {
+      "theme": "配置热调、版本和研发交接",
+      "output": "调参验证和复现说明",
+      "feature": "UE DataTable Reimport/Blueprint Debugger、Git diff/日志",
+      "work": "改变两项配置（产出和成本），实际运行对照资源与状态；非法配置被识别；记录版本、改表步骤、运行结果及恢复旧配置的方法。",
+      "concept": "设计者应在观察结果后反向调整具体部分与循环结构；实现要保持可追踪、可复现。",
+      "reading": "Sellers 第7章 p252、第8章 p280"
+     }
+    ],
+    "videos": [
+     "https://www.youtube.com/watch?v=n1cd1FhVAWY",
+     "https://www.youtube.com/watch?v=pvOqTunOQB8"
+    ]
+   },
+   {
+    "module": "观察数据、测试与系统迭代",
+    "software": "Excel / SQL / UE / OBS",
+    "book": "Sellers 第9章 p288；第10章 p340；Fullerton 第5章 p167",
+    "lessons": [
+     {
+      "theme": "将系统目标转成测试指标与假设",
+      "output": "指标字典和测试方案",
+      "feature": "Excel指标字典、事件表、测试矩阵",
+      "work": "定义首次升级成功率、时间、两种策略使用、资源结余、重复领取失败等指标；写分母、窗口、目标、护栏和假设，不以单一留存数据判断全部体验。",
+      "concept": "平衡评价既关注系统资源和生效过程，也关注整体玩家体验。用数据帮助验证问题，而不是替代设计判断。",
+      "reading": "Sellers 第9章 p288；第10章 p340"
+     },
+     {
+      "theme": "事件与模拟日志：路径和分群",
+      "output": "埋点事件和漏斗报告",
+      "feature": "Excel透视表/COUNTIFS或SQL COUNT DISTINCT、GROUP BY",
+      "work": "使用教师自建模拟用户事件，记录匿名ID、任务领取、兑换、升级成功/失败、版本；计算3步漏斗并按玩家策略分群，校验去重、分母、缺值。",
+      "concept": "分析用户真实行为须以明确问题和数据口径为基础；教学数据需明确为模拟，不冒充真实上线数据。",
+      "reading": "Sellers 第10章 p340；Fullerton 第5章 p167"
+     },
+     {
+      "theme": "状态回归、极端参数及可玩性测试",
+      "output": "边界用例与试玩记录",
+      "feature": "UE PIE/Blueprint Debugger、OBS/Excel测试用例",
+      "work": "以两条策略、低资源、满库存、重复触发、保存重入测试原型；记录操作者、版本、步骤、预期、实际、资源时序和事件；引入同伴盲测观察。",
+      "concept": "先让系统运行，检查规则是否完整、玩家是否能找到有意义的选择，再调查失败原因。",
+      "reading": "Fullerton 第5章 p167；Sellers 第9章 p288"
+     },
+     {
+      "theme": "聚焦一个参数或规则进行复测",
+      "output": "迭代前后与取舍报告",
+      "feature": "Excel对照图、UE配置调整/回归、Figma版本对比",
+      "work": "从证据识别一个局部问题，选择一种干预，固定其他变量，复测两条策略和正常/异常结果；报告改动引起的整体体验及成本变化、未验证局限和回滚。",
+      "concept": "通过设计者循环在整体、循环与部分之间回看目标，防止只优化一个指标而破坏其他系统。",
+      "reading": "Sellers 第7章 p252；第10章 p340"
+     }
+    ],
+    "videos": [
+     "https://www.youtube.com/watch?v=WGRpglQ87XE",
+     "https://www.youtube.com/watch?v=fl9V0U2SGeI",
+     "https://www.youtube.com/watch?v=2G84mU3WPaE"
+    ]
+   },
+   {
+    "module": "系统详细设计文档与评审交付",
+    "software": "Word / Excel / Draw.io / Figma / UE / Git",
+    "book": "Sellers 第6章 p190；第7章 p252；第8章 p280；Fullerton 第5章 p167",
+    "lessons": [
+     {
+      "theme": "分层系统设计文档与可执行规格",
+      "output": "完整系统设计GDD及附件索引",
+      "feature": "Word标题/目录/超链接、Excel结构化表、Draw.io",
+      "work": "整理一页系统目标、整体架构和多层循环、对象属性、规则状态、资源模型、UI流程、配置契约、异常与验收；主文档链接各附件和版本。",
+      "concept": "高层文档表达愿景与系统目标，详细文档精确说明行为和字段；模型能持续测试，避免写完即过期。",
+      "reading": "Sellers 第6章 p190、第8章 p280"
+     },
+     {
+      "theme": "跨专业评审与接口交接",
+      "output": "需求评审、责任与风险记录",
+      "feature": "Word批注/修订、Excel需求ID/RACI/验收",
+      "work": "模拟程序、美术/UI、QA三方审查；明确资源归属、状态/事件接口、UI资产、错误提示、测试项、开放风险及已决策取舍。",
+      "concept": "系统策划要用文档、配置与验收将设计意图转成多团队可协作的计划；书籍方法服务实际岗位职责，不替代JD。",
+      "reading": "Sellers 第8章 p280；腾讯/莉莉丝系统策划招聘证据"
+     },
+     {
+      "theme": "可玩演示：两个循环及异常恢复",
+      "output": "系统原型Demo和回归结果",
+      "feature": "UE Package Project/PIE、OBS、Git/README",
+      "work": "从任务奖励到兑换、设施升级和新一轮任务演示两个交互循环、资源调参；展示材料不足/重复领取与恢复；保留工程版本和运行说明。",
+      "concept": "系统应作为运行中的整体接受检验。展示状态和资源的真实过程比静态截图更能证明设计。",
+      "reading": "Sellers 第2章 p48、52；Fullerton 第5章 p167"
+     },
+     {
+      "theme": "系统设计作品集、答辩和迭代复盘",
+      "output": "岗位作品集案例页及下一步计划",
+      "feature": "Figma/PPT、Excel指标图、Word面试问题",
+      "work": "用3分钟说明体验目标、三种循环的设计选择、模型/规则、平衡结果、配置演示、测试及个人贡献；列一个失败案例和下一步可验证计划，对照应届JD。",
+      "concept": "从整体、循环到部分及反向验证形成完整证据链。课程强调设计推理与团队交接，不仅展示功能成品。",
+      "reading": "Sellers 第7章 p252、第10章 p340；Fullerton 第5章 p167"
+     }
+    ],
+    "videos": [
+     "https://www.youtube.com/watch?v=1h4M7zDPg1Y",
+     "https://www.youtube.com/watch?v=iIOIT3dCy5w"
+    ]
+   }
+  ],
+  "priority": "岗位真实招聘JD优先；用户提供书籍作方法参考。原书选页/目录用于定位，本站不上传PDF及扫描图。其他岗位课程、全站1688h不改变。"
+ }
+}
