@@ -41,6 +41,7 @@ function lessonVisual(d,i,track){
  else if(/流程|状态|关系|树|管线|雷达|逻辑|同步|触发/.test(output)){kind='结构与流程';scene=flow()}
  else if(/配置|脚本|功能|代码|Git|C\+\+|README|运行|引擎/.test(output+' '+track)){kind='实现与验证';scene=code()}
  else {kind='文档与成果页';scene=doc()}
- let svg='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img">'+R(0,0,720,360,bg,bg,16)+T(44,34,track+' · 第 '+(i+1)+' 课时',14,p)+T(44,66,d.theme,22,'#ecf3ff')+T(44,92,'产出：'+output,15,'#d1deef')+scene+T(44,337,'GAME CAREER LAB  /  '+kind+' · 原创教学示意',12,muted)+'</svg>';
+ let svg='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img">'+R(0,0,720,360,bg,bg,16)+T(44,34,track+' · 第 '+(i+1)+' 课时',14,p)+T(44,66,d.theme.length>30?d.theme.slice(0,29)+'…':d.theme,22,'#ecf3ff')+T(44,92,'产出：'+(output.length>38?output.slice(0,37)+'…':output),15,'#d1deef')+scene+T(44,337,'GAME CAREER LAB  /  '+kind+' · 原创教学示意',12,muted)+'</svg>';
  return '<figure class="lesson-example"><img loading="lazy" decoding="async" width="720" height="360" alt="'+esc(d.theme+'：'+output+'示意图')+'" src="data:image/svg+xml,'+encodeURIComponent(svg)+'"><figcaption>课堂产出示意 · '+esc(output)+'（原创教学参考，非企业案例或真实学员作品）</figcaption></figure>'
 }
+
