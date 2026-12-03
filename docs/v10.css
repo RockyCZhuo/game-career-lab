@@ -1,0 +1,18 @@
+/* Reading cards remain visually distinct from the required 60-minute lesson plan. */
+.v10-research-section{margin:1rem 0;padding:1rem;border:1px solid rgba(128,163,187,.35);border-radius:12px;background:rgba(86,117,151,.08)}
+.v10-research-section>h4{margin:.35rem 0 .3rem}
+.v10-ref-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:12px;margin:12px 0}
+.v10-reference-card{min-width:0;margin:0;padding:14px;border:1px solid rgba(133,157,180,.32);border-left:4px solid #6c9bd0;border-radius:10px;background:rgba(25,37,50,.44);overflow-wrap:anywhere}
+.v10-reference-card.v10-book{border-left-color:#c8a96b}
+.v10-reference-card.v10-figure{border-left-color:#aa95db}
+.v10-reference-card h4{font-size:1rem;margin:.4rem 0}
+.v10-reference-card p{font-size:.9rem;line-height:1.65;margin:.4rem 0}
+.v10-reference-card img{display:block;width:100%;max-height:340px;object-fit:contain;object-position:center;border-radius:6px;background:#1a1b1f}
+.v10-ref-tag{font-size:.74rem;color:#a5b9d5;font-weight:700;letter-spacing:.03em}
+.v10-book .v10-ref-tag{color:#e7c486}
+.v10-figure .v10-ref-tag{color:#cbbaf5}
+.v10-ref-links{font-size:.85rem;margin-top:.65rem}
+.v10-rights{opacity:.82;font-size:.8rem!important}
+.v10-index-list details,.v10-library>details{border-top:1px solid rgba(133,157,180,.25);padding:10px 0}
+.v10-index-list li{margin:.5em 0;line-height:1.6}
+@media(max-width:600px){.v10-research-section{padding:10px}.v10-reference-card{padding:11px}.v10-ref-grid{grid-template-columns:1fr}}

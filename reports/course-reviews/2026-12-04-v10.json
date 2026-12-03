@@ -1,0 +1,3733 @@
+{
+ "date": "2026-12-04",
+ "version": "V10",
+ "scope": "GameRes研发文章、其他行业与工具文档、书籍图表导读、授权原图映射到既有岗位专项课时",
+ "verifiedArticleCount": 63,
+ "gameResCount": 40,
+ "otherCount": 23,
+ "bookFigureCount": 31,
+ "bookTitleCount": 12,
+ "imageCount": 22,
+ "roleCoverage": {
+  "系统策划": {
+   "gameRes": 5,
+   "other": 0,
+   "bookFigures": 6,
+   "realImages": 0,
+   "lessons": 10
+  },
+  "数值策划": {
+   "gameRes": 2,
+   "other": 0,
+   "bookFigures": 6,
+   "realImages": 0,
+   "lessons": 6
+  },
+  "战斗策划": {
+   "gameRes": 4,
+   "other": 2,
+   "bookFigures": 3,
+   "realImages": 4,
+   "lessons": 9
+  },
+  "关卡策划": {
+   "gameRes": 4,
+   "other": 3,
+   "bookFigures": 4,
+   "realImages": 1,
+   "lessons": 6
+  },
+  "玩法策划": {
+   "gameRes": 1,
+   "other": 0,
+   "bookFigures": 6,
+   "realImages": 0,
+   "lessons": 6
+  },
+  "任务策划": {
+   "gameRes": 2,
+   "other": 1,
+   "bookFigures": 3,
+   "realImages": 0,
+   "lessons": 4
+  },
+  "剧情/文案策划": {
+   "gameRes": 2,
+   "other": 1,
+   "bookFigures": 3,
+   "realImages": 0,
+   "lessons": 5
+  },
+  "技术策划": {
+   "gameRes": 3,
+   "other": 1,
+   "bookFigures": 2,
+   "realImages": 2,
+   "lessons": 5
+  },
+  "角色原画": {
+   "gameRes": 4,
+   "other": 0,
+   "bookFigures": 3,
+   "realImages": 0,
+   "lessons": 6
+  },
+  "场景原画": {
+   "gameRes": 5,
+   "other": 3,
+   "bookFigures": 3,
+   "realImages": 1,
+   "lessons": 7
+  },
+  "3D角色": {
+   "gameRes": 3,
+   "other": 2,
+   "bookFigures": 1,
+   "realImages": 3,
+   "lessons": 5
+  },
+  "3D场景/道具": {
+   "gameRes": 2,
+   "other": 3,
+   "bookFigures": 1,
+   "realImages": 3,
+   "lessons": 4
+  },
+  "地编": {
+   "gameRes": 3,
+   "other": 4,
+   "bookFigures": 2,
+   "realImages": 2,
+   "lessons": 6
+  },
+  "灯光": {
+   "gameRes": 3,
+   "other": 2,
+   "bookFigures": 0,
+   "realImages": 2,
+   "lessons": 4
+  },
+  "绑定": {
+   "gameRes": 3,
+   "other": 2,
+   "bookFigures": 1,
+   "realImages": 1,
+   "lessons": 5
+  },
+  "动画": {
+   "gameRes": 3,
+   "other": 2,
+   "bookFigures": 0,
+   "realImages": 2,
+   "lessons": 5
+  },
+  "特效": {
+   "gameRes": 2,
+   "other": 1,
+   "bookFigures": 2,
+   "realImages": 1,
+   "lessons": 5
+  },
+  "游戏UI/UX": {
+   "gameRes": 2,
+   "other": 2,
+   "bookFigures": 2,
+   "realImages": 3,
+   "lessons": 7
+  },
+  "技术美术": {
+   "gameRes": 6,
+   "other": 2,
+   "bookFigures": 2,
+   "realImages": 5,
+   "lessons": 11
+  },
+  "客户端开发": {
+   "gameRes": 3,
+   "other": 4,
+   "bookFigures": 5,
+   "realImages": 5,
+   "lessons": 10
+  },
+  "服务端开发": {
+   "gameRes": 3,
+   "other": 2,
+   "bookFigures": 2,
+   "realImages": 0,
+   "lessons": 6
+  },
+  "引擎/工具开发": {
+   "gameRes": 4,
+   "other": 3,
+   "bookFigures": 2,
+   "realImages": 3,
+   "lessons": 8
+  },
+  "QA测试": {
+   "gameRes": 2,
+   "other": 2,
+   "bookFigures": 4,
+   "realImages": 2,
+   "lessons": 7
+  },
+  "游戏音频": {
+   "gameRes": 1,
+   "other": 2,
+   "bookFigures": 3,
+   "realImages": 2,
+   "lessons": 6
+  },
+  "CG/过场动画": {
+   "gameRes": 4,
+   "other": 2,
+   "bookFigures": 3,
+   "realImages": 3,
+   "lessons": 9
+  },
+  "游戏数据分析": {
+   "gameRes": 2,
+   "other": 1,
+   "bookFigures": 5,
+   "realImages": 0,
+   "lessons": 8
+  },
+  "运营/发行": {
+   "gameRes": 4,
+   "other": 1,
+   "bookFigures": 3,
+   "realImages": 0,
+   "lessons": 7
+  },
+  "项目管理": {
+   "gameRes": 3,
+   "other": 0,
+   "bookFigures": 5,
+   "realImages": 0,
+   "lessons": 7
+  }
+ },
+ "uniqueLessonCount": 184,
+ "associations": 264,
+ "resources": 243,
+ "courseHours": 1688,
+ "articleStatus": [
+  {
+   "id": "gr-901203673",
+   "url": "https://www.gameres.com/901203673.html",
+   "status": 200,
+   "title": "游戏体验设计 | 爆款游戏背后，藏着怎样的系统设计？ - GameRes游资网",
+   "length": 123263
+  },
+  {
+   "id": "gr-807950",
+   "url": "https://www.gameres.com/807950.html",
+   "status": 200,
+   "title": "《天涯明月刀》资深策划分享：游戏关卡设计的那些事儿 - GameRes游资网",
+   "length": 64819
+  },
+  {
+   "id": "gr-889917",
+   "url": "https://www.gameres.com/889917.html",
+   "status": 200,
+   "title": "RPG游戏“关卡”&amp;“战斗”设计秘籍 - GameRes游资网",
+   "length": 52438
+  },
+  {
+   "id": "gr-898248",
+   "url": "https://www.gameres.com/898248.html",
+   "status": 200,
+   "title": "一文窥见『游戏数值』规划步骤 - GameRes游资网",
+   "length": 75391
+  },
+  {
+   "id": "gr-904599",
+   "url": "https://www.gameres.com/904599.html",
+   "status": 200,
+   "title": "游戏策划设计系统时，除了考虑设计目的，还需要考虑什么？ - GameRes游资网",
+   "length": 58881
+  },
+  {
+   "id": "gr-871843",
+   "url": "https://www.gameres.com/871843.html",
+   "status": 200,
+   "title": "论一个游戏角色是怎么诞生的——原画篇 - GameRes游资网",
+   "length": 66151
+  },
+  {
+   "id": "gr-841917",
+   "url": "https://www.gameres.com/841917.html",
+   "status": 200,
+   "title": "游戏动作打击感应该怎么营造？你需要知道这5个技巧 - GameRes游资网",
+   "length": 65971
+  },
+  {
+   "id": "gr-904506",
+   "url": "https://www.gameres.com/904506.html",
+   "status": 200,
+   "title": "如何写好游戏系统策划案？ - GameRes游资网",
+   "length": 84573
+  },
+  {
+   "id": "gr-873383",
+   "url": "https://www.gameres.com/873383.html",
+   "status": 200,
+   "title": "高品质的游戏美术如何生产？来看看鹅厂的美术开发工作流 - GameRes游资网",
+   "length": 61241
+  },
+  {
+   "id": "gr-861232",
+   "url": "https://www.gameres.com/861232.html",
+   "status": 200,
+   "title": "一名天美游戏策划的工作内容大致是怎样的？ - GameRes游资网",
+   "length": 94190
+  },
+  {
+   "id": "gr-873288",
+   "url": "https://www.gameres.com/873288.html",
+   "status": 200,
+   "title": "游戏数值——如何设计回合制经济数值 - GameRes游资网",
+   "length": 117229
+  },
+  {
+   "id": "gr-889633",
+   "url": "https://www.gameres.com/889633.html",
+   "status": 200,
+   "title": "专访网易《哈利波特》场景画师：我们如何塑造“另类”美术风格 - GameRes游资网",
+   "length": 82096
+  },
+  {
+   "id": "gr-866553",
+   "url": "https://www.gameres.com/866553.html",
+   "status": 200,
+   "title": "次世代3D游戏角色是如何打造出来的？ - GameRes游资网",
+   "length": 70963
+  },
+  {
+   "id": "gr-915454",
+   "url": "https://www.gameres.com/915454.html",
+   "status": 200,
+   "title": "当我们在讨论游戏任务设计时，我们在讨论什么？ - GameRes游资网",
+   "length": 162456
+  },
+  {
+   "id": "gr-888826",
+   "url": "https://www.gameres.com/888826.html",
+   "status": 200,
+   "title": "如何利用虚幻4结合houdini制作大型开放世界游戏场景 - GameRes游资网",
+   "length": 105889
+  },
+  {
+   "id": "gr-912056",
+   "url": "https://www.gameres.com/912056.html",
+   "status": 200,
+   "title": "纸面写作之外：游戏的叙事传达手段浅析 - GameRes游资网",
+   "length": 177895
+  },
+  {
+   "id": "gr-882084",
+   "url": "https://www.gameres.com/882084.html",
+   "status": 200,
+   "title": "从概设流程、审美、设计思路几个方面，漫谈游戏美术设计的思维方式 - GameRes游资网",
+   "length": 124073
+  },
+  {
+   "id": "gr-914491",
+   "url": "https://www.gameres.com/914491.html",
+   "status": 200,
+   "title": "建立下个时代的高清游戏美术资源生产管线(八)：以黑神话为例聊聊游戏的光照方案 - GameRes游资网",
+   "length": 128227
+  },
+  {
+   "id": "gr-895789",
+   "url": "https://www.gameres.com/895789.html",
+   "status": 200,
+   "title": "万字长文，解析游戏关卡设计中的构图原则 - GameRes游资网",
+   "length": 97774
+  },
+  {
+   "id": "gr-848287",
+   "url": "https://www.gameres.com/848287.html",
+   "status": 200,
+   "title": "游戏交互设计规范怎么写？ 一篇文章学会写设计文档 - GameRes游资网",
+   "length": 99105
+  },
+  {
+   "id": "gr-904310",
+   "url": "https://www.gameres.com/904310.html",
+   "status": 200,
+   "title": "端游HUD设计实践与策略 - GameRes游资网",
+   "length": 72043
+  },
+  {
+   "id": "gr-856500",
+   "url": "https://www.gameres.com/856500.html",
+   "status": 200,
+   "title": "游戏场景中的光影设计 - GameRes游资网",
+   "length": 82926
+  },
+  {
+   "id": "gr-899728",
+   "url": "https://www.gameres.com/899728.html",
+   "status": 200,
+   "title": "建立下个时代的高清游戏美术资源生产管线(五):绑定篇-绑定基本概念 - GameRes游资网",
+   "length": 85134
+  },
+  {
+   "id": "gr-865132",
+   "url": "https://www.gameres.com/865132.html",
+   "status": 200,
+   "title": "《和平精英》动作设计解密 游戏动画岗位深度解读 - GameRes游资网",
+   "length": 96146
+  },
+  {
+   "id": "gr-473578",
+   "url": "https://www.gameres.com/473578.html",
+   "status": 200,
+   "title": "技术美术：分解优化游戏美术流水线 - GameRes游资网",
+   "length": 67377
+  },
+  {
+   "id": "gr-877812",
+   "url": "https://www.gameres.com/877812.html",
+   "status": 200,
+   "title": "Unity TA总监王靖：Unity如何实现美术画质升级？ - GameRes游资网",
+   "length": 123465
+  },
+  {
+   "id": "gr-799218",
+   "url": "https://www.gameres.com/799218.html",
+   "status": 200,
+   "title": "运营工具篇：各阶段游戏测试标准 - GameRes游资网",
+   "length": 68423
+  },
+  {
+   "id": "gr-906094",
+   "url": "https://www.gameres.com/906094.html",
+   "status": 200,
+   "title": "特效不达预期？可能是你在原画阶段就没做好 - GameRes游资网",
+   "length": 68567
+  },
+  {
+   "id": "gr-859983",
+   "url": "https://www.gameres.com/859983.html",
+   "status": 200,
+   "title": "手游精细化运营与数据运营系统（二）：埋点与报表 - GameRes游资网",
+   "length": 63161
+  },
+  {
+   "id": "gr-866795",
+   "url": "https://www.gameres.com/866795.html",
+   "status": 200,
+   "title": "产品测试后，如何快速写好一份游戏数据分析报告 - GameRes游资网",
+   "length": 76230
+  },
+  {
+   "id": "gr-779463",
+   "url": "https://www.gameres.com/779463.html",
+   "status": 200,
+   "title": "腾讯互娱技术总监张正：《天涯明月刀》后台技术创新 - GameRes游资网",
+   "length": 108540
+  },
+  {
+   "id": "gr-863651",
+   "url": "https://www.gameres.com/863651.html",
+   "status": 200,
+   "title": "游戏音频不完全指南 - GameRes游资网",
+   "length": 94500
+  },
+  {
+   "id": "gr-810076",
+   "url": "https://www.gameres.com/810076.html",
+   "status": 200,
+   "title": "如何做一个有技术含量的游戏发行运营？ - GameRes游资网",
+   "length": 95738
+  },
+  {
+   "id": "gr-801070",
+   "url": "https://www.gameres.com/801070.html",
+   "status": 200,
+   "title": "月流水6000W项目的活动运营，是怎么设计活动的？（上） - GameRes游资网",
+   "length": 100585
+  },
+  {
+   "id": "gr-912069",
+   "url": "https://www.gameres.com/912069.html",
+   "status": 200,
+   "title": "《艾尔登法环》的美术制作流程 - GameRes游资网",
+   "length": 133947
+  },
+  {
+   "id": "rd-level-layout",
+   "url": "https://book.leveldesignbook.com/process/layout",
+   "status": 200,
+   "title": "Layout | The Level Design Book",
+   "length": 876167
+  },
+  {
+   "id": "rd-level-wayfinding",
+   "url": "https://book.leveldesignbook.com/process/blockout/wayfinding",
+   "status": 200,
+   "title": "Wayfinding | The Level Design Book",
+   "length": 725272
+  },
+  {
+   "id": "gr-877616",
+   "url": "https://www.gameres.com/877616.html",
+   "status": 200,
+   "title": "纯前端如何利用帧同步做一款联机游戏？ - GameRes游资网",
+   "length": 102565
+  },
+  {
+   "id": "gr-848457",
+   "url": "https://www.gameres.com/848457.html",
+   "status": 200,
+   "title": "GPU精粹与Shader编程（一）：关于基础物理渲染 - GameRes游资网",
+   "length": 109090
+  },
+  {
+   "id": "rd-gaffer-snapshot",
+   "url": "https://gafferongames.com/post/snapshot_interpolation/",
+   "status": 200,
+   "title": "Snapshot Interpolation | Gaffer On Games",
+   "length": 29031
+  },
+  {
+   "id": "rd-level-composition",
+   "url": "https://book.leveldesignbook.com/process/blockout/massing/composition",
+   "status": 200,
+   "title": "Composition | The Level Design Book",
+   "length": 645178
+  },
+  {
+   "id": "rd-xbox-access",
+   "url": "https://learn.microsoft.com/en-us/xbox/accessibility/guidelines",
+   "status": 200,
+   "title": "XBOX Accessibility Guidelines - Microsoft Game Dev | Microsoft Learn",
+   "length": 55560
+  },
+  {
+   "id": "gr-894629",
+   "url": "https://www.gameres.com/894629.html",
+   "status": 200,
+   "title": "制作人到底是如何做游戏的？实绩比失败更重要！ - GameRes游资网",
+   "length": 83102
+  },
+  {
+   "id": "rd-steam-wishlist",
+   "url": "https://partner.steamgames.com/doc/marketing/wishlist",
+   "status": 200,
+   "title": "Wishlists (Steamworks Documentation)",
+   "length": 127831
+  },
+  {
+   "id": "rd-godot-animation",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/animation/animation_tree.html",
+   "status": 200,
+   "title": "Using AnimationTree &mdash; Godot Engine (stable) documentation in English",
+   "length": 1405269
+  },
+  {
+   "id": "rd-godot-csg",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/3d/csg_tools.html",
+   "status": 200,
+   "title": "Prototyping levels with CSG &mdash; Godot Engine (stable) documentation in English",
+   "length": 1376613
+  },
+  {
+   "id": "rd-godot-ui",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/ui/gui_containers.html",
+   "status": 200,
+   "title": "Using Containers &mdash; Godot Engine (stable) documentation in English",
+   "length": 1376806
+  },
+  {
+   "id": "rd-godot-audio",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/audio/audio_buses.html",
+   "status": 200,
+   "title": "Audio buses &mdash; Godot Engine (stable) documentation in English",
+   "length": 1362787
+  },
+  {
+   "id": "rd-godot-navigation",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_using_navigationmeshes.html",
+   "status": 200,
+   "title": "Using navigation meshes &mdash; Godot Engine (stable) documentation in English",
+   "length": 1439604
+  },
+  {
+   "id": "rd-ink",
+   "url": "https://github.com/inkle/ink/blob/master/Documentation/WritingWithInk.md",
+   "status": 200,
+   "title": "ink/Documentation/WritingWithInk.md at master · inkle/ink · GitHub",
+   "length": 1290701
+  },
+  {
+   "id": "gr-854044",
+   "url": "https://www.gameres.com/854044.html",
+   "status": 200,
+   "title": "Cocos 技术派：实时竞技小游戏技术实现分享 - GameRes游资网",
+   "length": 87677
+  },
+  {
+   "id": "rd-blender-armature",
+   "url": "https://docs.blender.org/manual/en/latest/animation/armatures/structure.html",
+   "status": 200,
+   "title": "Armature Structure - Blender 5.3 Manual",
+   "length": 470120
+  },
+  {
+   "id": "rd-blender-graph",
+   "url": "https://docs.blender.org/manual/en/latest/editors/graph_editor/introduction.html",
+   "status": 200,
+   "title": "Introduction - Blender 5.3 Manual",
+   "length": 494927
+  },
+  {
+   "id": "rd-godot-network",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/networking/high_level_multiplayer.html",
+   "status": 200,
+   "title": "High-level multiplayer &mdash; Godot Engine (stable) documentation in English",
+   "length": 1449284
+  },
+  {
+   "id": "rd-godot-profiler",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/debug/the_profiler.html",
+   "status": 200,
+   "title": "The Profiler &mdash; Godot Engine (stable) documentation in English",
+   "length": 1393480
+  },
+  {
+   "id": "rd-blender-principled",
+   "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/principled.html",
+   "status": 200,
+   "title": "Principled BSDF - Blender 5.3 Manual",
+   "length": 501163
+  },
+  {
+   "id": "rd-blender-lights",
+   "url": "https://docs.blender.org/manual/en/latest/render/lights/light_object.html",
+   "status": 200,
+   "title": "Light Objects - Blender 5.3 Manual",
+   "length": 483570
+  },
+  {
+   "id": "rd-blender-mesh",
+   "url": "https://docs.blender.org/manual/en/latest/modeling/meshes/structure.html",
+   "status": 200,
+   "title": "Mesh Structure - Blender 5.3 Manual",
+   "length": 475233
+  },
+  {
+   "id": "gr-905925",
+   "url": "https://www.gameres.com/905925.html",
+   "status": 200,
+   "title": "一文通晓游戏项目管理：从甘特图到版本管理 - GameRes游资网",
+   "length": 222829
+  },
+  {
+   "id": "rd-blender-camera",
+   "url": "https://docs.blender.org/manual/en/latest/render/cameras.html",
+   "status": 200,
+   "title": "Cameras - Blender 5.3 Manual",
+   "length": 486062
+  },
+  {
+   "id": "rd-blender-ik",
+   "url": "https://docs.blender.org/manual/en/latest/animation/constraints/tracking/ik_solver.html",
+   "status": 200,
+   "title": "Inverse Kinematics Constraint - Blender 5.3 Manual",
+   "length": 482370
+  },
+  {
+   "id": "rd-godot-shaders",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/visual_shaders.html",
+   "status": 200,
+   "title": "Using VisualShaders &mdash; Godot Engine (stable) documentation in English",
+   "length": 1370446
+  },
+  {
+   "id": "rd-godot-particles",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/2d/particle_systems_2d.html",
+   "status": 200,
+   "title": "2D particle systems &mdash; Godot Engine (stable) documentation in English",
+   "length": 1373066
+  }
+ ],
+ "articles": [
+  {
+   "id": "gr-901203673",
+   "source": "GameRes 游资网",
+   "provider": "网易游戏学堂",
+   "title": "游戏体验设计：爆款游戏背后，藏着怎样的系统设计？",
+   "url": "https://www.gameres.com/901203673.html",
+   "focus": "系统功能应服从产品体验和相互依赖；同一核心操作也可以通过规则的改变形成不同体验。",
+   "assign": [
+    [
+     "系统策划",
+     1,
+     1,
+     "选一个游戏，区分体验目标、功能与依赖，并写出两个可验证的目标。"
+    ],
+    [
+     "玩法策划",
+     2,
+     1,
+     "拆分同一操作动词在两种模式中的规则变化。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "中文研发文章",
+   "access": "原文正文与配图见来源；教学摘要为原创改写。"
+  },
+  {
+   "id": "gr-904506",
+   "source": "GameRes 游资网",
+   "provider": "魏泽征游戏设计研究所 · 2024-01-15",
+   "title": "如何写好游戏系统策划案？",
+   "url": "https://www.gameres.com/904506.html",
+   "focus": "文档承担决策、执行、更新和验收的沟通职责；先确认解决的问题，再描述规则、例外和交付。",
+   "assign": [
+    [
+     "系统策划",
+     8,
+     1,
+     "为营地系统建立目标、边界、流程、异常、修改记录和负责方字段。"
+    ],
+    [
+     "技术策划",
+     1,
+     1,
+     "将规则转成配置、接口与工程验收项。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "中文研发文章",
+   "access": "原文正文与配图见来源；教学摘要为原创改写。"
+  },
+  {
+   "id": "gr-904599",
+   "source": "GameRes 游资网",
+   "provider": "GameRes · 2024",
+   "title": "游戏策划设计系统时，除了考虑设计目的，还需要考虑什么？",
+   "url": "https://www.gameres.com/904599.html",
+   "focus": "新功能须检查与旧功能的关系、覆盖周期和投入；活动资源要有明确退出方案。",
+   "assign": [
+    [
+     "系统策划",
+     2,
+     2,
+     "为两条跨系统依赖标明重复、冲突、产能和可扩展性风险。"
+    ],
+    [
+     "运营/发行",
+     2,
+     2,
+     "用活动资源表明确回收、周期和协同成本。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "中文研发文章",
+   "access": "原文正文与配图见来源；教学摘要为原创改写。"
+  },
+  {
+   "id": "gr-873288",
+   "source": "GameRes 游资网",
+   "provider": "GameRes · 2020",
+   "title": "游戏数值——如何设计回合制经济数值",
+   "url": "https://www.gameres.com/873288.html",
+   "focus": "总价值与实物数量是不同约束；以单项材料的获取、消耗和进度校核经济节奏。",
+   "assign": [
+    [
+     "数值策划",
+     4,
+     1,
+     "设计三种资源的7日供需；分别计算价值与数量约束。"
+    ],
+    [
+     "系统策划",
+     4,
+     1,
+     "在营地表中分别核算货币与材料，发现一种短缺情景。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "中文研发文章",
+   "access": "原文正文与配图见来源；教学摘要为原创改写。"
+  },
+  {
+   "id": "gr-898248",
+   "source": "GameRes 游资网",
+   "provider": "世界是流动的游戏设计理论 · 2022-12-15",
+   "title": "一文窥见『游戏数值』规划步骤",
+   "url": "https://www.gameres.com/898248.html",
+   "focus": "先由核心机制推导成长节点，再把多个成长线的相互作用转成可维护的表格。",
+   "assign": [
+    [
+     "数值策划",
+     1,
+     1,
+     "用等级曲线与解锁节点对齐三条成长线。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "中文研发文章",
+   "access": "原文正文与配图见来源；教学摘要为原创改写。"
+  },
+  {
+   "id": "gr-861232",
+   "source": "GameRes 游资网",
+   "provider": "TiMi Club / Chao · 2020-01-16",
+   "title": "一名天美游戏策划的工作内容大致是怎样的？",
+   "url": "https://www.gameres.com/861232.html",
+   "focus": "研发设计包括具体战斗动作规则、布局与引擎内验证；岗位交接以可操作产出为核心。",
+   "assign": [
+    [
+     "战斗策划",
+     3,
+     1,
+     "记录原型动作各阶段、取消与有效窗口。"
+    ],
+    [
+     "关卡策划",
+     1,
+     1,
+     "用体验目标定义白盒可测问题。"
+    ],
+    [
+     "技术策划",
+     1,
+     2,
+     "区分设计规格、实现约束和可核验测试。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "中文研发文章",
+   "access": "原文正文与配图见来源；教学摘要为原创改写。"
+  },
+  {
+   "id": "gr-889917",
+   "source": "GameRes 游资网",
+   "provider": "泪的天堂 · 2021-09-30",
+   "title": "RPG游戏“关卡”&“战斗”设计秘籍",
+   "url": "https://www.gameres.com/889917.html",
+   "focus": "遭遇既有系统层节拍，也有单个关卡层节拍；场景和敌人应共同支撑体验。",
+   "assign": [
+    [
+     "关卡策划",
+     5,
+     1,
+     "把伏击、压力、恢复区映射为可重置的遭遇表。"
+    ],
+    [
+     "战斗策划",
+     8,
+     1,
+     "做一场三波遭遇，验证敌群配置和安全窗口。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "中文研发文章",
+   "access": "原文正文与配图见来源；教学摘要为原创改写。"
+  },
+  {
+   "id": "gr-807950",
+   "source": "GameRes 游资网",
+   "provider": "腾讯游戏学院 / 张伟 · 2018-05-24",
+   "title": "《天涯明月刀》资深策划分享：游戏关卡设计的那些事儿",
+   "url": "https://www.gameres.com/807950.html",
+   "focus": "地图、物品、角色、剧情与玩法规则共同组成玩家的行动空间；目标决定内容选择。",
+   "assign": [
+    [
+     "关卡策划",
+     2,
+     1,
+     "在布局标出任务目标、障碍、敌人和规则。"
+    ],
+    [
+     "任务策划",
+     1,
+     1,
+     "区分任务目标、场景约束、玩家交互和奖励。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "中文研发文章",
+   "access": "原文正文与配图见来源；教学摘要为原创改写。"
+  },
+  {
+   "id": "gr-915454",
+   "source": "GameRes 游资网",
+   "provider": "点357口径太妃糖 · 2025-12-03",
+   "title": "当我们在讨论游戏任务设计时，我们在讨论什么？",
+   "url": "https://www.gameres.com/915454.html",
+   "focus": "任务需要组合目标、情节点、玩法约束与节奏；线性、分支和网络型流程各有取舍。",
+   "assign": [
+    [
+     "任务策划",
+     5,
+     1,
+     "从相同任务目标制作线性和两分支版本；对比依赖和回收条件。"
+    ],
+    [
+     "剧情/文案策划",
+     4,
+     1,
+     "将选择后的文本和实际状态改变分别列出并验证。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "中文研发文章",
+   "access": "原文正文与配图见来源；教学摘要为原创改写。"
+  },
+  {
+   "id": "gr-912056",
+   "source": "GameRes 游资网",
+   "provider": "GameRes · 2025",
+   "title": "纸面写作之外：游戏的叙事传达手段浅析",
+   "url": "https://www.gameres.com/912056.html",
+   "focus": "相同剧情信息可由对白、环境、玩家行动或过场传达；按信息密度和交互性选择媒介。",
+   "assign": [
+    [
+     "剧情/文案策划",
+     3,
+     1,
+     "一条情报分别写对白、场景线索、可交互事件三稿。"
+    ],
+    [
+     "CG/过场动画",
+     1,
+     1,
+     "判断哪些信息必须用镜头表达，哪些保留给玩家探索。"
+    ],
+    [
+     "场景原画",
+     8,
+     1,
+     "用可见物件而非说明文字讲述一次事件。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "中文研发文章",
+   "access": "原文正文与配图见来源；教学摘要为原创改写。"
+  },
+  {
+   "id": "gr-841917",
+   "source": "GameRes 游资网",
+   "provider": "网易游戏学院 / 麺包 · 2019-04-09",
+   "title": "游戏动作打击感应该怎么营造？你需要知道这5个技巧",
+   "url": "https://www.gameres.com/841917.html",
+   "focus": "打击反馈不是孤立特效，动作时序、冲击、声音和目标反应应共同传递强度。",
+   "assign": [
+    [
+     "战斗策划",
+     7,
+     1,
+     "逐帧记录两个攻击的视觉、命中与反馈顺序，改一个变量复测。"
+    ],
+    [
+     "动画",
+     5,
+     1,
+     "为动作标出接触帧和回收帧，保持可读性。"
+    ],
+    [
+     "特效",
+     5,
+     1,
+     "用时序表同步冲击、消散和音频事件。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "中文研发文章",
+   "access": "原文正文与配图见来源；教学摘要为原创改写。"
+  },
+  {
+   "id": "gr-873383",
+   "source": "GameRes 游资网",
+   "provider": "腾讯天美工作室群 · 2020-08-27",
+   "title": "高品质的游戏美术如何生产？来看看鹅厂的美术开发工作流",
+   "url": "https://www.gameres.com/873383.html",
+   "focus": "概念设定、资产制作、绑定、动画、特效及UI相互交接，生产标准应在上游确认。",
+   "assign": [
+    [
+     "角色原画",
+     9,
+     1,
+     "为三视图补充材质、分件、比例和下游检查项。"
+    ],
+    [
+     "3D角色",
+     1,
+     1,
+     "写出角色从概设、网格、贴图至引擎的交接标准。"
+    ],
+    [
+     "绑定",
+     1,
+     1,
+     "标骨骼与蒙皮输入以及动画交付要求。"
+    ],
+    [
+     "技术美术",
+     7,
+     1,
+     "在资产清单给每环节设置自动核验字段。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "中文研发文章",
+   "access": "原文正文与配图见来源；教学摘要为原创改写。"
+  },
+  {
+   "id": "gr-871843",
+   "source": "GameRes 游资网",
+   "provider": "像素种子君 / 完美世界张柳渠 · 2020-07-29",
+   "title": "论一个游戏角色是怎么诞生的——原画篇",
+   "url": "https://www.gameres.com/871843.html",
+   "focus": "角色设计应能解释职业、基本形状、色彩及材料，并提供模型、特效可使用的说明。",
+   "assign": [
+    [
+     "角色原画",
+     1,
+     1,
+     "依据玩法与身份写参考方向和三条视觉语言要求。"
+    ],
+    [
+     "角色原画",
+     7,
+     1,
+     "完成前侧后三视图，标关键材质和结构。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "中文研发文章",
+   "access": "原文正文与配图见来源；教学摘要为原创改写。"
+  },
+  {
+   "id": "gr-882084",
+   "source": "GameRes 游资网",
+   "provider": "腾讯游戏学院 / Leona · 2021-03-25",
+   "title": "从概设流程、审美、设计思路几个方面，漫谈游戏美术设计的思维方式",
+   "url": "https://www.gameres.com/882084.html",
+   "focus": "前期快速试风格、参考与概念迭代，尽早发现引擎对风格落地的限制。",
+   "assign": [
+    [
+     "角色原画",
+     2,
+     1,
+     "以三套轮廓验证形状语言，不提前精画。"
+    ],
+    [
+     "场景原画",
+     1,
+     1,
+     "做三套方向图并评价美术风格与引擎限制。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "中文研发文章",
+   "access": "原文正文与配图见来源；教学摘要为原创改写。"
+  },
+  {
+   "id": "gr-889633",
+   "source": "GameRes 游资网",
+   "provider": "游戏葡萄 / 安德鲁 · 2021-09-22",
+   "title": "专访网易《哈利波特》场景画师：我们如何塑造“另类”美术风格",
+   "url": "https://www.gameres.com/889633.html",
+   "focus": "既尊重世界的已有认知，也形成作品可持续的造型、笔触与色调规范。",
+   "assign": [
+    [
+     "场景原画",
+     6,
+     1,
+     "针对自创世界制定主色、对比色、氛围与材质约束。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "中文研发文章",
+   "access": "原文正文与配图见来源；教学摘要为原创改写。"
+  },
+  {
+   "id": "gr-912069",
+   "source": "GameRes 游资网",
+   "provider": "FromSoftware 小川启一郎讲义 / 大白马 · 2025-04-22",
+   "title": "《艾尔登法环》的美术制作流程",
+   "url": "https://www.gameres.com/912069.html",
+   "focus": "跨组共享预设和知识能减少重复劳动；概念与实际资产阶段分开验收。",
+   "assign": [
+    [
+     "3D场景/道具",
+     2,
+     1,
+     "做同一组模块预设，记录尺度、枢轴、可重复摆放。"
+    ],
+    [
+     "地编",
+     3,
+     1,
+     "用模块预设搭建两个场景变体，统计重用率。"
+    ],
+    [
+     "CG/过场动画",
+     4,
+     1,
+     "用共享场景资源搭建镜头灰模，设定交接。"
+    ],
+    [
+     "引擎/工具开发",
+     6,
+     1,
+     "设计预设的命名、版本和批量核验流程。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "中文研发文章",
+   "access": "原文正文与配图见来源；教学摘要为原创改写。"
+  },
+  {
+   "id": "gr-866553",
+   "source": "GameRes 游资网",
+   "provider": "游鲨游戏圈导师团 · 2020-04-29",
+   "title": "次世代3D游戏角色是如何打造出来的？",
+   "url": "https://www.gameres.com/866553.html",
+   "focus": "从概念到网格、纹理、骨骼、动作再到引擎检查，各步骤暴露不同质量问题。",
+   "assign": [
+    [
+     "3D角色",
+     6,
+     1,
+     "烘焙一组高低模，提交法线、切线错误截图。"
+    ],
+    [
+     "绑定",
+     4,
+     1,
+     "在屈伸姿势检查拓扑与权重是否共同造成变形。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "中文研发文章",
+   "access": "原文正文与配图见来源；教学摘要为原创改写。"
+  },
+  {
+   "id": "gr-888826",
+   "source": "GameRes 游资网",
+   "provider": "郭勒 · 2021-09-01",
+   "title": "如何利用虚幻4结合houdini制作大型开放世界游戏场景",
+   "url": "https://www.gameres.com/888826.html",
+   "focus": "大世界制作先确定自然、人工区域和导航目标，再选择程序化辅助流程；旧引擎示例不是现行API。",
+   "assign": [
+    [
+     "地编",
+     2,
+     1,
+     "规划大地形的自然与道路区域，导入高度图并记录尺度。"
+    ],
+    [
+     "3D场景/道具",
+     7,
+     1,
+     "制作可在不同区域复用的模块套件。"
+    ],
+    [
+     "技术美术",
+     6,
+     1,
+     "对比手工和规则化生成资产的约束与开销。"
+    ],
+    [
+     "引擎/工具开发",
+     8,
+     1,
+     "原型化一项可重复的布局工具，保留种子与参数。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "中文研发文章",
+   "access": "原文正文与配图见来源；教学摘要为原创改写。"
+  },
+  {
+   "id": "gr-895789",
+   "source": "GameRes 游资网",
+   "provider": "Mateusz Piaskiewicz / 游戏邦 · 2022-06-29",
+   "title": "万字长文，解析游戏关卡设计中的构图原则",
+   "url": "https://www.gameres.com/895789.html",
+   "focus": "从环境大形、道具组合和可见反馈区分构图任务，让注意力服务导航。",
+   "assign": [
+    [
+     "关卡策划",
+     4,
+     1,
+     "在三个观察点标出焦点、干扰物、目标。"
+    ],
+    [
+     "场景原画",
+     3,
+     1,
+     "为同一空间设计远景与近景不同信息层次。"
+    ],
+    [
+     "地编",
+     4,
+     1,
+     "对比两次布置玩家兴趣点识别率。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "中文研发文章",
+   "access": "原文正文与配图见来源；教学摘要为原创改写。"
+  },
+  {
+   "id": "gr-856500",
+   "source": "GameRes 游资网",
+   "provider": "LIN食铺 · 2019-11-06",
+   "title": "游戏场景中的光影设计",
+   "url": "https://www.gameres.com/856500.html",
+   "focus": "明暗边界应描述体积和统一光源逻辑；显著对比只用于应突出的区域。",
+   "assign": [
+    [
+     "灯光",
+     3,
+     1,
+     "在相同资产上布置主辅光，比较明暗逻辑与目标可见度。"
+    ],
+    [
+     "场景原画",
+     5,
+     1,
+     "先做不含纹理的明暗分组，再设置光照。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "中文研发文章",
+   "access": "原文正文与配图见来源；教学摘要为原创改写。"
+  },
+  {
+   "id": "gr-914491",
+   "source": "GameRes 游资网",
+   "provider": "GameRes · 2025",
+   "title": "建立下个时代的高清游戏美术资源生产管线(八)：以黑神话为例聊聊游戏的光照方案",
+   "url": "https://www.gameres.com/914491.html",
+   "focus": "以项目的实时光照技术、画质和硬件预算讨论方案；比较实际场景中光照选择。",
+   "assign": [
+    [
+     "灯光",
+     5,
+     1,
+     "在同一场景记录动态光照、遮蔽与帧耗的差异。"
+    ],
+    [
+     "技术美术",
+     9,
+     1,
+     "对照画质与 GPU 预算，记录测试硬件和场景。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "中文研发文章",
+   "access": "原文正文与配图见来源；教学摘要为原创改写。"
+  },
+  {
+   "id": "gr-899728",
+   "source": "GameRes 游资网",
+   "provider": "潘翔 · 2023-04-06",
+   "title": "建立下个时代的高清游戏美术资源生产管线(五):绑定篇-绑定基本概念",
+   "url": "https://www.gameres.com/899728.html",
+   "focus": "模型拓扑、骨骼、权重和控制关系互相影响；绑定须降低动画师重复劳动。",
+   "assign": [
+    [
+     "绑定",
+     3,
+     1,
+     "制作IK/FK控制器并记录切换的姿态保持。"
+    ],
+    [
+     "动画",
+     6,
+     1,
+     "验证控制器是否能支持走跑过渡且不产生滑步。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "中文研发文章",
+   "access": "原文正文与配图见来源；教学摘要为原创改写。"
+  },
+  {
+   "id": "gr-865132",
+   "source": "GameRes 游资网",
+   "provider": "腾讯游戏学院 / Steen · 2020-04-07",
+   "title": "《和平精英》动作设计解密 游戏动画岗位深度解读",
+   "url": "https://www.gameres.com/865132.html",
+   "focus": "动作和核心玩法在早期原型阶段就需要协同，游戏动画必须符合玩家输入与交互约束。",
+   "assign": [
+    [
+     "动画",
+     1,
+     1,
+     "标记真实动作视频的预备、主要动势与恢复。"
+    ],
+    [
+     "动画",
+     7,
+     1,
+     "与客户端输入脚本一起检验转向与动作切换。"
+    ],
+    [
+     "CG/过场动画",
+     5,
+     1,
+     "按叙事意图设计镜头中的角色动作节拍。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "中文研发文章",
+   "access": "原文正文与配图见来源；教学摘要为原创改写。"
+  },
+  {
+   "id": "gr-906094",
+   "source": "GameRes 游资网",
+   "provider": "网易雷火艺术中心 / 对子 · 2024-05-30",
+   "title": "特效不达预期？可能是你在原画阶段就没做好",
+   "url": "https://www.gameres.com/906094.html",
+   "focus": "实时特效要从可实现的分层、模型和贴图考虑表现，并与动作节拍联动。",
+   "assign": [
+    [
+     "特效",
+     2,
+     1,
+     "画三个效果层的剪影，标明可实现方案。"
+    ],
+    [
+     "特效",
+     4,
+     1,
+     "制作模型贴图与粒子两种方案并记录开销。"
+    ],
+    [
+     "角色原画",
+     9,
+     2,
+     "向特效同学提供可分层制作的原画结构。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "中文研发文章",
+   "access": "原文正文与配图见来源；教学摘要为原创改写。"
+  },
+  {
+   "id": "gr-904310",
+   "source": "GameRes 游资网",
+   "provider": "腾讯游戏学堂 / Moson · 2023-12-27",
+   "title": "端游HUD设计实践与策略",
+   "url": "https://www.gameres.com/904310.html",
+   "focus": "HUD应根据情境显示必要信息，平衡操作效率、易读性与风格，而不是把内容都铺满。",
+   "assign": [
+    [
+     "游戏UI/UX",
+     2,
+     1,
+     "把战斗信息按即时、次要、按需展示分组。"
+    ],
+    [
+     "战斗策划",
+     7,
+     2,
+     "验证低血量、受击与可行动提示是否被玩家识别。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "中文研发文章",
+   "access": "原文正文与配图见来源；教学摘要为原创改写。"
+  },
+  {
+   "id": "gr-848287",
+   "source": "GameRes 游资网",
+   "provider": "GameRes · 2019",
+   "title": "游戏交互设计规范怎么写？ 一篇文章学会写设计文档",
+   "url": "https://www.gameres.com/848287.html",
+   "focus": "交互说明应让开发者明确页面结构、交互行为、状态与约束，减少歧义。",
+   "assign": [
+    [
+     "游戏UI/UX",
+     5,
+     1,
+     "为库存组件写默认、悬停、禁用、错误和手柄焦点状态。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "中文研发文章",
+   "access": "原文正文与配图见来源；教学摘要为原创改写。"
+  },
+  {
+   "id": "gr-863651",
+   "source": "GameRes 游资网",
+   "provider": "腾讯游戏学院 / 小星 · 2020-03-12",
+   "title": "游戏音频不完全指南",
+   "url": "https://www.gameres.com/863651.html",
+   "focus": "按游戏表现与通信功能区分音频，考虑资源格式、触发、混音和平台约束。",
+   "assign": [
+    [
+     "游戏音频",
+     1,
+     1,
+     "将原型音效分类、标明触发事件、优先级和验收方式。"
+    ],
+    [
+     "客户端开发",
+     10,
+     1,
+     "验证反馈事件、UI状态与音频调用对应关系。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "中文研发文章",
+   "access": "原文正文与配图见来源；教学摘要为原创改写。"
+  },
+  {
+   "id": "gr-877812",
+   "source": "GameRes 游资网",
+   "provider": "Unity 中国技术大会 / 王靖 · 2020-12-08",
+   "title": "Unity TA总监王靖：Unity如何实现美术画质升级？",
+   "url": "https://www.gameres.com/877812.html",
+   "focus": "技术美术通过渲染效果、资产流程和项目优化协助团队，在美术品质和平台成本间取舍。",
+   "assign": [
+    [
+     "技术美术",
+     1,
+     1,
+     "为手机与PC分别列出画质预算和可测任务。"
+    ],
+    [
+     "灯光",
+     7,
+     1,
+     "保持固定相机和资源，测试光照升级的 GPU 开销。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "中文研发文章",
+   "access": "原文正文与配图见来源；教学摘要为原创改写。"
+  },
+  {
+   "id": "gr-473578",
+   "source": "GameRes 游资网",
+   "provider": "GameRes · 2015",
+   "title": "技术美术：分解优化游戏美术流水线",
+   "url": "https://www.gameres.com/473578.html",
+   "focus": "以生产流程的各环节为对象分析技术瓶颈、重复操作与优化收益。",
+   "assign": [
+    [
+     "技术美术",
+     11,
+     1,
+     "把一项高频导入流程转成有错误提示的脚本工具。"
+    ],
+    [
+     "引擎/工具开发",
+     7,
+     1,
+     "为批量命名与导入工具定义合法输入、失败处理、日志。"
+    ],
+    [
+     "技术策划",
+     5,
+     1,
+     "从策划配置返工问题提炼编辑器工具需求。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "中文研发文章",
+   "access": "原文正文与配图见来源；教学摘要为原创改写。"
+  },
+  {
+   "id": "gr-848457",
+   "source": "GameRes 游资网",
+   "provider": "GameRes",
+   "title": "GPU精粹与Shader编程（一）：关于基础物理渲染",
+   "url": "https://www.gameres.com/848457.html",
+   "focus": "渲染模型需要理解光照、表面材质与能量关系；从简化物理模型开始验证输出。",
+   "assign": [
+    [
+     "技术美术",
+     2,
+     1,
+     "用两种金属度与粗糙度组合观察材质差别。"
+    ],
+    [
+     "引擎/工具开发",
+     4,
+     1,
+     "写一段最小着色器并对比法线方向、材质参数。"
+    ],
+    [
+     "3D角色",
+     7,
+     1,
+     "在统一灯光下检验不同表面反射。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "中文研发文章",
+   "access": "原文正文与配图见来源；教学摘要为原创改写。"
+  },
+  {
+   "id": "gr-877616",
+   "source": "GameRes 游资网",
+   "provider": "腾讯游戏云 · 2020-12-03",
+   "title": "纯前端如何利用帧同步做一款联机游戏？",
+   "url": "https://www.gameres.com/877616.html",
+   "focus": "帧同步依赖确定性和输入同步；与状态同步的网络流量、权威和重连问题不同；旧SDK只作思路案例。",
+   "assign": [
+    [
+     "服务端开发",
+     4,
+     1,
+     "为四人模拟记录输入序号、相同状态摘要与丢包恢复。"
+    ],
+    [
+     "客户端开发",
+     9,
+     1,
+     "在本地模拟延迟与帧输入重放，比较状态。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "中文研发文章",
+   "access": "原文正文与配图见来源；教学摘要为原创改写。"
+  },
+  {
+   "id": "gr-854044",
+   "source": "GameRes 游资网",
+   "provider": "CocosEngine / indienova · 2019-09-25",
+   "title": "Cocos 技术派：实时竞技小游戏技术实现分享",
+   "url": "https://www.gameres.com/854044.html",
+   "focus": "小型实时竞技案例结合联机、碰撞、控制与玩法；技术选型需与平台节奏匹配。",
+   "assign": [
+    [
+     "客户端开发",
+     4,
+     1,
+     "实现最小移动射击，并记录固定更新与帧率差别。"
+    ],
+    [
+     "服务端开发",
+     3,
+     1,
+     "用虚构会话验证加入、离开和重连。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "中文研发文章",
+   "access": "原文正文与配图见来源；教学摘要为原创改写。"
+  },
+  {
+   "id": "gr-779463",
+   "source": "GameRes 游资网",
+   "provider": "GameRes · 2017",
+   "title": "腾讯互娱技术总监张正：《天涯明月刀》后台技术创新",
+   "url": "https://www.gameres.com/779463.html",
+   "focus": "大型在线游戏后台需要围绕规模、系统职责、稳定性和协作进行架构取舍。",
+   "assign": [
+    [
+     "服务端开发",
+     9,
+     1,
+     "制作服务职责、监控和故障场景的表格。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "中文研发文章",
+   "access": "原文正文与配图见来源；教学摘要为原创改写。"
+  },
+  {
+   "id": "gr-799218",
+   "source": "GameRes 游资网",
+   "provider": "GameRes · 2018-03-21",
+   "title": "运营工具篇：各阶段游戏测试标准",
+   "url": "https://www.gameres.com/799218.html",
+   "focus": "测试阶段应按当前风险分别设置缺陷、稳定性、用户反馈与数据质量门槛；原文数值不是行业统一标准。",
+   "assign": [
+    [
+     "QA测试",
+     1,
+     1,
+     "为alpha与beta写不同质量门槛、验证证据和阻断条件。"
+    ],
+    [
+     "项目管理",
+     5,
+     2,
+     "将质量门槛映射到发布审批和回归负责人。"
+    ],
+    [
+     "运营/发行",
+     2,
+     4,
+     "明确测试版本的范围及反馈机制。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "中文研发文章",
+   "access": "原文正文与配图见来源；教学摘要为原创改写。"
+  },
+  {
+   "id": "gr-866795",
+   "source": "GameRes 游资网",
+   "provider": "GameRes · 2020",
+   "title": "产品测试后，如何快速写好一份游戏数据分析报告",
+   "url": "https://www.gameres.com/866795.html",
+   "focus": "报告应从产品问题出发，定义口径、拆解行为与提出验证建议，不用孤立指标证明因果。",
+   "assign": [
+    [
+     "游戏数据分析",
+     7,
+     4,
+     "用样例日志写一页异常诊断及下一次实验计划。"
+    ],
+    [
+     "QA测试",
+     6,
+     1,
+     "将测试问题按证据、影响、责任方和验证方法分类。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "中文研发文章",
+   "access": "原文正文与配图见来源；教学摘要为原创改写。"
+  },
+  {
+   "id": "gr-859983",
+   "source": "GameRes 游资网",
+   "provider": "姚伟 · 2019-12-26",
+   "title": "手游精细化运营与数据运营系统（二）：埋点与报表",
+   "url": "https://www.gameres.com/859983.html",
+   "focus": "从事件触发、参数类型、接收、核验、清洗，到形成可复现报表，存在多个质量关卡。",
+   "assign": [
+    [
+     "游戏数据分析",
+     1,
+     3,
+     "建立登录开始、成功、失败的事件和字段契约，并核对漏报。"
+    ],
+    [
+     "系统策划",
+     7,
+     1,
+     "为营地升级定义尝试、成功、失败事件与分母。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "中文研发文章",
+   "access": "原文正文与配图见来源；教学摘要为原创改写。"
+  },
+  {
+   "id": "gr-801070",
+   "source": "GameRes 游资网",
+   "provider": "GameRes · 2018",
+   "title": "月流水6000W项目的活动运营，是怎么设计活动的？（上）",
+   "url": "https://www.gameres.com/801070.html",
+   "focus": "活动策划需明确人群、阶段目标、资源、周期与结果评估；历史项目收入不是可复制承诺。",
+   "assign": [
+    [
+     "运营/发行",
+     2,
+     1,
+     "按新手、回流、成熟用户提出三类活动目标与护栏。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "中文研发文章",
+   "access": "原文正文与配图见来源；教学摘要为原创改写。"
+  },
+  {
+   "id": "gr-810076",
+   "source": "GameRes 游资网",
+   "provider": "GameRes · 2018",
+   "title": "如何做一个有技术含量的游戏发行运营？",
+   "url": "https://www.gameres.com/810076.html",
+   "focus": "发行运营应将产品定位、用户、渠道与反馈证据连接，而不只是资源投放。",
+   "assign": [
+    [
+     "运营/发行",
+     3,
+     1,
+     "做同一游戏在不同渠道的核心卖点假设和测试方案。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "中文研发文章",
+   "access": "原文正文与配图见来源；教学摘要为原创改写。"
+  },
+  {
+   "id": "gr-905925",
+   "source": "GameRes 游资网",
+   "provider": "Hao · 2024-05-17",
+   "title": "一文通晓游戏项目管理：从甘特图到版本管理",
+   "url": "https://www.gameres.com/905925.html",
+   "focus": "通过分解任务、排依赖、计划里程碑和版本治理，使研发进度与验收一致。",
+   "assign": [
+    [
+     "项目管理",
+     2,
+     1,
+     "把垂直切片分解成12个带完成标准的工作包。"
+    ],
+    [
+     "项目管理",
+     2,
+     4,
+     "用甘特图标临界依赖并模拟一项延期。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "中文研发文章",
+   "access": "原文正文与配图见来源；教学摘要为原创改写。"
+  },
+  {
+   "id": "gr-894629",
+   "source": "GameRes 游资网",
+   "provider": "GameRes · 2022",
+   "title": "制作人到底是如何做游戏的？实绩比失败更重要！",
+   "url": "https://www.gameres.com/894629.html",
+   "focus": "项目需要控制视觉探索、生产计划及交接流程，使实际成果能够被团队检验。",
+   "assign": [
+    [
+     "项目管理",
+     1,
+     1,
+     "写目标、非目标和跨组交付条件。"
+    ],
+    [
+     "CG/过场动画",
+     3,
+     1,
+     "以低成本Animatic验证构思，避免未经确认即制作最终资产。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "中文研发文章",
+   "access": "原文正文与配图见来源；教学摘要为原创改写。"
+  },
+  {
+   "id": "rd-level-layout",
+   "source": "研发文章与文档",
+   "provider": "The Level Design Book",
+   "title": "The Level Design Book · Layout",
+   "url": "https://book.leveldesignbook.com/process/layout",
+   "focus": "布局草图只是空间假设；以白盒和试玩判断流向、主路径及连接是否合理。",
+   "assign": [
+    [
+     "关卡策划",
+     2,
+     1,
+     "画两种路径草图，用白盒实测耗时。"
+    ],
+    [
+     "地编",
+     1,
+     1,
+     "标空间节点、入口出口、路线和景观锚点。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "行业实践 / 官方文档",
+   "access": "原文及图示见来源；版本、工具以原站为准。"
+  },
+  {
+   "id": "rd-level-wayfinding",
+   "source": "研发文章与文档",
+   "provider": "The Level Design Book",
+   "title": "The Level Design Book · Wayfinding",
+   "url": "https://book.leveldesignbook.com/process/blockout/wayfinding",
+   "focus": "玩家主动寻找路线；通过地标、视线和空间层级提供线索，同时允许探索。",
+   "assign": [
+    [
+     "关卡策划",
+     4,
+     1,
+     "记录不提示情况下两名试玩者的选择及迷路位置。"
+    ],
+    [
+     "地编",
+     4,
+     1,
+     "为视线遮挡处设置不同可辨识地标。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "行业实践 / 官方文档",
+   "access": "原文及图示见来源；版本、工具以原站为准。"
+  },
+  {
+   "id": "rd-level-composition",
+   "source": "研发文章与文档",
+   "provider": "The Level Design Book",
+   "title": "The Level Design Book · Composition",
+   "url": "https://book.leveldesignbook.com/process/blockout/massing/composition",
+   "focus": "三维空间构成比单一镜头构图更关注多角度的大形层级与可见性。",
+   "assign": [
+    [
+     "场景原画",
+     3,
+     1,
+     "做三个视角的灰模构图并验证视觉重心。"
+    ],
+    [
+     "灯光",
+     4,
+     1,
+     "在多个观察点检查空间焦点是否一致。"
+    ],
+    [
+     "3D场景/道具",
+     7,
+     1,
+     "检查大体块和次要物件，减少视觉争抢。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "行业实践 / 官方文档",
+   "access": "原文及图示见来源；版本、工具以原站为准。"
+  },
+  {
+   "id": "rd-ink",
+   "source": "研发文章与文档",
+   "provider": "inkle 官方开源文档",
+   "title": "Writing with ink",
+   "url": "https://github.com/inkle/ink/blob/master/Documentation/WritingWithInk.md",
+   "focus": "使用节点、跳转、选择、条件与变量构造交互文本流程；将文本和状态一起测试。",
+   "assign": [
+    [
+     "任务策划",
+     5,
+     1,
+     "写一个分支及合流，用变量标记选择后果。"
+    ],
+    [
+     "剧情/文案策划",
+     4,
+     1,
+     "制作两条对话分支并检查条件和返回逻辑。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "行业实践 / 官方文档",
+   "access": "原文及图示见来源；版本、工具以原站为准。"
+  },
+  {
+   "id": "rd-gaffer-snapshot",
+   "source": "研发文章与文档",
+   "provider": "Glenn Fiedler / Gaffer On Games",
+   "title": "Snapshot Interpolation",
+   "url": "https://gafferongames.com/post/snapshot_interpolation/",
+   "focus": "将服务器快照缓存，在时间轴上插值显示，降低不规则到达造成的抖动；延迟与质量需要权衡。",
+   "assign": [
+    [
+     "服务端开发",
+     4,
+     2,
+     "记录序列号、间隔、丢包条件和缓冲。"
+    ],
+    [
+     "客户端开发",
+     9,
+     2,
+     "实现快照位置插值并比较无插值、缓冲两种视觉结果。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "行业实践 / 官方文档",
+   "access": "原文及图示见来源；版本、工具以原站为准。"
+  },
+  {
+   "id": "rd-steam-wishlist",
+   "source": "研发文章与文档",
+   "provider": "Valve / Steamworks 官方文档",
+   "title": "Wishlists",
+   "url": "https://partner.steamgames.com/doc/marketing/wishlist",
+   "focus": "愿望单能帮助玩家跟踪产品并接收发售等通知；它不能作为销量预言。",
+   "assign": [
+    [
+     "运营/发行",
+     5,
+     1,
+     "区分曝光、商店访问、愿望单、购买的口径和限制。"
+    ],
+    [
+     "游戏数据分析",
+     5,
+     1,
+     "用虚构业务表计算不同渠道转化，标明缺少的可观测数据。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "行业实践 / 官方文档",
+   "access": "原文及图示见来源；版本、工具以原站为准。"
+  },
+  {
+   "id": "rd-xbox-access",
+   "source": "研发文章与文档",
+   "provider": "Microsoft Game Dev 官方指南",
+   "title": "Xbox Accessibility Guidelines",
+   "url": "https://learn.microsoft.com/en-us/xbox/accessibility/guidelines",
+   "focus": "将输入、文本、视觉、音频和交互可访问性要求写成具体场景的测试条件，而非只凭视觉审美。",
+   "assign": [
+    [
+     "游戏UI/UX",
+     6,
+     1,
+     "用键盘、手柄检查焦点顺序及信息是否只依赖颜色。"
+    ],
+    [
+     "QA测试",
+     2,
+     1,
+     "建立字幕、手柄导航、文本缩放和错误提示的检查用例。"
+    ],
+    [
+     "游戏音频",
+     8,
+     1,
+     "将重要音频提示配套可视化或文本提示并验证。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "行业实践 / 官方文档",
+   "access": "原文及图示见来源；版本、工具以原站为准。"
+  },
+  {
+   "id": "rd-godot-csg",
+   "source": "研发文章与文档",
+   "provider": "Godot 官方文档",
+   "title": "Constructive solid geometry (CSG)",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/3d/csg_tools.html",
+   "focus": "CSG用布尔组合迅速构造测试形状，适合早期灰盒，复杂网格需关注性能。",
+   "assign": [
+    [
+     "关卡策划",
+     3,
+     1,
+     "用基本体组合一个走廊和房间，确认通行尺度。"
+    ],
+    [
+     "地编",
+     3,
+     2,
+     "制作可替换的模块灰盒，标与最终资产交接规范。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "行业实践 / 官方文档",
+   "access": "原文及图示见来源；版本、工具以原站为准。"
+  },
+  {
+   "id": "rd-godot-navigation",
+   "source": "研发文章与文档",
+   "provider": "Godot 官方文档",
+   "title": "Using navigation meshes",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_using_navigationmeshes.html",
+   "focus": "导航网格表达可通行区域；烘焙参数、障碍和区域连接改变路径结果。",
+   "assign": [
+    [
+     "战斗策划",
+     5,
+     1,
+     "在两种障碍条件下验证敌人寻路。"
+    ],
+    [
+     "地编",
+     7,
+     1,
+     "检查角色半径、斜坡和路径断点。"
+    ],
+    [
+     "客户端开发",
+     6,
+     1,
+     "比较两条带障碍的导航路径并记录重算。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "行业实践 / 官方文档",
+   "access": "原文及图示见来源；版本、工具以原站为准。"
+  },
+  {
+   "id": "rd-godot-animation",
+   "source": "研发文章与文档",
+   "provider": "Godot 官方文档",
+   "title": "Using AnimationTree",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/animation/animation_tree.html",
+   "focus": "动画树管理混合、状态转换和参数，运动表现须与输入与状态逻辑同步。",
+   "assign": [
+    [
+     "动画",
+     6,
+     1,
+     "为待机、走、跑设置过渡参数及边界。"
+    ],
+    [
+     "战斗策划",
+     3,
+     2,
+     "校验攻击状态、受击打断和过渡。"
+    ],
+    [
+     "技术策划",
+     2,
+     1,
+     "把状态转换条件转成可编辑参数。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "行业实践 / 官方文档",
+   "access": "原文及图示见来源；版本、工具以原站为准。"
+  },
+  {
+   "id": "rd-godot-ui",
+   "source": "研发文章与文档",
+   "provider": "Godot 官方文档",
+   "title": "GUI containers",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/ui/gui_containers.html",
+   "focus": "容器管理子控件空间分配，减少用绝对坐标导致的分辨率适配错误。",
+   "assign": [
+    [
+     "游戏UI/UX",
+     7,
+     1,
+     "比较两种宽高比下的自动布局、溢出和焦点。"
+    ],
+    [
+     "客户端开发",
+     10,
+     1,
+     "测试长文本、多分辨率和空列表状态。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "行业实践 / 官方文档",
+   "access": "原文及图示见来源；版本、工具以原站为准。"
+  },
+  {
+   "id": "rd-godot-audio",
+   "source": "研发文章与文档",
+   "provider": "Godot 官方文档",
+   "title": "Audio buses",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/audio/audio_buses.html",
+   "focus": "音频总线将声音按类别分组、控制电平和处理效果；需验证信号路由与最终听感。",
+   "assign": [
+    [
+     "游戏音频",
+     4,
+     1,
+     "建立音乐、音效、语音总线并录制单独静音与叠加对比。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "行业实践 / 官方文档",
+   "access": "原文及图示见来源；版本、工具以原站为准。"
+  },
+  {
+   "id": "rd-godot-profiler",
+   "source": "研发文章与文档",
+   "provider": "Godot 官方文档",
+   "title": "The Profiler",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/debug/the_profiler.html",
+   "focus": "采集相同场景中脚本、系统和帧时间的测量值，定位热点后再优化并复测。",
+   "assign": [
+    [
+     "客户端开发",
+     8,
+     1,
+     "记录固定场景优化前后的帧耗和热点函数。"
+    ],
+    [
+     "引擎/工具开发",
+     9,
+     1,
+     "制作稳定基准，比较两种实现。"
+    ],
+    [
+     "QA测试",
+     5,
+     1,
+     "记录运行版本、设备和重复步骤。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "行业实践 / 官方文档",
+   "access": "原文及图示见来源；版本、工具以原站为准。"
+  },
+  {
+   "id": "rd-godot-network",
+   "source": "研发文章与文档",
+   "provider": "Godot 官方文档",
+   "title": "High-level multiplayer",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/networking/high_level_multiplayer.html",
+   "focus": "同步场景依赖适当的节点权限、RPC语义和会话建立流程；不要信任客户端提交的状态。",
+   "assign": [
+    [
+     "服务端开发",
+     2,
+     1,
+     "建立两个本地进程，分别验证权限与消息发送。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "行业实践 / 官方文档",
+   "access": "原文及图示见来源；版本、工具以原站为准。"
+  },
+  {
+   "id": "rd-blender-armature",
+   "source": "研发文章与文档",
+   "provider": "Blender 官方手册",
+   "title": "Armature structure",
+   "url": "https://docs.blender.org/manual/en/latest/animation/armatures/structure.html",
+   "focus": "骨架的骨骼、父子层级和局部坐标决定控制、蒙皮与导出行为。",
+   "assign": [
+    [
+     "绑定",
+     1,
+     1,
+     "绘制骨骼层级和命名表，检查各骨骼轴向。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "行业实践 / 官方文档",
+   "access": "原文及图示见来源；版本、工具以原站为准。"
+  },
+  {
+   "id": "rd-blender-graph",
+   "source": "研发文章与文档",
+   "provider": "Blender 官方手册",
+   "title": "Graph Editor · Introduction",
+   "url": "https://docs.blender.org/manual/en/latest/editors/graph_editor/introduction.html",
+   "focus": "动画曲线表示随时间改变的属性，切线决定插值与加速度表现。",
+   "assign": [
+    [
+     "动画",
+     3,
+     1,
+     "比较线性与Bezier曲线的运动差别并输出对照。"
+    ],
+    [
+     "CG/过场动画",
+     6,
+     1,
+     "制作一段机位运动，调整速度曲线并检查停顿。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "行业实践 / 官方文档",
+   "access": "原文及图示见来源；版本、工具以原站为准。"
+  },
+  {
+   "id": "rd-blender-principled",
+   "source": "研发文章与文档",
+   "provider": "Blender 官方手册",
+   "title": "Principled BSDF",
+   "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/principled.html",
+   "focus": "材质通过表面颜色、金属、粗糙、透射等参数描述可测视觉特征。",
+   "assign": [
+    [
+     "3D角色",
+     7,
+     1,
+     "以统一光照制作布、皮、金属三种参数。"
+    ],
+    [
+     "3D场景/道具",
+     5,
+     1,
+     "用同一预览环境比较木石与金属材质。"
+    ],
+    [
+     "技术美术",
+     3,
+     1,
+     "建立可调材质参数及实例对照。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "行业实践 / 官方文档",
+   "access": "原文及图示见来源；版本、工具以原站为准。"
+  },
+  {
+   "id": "rd-blender-lights",
+   "source": "研发文章与文档",
+   "provider": "Blender 官方手册",
+   "title": "Light Objects",
+   "url": "https://docs.blender.org/manual/en/latest/render/lights/light_object.html",
+   "focus": "灯型、光源面积和方向改变阴影与光照覆盖；依据观察目标设置光源。",
+   "assign": [
+    [
+     "灯光",
+     3,
+     1,
+     "固定相机测试点、面、聚光，输出同曝光对照。"
+    ],
+    [
+     "场景原画",
+     6,
+     1,
+     "以不同灯型观察光影的结构作用。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "行业实践 / 官方文档",
+   "access": "原文及图示见来源；版本、工具以原站为准。"
+  },
+  {
+   "id": "rd-blender-camera",
+   "source": "研发文章与文档",
+   "provider": "Blender 官方手册",
+   "title": "Cameras",
+   "url": "https://docs.blender.org/manual/en/latest/render/cameras.html",
+   "focus": "透视与正交相机、焦距、位移和安全框适用于不同观察与输出需求。",
+   "assign": [
+    [
+     "CG/过场动画",
+     4,
+     2,
+     "采用不同焦距和机位比较空间关系。"
+    ],
+    [
+     "场景原画",
+     4,
+     1,
+     "输出一个灰模的透视与正交参考。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "行业实践 / 官方文档",
+   "access": "原文及图示见来源；版本、工具以原站为准。"
+  },
+  {
+   "id": "rd-blender-mesh",
+   "source": "研发文章与文档",
+   "provider": "Blender 官方手册",
+   "title": "Mesh Structure",
+   "url": "https://docs.blender.org/manual/en/latest/modeling/meshes/structure.html",
+   "focus": "顶点、边、面和拓扑结构影响编辑、法线、渲染与后续变形。",
+   "assign": [
+    [
+     "3D角色",
+     4,
+     1,
+     "标注三角、四边面与变形关节布线。"
+    ],
+    [
+     "3D场景/道具",
+     3,
+     1,
+     "对照低模与高模的面数和轮廓。"
+    ],
+    [
+     "引擎/工具开发",
+     3,
+     1,
+     "以三角网格验证顶点、索引和坐标变换。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "行业实践 / 官方文档",
+   "access": "原文及图示见来源；版本、工具以原站为准。"
+  },
+  {
+   "id": "rd-blender-ik",
+   "source": "研发文章与文档",
+   "provider": "Blender 官方手册",
+   "title": "IK Solver",
+   "url": "https://docs.blender.org/manual/en/latest/animation/constraints/tracking/ik_solver.html",
+   "focus": "逆向运动学从末端目标求解骨链姿态，链长和约束决定可行结果。",
+   "assign": [
+    [
+     "绑定",
+     2,
+     1,
+     "制作两节骨链，比较目标位置、极向约束与伸展。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "行业实践 / 官方文档",
+   "access": "原文及图示见来源；版本、工具以原站为准。"
+  },
+  {
+   "id": "rd-godot-particles",
+   "source": "研发文章与文档",
+   "provider": "Godot 官方文档",
+   "title": "Particle systems (2D)",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/2d/particle_systems_2d.html",
+   "focus": "粒子发射数量、生命周期、速度、发射形状和材质决定表现与开销。",
+   "assign": [
+    [
+     "特效",
+     3,
+     1,
+     "制作三种发射器参数，并截图比较数量和消散。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "行业实践 / 官方文档",
+   "access": "原文及图示见来源；版本、工具以原站为准。"
+  },
+  {
+   "id": "rd-godot-shaders",
+   "source": "研发文章与文档",
+   "provider": "Godot 官方文档",
+   "title": "Visual shaders",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/visual_shaders.html",
+   "focus": "节点网络把数学运算、采样和输出连接成可调着色器；明确数据类型和计算阶段。",
+   "assign": [
+    [
+     "技术美术",
+     3,
+     2,
+     "构建一个带颜色与遮罩参数的节点图。"
+    ],
+    [
+     "引擎/工具开发",
+     4,
+     2,
+     "对照节点和代码计算并验证参数。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "kind": "article",
+   "format": "行业实践 / 官方文档",
+   "access": "原文及图示见来源；版本、工具以原站为准。"
+  }
+ ],
+ "books": [
+  {
+   "id": "sellers-resource",
+   "book": "Michael Sellers｜《游戏设计进阶：一种系统方法》",
+   "locator": "第2章 图2.2 · 印刷 p52 / PDF 68",
+   "title": "资源来源、容器与消耗关系",
+   "focus": "看资源的进入、储存及退出，不要只画功能之间的箭头；核对守恒、容量和边界。",
+   "assign": [
+    [
+     "系统策划",
+     3,
+     1,
+     "用原创营地材料定义来源、库存、消耗与上限。"
+    ],
+    [
+     "数值策划",
+     4,
+     1,
+     "为资源流建可核算日表，检查非负与溢出。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "rights": "仅公开图表定位、原创导读和练习；原书图像保留在学生持有的合法书籍中。"
+  },
+  {
+   "id": "sellers-feedback",
+   "book": "Michael Sellers｜《游戏设计进阶：一种系统方法》",
+   "locator": "第2章 图2.7 · 印刷 p60 / PDF 76",
+   "title": "强化反馈环",
+   "focus": "观察反馈如何使初始变化得到进一步放大，再比较是否存在限制变量。",
+   "assign": [
+    [
+     "系统策划",
+     2,
+     4,
+     "用自己的设施升级数据画强化反馈，再引入容量制约。"
+    ],
+    [
+     "数值策划",
+     6,
+     1,
+     "改一个倍率，比较反馈强度和失控阈值。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "rights": "仅公开图表定位、原创导读和练习；原书图像保留在学生持有的合法书籍中。"
+  },
+  {
+   "id": "sellers-ecology",
+   "book": "Michael Sellers｜《游戏设计进阶：一种系统方法》",
+   "locator": "第2章 图2.22 · 印刷 p76 / PDF 92",
+   "title": "生态式相互作用与涌现",
+   "focus": "观察多个部分与反馈同时存在时为何不能只看单项属性预测整体。",
+   "assign": [
+    [
+     "系统策划",
+     2,
+     3,
+     "在资源、建筑和维护之间定义两条制约关系。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "rights": "仅公开图表定位、原创导读和练习；原书图像保留在学生持有的合法书籍中。"
+  },
+  {
+   "id": "sellers-emergence",
+   "book": "Michael Sellers｜《游戏设计进阶：一种系统方法》",
+   "locator": "第8章 图8.1 · 印刷 p273 / PDF 289",
+   "title": "局部规则作用于整体",
+   "focus": "从对象行为到系统动态，检查重复执行时涌现的状态；不能只靠逐条功能测试。",
+   "assign": [
+    [
+     "系统策划",
+     3,
+     3,
+     "编写状态与行为规则，运行10次事件检查边界。"
+    ],
+    [
+     "玩法策划",
+     3,
+     1,
+     "改变棋盘中单个局部规则并观察新策略。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "rights": "仅公开图表定位、原创导读和练习；原书图像保留在学生持有的合法书籍中。"
+  },
+  {
+   "id": "fullerton-feedback",
+   "book": "Tracy Fullerton｜Game Design Workshop（第5版）",
+   "locator": "第5章 图5.16 · 印刷 p159–160 / PDF 192–193",
+   "title": "游戏得分反馈的两种方式",
+   "focus": "对比领先或落后的玩家受到的反馈、信息与控制，讨论公平性和玩法目标。",
+   "assign": [
+    [
+     "系统策划",
+     2,
+     4,
+     "对比两种奖励反馈，在小规模试玩记录行动变化。"
+    ],
+    [
+     "玩法策划",
+     6,
+     1,
+     "制作相同核心玩法的两种反馈变体并盲测。"
+    ],
+    [
+     "数值策划",
+     6,
+     1,
+     "比较反馈曲线和获胜机会，而不是直接提高奖励。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "rights": "仅公开图表定位、原创导读和练习；原书图像保留在学生持有的合法书籍中。"
+  },
+  {
+   "id": "beardwood-resonance",
+   "book": "Michael Beardwood｜Fundamental Level Design and Analysis A to B",
+   "locator": "第1章 图1.1 · 印刷 p8 / PDF 15",
+   "title": "机制关系矩阵（Pac-Man）",
+   "focus": "表格表达玩家行动、敌人和资源之间的影响方向；识别独立机制与依赖。",
+   "assign": [
+    [
+     "玩法策划",
+     3,
+     1,
+     "设计原创四种机制的关系矩阵，每个非零关系写出表现。"
+    ],
+    [
+     "战斗策划",
+     1,
+     1,
+     "把攻击、闪避、敌人和资源的影响关系写成表。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "rights": "仅公开图表定位、原创导读和练习；原书图像保留在学生持有的合法书籍中。"
+  },
+  {
+   "id": "beardwood-platform",
+   "book": "Michael Beardwood｜Fundamental Level Design and Analysis A to B",
+   "locator": "第6章 图6.1 · 印刷 p141 / PDF 148",
+   "title": "横版关卡机制动作图",
+   "focus": "用格子、方向、速度、触发输入与失败描述动作机制，使关卡和程序共享规格。",
+   "assign": [
+    [
+     "关卡策划",
+     3,
+     1,
+     "以原创跳跃机制定义跳距与平台单位，做可运行白盒。"
+    ],
+    [
+     "技术策划",
+     1,
+     1,
+     "为跳跃、互动、破坏动作建立配置指标和异常校验。"
+    ],
+    [
+     "任务策划",
+     4,
+     1,
+     "把触发与失败条件写成可测试的脚本事件。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "rights": "仅公开图表定位、原创导读和练习；原书图像保留在学生持有的合法书籍中。"
+  },
+  {
+   "id": "beardwood-bubble",
+   "book": "Michael Beardwood｜Fundamental Level Design and Analysis A to B",
+   "locator": "第7章 图7.2 · 印刷 p159 / PDF 166",
+   "title": "FPS第二版区域气泡图",
+   "focus": "各区域大小、连接和时间节拍关联；气泡图用来推敲空间阶段，并非最终平面图。",
+   "assign": [
+    [
+     "关卡策划",
+     2,
+     1,
+     "制作原创五区气泡图，标时间、主支线、战斗峰值。"
+    ],
+    [
+     "地编",
+     1,
+     1,
+     "为五个区域选择独特地标并规划连接。"
+    ],
+    [
+     "场景原画",
+     2,
+     1,
+     "先规划空间大形与观赏节点，再设计细节。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "rights": "仅公开图表定位、原创导读和练习；原书图像保留在学生持有的合法书籍中。"
+  },
+  {
+   "id": "tabletop-command",
+   "book": "Geoffrey Engelstein & Isaac Shalev｜Building Blocks of Tabletop Game Design（第2版）",
+   "locator": "ACT-05 Command Cards · 图3.4 · 印刷 p91 / PDF 130",
+   "title": "命令牌限制的行动选择",
+   "focus": "命令牌提供有限的行动选项，选择的成本与后续机会形成策略约束。",
+   "assign": [
+    [
+     "玩法策划",
+     4,
+     1,
+     "写自创六张指令卡，比较固定手牌与随机抽取。"
+    ],
+    [
+     "数值策划",
+     2,
+     1,
+     "计算可行动概率，用重复模拟核对期望。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "rights": "仅公开图表定位、原创导读和练习；原书图像保留在学生持有的合法书籍中。"
+  },
+  {
+   "id": "tabletop-set",
+   "book": "Geoffrey Engelstein & Isaac Shalev｜Building Blocks of Tabletop Game Design（第2版）",
+   "locator": "SET-01 Set Valuation · 图12.1 · 印刷 p511 / PDF 550",
+   "title": "不同组合卡牌的计分方式",
+   "focus": "从组合规则观察边际价值、可选择策略以及评分是否驱动目标行为。",
+   "assign": [
+    [
+     "数值策划",
+     6,
+     2,
+     "建立原创集合计分规则表，枚举小规模组合。"
+    ],
+    [
+     "玩法策划",
+     3,
+     2,
+     "改变一套计分条件，记录策略多样性。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "rights": "仅公开图表定位、原创导读和练习；原书图像保留在学生持有的合法书籍中。"
+  },
+  {
+   "id": "lemarchand-vision",
+   "book": "Richard Lemarchand｜《妙趣横生的游戏制作之旅》",
+   "locator": "EPUB 第7章 图7.1 · 项目目标",
+   "title": "世界观与项目愿景参考板",
+   "focus": "图及文字描述帮助跨岗位对齐风格和体验承诺，而不是直接作为完成的资产。",
+   "assign": [
+    [
+     "角色原画",
+     1,
+     1,
+     "做一张原创愿景板，标玩家感受、职业特征与来源。"
+    ],
+    [
+     "场景原画",
+     1,
+     1,
+     "提取气氛与环境材质关键词，建立自己的参考板。"
+    ],
+    [
+     "剧情/文案策划",
+     1,
+     1,
+     "把世界设定写成可视觉表达的三个约束。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "rights": "仅公开图表定位、原创导读和练习；原书图像保留在学生持有的合法书籍中。"
+  },
+  {
+   "id": "lemarchand-slice",
+   "book": "Richard Lemarchand｜《妙趣横生的游戏制作之旅》",
+   "locator": "EPUB 第10章 图10.1 · 垂直切片",
+   "title": "一份垂直切片",
+   "focus": "少量但具有代表性的玩法、美术、音频与实现应能联合验收；不等同于功能数量。",
+   "assign": [
+    [
+     "项目管理",
+     1,
+     2,
+     "定义可演示切片：范围、完成标准和责任人。"
+    ],
+    [
+     "CG/过场动画",
+     3,
+     1,
+     "用Animatic和短段实机验证镜头、角色与声音的衔接。"
+    ],
+    [
+     "游戏音频",
+     1,
+     1,
+     "从原型中选取关键可验证音效及混音验收。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "rights": "仅公开图表定位、原创导读和练习；原书图像保留在学生持有的合法书籍中。"
+  },
+  {
+   "id": "lemarchand-macro",
+   "book": "Richard Lemarchand｜《妙趣横生的游戏制作之旅》",
+   "locator": "EPUB 第18章 图18.2 · 宏观方案",
+   "title": "《神秘海域2》游戏设计宏观图表",
+   "focus": "宏观表将体验节奏、关卡内容、生产目标与制作协同放在统一高层级观察。",
+   "assign": [
+    [
+     "任务策划",
+     1,
+     1,
+     "把原创任务的情节点、机制与交付依赖并列。"
+    ],
+    [
+     "剧情/文案策划",
+     2,
+     1,
+     "制作故事节拍与玩家行动对照表。"
+    ],
+    [
+     "项目管理",
+     2,
+     1,
+     "建立仅三段体验的范围和工作包对应。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "rights": "仅公开图表定位、原创导读和练习；原书图像保留在学生持有的合法书籍中。"
+  },
+  {
+   "id": "lemarchand-metrics",
+   "book": "Richard Lemarchand｜《妙趣横生的游戏制作之旅》",
+   "locator": "EPUB 第26章 图26.1 · 游戏指标",
+   "title": "正式试玩中问题检查点的尝试次数",
+   "focus": "观察按玩家和检查点记录的尝试次数、阈值和异常，用行为数据定位体验困难。",
+   "assign": [
+    [
+     "关卡策划",
+     9,
+     1,
+     "记录2–5位同伴的卡点、次数和完成时间，并复测。"
+    ],
+    [
+     "QA测试",
+     2,
+     1,
+     "区分功能错误与体验问题，建立行为观察字段。"
+    ],
+    [
+     "游戏数据分析",
+     4,
+     4,
+     "制作原创关卡尝试次数样例与异常诊断。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "rights": "仅公开图表定位、原创导读和练习；原书图像保留在学生持有的合法书籍中。"
+  },
+  {
+   "id": "lemarchand-alpha",
+   "book": "Richard Lemarchand｜《妙趣横生的游戏制作之旅》",
+   "locator": "EPUB 第27章 图27.1 · Alpha与缺陷跟踪",
+   "title": "Alpha、Beta 和全面制作的阶段关系",
+   "focus": "质量工作随生产持续进行；不同阶段的完成条件和风险不完全相同。",
+   "assign": [
+    [
+     "QA测试",
+     4,
+     1,
+     "设定两个版本的回归范围及阻断缺陷。"
+    ],
+    [
+     "项目管理",
+     5,
+     2,
+     "以质量门槛而非完成百分比定义发布候选。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "rights": "仅公开图表定位、原创导读和练习；原书图像保留在学生持有的合法书籍中。"
+  },
+  {
+   "id": "dawson-build",
+   "book": "Michael Dawson｜Beginning C++ Through Game Programming",
+   "locator": "第1章 图1.1 · 印刷 p3 / PDF 26",
+   "title": "从C++源代码到可执行文件",
+   "focus": "区分编辑、编译、链接、运行阶段与对应错误；调试证据须可复现。",
+   "assign": [
+    [
+     "客户端开发",
+     1,
+     1,
+     "创建最小C++工程，故意触发两类错误并记录修复。"
+    ],
+    [
+     "服务端开发",
+     1,
+     1,
+     "构建最小服务端程序，报告编译与运行日志。"
+    ],
+    [
+     "引擎/工具开发",
+     1,
+     1,
+     "在构建配置中验证编译、链接及测试输出。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "rights": "仅公开图表定位、原创导读和练习；原书图像保留在学生持有的合法书籍中。"
+  },
+  {
+   "id": "madhav-mesh",
+   "book": "Sanjay Madhav｜Game Programming Algorithms and Techniques",
+   "locator": "第4章 图4.1 · 印刷 p67 / PDF 88",
+   "title": "由三角形组成的三维网格",
+   "focus": "三角形是实时渲染基本几何；理解顶点、索引与模型/世界空间。",
+   "assign": [
+    [
+     "3D角色",
+     4,
+     1,
+     "标拓扑关节与三角化后的轮廓，并测试变形。"
+    ],
+    [
+     "3D场景/道具",
+     3,
+     1,
+     "统计原创低模三角面和法线。"
+    ],
+    [
+     "技术美术",
+     5,
+     1,
+     "在引擎中可视化模型与世界坐标。"
+    ],
+    [
+     "引擎/工具开发",
+     3,
+     1,
+     "构造最小顶点/索引网格并应用变换。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "rights": "仅公开图表定位、原创导读和练习；原书图像保留在学生持有的合法书籍中。"
+  },
+  {
+   "id": "madhav-camera",
+   "book": "Sanjay Madhav｜Game Programming Algorithms and Techniques",
+   "locator": "第8章 图8.2 · 印刷 p159 / PDF 180",
+   "title": "第一人称视角的空间信息",
+   "focus": "相机位置、视野和玩家身体模型影响可读性、遮挡及临场感。",
+   "assign": [
+    [
+     "战斗策划",
+     2,
+     1,
+     "比较第一/第三人称原型的瞄准、视野、遮挡。"
+    ],
+    [
+     "客户端开发",
+     4,
+     2,
+     "设置相机FOV和碰撞检测，验证转向。"
+    ],
+    [
+     "CG/过场动画",
+     4,
+     2,
+     "区分可操控相机与叙事镜头。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "rights": "仅公开图表定位、原创导读和练习；原书图像保留在学生持有的合法书籍中。"
+  },
+  {
+   "id": "madhav-path",
+   "book": "Sanjay Madhav｜Game Programming Algorithms and Techniques",
+   "locator": "第9章 图9.1–9.2 · 印刷 p181 / PDF 202",
+   "title": "路径选择与图数据结构",
+   "focus": "以节点和边表达搜索空间；几何直线最短不一定是可行路径。",
+   "assign": [
+    [
+     "战斗策划",
+     5,
+     1,
+     "在有障碍的可行区域检验敌人路线。"
+    ],
+    [
+     "地编",
+     7,
+     1,
+     "绘制导航可达区并检查楼梯与缝隙。"
+    ],
+    [
+     "客户端开发",
+     6,
+     1,
+     "输出A*搜索的起终点、候选节点和总代价。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "rights": "仅公开图表定位、原创导读和练习；原书图像保留在学生持有的合法书籍中。"
+  },
+  {
+   "id": "madhav-loop",
+   "book": "Sanjay Madhav｜Game Programming Algorithms and Techniques",
+   "locator": "第1章 图1.1 · 印刷 p6 / PDF 27",
+   "title": "理论上的游戏循环",
+   "focus": "输入、更新、绘制与运行条件组成循环；固定与可变时间步需要区分。",
+   "assign": [
+    [
+     "客户端开发",
+     3,
+     1,
+     "记录输入、Update、渲染与每帧时间。"
+    ],
+    [
+     "技术策划",
+     2,
+     1,
+     "标注配置触发、帧更新和事件执行时序。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "rights": "仅公开图表定位、原创导读和练习；原书图像保留在学生持有的合法书籍中。"
+  },
+  {
+   "id": "madhav-audio",
+   "book": "Sanjay Madhav｜Game Programming Algorithms and Techniques",
+   "locator": "第6章 图6.1 · 印刷 p113 / PDF 134",
+   "title": "爆炸声音Cue的资源关系",
+   "focus": "用一个游戏事件封装不同声源，按优先级、衰减和空间需求决定播放方式。",
+   "assign": [
+    [
+     "游戏音频",
+     6,
+     1,
+     "为原创爆炸建立三层Cue、随机变体与距离衰减。"
+    ],
+    [
+     "特效",
+     6,
+     1,
+     "将爆炸触发同步音频、粒子和目标受击。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "rights": "仅公开图表定位、原创导读和练习；原书图像保留在学生持有的合法书籍中。"
+  },
+  {
+   "id": "irish-delta",
+   "book": "Dan Irish｜The Game Producers Handbook",
+   "locator": "第8章 图8.1 · 印刷 p199 / PDF 222",
+   "title": "每日研发变化报告示例",
+   "focus": "按部门与责任人记录实际变化、阻塞和沟通结果，而不是仅写完成度。",
+   "assign": [
+    [
+     "项目管理",
+     4,
+     2,
+     "汇总一天模拟迭代的变更、风险和下步行动。"
+    ],
+    [
+     "技术美术",
+     12,
+     1,
+     "以资产流程改进记录、测量和责任方交付。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "rights": "仅公开图表定位、原创导读和练习；原书图像保留在学生持有的合法书籍中。"
+  },
+  {
+   "id": "data-arm",
+   "book": "于洋等｜《游戏数据分析的艺术》",
+   "locator": "第6章 图6-1 · PDF 184",
+   "title": "ARM模型",
+   "focus": "用户获取、参与留存和商业结果相互关联；采用模型前先明确用户和时间口径。",
+   "assign": [
+    [
+     "运营/发行",
+     1,
+     4,
+     "写三层目标指标树及留存护栏。"
+    ],
+    [
+     "游戏数据分析",
+     1,
+     1,
+     "将示意框架转为DAU、留存、付费口径表。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "rights": "仅公开图表定位、原创导读和练习；原书图像保留在学生持有的合法书籍中。"
+  },
+  {
+   "id": "data-retention",
+   "book": "于洋等｜《游戏数据分析的艺术》",
+   "locator": "第6章 图6-2、6-3 · 印刷 p171 / PDF 186",
+   "title": "留存类型与新登留存示意",
+   "focus": "固定新增队列，按不同日期统计回来的人数，分母、时区与测试周期保持一致。",
+   "assign": [
+    [
+     "游戏数据分析",
+     4,
+     1,
+     "制作自己的队列数据，复算次日与七日留存。"
+    ],
+    [
+     "运营/发行",
+     4,
+     1,
+     "分别跟踪新登与回流群体，避免混用分母。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "rights": "仅公开图表定位、原创导读和练习；原书图像保留在学生持有的合法书籍中。"
+  },
+  {
+   "id": "data-funnel",
+   "book": "黎湘艳、叶洋｜《游戏数据分析实战》",
+   "locator": "第2章 图2-1 · 印刷 p23 / PDF 37",
+   "title": "获客至转化漏斗",
+   "focus": "区分相邻环节转化和从初始人群累计转化；确认同批用户及事件去重。",
+   "assign": [
+    [
+     "游戏数据分析",
+     4,
+     3,
+     "用虚构访客与事件构造漏斗，核验两种分母。"
+    ],
+    [
+     "运营/发行",
+     5,
+     1,
+     "比较投放链路各阶段流失与成本。"
+    ],
+    [
+     "游戏UI/UX",
+     1,
+     1,
+     "从漏斗跌落位置提出界面可用性测试问题。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "rights": "仅公开图表定位、原创导读和练习；原书图像保留在学生持有的合法书籍中。"
+  },
+  {
+   "id": "data-pay",
+   "book": "黎湘艳、叶洋｜《游戏数据分析实战》",
+   "locator": "第7章 图7-2、7-3 · 印刷 p204 / PDF 218",
+   "title": "消费类别与各用户分群差异",
+   "focus": "总消费构成不能代替分群分析；对比不同群体在各功能上的行为分布。",
+   "assign": [
+    [
+     "游戏数据分析",
+     5,
+     2,
+     "用匿名模拟数据分析不同用户群体消费类别。"
+    ],
+    [
+     "数值策划",
+     5,
+     1,
+     "比较不同资源消耗方式同成长体验的关系。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "rights": "仅公开图表定位、原创导读和练习；原书图像保留在学生持有的合法书籍中。"
+  },
+  {
+   "id": "schell-focus",
+   "book": "Jesse Schell｜《游戏设计艺术》第3版",
+   "locator": "第18章 图18.3–18.4 · 印刷 p363 / PDF 395",
+   "title": "构图如何改变玩家注意力",
+   "focus": "两张图用对比、形状和放射方向改变第一注意焦点；不要把视觉引导与强制控制混为一谈。",
+   "assign": [
+    [
+     "关卡策划",
+     4,
+     1,
+     "在原创白盒中用体量、朝向和对比改变路标识别率。"
+    ],
+    [
+     "角色原画",
+     2,
+     1,
+     "比较不同轮廓对比和视觉重心。"
+    ],
+    [
+     "场景原画",
+     3,
+     1,
+     "构造两个焦点位置不同的空间草稿。"
+    ],
+    [
+     "特效",
+     2,
+     1,
+     "选择主冲击轮廓与低优先级装饰层。"
+    ],
+    [
+     "游戏UI/UX",
+     4,
+     1,
+     "在HUD中验证高优先级反馈的可读性。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "rights": "仅公开图表定位、原创导读和练习；原书图像保留在学生持有的合法书籍中。"
+  },
+  {
+   "id": "schell-character",
+   "book": "Jesse Schell｜《游戏设计艺术》第3版",
+   "locator": "第20章 图20.5 · 印刷 p399 / PDF 431",
+   "title": "角色关系的二维坐标图",
+   "focus": "用人际立场和控制关系表达角色间张力；角色图不能代替具体行为、动机和台词。",
+   "assign": [
+    [
+     "剧情/文案策划",
+     1,
+     2,
+     "以原创四角色制作关系图，再写两处立场变化。"
+    ],
+    [
+     "角色原画",
+     4,
+     1,
+     "把角色社会身份、立场和行为映射到服饰与姿态。"
+    ],
+    [
+     "任务策划",
+     3,
+     1,
+     "把关系变化转成任务条件与互动结果。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "rights": "仅公开图表定位、原创导读和练习；原书图像保留在学生持有的合法书籍中。"
+  },
+  {
+   "id": "chandler-milestone",
+   "book": "Heather Maxwell Chandler｜《游戏制作的本质》第3版",
+   "locator": "第10章 表10.4 · 印刷 p133 / PDF 160",
+   "title": "跨职能Alpha版本交付物清单",
+   "focus": "里程碑清单必须明确美术、关卡、界面、音频和代码各自应做到什么，而非笼统要求全部完成。",
+   "assign": [
+    [
+     "项目管理",
+     1,
+     4,
+     "针对原创垂直切片制定按职能的验收清单。"
+    ],
+    [
+     "QA测试",
+     4,
+     1,
+     "依据交付物与完成定义建立回归测试范围。"
+    ],
+    [
+     "CG/过场动画",
+     10,
+     2,
+     "列出短片的场景、音频、角色和成片交付件。"
+    ],
+    [
+     "绑定",
+     9,
+     1,
+     "用骨架、控制器、蒙皮和导出检查定义交付门槛。"
+    ],
+    [
+     "游戏音频",
+     8,
+     2,
+     "定义音频事件、素材、工程及测试交付。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "rights": "仅公开图表定位、原创导读和练习；原书图像保留在学生持有的合法书籍中。"
+  },
+  {
+   "id": "fullerton-test",
+   "book": "Tracy Fullerton｜Game Design Workshop（第5版）",
+   "locator": "第10章 图10.1 · 印刷 p332 / PDF 365",
+   "title": "不同原型阶段的测试目标矩阵",
+   "focus": "随着原型成熟度变化，功能、完整性、平衡、趣味及可访问性测试的优先级应不同。",
+   "assign": [
+    [
+     "玩法策划",
+     7,
+     1,
+     "指定原型阶段的两个首要测试目标，避免同时验证所有问题。"
+    ],
+    [
+     "QA测试",
+     1,
+     2,
+     "按早期结构验证与后期稳定性划分测试策略。"
+    ],
+    [
+     "系统策划",
+     7,
+     2,
+     "区分功能正确性、体验假设与易用性指标。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "rights": "仅公开图表定位、原创导读和练习；原书图像保留在学生持有的合法书籍中。"
+  },
+  {
+   "id": "madhav-packet",
+   "book": "Sanjay Madhav｜Game Programming Algorithms and Techniques",
+   "locator": "第12章 图12.1 · 印刷 p244 / PDF 265",
+   "title": "IPv4数据包头部",
+   "focus": "数据包由头部与载荷组成；地址、长度及协议字段与应用层游戏消息不是同一层。",
+   "assign": [
+    [
+     "服务端开发",
+     2,
+     1,
+     "用本地网络工具观察报文，标包头与自行定义的游戏消息。"
+    ],
+    [
+     "客户端开发",
+     9,
+     1,
+     "在模拟联机日志中分离传输信息与状态载荷。"
+    ]
+   ],
+   "checkedAt": "2026-12-04",
+   "rights": "仅公开图表定位、原创导读和练习；原书图像保留在学生持有的合法书籍中。"
+  }
+ ],
+ "figures": [
+  {
+   "id": "v10-nodes-and-scenes-nodes",
+   "title": "节点树：角色、敌人、碰撞与UI",
+   "focus": "检查组合式场景结构，区别逻辑节点和可见资源。",
+   "assign": [
+    [
+     "技术策划",
+     2,
+     1
+    ],
+    [
+     "客户端开发",
+     2,
+     1
+    ]
+   ],
+   "image": "https://docs.godotengine.org/en/stable/_images/nodes_and_scenes_nodes.webp",
+   "page": "https://docs.godotengine.org/en/stable/getting_started/step_by_step/nodes_and_scenes.html",
+   "provider": "Godot 官方文档",
+   "author": "Godot Engine 文档贡献者",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "note": "原站图片直接引用；未经裁剪；核查HTTP 200并查看实际图像，2026-12-04。"
+  },
+  {
+   "id": "v10-input-mapping-completed",
+   "title": "Input Map 输入动作映射",
+   "focus": "观察同一动作与物理键绑定，避免直接将规则写死到按键。",
+   "assign": [
+    [
+     "战斗策划",
+     2,
+     2
+    ],
+    [
+     "客户端开发",
+     4,
+     1
+    ]
+   ],
+   "image": "https://docs.godotengine.org/en/stable/_images/input-mapping-completed.webp",
+   "page": "https://docs.godotengine.org/en/stable/getting_started/first_2d_game/03.coding_the_player.html",
+   "provider": "Godot 官方文档",
+   "author": "Godot Engine 文档贡献者",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "note": "原站图片直接引用；未经裁剪；核查HTTP 200并查看实际图像，2026-12-04。"
+  },
+  {
+   "id": "v10-csg-room-invert",
+   "title": "CSG 房间体积与反转表面设置",
+   "focus": "通过尺寸与反转表面定义测试房间空间；白盒阶段先确认可通行范围。",
+   "assign": [
+    [
+     "关卡策划",
+     3,
+     1
+    ]
+   ],
+   "image": "https://docs.godotengine.org/en/stable/_images/csg_room_invert.png",
+   "page": "https://docs.godotengine.org/en/stable/tutorials/3d/csg_tools.html",
+   "provider": "Godot 官方文档",
+   "author": "Godot Engine 文档贡献者",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "note": "原站图片直接引用；未经裁剪；核查HTTP 200并查看实际图像，2026-12-04。"
+  },
+  {
+   "id": "v10-meshlibrary-scene",
+   "title": "可复用网格库的场景层级",
+   "focus": "网格、导航区域与导航网格来源可以作为模块化资产一起管理。",
+   "assign": [
+    [
+     "3D场景/道具",
+     2,
+     1
+    ],
+    [
+     "地编",
+     3,
+     1
+    ]
+   ],
+   "image": "https://docs.godotengine.org/en/stable/_images/meshlibrary_scene.png",
+   "page": "https://docs.godotengine.org/en/stable/tutorials/3d/using_gridmaps.html",
+   "provider": "Godot 官方文档",
+   "author": "Godot Engine 文档贡献者",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "note": "原站图片直接引用；未经裁剪；核查HTTP 200并查看实际图像，2026-12-04。"
+  },
+  {
+   "id": "v10-nav-meshes",
+   "title": "三维导航网格可行区域",
+   "focus": "可通行区域由多边形表示，楼梯和不同高度需要实际验证。",
+   "assign": [
+    [
+     "战斗策划",
+     5,
+     1
+    ],
+    [
+     "客户端开发",
+     6,
+     1
+    ]
+   ],
+   "image": "https://docs.godotengine.org/en/stable/_images/nav_meshes.webp",
+   "page": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_using_navigationmeshes.html",
+   "provider": "Godot 官方文档",
+   "author": "Godot Engine 文档贡献者",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "note": "原站图片直接引用；未经裁剪；核查HTTP 200并查看实际图像，2026-12-04。"
+  },
+  {
+   "id": "v10-navmesh-chunk-gaps",
+   "title": "分块导航网格之间的缝隙",
+   "focus": "边界烘焙错误可能让本应连续的导航空间断开。",
+   "assign": [
+    [
+     "地编",
+     7,
+     1
+    ],
+    [
+     "QA测试",
+     3,
+     1
+    ]
+   ],
+   "image": "https://docs.godotengine.org/en/stable/_images/navmesh_chunk_gaps.webp",
+   "page": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_using_navigationmeshes.html",
+   "provider": "Godot 官方文档",
+   "author": "Godot Engine 文档贡献者",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "note": "原站图片直接引用；未经裁剪；核查HTTP 200并查看实际图像，2026-12-04。"
+  },
+  {
+   "id": "v10-lights-and-shadows-acne",
+   "title": "阴影偏移不足和正确偏移对比",
+   "focus": "同一组模型，阴影偏移过小会产生自阴影伪影；检查遮挡、接触和偏移权衡。",
+   "assign": [
+    [
+     "灯光",
+     5,
+     1
+    ],
+    [
+     "技术美术",
+     9,
+     1
+    ]
+   ],
+   "image": "https://docs.godotengine.org/en/stable/_images/lights_and_shadows_acne.webp",
+   "page": "https://docs.godotengine.org/en/stable/tutorials/3d/lights_and_shadows.html",
+   "provider": "Godot 官方文档",
+   "author": "Godot Engine 文档贡献者",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "note": "原站图片直接引用；未经裁剪；核查HTTP 200并查看实际图像，2026-12-04。"
+  },
+  {
+   "id": "v10-lights-and-shadows-pssm-explained",
+   "title": "平行分割阴影贴图（PSSM）",
+   "focus": "分级处理近远处的阴影覆盖和解析度，提高视野内有效精度。",
+   "assign": [
+    [
+     "灯光",
+     7,
+     1
+    ],
+    [
+     "引擎/工具开发",
+     4,
+     1
+    ]
+   ],
+   "image": "https://docs.godotengine.org/en/stable/_images/lights_and_shadows_pssm_explained.webp",
+   "page": "https://docs.godotengine.org/en/stable/tutorials/3d/lights_and_shadows.html",
+   "provider": "Godot 官方文档",
+   "author": "Godot Engine 文档贡献者",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "note": "原站图片直接引用；未经裁剪；核查HTTP 200并查看实际图像，2026-12-04。"
+  },
+  {
+   "id": "v10-animtree-goodanimcondition",
+   "title": "动画状态转换的正确条件设置",
+   "focus": "依据运行状态及条件转换到目标动画，而不是把所有切换写成直接跳转。",
+   "assign": [
+    [
+     "动画",
+     6,
+     1
+    ],
+    [
+     "战斗策划",
+     3,
+     2
+    ],
+    [
+     "技术策划",
+     2,
+     2
+    ]
+   ],
+   "image": "https://docs.godotengine.org/en/stable/_images/animtree_goodanimcondition.webp",
+   "page": "https://docs.godotengine.org/en/stable/tutorials/animation/animation_tree.html",
+   "provider": "Godot 官方文档",
+   "author": "Godot Engine 文档贡献者",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "note": "原站图片直接引用；未经裁剪；核查HTTP 200并查看实际图像，2026-12-04。"
+  },
+  {
+   "id": "v10-animtree-rootmotiontrack",
+   "title": "Root Motion 根运动轨道设置",
+   "focus": "识别动画中承担位移的轨道，以便角色运动与动画同步。",
+   "assign": [
+    [
+     "动画",
+     7,
+     1
+    ],
+    [
+     "战斗策划",
+     3,
+     1
+    ]
+   ],
+   "image": "https://docs.godotengine.org/en/stable/_images/animtree_rootmotiontrack.webp",
+   "page": "https://docs.godotengine.org/en/stable/tutorials/animation/animation_tree.html",
+   "provider": "Godot 官方文档",
+   "author": "Godot Engine 文档贡献者",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "note": "原站图片直接引用；未经裁剪；核查HTTP 200并查看实际图像，2026-12-04。"
+  },
+  {
+   "id": "v10-audio-track",
+   "title": "动画时间轴中的声音轨道",
+   "focus": "直接观察声音片段和动画时间，检查声音触发与实际动作对齐。",
+   "assign": [
+    [
+     "游戏音频",
+     7,
+     1
+    ],
+    [
+     "CG/过场动画",
+     8,
+     1
+    ]
+   ],
+   "image": "https://docs.godotengine.org/en/stable/_images/audio_track.webp",
+   "page": "https://docs.godotengine.org/en/stable/tutorials/animation/animation_track_types.html",
+   "provider": "Godot 官方文档",
+   "author": "Godot Engine 文档贡献者",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "note": "原站图片直接引用；未经裁剪；核查HTTP 200并查看实际图像，2026-12-04。"
+  },
+  {
+   "id": "v10-particles-flipbook-configure-canvasitemmaterial",
+   "title": "Flipbook 序列帧粒子材质设置",
+   "focus": "按格数配置动画图集，决定粒子如何读取逐帧贴图。",
+   "assign": [
+    [
+     "特效",
+     4,
+     1
+    ]
+   ],
+   "image": "https://docs.godotengine.org/en/stable/_images/particles_flipbook_configure_canvasitemmaterial.webp",
+   "page": "https://docs.godotengine.org/en/stable/tutorials/2d/particle_systems_2d.html",
+   "provider": "Godot 官方文档",
+   "author": "Godot Engine 文档贡献者",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "note": "原站图片直接引用；未经裁剪；核查HTTP 200并查看实际图像，2026-12-04。"
+  },
+  {
+   "id": "v10-vs-switch",
+   "title": "视觉着色器的布尔分支节点",
+   "focus": "布尔变量决定两种输入值输出，测试可调参数与结果。",
+   "assign": [
+    [
+     "技术美术",
+     3,
+     2
+    ],
+    [
+     "引擎/工具开发",
+     4,
+     2
+    ]
+   ],
+   "image": "https://docs.godotengine.org/en/stable/_images/vs_switch.webp",
+   "page": "https://docs.godotengine.org/en/stable/tutorials/shaders/visual_shaders.html",
+   "provider": "Godot 官方文档",
+   "author": "Godot Engine 文档贡献者",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "note": "原站图片直接引用；未经裁剪；核查HTTP 200并查看实际图像，2026-12-04。"
+  },
+  {
+   "id": "v10-container-sizing-options",
+   "title": "UI容器布局填充与扩展设置",
+   "focus": "使用水平和垂直填充、扩展与比例管理子控件布局。",
+   "assign": [
+    [
+     "游戏UI/UX",
+     7,
+     1
+    ],
+    [
+     "客户端开发",
+     10,
+     1
+    ]
+   ],
+   "image": "https://docs.godotengine.org/en/stable/_images/container_sizing_options.webp",
+   "page": "https://docs.godotengine.org/en/stable/tutorials/ui/gui_containers.html",
+   "provider": "Godot 官方文档",
+   "author": "Godot Engine 文档贡献者",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "note": "原站图片直接引用；未经裁剪；核查HTTP 200并查看实际图像，2026-12-04。"
+  },
+  {
+   "id": "v10-theme-item-inspector",
+   "title": "主题组件样式检查器",
+   "focus": "观察边框、颜色、圆角等共享主题属性，形成组件规范。",
+   "assign": [
+    [
+     "游戏UI/UX",
+     4,
+     1
+    ]
+   ],
+   "image": "https://docs.godotengine.org/en/stable/_images/theme_item_inspector.webp",
+   "page": "https://docs.godotengine.org/en/stable/tutorials/ui/gui_using_theme_editor.html",
+   "provider": "Godot 官方文档",
+   "author": "Godot Engine 文档贡献者",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "note": "原站图片直接引用；未经裁剪；核查HTTP 200并查看实际图像，2026-12-04。"
+  },
+  {
+   "id": "v10-audio-buses4",
+   "title": "Audio Bus 总线可用效果处理器",
+   "focus": "对比压缩、均衡、滤波、混响等处理的作用，避免盲目堆叠效果。",
+   "assign": [
+    [
+     "游戏音频",
+     4,
+     1
+    ]
+   ],
+   "image": "https://docs.godotengine.org/en/stable/_images/audio_buses4.webp",
+   "page": "https://docs.godotengine.org/en/stable/tutorials/audio/audio_buses.html",
+   "provider": "Godot 官方文档",
+   "author": "Godot Engine 文档贡献者",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "note": "原站图片直接引用；未经裁剪；核查HTTP 200并查看实际图像，2026-12-04。"
+  },
+  {
+   "id": "v10-debugger-visual-profiler-results",
+   "title": "Visual Profiler 的 CPU/GPU 时间数据",
+   "focus": "观察不同渲染阶段耗时，保留采样条件，避免只看平均FPS。",
+   "assign": [
+    [
+     "客户端开发",
+     8,
+     1
+    ],
+    [
+     "引擎/工具开发",
+     9,
+     1
+    ],
+    [
+     "QA测试",
+     5,
+     1
+    ],
+    [
+     "技术美术",
+     9,
+     2
+    ]
+   ],
+   "image": "https://docs.godotengine.org/en/stable/_images/debugger_visual_profiler_results.webp",
+   "page": "https://docs.godotengine.org/en/stable/tutorials/scripting/debug/debugger_panel.html",
+   "provider": "Godot 官方文档",
+   "author": "Godot Engine 文档贡献者",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "note": "原站图片直接引用；未经裁剪；核查HTTP 200并查看实际图像，2026-12-04。"
+  },
+  {
+   "id": "v10-modeling-meshes-structure-cube-example",
+   "title": "网格边与面结构示意",
+   "focus": "在三维模型上明确边、面与模型空间概念。",
+   "assign": [
+    [
+     "3D角色",
+     4,
+     1
+    ],
+    [
+     "3D场景/道具",
+     3,
+     1
+    ],
+    [
+     "技术美术",
+     5,
+     1
+    ]
+   ],
+   "image": "https://docs.blender.org/manual/en/latest/_images/modeling_meshes_structure_cube-example.png",
+   "page": "https://docs.blender.org/manual/en/latest/modeling/meshes/structure.html",
+   "provider": "Blender 官方手册",
+   "author": "Blender Manual 文档贡献者",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "原站图片直接引用；未经裁剪；核查HTTP 200并查看实际图像，2026-12-04。"
+  },
+  {
+   "id": "v10-animation-armatures-skinning-parenting-deform-object-mode",
+   "title": "骨架驱动网格变形",
+   "focus": "骨链姿态变化通过绑定影响网格；对比弯曲形状与权重。",
+   "assign": [
+    [
+     "绑定",
+     4,
+     1
+    ],
+    [
+     "3D角色",
+     9,
+     1
+    ]
+   ],
+   "image": "https://docs.blender.org/manual/en/latest/_images/animation_armatures_skinning_parenting_deform-object-mode.png",
+   "page": "https://docs.blender.org/manual/en/latest/animation/armatures/skinning/parenting.html",
+   "provider": "Blender 官方手册",
+   "author": "Blender Manual 文档贡献者",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "原站图片直接引用；未经裁剪；核查HTTP 200并查看实际图像，2026-12-04。"
+  },
+  {
+   "id": "v10-render-shader-nodes-shader-principled-ior",
+   "title": "不同折射率的着色效果对比",
+   "focus": "保持模型、灯光和其它参数一致，观察IOR变化产生的反射差异。",
+   "assign": [
+    [
+     "3D角色",
+     7,
+     1
+    ],
+    [
+     "3D场景/道具",
+     5,
+     1
+    ],
+    [
+     "技术美术",
+     2,
+     1
+    ]
+   ],
+   "image": "https://docs.blender.org/manual/en/latest/_images/render_shader-nodes_shader_principled-ior.webp",
+   "page": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/principled.html",
+   "provider": "Blender 官方手册",
+   "author": "Blender Manual 文档贡献者",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "原站图片直接引用；未经裁剪；核查HTTP 200并查看实际图像，2026-12-04。"
+  },
+  {
+   "id": "v10-render-cameras-traintracks-orthographic-BI",
+   "title": "正交相机下平行轨道的视觉效果",
+   "focus": "正交投影保持平行关系，不产生透视消失点；适合结构比例核对。",
+   "assign": [
+    [
+     "场景原画",
+     4,
+     1
+    ],
+    [
+     "CG/过场动画",
+     4,
+     2
+    ]
+   ],
+   "image": "https://docs.blender.org/manual/en/latest/_images/render_cameras_traintracks-orthographic-BI.jpg",
+   "page": "https://docs.blender.org/manual/en/latest/render/cameras.html",
+   "provider": "Blender 官方手册",
+   "author": "Blender Manual 文档贡献者",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "原站图片直接引用；未经裁剪；核查HTTP 200并查看实际图像，2026-12-04。"
+  },
+  {
+   "id": "v10-render-cameras-safe-areas-main-BI",
+   "title": "镜头输出安全框",
+   "focus": "将关键信息放进安全区，检查不同显示边界。",
+   "assign": [
+    [
+     "CG/过场动画",
+     2,
+     1
+    ],
+    [
+     "游戏UI/UX",
+     7,
+     2
+    ]
+   ],
+   "image": "https://docs.blender.org/manual/en/latest/_images/render_cameras_safe-areas-main-BI.png",
+   "page": "https://docs.blender.org/manual/en/latest/render/cameras.html",
+   "provider": "Blender 官方手册",
+   "author": "Blender Manual 文档贡献者",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "原站图片直接引用；未经裁剪；核查HTTP 200并查看实际图像，2026-12-04。"
+  }
+ ],
+ "rights": "不发布商业书籍扫描页或GameRes等来源未获授权的图片；逐项定位图表、公开原创导读和教学练习。仅嵌入有明确许可的官方手册图片，提供原图、章节、作者和许可；图像已核查200并查看。书籍为实际选页和图表研读，非逐页精读。"
+}
