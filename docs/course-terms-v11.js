@@ -10,9 +10,15 @@ function v11Occurrences(text,search,latin){
  }
  return out;
 }
-function v11TitleMatches(text){
+function v11ContextAlias(a,role){
+ if(role==='数值策划'&&a.term.zh==='绑定')return false;
+ if(a.term.zh==='绑定资源'&&a.alias==='绑定'&&role!=='数值策划')return false;
+ return true;
+}
+function v11TitleMatches(text,role){
  let found=[];const used=new Set();
  for(const a of v11AliasList){
+  if(!v11ContextAlias(a,role))continue;
   if(used.has(a.term.id))continue;
   let candidates=v11Occurrences(text,a.lower,a.latin);
   let at=candidates.find(([s,e])=>!found.some(o=>s<o.end&&e>o.start));
@@ -20,8 +26,8 @@ function v11TitleMatches(text){
  }
  return found.sort((a,b)=>a.start-b.start);
 }
-function v11BilingualTitle(theme){
- let last=0,html='';const matches=v11TitleMatches(theme);
+function v11BilingualTitle(theme,role){
+ let last=0,html='';const matches=v11TitleMatches(theme,role);
  for(const a of matches){let original=theme.slice(a.start,a.end);let label=a.latin?(a.term.zh===original?a.term.en:a.term.zh+' · '+a.term.en):a.term.en;
   html+=esc(theme.slice(last,a.end))+'<span class="v11-title-term">（'+esc(label)+'）</span>';last=a.end}
  return html+esc(theme.slice(last));
@@ -29,7 +35,7 @@ function v11BilingualTitle(theme){
 function v11PlanText(it,m,t,stage,p){return [it.theme,it.output,m.name,m.software,p.intro,p.feature,p.work,p.evidence,p.format,p.criterion,...(p.agenda||[]).flatMap(x=>[x.title,x.body])].filter(Boolean).join(' ')}
 function v11TermsFor(it,m,t,stage,p=v8Plan(it,m,t,stage)){
  let text=v11PlanText(it,m,t,stage,p),main=it.theme+' '+it.output+' '+m.name,found=new Map();
- for(const a of v11AliasList){if(found.has(a.term.id))continue;let title=v11Occurrences(main,a.lower,a.latin).length>0;
+ for(const a of v11AliasList){if(found.has(a.term.id)||!v11ContextAlias(a,t?.name))continue;let title=v11Occurrences(main,a.lower,a.latin).length>0;
   if(title||v11Occurrences(text,a.lower,a.latin).length)found.set(a.term.id,{term:a.term,primary:title,alias:a.alias});
  }
  return [...found.values()].sort((a,b)=>Number(b.primary)-Number(a.primary)||a.term.zh.localeCompare(b.term.zh,'zh-CN')).map(x=>x.term);
@@ -60,6 +66,7 @@ const v11RoleDocAllow={
 };
 function v11DocsFor(it,m,t,stage,p=v8Plan(it,m,t,stage)){
  let main=[it.theme,it.output,m.name,p.feature].join(' '),secondary=[m.software,p.work,p.evidence].join(' ');
+ if(t?.name==='数值策划'&&['岗位专项','就业实战'].includes(stage)&&typeof numericV13Track!=='undefined')return [];
  if(t?.name==='服务端开发'&&stage==='岗位专项'&&!/联机|网络|同步|RPC|会话|房间|权威|快照|重连|连接|协议|断线/.test(it.theme+' '+it.output+' '+m.name))return [];
  if(!v11TechRoleSet.has(t?.name)&&!v11EngineScope.test(main+' '+m.software))return [];
  if((t?.name==='系统策划'||t?.name==='玩法策划'||t?.name==='任务策划'||t?.name==='游戏UI/UX')&&!v11EngineScope.test(main+' '+secondary)&&!/(状态机|配置数据|数据驱动|脚本实现|碰撞|引擎适配|组件状态|界面适配)/.test(main))return [];
