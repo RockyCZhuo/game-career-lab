@@ -1,0 +1,21 @@
+.v11-title-term{color:#91b8d7;font-size:.8em;font-weight:500;overflow-wrap:anywhere}
+.v11-term-section,.v11-doc-section{margin:12px 0;border:1px solid rgba(138,163,187,.36);border-radius:12px;padding:10px 12px;background:rgba(53,87,126,.09)}
+.v11-term-section>summary,.v11-doc-section>summary{display:flex;justify-content:space-between;align-items:center;gap:10px;cursor:pointer;font-weight:700}
+.v11-term-section>summary::before,.v11-doc-section>summary::before{content:"＋";font-size:1em;color:var(--accent,#67e5ad)}
+.v11-term-section[open]>summary::before,.v11-doc-section[open]>summary::before{content:"－"}
+.v11-term-preview{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.v11-term-preview span{border-radius:6px;border:1px solid rgba(145,184,215,.28);padding:4px 8px;background:rgba(145,184,215,.08);line-height:1.4;font-size:.81rem}
+.v11-term-preview small{display:block;color:#a7bad2;font-size:.72rem}
+.v11-term-grid,.v11-doc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,275px),1fr));gap:10px;margin:10px 0}
+.v11-term-card,.v11-doc-card{padding:13px;background:rgba(13,26,39,.48);border:1px solid rgba(142,163,190,.27);border-radius:9px;min-width:0;overflow-wrap:anywhere}
+.v11-term-card h5,.v11-doc-card h5{font-size:1rem;line-height:1.45;margin:3px 0 8px}
+.v11-term-card h5 span{display:block;color:#a8cdeb;font-size:.8rem;font-weight:550}
+.v11-term-card p,.v11-doc-card p{font-size:.87rem;line-height:1.6;margin:6px 0}
+.v11-term-card[hidden]{display:none!important}
+.v11-doc-card{border-left:4px solid #84bce6}
+.v11-doc-card.v11-unity{border-left-color:#aeb1cc}
+.v11-doc-engine{color:#a3c6f0;font-weight:700;font-size:.74rem;letter-spacing:.07em}
+.v11-doc-card small{display:block;color:var(--muted,#a0aeba);font-size:.75rem;margin-top:8px}
+.v11-search-label{display:flex;flex-direction:column;gap:7px;margin:12px 0;max-width:480px}
+.v11-library>details{padding:12px 0;border-top:1px solid rgba(142,163,190,.27)}
+@media(max-width:620px){.v11-term-section,.v11-doc-section{padding:10px}.v11-term-grid,.v11-doc-grid{grid-template-columns:1fr}.v11-title-term{font-size:.76em}}

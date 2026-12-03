@@ -1,0 +1,1306 @@
+{
+ "date": "2026-12-04",
+ "version": "V12",
+ "scope": "V11术语与跨引擎官方文档，V12橙黑界面和可读性",
+ "summary": {
+  "termCount": 368,
+  "usedTerms": 330,
+  "docs": 67,
+  "unity": 33,
+  "godot": 34,
+  "usedDocs": 67,
+  "lessons": 1688,
+  "lessonsWithTerms": 1688,
+  "lessonsWithBilingualTitles": 816,
+  "lessonsWithEngineDocs": 883,
+  "termInstances": 14166,
+  "docInstances": 2136,
+  "coverage": {
+   "系统策划": {
+    "studio": 32,
+    "termsMatched": 32,
+    "titleMatches": 28,
+    "engineDocs": 9,
+    "uniqueTerms": 82
+   },
+   "数值策划": {
+    "studio": 32,
+    "termsMatched": 32,
+    "titleMatches": 19,
+    "engineDocs": 0,
+    "uniqueTerms": 48
+   },
+   "战斗策划": {
+    "studio": 40,
+    "termsMatched": 40,
+    "titleMatches": 22,
+    "engineDocs": 29,
+    "uniqueTerms": 74
+   },
+   "关卡策划": {
+    "studio": 40,
+    "termsMatched": 40,
+    "titleMatches": 24,
+    "engineDocs": 34,
+    "uniqueTerms": 73
+   },
+   "玩法策划": {
+    "studio": 32,
+    "termsMatched": 32,
+    "titleMatches": 13,
+    "engineDocs": 10,
+    "uniqueTerms": 45
+   },
+   "任务策划": {
+    "studio": 24,
+    "termsMatched": 24,
+    "titleMatches": 12,
+    "engineDocs": 13,
+    "uniqueTerms": 38
+   },
+   "剧情/文案策划": {
+    "studio": 24,
+    "termsMatched": 24,
+    "titleMatches": 8,
+    "engineDocs": 2,
+    "uniqueTerms": 34
+   },
+   "技术策划": {
+    "studio": 40,
+    "termsMatched": 40,
+    "titleMatches": 17,
+    "engineDocs": 35,
+    "uniqueTerms": 54
+   },
+   "角色原画": {
+    "studio": 40,
+    "termsMatched": 40,
+    "titleMatches": 13,
+    "engineDocs": 0,
+    "uniqueTerms": 35
+   },
+   "场景原画": {
+    "studio": 40,
+    "termsMatched": 40,
+    "titleMatches": 18,
+    "engineDocs": 3,
+    "uniqueTerms": 43
+   },
+   "3D角色": {
+    "studio": 48,
+    "termsMatched": 48,
+    "titleMatches": 25,
+    "engineDocs": 36,
+    "uniqueTerms": 69
+   },
+   "3D场景/道具": {
+    "studio": 40,
+    "termsMatched": 40,
+    "titleMatches": 18,
+    "engineDocs": 31,
+    "uniqueTerms": 58
+   },
+   "地编": {
+    "studio": 40,
+    "termsMatched": 40,
+    "titleMatches": 22,
+    "engineDocs": 34,
+    "uniqueTerms": 52
+   },
+   "灯光": {
+    "studio": 32,
+    "termsMatched": 32,
+    "titleMatches": 15,
+    "engineDocs": 28,
+    "uniqueTerms": 38
+   },
+   "绑定": {
+    "studio": 40,
+    "termsMatched": 40,
+    "titleMatches": 19,
+    "engineDocs": 19,
+    "uniqueTerms": 47
+   },
+   "动画": {
+    "studio": 40,
+    "termsMatched": 40,
+    "titleMatches": 14,
+    "engineDocs": 28,
+    "uniqueTerms": 59
+   },
+   "特效": {
+    "studio": 40,
+    "termsMatched": 40,
+    "titleMatches": 15,
+    "engineDocs": 31,
+    "uniqueTerms": 60
+   },
+   "游戏UI/UX": {
+    "studio": 32,
+    "termsMatched": 32,
+    "titleMatches": 13,
+    "engineDocs": 8,
+    "uniqueTerms": 46
+   },
+   "技术美术": {
+    "studio": 48,
+    "termsMatched": 48,
+    "titleMatches": 21,
+    "engineDocs": 41,
+    "uniqueTerms": 69
+   },
+   "客户端开发": {
+    "studio": 48,
+    "termsMatched": 48,
+    "titleMatches": 23,
+    "engineDocs": 42,
+    "uniqueTerms": 79
+   },
+   "服务端开发": {
+    "studio": 48,
+    "termsMatched": 48,
+    "titleMatches": 24,
+    "engineDocs": 16,
+    "uniqueTerms": 60
+   },
+   "引擎/工具开发": {
+    "studio": 48,
+    "termsMatched": 48,
+    "titleMatches": 19,
+    "engineDocs": 39,
+    "uniqueTerms": 64
+   },
+   "QA测试": {
+    "studio": 24,
+    "termsMatched": 24,
+    "titleMatches": 12,
+    "engineDocs": 22,
+    "uniqueTerms": 30
+   },
+   "游戏音频": {
+    "studio": 32,
+    "termsMatched": 32,
+    "titleMatches": 9,
+    "engineDocs": 26,
+    "uniqueTerms": 46
+   },
+   "CG/过场动画": {
+    "studio": 40,
+    "termsMatched": 40,
+    "titleMatches": 18,
+    "engineDocs": 28,
+    "uniqueTerms": 62
+   },
+   "游戏数据分析": {
+    "studio": 32,
+    "termsMatched": 32,
+    "titleMatches": 16,
+    "engineDocs": 0,
+    "uniqueTerms": 40
+   },
+   "运营/发行": {
+    "studio": 24,
+    "termsMatched": 24,
+    "titleMatches": 8,
+    "engineDocs": 0,
+    "uniqueTerms": 32
+   },
+   "项目管理": {
+    "studio": 24,
+    "termsMatched": 24,
+    "titleMatches": 13,
+    "engineDocs": 0,
+    "uniqueTerms": 35
+   }
+  }
+ },
+ "verification": [
+  {
+   "id": "unity-prefabs",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/Prefabs.html",
+   "status": 200,
+   "title": "Prefabs • GameObjects • 6000.0 • Unity Editor",
+   "length": 430223,
+   "final": "https://docs.unity.com/en-us/engine/6000.0/manual/working-with-gameobjects/prefabs"
+  },
+  {
+   "id": "unity-collider",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/CollidersOverview.html",
+   "status": 200,
+   "title": "Introduction to collision • Collision • 6000.0 • Unity Editor",
+   "length": 448026,
+   "final": "https://docs.unity.com/en-us/engine/6000.0/manual/physics-section/physics-overview/collision-section/colliders-overview"
+  },
+  {
+   "id": "unity-objects",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/GameObjects.html",
+   "status": 200,
+   "title": "Introduction to GameObjects • GameObjects • 6000.0 • Unity Editor",
+   "length": 422748,
+   "final": "https://docs.unity.com/en-us/engine/6000.0/manual/working-with-gameobjects/game-objects"
+  },
+  {
+   "id": "unity-transform",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-Transform.html",
+   "status": 200,
+   "title": "Transforms • GameObject fundamentals • 6000.0 • Unity Editor",
+   "length": 497764,
+   "final": "https://docs.unity.com/en-us/engine/6000.0/manual/working-with-gameobjects/gameobject-fundamentals/class-transform"
+  },
+  {
+   "id": "unity-events",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/MonoBehaviour.html",
+   "status": 200,
+   "title": "MonoBehaviour • UnityEngine • 6000.0 • Unity Editor",
+   "length": 1083704,
+   "final": "https://docs.unity.com/en-us/engine/6000.0/script-reference/unityengine/monobehaviour"
+  },
+  {
+   "id": "unity-fixed",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/MonoBehaviour.FixedUpdate.html",
+   "status": 200,
+   "title": "FixedUpdate() • MonoBehaviour • 6000.0 • Unity Editor",
+   "length": 925498,
+   "final": "https://docs.unity.com/en-us/engine/6000.0/script-reference/unityengine/monobehaviour/fixedupdate"
+  },
+  {
+   "id": "unity-rigidbody",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-Rigidbody.html",
+   "status": 200,
+   "title": "Rigidbody component reference • Rigidbody physics • 6000.0 • Unity Editor",
+   "length": 463299,
+   "final": "https://docs.unity.com/en-us/engine/6000.0/manual/physics-section/physics-overview/rigidbody/class-rigidbody"
+  },
+  {
+   "id": "unity-animation",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/AnimationOverview.html",
+   "status": 200,
+   "title": "Introduction to Mecanim Animation system • Mecanim Animation system • 6000.0 • Unity Editor",
+   "length": 411763,
+   "final": "https://docs.unity.com/en-us/engine/6000.0/manual/animation-section/animation-mecanim/animation-overview"
+  },
+  {
+   "id": "unity-animator",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/AnimationStateMachines.html",
+   "status": 200,
+   "title": "Animation state machine • Animator Controller • 6000.0 • Unity Editor",
+   "length": 450561,
+   "final": "https://docs.unity.com/en-us/engine/6000.0/manual/animation-section/animation-mecanim/animation-animator-controller/animation-state-machines"
+  },
+  {
+   "id": "unity-raycast",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Physics.Raycast.html",
+   "status": 200,
+   "title": "Raycast • Physics • 6000.0 • Unity Editor",
+   "length": 1036181,
+   "final": "https://docs.unity.com/en-us/engine/6000.0/script-reference/unityengine/physics/raycast"
+  },
+  {
+   "id": "unity-blend",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-BlendTree.html",
+   "status": 200,
+   "title": "Animation Blend Trees • Animation blend trees • 6000.0 • Unity Editor",
+   "length": 450636,
+   "final": "https://docs.unity.com/en-us/engine/6000.0/manual/animation-section/animation-mecanim/animation-animator-controller/animation-state-machines/animation-blend-trees/class-blend-tree"
+  },
+  {
+   "id": "unity-anim-events",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/script-AnimationWindowEvent.html",
+   "status": 200,
+   "title": "Add an Animation Event • Animation window • 6000.0 • Unity Editor",
+   "length": 424580,
+   "final": "https://docs.unity.com/en-us/engine/6000.0/manual/animation-section/animation-mecanim/animation-clips/animation-editor-guide/script-animation-window-event"
+  },
+  {
+   "id": "unity-particle",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-ParticleSystem.html",
+   "status": 200,
+   "title": "Particle System component reference • Particle systems • 6000.0 • Unity Editor",
+   "length": 422479,
+   "final": "https://docs.unity.com/en-us/engine/6000.0/manual/visual-effects/particle-systems/class-particle-system"
+  },
+  {
+   "id": "unity-material",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/Materials.html",
+   "status": 200,
+   "title": "Materials • Materials and shaders • 6000.0 • Unity Editor",
+   "length": 402112,
+   "final": "https://docs.unity.com/en-us/engine/6000.0/manual/materials-and-shaders/materials"
+  },
+  {
+   "id": "unity-lod",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-LODGroup.html",
+   "status": 200,
+   "title": "LOD Group component reference • Simplifying distant meshes with level of detail (LOD) • 6000.0 • Unity Editor",
+   "length": 503842,
+   "final": "https://docs.unity.com/en-us/engine/6000.0/manual/analysis/graphics-performance-profiling/simplifying-distant-meshes-with-level-of-detail-lod/class-lodgroup"
+  },
+  {
+   "id": "unity-mesh",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Mesh.html",
+   "status": 200,
+   "title": "Mesh • UnityEngine • 6000.0 • Unity Editor",
+   "length": 1119555,
+   "final": "https://docs.unity.com/en-us/engine/6000.0/script-reference/unityengine/mesh"
+  },
+  {
+   "id": "unity-terrain",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/terrain-UsingTerrains.html",
+   "status": 200,
+   "title": "Terrain Using Terrains • Terrain • 6000.0 • Unity Editor",
+   "length": 445505,
+   "final": "https://docs.unity.com/en-us/engine/6000.0/manual/creating-environments/script-terrain/terrain-using-terrains"
+  },
+  {
+   "id": "unity-camera",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-Camera.html",
+   "status": 200,
+   "title": "Camera Inspector window reference for the Built-In Render Pipeline • Cameras in the Built-In Render Pipeline • 6000.0 • Unity Editor",
+   "length": 446366,
+   "final": "https://docs.unity.com/en-us/engine/6000.0/manual/cameras/birp/class-camera"
+  },
+  {
+   "id": "unity-audio",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/AudioMixer.html",
+   "status": 200,
+   "title": "Audio Mixer window • Audio Mixer • 6000.0 • Unity Editor",
+   "length": 425153,
+   "final": "https://docs.unity.com/en-us/engine/6000.0/manual/audio/mixer/mixer"
+  },
+  {
+   "id": "unity-ui",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/UI-system-compare.html",
+   "status": 200,
+   "title": "Comparison of UI systems in Unity • UI systems • 6000.0 • Unity Editor",
+   "length": 526671,
+   "final": "https://docs.unity.com/en-us/engine/6000.0/manual/uitoolkits/ui-system-compare"
+  },
+  {
+   "id": "unity-lights",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/Lighting.html",
+   "status": 200,
+   "title": "Types of Light component • Light components • 6000.0 • Unity Editor",
+   "length": 443230,
+   "final": "https://docs.unity.com/en-us/engine/6000.0/manual/lighting-overview/lighting-light-sources/components/lighting"
+  },
+  {
+   "id": "unity-assetload",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Resources.Load.html",
+   "status": 200,
+   "title": "Load • Resources • 6000.0 • Unity Editor",
+   "length": 958962,
+   "final": "https://docs.unity.com/en-us/engine/6000.0/script-reference/unityengine/resources/load"
+  },
+  {
+   "id": "godot-nodes",
+   "url": "https://docs.godotengine.org/en/stable/getting_started/step_by_step/nodes_and_scenes.html",
+   "status": 200,
+   "title": "Nodes and Scenes &mdash; Godot Engine (stable) documentation in English",
+   "length": 1397157,
+   "final": "https://docs.godotengine.org/en/stable/getting_started/step_by_step/nodes_and_scenes.html"
+  },
+  {
+   "id": "unity-pool",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Pool.ObjectPool_1.html",
+   "status": 200,
+   "title": "ObjectPool&lt;T&gt; • UnityEngine.Pool • 6000.0 • Unity Editor",
+   "length": 537052,
+   "final": "https://docs.unity.com/en-us/engine/6000.0/script-reference/unityengine/pool/objectpool1"
+  },
+  {
+   "id": "unity-profiler",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/Profiler.html",
+   "status": 200,
+   "title": "Unity Profiler • Optimization • 6000.0 • Unity Editor",
+   "length": 438877,
+   "final": "https://docs.unity.com/en-us/engine/6000.0/manual/analysis/profiler"
+  },
+  {
+   "id": "godot-instances",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/nodes_and_scene_instances.html",
+   "status": 200,
+   "title": "Nodes and scene instances &mdash; Godot Engine (stable) documentation in English",
+   "length": 1375591,
+   "final": "https://docs.godotengine.org/en/stable/tutorials/scripting/nodes_and_scene_instances.html"
+  },
+  {
+   "id": "unity-build",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/build-profiles.html",
+   "status": 200,
+   "title": "Introduction to build profiles • Create a build from the Editor • 6000.0 • Unity Editor",
+   "length": 437415,
+   "final": "https://docs.unity.com/en-us/engine/6000.0/manual/building-and-publishing/build-settings/build-profiles"
+  },
+  {
+   "id": "unity-assetdb",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/AssetDatabase.html",
+   "status": 200,
+   "title": "AssetDatabase • UnityEditor • 6000.0 • Unity Editor",
+   "length": 861534,
+   "final": "https://docs.unity.com/en-us/engine/6000.0/script-reference/unityeditor/assetdatabase"
+  },
+  {
+   "id": "godot-gdscript",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_basics.html",
+   "status": 200,
+   "title": "GDScript reference &mdash; Godot Engine (stable) documentation in English",
+   "length": 1675645,
+   "final": "https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_basics.html"
+  },
+  {
+   "id": "godot-signals",
+   "url": "https://docs.godotengine.org/en/stable/getting_started/step_by_step/signals.html",
+   "status": 200,
+   "title": "Using signals &mdash; Godot Engine (stable) documentation in English",
+   "length": 1442451,
+   "final": "https://docs.godotengine.org/en/stable/getting_started/step_by_step/signals.html"
+  },
+  {
+   "id": "godot-resources",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/resources.html",
+   "status": 200,
+   "title": "Resources &mdash; Godot Engine (stable) documentation in English",
+   "length": 1399636,
+   "final": "https://docs.godotengine.org/en/stable/tutorials/scripting/resources.html"
+  },
+  {
+   "id": "godot-inputs",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/inputs/inputevent.html",
+   "status": 200,
+   "title": "Using InputEvent &mdash; Godot Engine (stable) documentation in English",
+   "length": 1384574,
+   "final": "https://docs.godotengine.org/en/stable/tutorials/inputs/inputevent.html"
+  },
+  {
+   "id": "godot-physics",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/physics/physics_introduction.html",
+   "status": 200,
+   "title": "Physics introduction &mdash; Godot Engine (stable) documentation in English",
+   "length": 1413709,
+   "final": "https://docs.godotengine.org/en/stable/tutorials/physics/physics_introduction.html"
+  },
+  {
+   "id": "godot-process",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/idle_and_physics_processing.html",
+   "status": 200,
+   "title": "Idle and Physics Processing &mdash; Godot Engine (stable) documentation in English",
+   "length": 1363897,
+   "final": "https://docs.godotengine.org/en/stable/tutorials/scripting/idle_and_physics_processing.html"
+  },
+  {
+   "id": "godot-character",
+   "url": "https://docs.godotengine.org/en/stable/classes/class_characterbody3d.html",
+   "status": 200,
+   "title": "CharacterBody3D &mdash; Godot Engine (stable) documentation in English",
+   "length": 1353806,
+   "final": "https://docs.godotengine.org/en/stable/classes/class_characterbody3d.html"
+  },
+  {
+   "id": "godot-mesh",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/3d/procedural_geometry/arraymesh.html",
+   "status": 200,
+   "title": "Using the ArrayMesh &mdash; Godot Engine (stable) documentation in English",
+   "length": 1470306,
+   "final": "https://docs.godotengine.org/en/stable/tutorials/3d/procedural_geometry/arraymesh.html"
+  },
+  {
+   "id": "godot-anim",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/animation/animation_tree.html",
+   "status": 200,
+   "title": "Using AnimationTree &mdash; Godot Engine (stable) documentation in English",
+   "length": 1405269,
+   "final": "https://docs.godotengine.org/en/stable/tutorials/animation/animation_tree.html"
+  },
+  {
+   "id": "godot-nav",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_using_navigationmeshes.html",
+   "status": 200,
+   "title": "Using navigation meshes &mdash; Godot Engine (stable) documentation in English",
+   "length": 1439604,
+   "final": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_using_navigationmeshes.html"
+  },
+  {
+   "id": "godot-csg",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/3d/csg_tools.html",
+   "status": 200,
+   "title": "Prototyping levels with CSG &mdash; Godot Engine (stable) documentation in English",
+   "length": 1376613,
+   "final": "https://docs.godotengine.org/en/stable/tutorials/3d/csg_tools.html"
+  },
+  {
+   "id": "godot-agent",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_using_navigationagents.html",
+   "status": 200,
+   "title": "Using NavigationAgents &mdash; Godot Engine (stable) documentation in English",
+   "length": 1472058,
+   "final": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_using_navigationagents.html"
+  },
+  {
+   "id": "godot-ray",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/physics/ray-casting.html",
+   "status": 200,
+   "title": "Ray-casting &mdash; Godot Engine (stable) documentation in English",
+   "length": 1402485,
+   "final": "https://docs.godotengine.org/en/stable/tutorials/physics/ray-casting.html"
+  },
+  {
+   "id": "godot-areas",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/physics/using_area_2d.html",
+   "status": 200,
+   "title": "Using Area2D &mdash; Godot Engine (stable) documentation in English",
+   "length": 1365928,
+   "final": "https://docs.godotengine.org/en/stable/tutorials/physics/using_area_2d.html"
+  },
+  {
+   "id": "godot-grid",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/3d/using_gridmaps.html",
+   "status": 200,
+   "title": "Using GridMaps &mdash; Godot Engine (stable) documentation in English",
+   "length": 1369566,
+   "final": "https://docs.godotengine.org/en/stable/tutorials/3d/using_gridmaps.html"
+  },
+  {
+   "id": "godot-environment",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/3d/environment_and_post_processing.html",
+   "status": 200,
+   "title": "Environment and post-processing &mdash; Godot Engine (stable) documentation in English",
+   "length": 1418392,
+   "final": "https://docs.godotengine.org/en/stable/tutorials/3d/environment_and_post_processing.html"
+  },
+  {
+   "id": "godot-shaders",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/visual_shaders.html",
+   "status": 200,
+   "title": "Using VisualShaders &mdash; Godot Engine (stable) documentation in English",
+   "length": 1370446,
+   "final": "https://docs.godotengine.org/en/stable/tutorials/shaders/visual_shaders.html"
+  },
+  {
+   "id": "godot-tracks",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/animation/animation_track_types.html",
+   "status": 200,
+   "title": "Animation Track types &mdash; Godot Engine (stable) documentation in English",
+   "length": 1377013,
+   "final": "https://docs.godotengine.org/en/stable/tutorials/animation/animation_track_types.html"
+  },
+  {
+   "id": "godot-material",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/3d/standard_material_3d.html",
+   "status": 200,
+   "title": "Standard Material 3D and ORM Material 3D &mdash; Godot Engine (stable) documentation in English",
+   "length": 1404626,
+   "final": "https://docs.godotengine.org/en/stable/tutorials/3d/standard_material_3d.html"
+  },
+  {
+   "id": "godot-lights",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/3d/lights_and_shadows.html",
+   "status": 200,
+   "title": "3D lights and shadows &mdash; Godot Engine (stable) documentation in English",
+   "length": 1398230,
+   "final": "https://docs.godotengine.org/en/stable/tutorials/3d/lights_and_shadows.html"
+  },
+  {
+   "id": "godot-particles",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/2d/particle_systems_2d.html",
+   "status": 200,
+   "title": "2D particle systems &mdash; Godot Engine (stable) documentation in English",
+   "length": 1373066,
+   "final": "https://docs.godotengine.org/en/stable/tutorials/2d/particle_systems_2d.html"
+  },
+  {
+   "id": "godot-audio",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/audio/audio_buses.html",
+   "status": 200,
+   "title": "Audio buses &mdash; Godot Engine (stable) documentation in English",
+   "length": 1362787,
+   "final": "https://docs.godotengine.org/en/stable/tutorials/audio/audio_buses.html"
+  },
+  {
+   "id": "godot-streams",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/audio/audio_streams.html",
+   "status": 200,
+   "title": "Audio streams &mdash; Godot Engine (stable) documentation in English",
+   "length": 1363807,
+   "final": "https://docs.godotengine.org/en/stable/tutorials/audio/audio_streams.html"
+  },
+  {
+   "id": "godot-network",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/networking/high_level_multiplayer.html",
+   "status": 200,
+   "title": "High-level multiplayer &mdash; Godot Engine (stable) documentation in English",
+   "length": 1449284,
+   "final": "https://docs.godotengine.org/en/stable/tutorials/networking/high_level_multiplayer.html"
+  },
+  {
+   "id": "godot-theme",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/ui/gui_using_theme_editor.html",
+   "status": 200,
+   "title": "Using the theme editor &mdash; Godot Engine (stable) documentation in English",
+   "length": 1365563,
+   "final": "https://docs.godotengine.org/en/stable/tutorials/ui/gui_using_theme_editor.html"
+  },
+  {
+   "id": "godot-ui",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/ui/gui_containers.html",
+   "status": 200,
+   "title": "Using Containers &mdash; Godot Engine (stable) documentation in English",
+   "length": 1376806,
+   "final": "https://docs.godotengine.org/en/stable/tutorials/ui/gui_containers.html"
+  },
+  {
+   "id": "godot-export",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/export/exporting_projects.html",
+   "status": 200,
+   "title": "Exporting projects &mdash; Godot Engine (stable) documentation in English",
+   "length": 1371786,
+   "final": "https://docs.godotengine.org/en/stable/tutorials/export/exporting_projects.html"
+  },
+  {
+   "id": "godot-debug",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/debug/debugger_panel.html",
+   "status": 200,
+   "title": "Debugger panel &mdash; Godot Engine (stable) documentation in English",
+   "length": 1398710,
+   "final": "https://docs.godotengine.org/en/stable/tutorials/scripting/debug/debugger_panel.html"
+  },
+  {
+   "id": "godot-profile",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/debug/the_profiler.html",
+   "status": 200,
+   "title": "The Profiler &mdash; Godot Engine (stable) documentation in English",
+   "length": 1393480,
+   "final": "https://docs.godotengine.org/en/stable/tutorials/scripting/debug/the_profiler.html"
+  },
+  {
+   "id": "godot-plugins",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/plugins/editor/making_plugins.html",
+   "status": 200,
+   "title": "Making plugins &mdash; Godot Engine (stable) documentation in English",
+   "length": 1426740,
+   "final": "https://docs.godotengine.org/en/stable/tutorials/plugins/editor/making_plugins.html"
+  },
+  {
+   "id": "unity-vfxgraph",
+   "url": "https://docs.unity3d.com/Packages/com.unity.visualeffectgraph@17.0/manual/index.html",
+   "status": 200,
+   "title": "",
+   "length": 10263,
+   "final": "https://docs.unity3d.com/Packages/com.unity.visualeffectgraph@17.0/manual/index.html"
+  },
+  {
+   "id": "unity-input",
+   "url": "https://docs.unity3d.com/Packages/com.unity.inputsystem@1.11/manual/index.html",
+   "status": 200,
+   "title": "",
+   "length": 9842,
+   "final": "https://docs.unity3d.com/Packages/com.unity.inputsystem@1.11/manual/index.html"
+  },
+  {
+   "id": "unity-nav",
+   "url": "https://docs.unity3d.com/Packages/com.unity.ai.navigation@2.0/manual/index.html",
+   "status": 200,
+   "title": "",
+   "length": 12656,
+   "final": "https://docs.unity3d.com/Packages/com.unity.ai.navigation@2.0/manual/index.html"
+  },
+  {
+   "id": "unity-scriptable",
+   "url": "https://docs.unity.com/en-us/engine/6000.0/manual/scripting/get-started/fundamental-unity-types/scriptable-object",
+   "status": 200,
+   "title": "ScriptableObject data assets • Unity scripting types • 6000.0 • Unity Editor",
+   "length": 433551,
+   "final": "https://docs.unity.com/en-us/engine/6000.0/manual/scripting/get-started/fundamental-unity-types/scriptable-object"
+  },
+  {
+   "id": "unity-netcode",
+   "url": "https://docs.unity3d.com/Packages/com.unity.netcode.gameobjects@2.4/manual/index.html",
+   "status": 200,
+   "title": "",
+   "length": 10165,
+   "final": "https://docs.unity3d.com/Packages/com.unity.netcode.gameobjects@2.4/manual/index.html"
+  },
+  {
+   "id": "unity-shader",
+   "url": "https://docs.unity3d.com/Packages/com.unity.shadergraph@17.0/manual/index.html",
+   "status": 200,
+   "title": "",
+   "length": 9674,
+   "final": "https://docs.unity3d.com/Packages/com.unity.shadergraph@17.0/manual/index.html"
+  },
+  {
+   "id": "unity-tests",
+   "url": "https://docs.unity3d.com/Packages/com.unity.test-framework@1.4/manual/index.html",
+   "status": 200,
+   "title": "",
+   "length": 11634,
+   "final": "https://docs.unity3d.com/Packages/com.unity.test-framework@1.4/manual/index.html"
+  },
+  {
+   "id": "godot-retarget",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/retargeting_3d_skeletons.html",
+   "status": 200,
+   "title": "Retargeting 3D Skeletons &mdash; Godot Engine (stable) documentation in English",
+   "length": 1367964,
+   "final": "https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/retargeting_3d_skeletons.html"
+  },
+  {
+   "id": "godot-particles3d",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/3d/particles/index.html",
+   "status": 200,
+   "title": "Particle systems (3D) &mdash; Godot Engine (stable) documentation in English",
+   "length": 1390061,
+   "final": "https://docs.godotengine.org/en/stable/tutorials/3d/particles/index.html"
+  }
+ ],
+ "docs": [
+  {
+   "id": "unity-objects",
+   "title": "GameObjects 与 Components",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/GameObjects.html",
+   "engine": "Unity 6.0",
+   "version": "Unity 6（6000.0）或注明的包文档"
+  },
+  {
+   "id": "unity-prefabs",
+   "title": "Prefabs 预制件",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/Prefabs.html",
+   "engine": "Unity 6.0",
+   "version": "Unity 6（6000.0）或注明的包文档"
+  },
+  {
+   "id": "unity-transform",
+   "title": "Transform 变换",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-Transform.html",
+   "engine": "Unity 6.0",
+   "version": "Unity 6（6000.0）或注明的包文档"
+  },
+  {
+   "id": "unity-scriptable",
+   "title": "ScriptableObject 数据资产",
+   "url": "https://docs.unity.com/en-us/engine/6000.0/manual/scripting/get-started/fundamental-unity-types/scriptable-object",
+   "engine": "Unity 6.0",
+   "version": "Unity 6（6000.0）或注明的包文档"
+  },
+  {
+   "id": "unity-events",
+   "title": "MonoBehaviour 生命周期与调用",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/MonoBehaviour.html",
+   "engine": "Unity 6.0",
+   "version": "Unity 6（6000.0）或注明的包文档"
+  },
+  {
+   "id": "unity-fixed",
+   "title": "FixedUpdate 固定更新",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/MonoBehaviour.FixedUpdate.html",
+   "engine": "Unity 6.0",
+   "version": "Unity 6（6000.0）或注明的包文档"
+  },
+  {
+   "id": "unity-input",
+   "title": "Input System 输入系统",
+   "url": "https://docs.unity3d.com/Packages/com.unity.inputsystem@1.11/manual/index.html",
+   "engine": "Unity 6.0",
+   "version": "Unity 6（6000.0）或注明的包文档"
+  },
+  {
+   "id": "unity-collider",
+   "title": "Collider 碰撞组件",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/CollidersOverview.html",
+   "engine": "Unity 6.0",
+   "version": "Unity 6（6000.0）或注明的包文档"
+  },
+  {
+   "id": "unity-rigidbody",
+   "title": "Rigidbody 刚体物理",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-Rigidbody.html",
+   "engine": "Unity 6.0",
+   "version": "Unity 6（6000.0）或注明的包文档"
+  },
+  {
+   "id": "unity-raycast",
+   "title": "Physics.Raycast 射线检测",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Physics.Raycast.html",
+   "engine": "Unity 6.0",
+   "version": "Unity 6（6000.0）或注明的包文档"
+  },
+  {
+   "id": "unity-nav",
+   "title": "AI Navigation 导航系统",
+   "url": "https://docs.unity3d.com/Packages/com.unity.ai.navigation@2.0/manual/index.html",
+   "engine": "Unity 6.0",
+   "version": "Unity 6（6000.0）或注明的包文档"
+  },
+  {
+   "id": "unity-animation",
+   "title": "Mecanim 动画系统",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/AnimationOverview.html",
+   "engine": "Unity 6.0",
+   "version": "Unity 6（6000.0）或注明的包文档"
+  },
+  {
+   "id": "unity-animator",
+   "title": "Animation State Machines 动画状态机",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/AnimationStateMachines.html",
+   "engine": "Unity 6.0",
+   "version": "Unity 6（6000.0）或注明的包文档"
+  },
+  {
+   "id": "unity-blend",
+   "title": "Blend Trees 混合树",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-BlendTree.html",
+   "engine": "Unity 6.0",
+   "version": "Unity 6（6000.0）或注明的包文档"
+  },
+  {
+   "id": "unity-anim-events",
+   "title": "Animation Events 动画事件",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/script-AnimationWindowEvent.html",
+   "engine": "Unity 6.0",
+   "version": "Unity 6（6000.0）或注明的包文档"
+  },
+  {
+   "id": "unity-particle",
+   "title": "Particle System 粒子系统",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-ParticleSystem.html",
+   "engine": "Unity 6.0",
+   "version": "Unity 6（6000.0）或注明的包文档"
+  },
+  {
+   "id": "unity-vfxgraph",
+   "title": "Visual Effect Graph 视觉特效图",
+   "url": "https://docs.unity3d.com/Packages/com.unity.visualeffectgraph@17.0/manual/index.html",
+   "engine": "Unity 6.0",
+   "version": "Unity 6（6000.0）或注明的包文档"
+  },
+  {
+   "id": "unity-shader",
+   "title": "Shader Graph 着色器节点图",
+   "url": "https://docs.unity3d.com/Packages/com.unity.shadergraph@17.0/manual/index.html",
+   "engine": "Unity 6.0",
+   "version": "Unity 6（6000.0）或注明的包文档"
+  },
+  {
+   "id": "unity-material",
+   "title": "Materials 材质",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/Materials.html",
+   "engine": "Unity 6.0",
+   "version": "Unity 6（6000.0）或注明的包文档"
+  },
+  {
+   "id": "unity-mesh",
+   "title": "Mesh 网格数据",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Mesh.html",
+   "engine": "Unity 6.0",
+   "version": "Unity 6（6000.0）或注明的包文档"
+  },
+  {
+   "id": "unity-lod",
+   "title": "LOD Group 细节层级",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-LODGroup.html",
+   "engine": "Unity 6.0",
+   "version": "Unity 6（6000.0）或注明的包文档"
+  },
+  {
+   "id": "unity-terrain",
+   "title": "Terrain 地形",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/terrain-UsingTerrains.html",
+   "engine": "Unity 6.0",
+   "version": "Unity 6（6000.0）或注明的包文档"
+  },
+  {
+   "id": "unity-lights",
+   "title": "Lighting 光照",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/Lighting.html",
+   "engine": "Unity 6.0",
+   "version": "Unity 6（6000.0）或注明的包文档"
+  },
+  {
+   "id": "unity-camera",
+   "title": "Camera 摄影机",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-Camera.html",
+   "engine": "Unity 6.0",
+   "version": "Unity 6（6000.0）或注明的包文档"
+  },
+  {
+   "id": "unity-ui",
+   "title": "Unity UI 与 UI Toolkit",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/UI-system-compare.html",
+   "engine": "Unity 6.0",
+   "version": "Unity 6（6000.0）或注明的包文档"
+  },
+  {
+   "id": "unity-audio",
+   "title": "Audio Mixer 音频混音",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/AudioMixer.html",
+   "engine": "Unity 6.0",
+   "version": "Unity 6（6000.0）或注明的包文档"
+  },
+  {
+   "id": "unity-profiler",
+   "title": "Unity Profiler 性能分析",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/Profiler.html",
+   "engine": "Unity 6.0",
+   "version": "Unity 6（6000.0）或注明的包文档"
+  },
+  {
+   "id": "unity-assetload",
+   "title": "Resources.Load 资源加载",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Resources.Load.html",
+   "engine": "Unity 6.0",
+   "version": "Unity 6（6000.0）或注明的包文档"
+  },
+  {
+   "id": "unity-pool",
+   "title": "ObjectPool 对象池",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Pool.ObjectPool_1.html",
+   "engine": "Unity 6.0",
+   "version": "Unity 6（6000.0）或注明的包文档"
+  },
+  {
+   "id": "unity-netcode",
+   "title": "Netcode for GameObjects",
+   "url": "https://docs.unity3d.com/Packages/com.unity.netcode.gameobjects@2.4/manual/index.html",
+   "engine": "Unity 6.0",
+   "version": "Unity 6（6000.0）或注明的包文档"
+  },
+  {
+   "id": "unity-tests",
+   "title": "Unity Test Framework 测试框架",
+   "url": "https://docs.unity3d.com/Packages/com.unity.test-framework@1.4/manual/index.html",
+   "engine": "Unity 6.0",
+   "version": "Unity 6（6000.0）或注明的包文档"
+  },
+  {
+   "id": "unity-build",
+   "title": "Build Profiles 构建配置",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/build-profiles.html",
+   "engine": "Unity 6.0",
+   "version": "Unity 6（6000.0）或注明的包文档"
+  },
+  {
+   "id": "unity-assetdb",
+   "title": "AssetDatabase 编辑器资源接口",
+   "url": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/AssetDatabase.html",
+   "engine": "Unity 6.0",
+   "version": "Unity 6（6000.0）或注明的包文档"
+  },
+  {
+   "id": "godot-nodes",
+   "title": "Nodes and scenes 节点与场景",
+   "url": "https://docs.godotengine.org/en/stable/getting_started/step_by_step/nodes_and_scenes.html",
+   "engine": "Godot",
+   "version": "Godot 官方 stable 版本"
+  },
+  {
+   "id": "godot-instances",
+   "title": "Nodes and scene instances 场景实例",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/nodes_and_scene_instances.html",
+   "engine": "Godot",
+   "version": "Godot 官方 stable 版本"
+  },
+  {
+   "id": "godot-signals",
+   "title": "Using signals 信号",
+   "url": "https://docs.godotengine.org/en/stable/getting_started/step_by_step/signals.html",
+   "engine": "Godot",
+   "version": "Godot 官方 stable 版本"
+  },
+  {
+   "id": "godot-resources",
+   "title": "Resources 资源",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/resources.html",
+   "engine": "Godot",
+   "version": "Godot 官方 stable 版本"
+  },
+  {
+   "id": "godot-gdscript",
+   "title": "GDScript basics 脚本基础",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_basics.html",
+   "engine": "Godot",
+   "version": "Godot 官方 stable 版本"
+  },
+  {
+   "id": "godot-process",
+   "title": "Idle and Physics Processing 更新循环",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/idle_and_physics_processing.html",
+   "engine": "Godot",
+   "version": "Godot 官方 stable 版本"
+  },
+  {
+   "id": "godot-inputs",
+   "title": "InputEvent 输入事件",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/inputs/inputevent.html",
+   "engine": "Godot",
+   "version": "Godot 官方 stable 版本"
+  },
+  {
+   "id": "godot-character",
+   "title": "CharacterBody3D 角色运动",
+   "url": "https://docs.godotengine.org/en/stable/classes/class_characterbody3d.html",
+   "engine": "Godot",
+   "version": "Godot 官方 stable 版本"
+  },
+  {
+   "id": "godot-physics",
+   "title": "Physics introduction 物理基础",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/physics/physics_introduction.html",
+   "engine": "Godot",
+   "version": "Godot 官方 stable 版本"
+  },
+  {
+   "id": "godot-areas",
+   "title": "Using Area2D 触发区域",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/physics/using_area_2d.html",
+   "engine": "Godot",
+   "version": "Godot 官方 stable 版本"
+  },
+  {
+   "id": "godot-ray",
+   "title": "Ray-casting 射线检测",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/physics/ray-casting.html",
+   "engine": "Godot",
+   "version": "Godot 官方 stable 版本"
+  },
+  {
+   "id": "godot-nav",
+   "title": "Using navigation meshes 导航网格",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_using_navigationmeshes.html",
+   "engine": "Godot",
+   "version": "Godot 官方 stable 版本"
+  },
+  {
+   "id": "godot-agent",
+   "title": "Using NavigationAgents 导航代理",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_using_navigationagents.html",
+   "engine": "Godot",
+   "version": "Godot 官方 stable 版本"
+  },
+  {
+   "id": "godot-csg",
+   "title": "CSG Tools 白盒几何",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/3d/csg_tools.html",
+   "engine": "Godot",
+   "version": "Godot 官方 stable 版本"
+  },
+  {
+   "id": "godot-grid",
+   "title": "Using GridMaps 网格地图",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/3d/using_gridmaps.html",
+   "engine": "Godot",
+   "version": "Godot 官方 stable 版本"
+  },
+  {
+   "id": "godot-mesh",
+   "title": "ArrayMesh 程序化网格",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/3d/procedural_geometry/arraymesh.html",
+   "engine": "Godot",
+   "version": "Godot 官方 stable 版本"
+  },
+  {
+   "id": "godot-anim",
+   "title": "Using AnimationTree 动画树",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/animation/animation_tree.html",
+   "engine": "Godot",
+   "version": "Godot 官方 stable 版本"
+  },
+  {
+   "id": "godot-tracks",
+   "title": "Animation Track Types 动画轨道",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/animation/animation_track_types.html",
+   "engine": "Godot",
+   "version": "Godot 官方 stable 版本"
+  },
+  {
+   "id": "godot-retarget",
+   "title": "Retargeting 3D Skeletons 骨架重定向",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/retargeting_3d_skeletons.html",
+   "engine": "Godot",
+   "version": "Godot 官方 stable 版本"
+  },
+  {
+   "id": "godot-particles",
+   "title": "Particle systems (2D) 粒子系统",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/2d/particle_systems_2d.html",
+   "engine": "Godot",
+   "version": "Godot 官方 stable 版本"
+  },
+  {
+   "id": "godot-particles3d",
+   "title": "Particle systems (3D) 三维粒子",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/3d/particles/index.html",
+   "engine": "Godot",
+   "version": "Godot 官方 stable 版本"
+  },
+  {
+   "id": "godot-shaders",
+   "title": "Visual shaders 视觉着色器",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/visual_shaders.html",
+   "engine": "Godot",
+   "version": "Godot 官方 stable 版本"
+  },
+  {
+   "id": "godot-material",
+   "title": "Standard Material 3D 三维标准材质",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/3d/standard_material_3d.html",
+   "engine": "Godot",
+   "version": "Godot 官方 stable 版本"
+  },
+  {
+   "id": "godot-lights",
+   "title": "Lights and shadows 灯光与阴影",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/3d/lights_and_shadows.html",
+   "engine": "Godot",
+   "version": "Godot 官方 stable 版本"
+  },
+  {
+   "id": "godot-environment",
+   "title": "Environment and post-processing 环境与后期",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/3d/environment_and_post_processing.html",
+   "engine": "Godot",
+   "version": "Godot 官方 stable 版本"
+  },
+  {
+   "id": "godot-ui",
+   "title": "GUI containers 界面容器",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/ui/gui_containers.html",
+   "engine": "Godot",
+   "version": "Godot 官方 stable 版本"
+  },
+  {
+   "id": "godot-theme",
+   "title": "Using the Theme Editor 主题编辑器",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/ui/gui_using_theme_editor.html",
+   "engine": "Godot",
+   "version": "Godot 官方 stable 版本"
+  },
+  {
+   "id": "godot-audio",
+   "title": "Audio buses 音频总线",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/audio/audio_buses.html",
+   "engine": "Godot",
+   "version": "Godot 官方 stable 版本"
+  },
+  {
+   "id": "godot-streams",
+   "title": "Audio streams 音频流",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/audio/audio_streams.html",
+   "engine": "Godot",
+   "version": "Godot 官方 stable 版本"
+  },
+  {
+   "id": "godot-debug",
+   "title": "Debugger panel 调试器",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/debug/debugger_panel.html",
+   "engine": "Godot",
+   "version": "Godot 官方 stable 版本"
+  },
+  {
+   "id": "godot-profile",
+   "title": "The Profiler 性能分析器",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/debug/the_profiler.html",
+   "engine": "Godot",
+   "version": "Godot 官方 stable 版本"
+  },
+  {
+   "id": "godot-network",
+   "title": "High-level multiplayer 多人联机",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/networking/high_level_multiplayer.html",
+   "engine": "Godot",
+   "version": "Godot 官方 stable 版本"
+  },
+  {
+   "id": "godot-export",
+   "title": "Exporting projects 项目导出",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/export/exporting_projects.html",
+   "engine": "Godot",
+   "version": "Godot 官方 stable 版本"
+  },
+  {
+   "id": "godot-plugins",
+   "title": "Making plugins 编辑器插件",
+   "url": "https://docs.godotengine.org/en/stable/tutorials/plugins/editor/making_plugins.html",
+   "engine": "Godot",
+   "version": "Godot 官方 stable 版本"
+  }
+ ],
+ "browser": [
+  {
+   "label": "mobile-real",
+   "width": 390,
+   "bodyWidth": 390,
+   "appWidth": 390,
+   "route": "home",
+   "title": "Game Career Lab｜游戏行业就业教研中心",
+   "bg": "rgb(16, 16, 19)",
+   "accent": "#ffad65",
+   "menu": "block"
+  },
+  {
+   "label": "mobile-nav",
+   "width": 390,
+   "bodyWidth": 390,
+   "appWidth": 390,
+   "route": "home",
+   "title": "Game Career Lab｜游戏行业就业教研中心",
+   "bg": "rgb(16, 16, 19)",
+   "accent": "#ffad65",
+   "menu": "block"
+  },
+  {
+   "label": "lesson-desktop",
+   "width": 1440,
+   "bodyWidth": 1425,
+   "appWidth": 1425,
+   "route": "courses",
+   "title": "Game Career Lab｜游戏行业就业教研中心",
+   "bg": "rgb(16, 16, 19)",
+   "accent": "#ffad65",
+   "menu": "none"
+  },
+  {
+   "label": "lesson-mobile",
+   "width": 390,
+   "bodyWidth": 390,
+   "appWidth": 390,
+   "route": "courses",
+   "title": "Game Career Lab｜游戏行业就业教研中心",
+   "bg": "rgb(16, 16, 19)",
+   "accent": "#ffad65",
+   "menu": "block"
+  },
+  {
+   "label": "roles-desktop",
+   "width": 1440,
+   "bodyWidth": 1425,
+   "appWidth": 1425,
+   "route": "roles",
+   "title": "Game Career Lab｜游戏行业就业教研中心",
+   "bg": "rgb(16, 16, 19)",
+   "accent": "#ffad65",
+   "menu": "none"
+  },
+  {
+   "label": "cra-desktop",
+   "width": 1440,
+   "bodyWidth": 1425,
+   "appWidth": 1425,
+   "route": "cra",
+   "title": "Game Career Lab｜游戏行业就业教研中心",
+   "bg": "rgb(16, 16, 19)",
+   "accent": "#ffad65",
+   "menu": "none"
+  }
+ ],
+ "design": {
+  "primary": "#ffad65",
+  "background": "#101013",
+  "sections": [
+   "橙色：主导航与核心操作",
+   "蓝色：工具与官方技术文档",
+   "紫色：术语与课堂活动",
+   "金色：交付成果",
+   "绿色仅保留已核验与完成状态"
+  ],
+  "responsive": "390px移动与1440px桌面真实Chrome视口检查；职业路径、CRA、课程和首页运行通过。"
+ }
+}
