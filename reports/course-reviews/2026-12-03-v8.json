@@ -1,0 +1,1461 @@
+{
+ "date": "2026-12-03",
+ "revision": "V8",
+ "scope": "公开在线课纲调研及就业课程逐课时重构",
+ "sourcePolicy": "参考公开课程原页的可见教学大纲、学习目标和项目要求；以真实岗位JD为优先。中文摘要、教案及示例为教研原创，未声称观看完整付费课程。",
+ "sources": [
+  {
+   "id": "c-intro",
+   "platform": "Coursera",
+   "title": "Game Design: Prototype Mechanics and Player Experiences",
+   "url": "https://www.coursera.org/learn/game-design/",
+   "outline": "从游戏定义、规则、机制和目标出发，用低技术纸面作业探索可玩性。",
+   "application": "先让可证伪规则与纸面原型成立，再写数字实现。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "c-mech",
+   "platform": "Coursera",
+   "title": "Gameplay Mechanics and Interactive Systems in Game Design",
+   "url": "https://www.coursera.org/learn/wiley-gameplay-mechanics-and-interactive-systems-in-game-design",
+   "outline": "角色、镜头、控制、界面、关卡、战斗与系统之间的交互关系。",
+   "application": "把3C、机制、界面和反馈拆成能独立验证的功能。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "c-level",
+   "platform": "Coursera",
+   "title": "Fundamentals of Level Design with Unreal Engine",
+   "url": "https://www.coursera.org/learn/level-design",
+   "outline": "比较单人、多人、开放世界关卡；纸面设计地点和路径，使用关卡空间原则。",
+   "application": "纸面节点→尺度白盒→引导与可玩性测试。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "c-story",
+   "platform": "Coursera",
+   "title": "Story and Narrative Development for Video Games",
+   "url": "https://www.coursera.org/learn/video-game-story/",
+   "outline": "游戏叙事与玩法、故事结构、主题及角色驱动。",
+   "application": "把角色动机转化为玩家目标与可配置的叙事节拍。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "c-world",
+   "platform": "Coursera",
+   "title": "World Design for Video Games",
+   "url": "https://www.coursera.org/learn/video-game-world",
+   "outline": "探索现有游戏世界的主题、风格和艺术参考；用每周创作挑战发展并表达构想。",
+   "application": "从世界规则和场景视觉语言出发建立作品过程板。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "c-proto",
+   "platform": "Coursera",
+   "title": "Game Development and Prototyping",
+   "url": "https://www.coursera.org/learn/game-development-and-prototyping",
+   "outline": "在既有UE基础工程、资产和代码上开展游戏开发与原型制作。",
+   "application": "预先准备最小工程，拆开功能原型、测试与迭代。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "c-unity",
+   "platform": "Coursera",
+   "title": "Game Design and Development 1: 2D Shooter",
+   "url": "https://www.coursera.org/learn/game-design-and-development-1",
+   "outline": "Unity入门、编辑器、C#基础、2D项目开发。",
+   "application": "在小型完整项目中训练输入、碰撞、组件、发布。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "d-design",
+   "platform": "Domestika",
+   "title": "Introduction to Video Game Design",
+   "url": "https://www.domestika.org/en/courses/941-introduction-to-video-game-design",
+   "outline": "将创意、玩法、关卡、角色、叙事、UI与开发协作整理成游戏设计文档。",
+   "application": "从设计简报到规则、文档和跨岗位交接；不要先做大而全GDD。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "u-writing",
+   "platform": "Udemy",
+   "title": "Game Writer Course: Write your Videogame",
+   "url": "https://www.udemy.com/course/gamewritingcourse/",
+   "outline": "按故事整体结构、角色弧线、对白/过场、脚本与分镜文档进行练习。",
+   "application": "为任务策划补充目标、角色动机、对白以及镜头交接，再转化为实际任务实现。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "d-narr",
+   "platform": "Domestika",
+   "title": "Introduction to Narrative Design for Video Games",
+   "url": "https://www.domestika.org/en/courses/750-introduction-to-narrative-design-for-video-games",
+   "outline": "叙事职责与交付、线性剧本、Twine分支、选择和作品集。",
+   "application": "先线性节拍，再实施条件、变量、分支与回归。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "d-uxprod",
+   "platform": "Domestika",
+   "title": "Video Game Production Using UX Methods",
+   "url": "https://www.domestika.org/en/courses/942-video-game-production-using-ux-methods",
+   "outline": "以制作人和玩家体验视角设计、执行试玩并梳理反馈。",
+   "application": "设置测试任务、结果记录、迭代验收和风险。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "d-ue",
+   "platform": "Domestika",
+   "title": "Unreal Engine 4 for Video Games",
+   "url": "https://www.domestika.org/en/courses/1060-unreal-engine-4-for-video-games",
+   "outline": "从原型和引擎入门进入游戏机制与AI。",
+   "application": "保留原型逻辑方法；本课程操作采用UE5.9官方对应功能。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "u-f2p",
+   "platform": "Udemy",
+   "title": "Game Design w Product Mindset: Introduction to F2P and GAAS",
+   "url": "https://www.udemy.com/course/f2p-game-design/",
+   "outline": "长线产品的资源经济、成长、运营、内容计划和经济计算工具。",
+   "application": "将成长、产消模拟和运营指标变为可复算表格。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "u-bp",
+   "platform": "Udemy",
+   "title": "Unreal Engine 5 Blueprint Game Development",
+   "url": "https://www.udemy.com/course/unrealblueprint/",
+   "outline": "通过蓝图构建可玩项目；游戏逻辑、关卡和现代光照工具。",
+   "application": "蓝图交互、事件、状态、关卡、实机调试按项目推进。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "u-gas",
+   "platform": "Udemy",
+   "title": "Unreal Engine 5 - Gameplay Ability System - Top Down RPG",
+   "url": "https://www.udemy.com/course/unreal-engine-5-gas-top-down-rpg/",
+   "outline": "技能框架、战斗、敌人、成长、法术、UI与存档。",
+   "application": "用属性、技能、冷却、消费和反馈的接口组织战斗；GAS列为进阶。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "u-rpg",
+   "platform": "Udemy",
+   "title": "RPG Core Combat Creator: Learn Intermediate Unity C# Coding",
+   "url": "https://www.udemy.com/course/unityrpg/",
+   "outline": "Unity中制作RPG战斗核心和相关C#逻辑。",
+   "application": "先实现攻防最小循环，再分离技能、动画和数据。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "u-narr",
+   "platform": "Udemy",
+   "title": "Narrative Design Master Class: Write stories for Video Games",
+   "url": "https://www.udemy.com/course/narrative-design-master-class/",
+   "outline": "游戏写作、机制与世界叙事结合，分阶段完成可放入作品集的作业。",
+   "application": "将角色、对白、任务和互动叙事组织成独立作品证据。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "d-char",
+   "platform": "Domestika",
+   "title": "Character Design for Concept Art",
+   "url": "https://www.domestika.org/en/courses/215-character-design-for-concept-art",
+   "outline": "角色概念探索、视觉风格与设计表达。",
+   "application": "以剪影、结构、细节和制作说明逐级评审。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "d-chardev",
+   "platform": "Domestika",
+   "title": "Character Design Process: Concept Art and Visual Development",
+   "url": "https://www.domestika.org/en/courses/4321-character-design-process-concept-art-and-visual-development",
+   "outline": "面向动画和游戏的角色设计流程、参考与视觉开发。",
+   "application": "把身份、视觉关键词、设计变体与统一风格建立关联。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "d-charanim",
+   "platform": "Domestika",
+   "title": "Introduction to Design of Characters for Animation and Video Games",
+   "url": "https://www.domestika.org/en/courses/443-introduction-to-design-of-characters-for-animation-and-video-games/",
+   "outline": "从造型和角色设计进入情绪、表情与动作表达。",
+   "application": "加入脸部转面、姿势、动作合理性和辨识度检查。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "d-set",
+   "platform": "Domestika",
+   "title": "Concept Art: Introduction to Set Design",
+   "url": "https://www.domestika.org/en/courses/284-concept-art-introduction-to-set-design",
+   "outline": "场景概念、空间、构图、世界氛围与视觉叙事。",
+   "application": "先平面与大体块，再做焦点、色光、局部详图和交接。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "d-paint",
+   "platform": "Domestika",
+   "title": "Introduction to Digital Painting",
+   "url": "https://www.domestika.org/en/courses/2188-introduction-to-digital-painting",
+   "outline": "通过形体、体积、深度与色彩形成协调的数字绘画。",
+   "application": "保留灰阶、色彩草图和可读性对照。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "d-3dchar",
+   "platform": "Domestika",
+   "title": "Creation of Characters: From 2D to 3D",
+   "url": "https://www.domestika.org/en/courses/285-creation-of-characters-from-2d-to-3d",
+   "outline": "角色从2D设计到3D建模、纹理、渲染，使用ZBrush及Substance Painter。",
+   "application": "优先模型比例、拓扑与可制作性；引擎预算以实际JD校准。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "u-3dchar",
+   "platform": "Udemy",
+   "title": "Character Creation for Video Games with Blender & Substance",
+   "url": "https://www.udemy.com/course/character-creation-for-videogames-with-blender-substance/",
+   "outline": "游戏角色雕刻、重拓扑、UV、烘焙及材质。",
+   "application": "完整高低模资产管线；把变形与性能检查纳入验收。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "u-3dcreature",
+   "platform": "Udemy",
+   "title": "3D Game Character Creature - Full Complete Pipeline",
+   "url": "https://www.udemy.com/course/game-character-pipeline/",
+   "outline": "ZBrush、Maya、Substance、Photoshop、Unreal中的角色生物资产流程与拓扑。",
+   "application": "人体/生物结构之后做网格、贴图、引擎展示。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "u-props",
+   "platform": "Udemy",
+   "title": "Blender and Substance Painter - Game Asset Creation",
+   "url": "https://www.udemy.com/course/blender-and-substance-painter-game-asset-creation/",
+   "outline": "从尺度参考到硬表面建模、UV、烘焙、贴图与灯光呈现。",
+   "application": "把模块尺寸、网格结构、贴图预算与实例拼装分开。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "u-env",
+   "platform": "Udemy",
+   "title": "Blender Environment Artist: Create 3D Worlds in Blender 5.1",
+   "url": "https://www.udemy.com/course/blenderenvironment/",
+   "outline": "制作环境资产和场景，将内容准备为引擎可用资产，逐步练习。",
+   "application": "环境资产模块化、拼装及引擎交付规范。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "u-pcg",
+   "platform": "Udemy",
+   "title": "Unreal Engine 5 - Level Design, PCG, Landscape e Iluminação!",
+   "url": "https://www.udemy.com/course/unreal-engine-level-design-pcg/",
+   "outline": "UE环境搭建、地形、程序化生成、Lumen、渲染。",
+   "application": "地形与动线先验证，然后规则散布、灯光及性能。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "u-houdini",
+   "platform": "Udemy",
+   "title": "Procedural game environment : Unreal engine and Houdini",
+   "url": "https://www.udemy.com/course/procedural-game-environment-unreal-engine-and-houdini/",
+   "outline": "Houdini和UE地形侵蚀、坡度/高度遮罩、材质分层和程序化环境。",
+   "application": "程序化流程需可复现输入种子；评估坡度、材质和实例成本。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "u-lumen",
+   "platform": "Udemy",
+   "title": "Introduction to Lighting in Unreal Engine 5: Mastering Lumen",
+   "url": "https://www.udemy.com/course/introduction-to-lighting-in-unreal-engine-5-mastering-lumen/",
+   "outline": "UE灯光、阴影、反射、室内外场景照明和Lumen。",
+   "application": "锁定相机与曝光，再比较灯位、阴影、反射和性能。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "c-visual",
+   "platform": "Coursera",
+   "title": "Visual Development and Audio Design in Games",
+   "url": "https://www.coursera.org/learn/game-visual-development-and-audio-design",
+   "outline": "艺术风格、摄像机、游戏灯光、技术动画、3D预制作与声音。",
+   "application": "把美术、动画、声音与引擎管线形成跨岗交接。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "d-rig",
+   "platform": "Domestika",
+   "title": "Introduction to Rigging for Animation",
+   "url": "https://www.domestika.org/en/courses/294-introduction-to-rigging-for-animation",
+   "outline": "Maya绑定基础，创建可操作骨架并以动作演示。",
+   "application": "先关节层级和控制器，再用姿态测试验证变形。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "d-rigadv",
+   "platform": "Domestika",
+   "title": "Advanced Techniques for Rigging and Deformation",
+   "url": "https://www.domestika.org/en/courses/298-advanced-techniques-for-rigging-and-deformation",
+   "outline": "基础绑定之后进一步处理角色变形和进阶控制。",
+   "application": "加入极限姿势、辅助骨、权重修复与维护说明。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "d-anim",
+   "platform": "Domestika",
+   "title": "Animating 3D Cartoon Characters in Blender",
+   "url": "https://www.domestika.org/en/courses/4272-animating-3d-cartoon-characters-in-blender",
+   "outline": "动画角色的物理和情绪特征、表演、绑定与曲线。",
+   "application": "先关键Pose和身体力学，再节奏、循环与演出。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "d-maya",
+   "platform": "Domestika",
+   "title": "Introduction to Autodesk Maya",
+   "url": "https://www.domestika.org/en/courses/659-introduction-to-autodesk-maya",
+   "outline": "Maya建模、材质、角色制作和基础灯光渲染流程。",
+   "application": "按需学习模型、骨架、动画和工程组织；不以软件全功能替代岗位能力。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "u-niagara",
+   "platform": "Udemy",
+   "title": "Unreal Engine 5: VFX with Niagara from Beginner to Pro",
+   "url": "https://www.udemy.com/course/unleashfx-unreal-engine-niagara-fx-and-sequencer/",
+   "outline": "通过多个实时特效项目学习发射器、材质、生命周期、速度和颜色参数。",
+   "application": "用形状、信息层次、发射器与材料分别验证技能特效。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "u-vfx",
+   "platform": "Udemy",
+   "title": "Niagara Beginners to advanced in Unreal Engine 5",
+   "url": "https://www.udemy.com/course/unreal-engine-fx/",
+   "outline": "通过爆发、能量和其他粒子效果实践，使用Scratch Pad工作流。",
+   "application": "完成基本粒子后加入事件、可调参数和复杂效果逻辑。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "u-shader",
+   "platform": "Udemy",
+   "title": "Unreal Materials: Build Real Shader Effects",
+   "url": "https://www.udemy.com/course/unreal-materials/",
+   "outline": "在UE材质编辑器中制作可用于游戏的着色效果及节点逻辑。",
+   "application": "先基础材质参数、UV和数学，再实现可调特效与性能。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "u-gameui",
+   "platform": "Udemy",
+   "title": "UI Design for Games by Grafit Studio",
+   "url": "https://www.udemy.com/course/game-ui-design/",
+   "outline": "游戏视觉界面设计，卡牌游戏UI作品项目；不以UX测试为核心。",
+   "application": "把信息层级、视觉规范、图标和成品交付接在UX验证之后。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "c-uxlow",
+   "platform": "Coursera",
+   "title": "Build Wireframes and Low-Fidelity Prototypes",
+   "url": "https://www.coursera.org/learn/wireframes-low-fidelity-prototypes",
+   "outline": "目标陈述、故事板、信息架构、纸面与低保真原型。",
+   "application": "先任务与低保真路径，随后进行可用性测试。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "c-uxhigh",
+   "platform": "Coursera",
+   "title": "Create High-Fidelity Designs and Prototypes in Figma",
+   "url": "https://www.coursera.org/learn/high-fidelity-designs-prototype/",
+   "outline": "视觉元素、Figma高保真界面、交互原型和设计系统。",
+   "application": "把组件、状态、栅格、适配和引擎实现分阶段。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "c-uxfigma",
+   "platform": "Coursera",
+   "title": "UI/UX Wireframing and Prototyping with Figma",
+   "url": "https://www.coursera.org/learn/uiux-wireframing-and-prototyping-with-figma",
+   "outline": "线框、原型、可用性验证和测试结果分析。",
+   "application": "明确任务测试及前后差异，避免只展示视觉截图。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "c-cpp",
+   "platform": "Coursera",
+   "title": "Introduction to C++ Programming and Unreal",
+   "url": "https://www.coursera.org/learn/introductionprogrammingunreal",
+   "outline": "C++语言基础及Unreal中的游戏编程入门。",
+   "application": "先编译调试、函数与数据结构，进入引擎组件和系统。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "u-engine",
+   "platform": "Udemy",
+   "title": "Build a 2D & 3D Game Engine with C++20, SFML & OpenGL",
+   "url": "https://www.udemy.com/course/game-engine/",
+   "outline": "C++20、CMake、SFML、OpenGL、可复用架构和多项目构建。",
+   "application": "建立工程、模块边界、渲染、测试和可复现构建。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "u-multi",
+   "platform": "Udemy",
+   "title": "Unreal Engine 5 C++ Multiplayer: Make An Online Co-op Game",
+   "url": "https://www.udemy.com/course/unreal-engine-5-multiplayer/",
+   "outline": "在UE中实现联机合作，理解复制和多人游戏系统。",
+   "application": "先客户端服务端责任，验证双端状态与网络异常。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "u-aws",
+   "platform": "Udemy",
+   "title": "Multiplayer in Unreal with GAS and AWS Dedicated Servers",
+   "url": "https://www.udemy.com/course/multiplayer-in-unreal-with-gas-and-aws-dedicated-servers/",
+   "outline": "GAS、多人游戏库存和商店、专用服务器部署。",
+   "application": "以权威状态、接口与多端联调做示例；教学采用本地环境，不强制付费云。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "u-websocket",
+   "platform": "Udemy",
+   "title": "Realtime Backend System Design with WebSockets",
+   "url": "https://www.udemy.com/course/scalable-real-time-backends-with-websockets/",
+   "outline": "网络通信基础、WebSocket机制、实时后端架构和可扩展场景设计。",
+   "application": "先协议与并发，再房间、重连、消息队列和部署；作为通用后端补充。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "c-test",
+   "platform": "Coursera",
+   "title": "Software Testing and Automation",
+   "url": "https://www.coursera.org/learn/software-testing-and-automation-sta",
+   "outline": "软件测试设计、管理、回归测试及自动化策略。",
+   "application": "从风险、用例到缺陷追踪再做批量测试。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "u-qa",
+   "platform": "Udemy",
+   "title": "Game Testing Fundamentals: Learn QA for Video Games",
+   "url": "https://www.udemy.com/course/game-testing-for-video-games/",
+   "outline": "游戏功能和非功能测试、用例、缺陷报告。",
+   "application": "加上实机录像、复现步骤、构建号、严重度与回归。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "u-qa2",
+   "platform": "Udemy",
+   "title": "QA: Become a Game Tester 2026",
+   "url": "https://www.udemy.com/course/qa-become-a-game-tester/",
+   "outline": "Jira缺陷复现、测试计划、严重度、证据及初级QA作品集。",
+   "application": "按真实JD建立测试作品包，而非只玩游戏。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "u-fmod",
+   "platform": "Udemy",
+   "title": "FMOD for Game Audio",
+   "url": "https://www.udemy.com/course/fmod-for-interactive-games/",
+   "outline": "Unity与FMOD互动声音，从环境声、循环、声音设计到接入。",
+   "application": "先DAW音源和声音层次，再事件、距离、参数与引擎联调。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "u-sfx",
+   "platform": "Udemy",
+   "title": "Game Audio Essentials: SFX & Sound Design For Video Games",
+   "url": "https://www.udemy.com/course/game-audio-essentials/",
+   "outline": "游戏音效制作和素材编辑，实现引擎可用声音。",
+   "application": "训练采录、剪辑、层叠、频段、变体、响度与授权。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "d-storyboard",
+   "platform": "Domestika",
+   "title": "Introduction to Storyboarding",
+   "url": "https://www.domestika.org/en/courses/1953-introduction-to-storyboarding",
+   "outline": "镜头视觉叙事、分镜规划与连续性。",
+   "application": "先剧本与镜头关系、分镜、Animatic，之后做3D。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "d-motion",
+   "platform": "Domestika",
+   "title": "Storytelling for Animation and Motion Design",
+   "url": "https://www.domestika.org/en/courses/433-storytelling-for-animation-and-motion-design",
+   "outline": "动画和动效的叙事方法、视觉表达与分镜。",
+   "application": "以节奏、情绪变化和视觉结构审查短片。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "u-cine",
+   "platform": "Udemy",
+   "title": "Unreal Engine 5: Master Cinematics, Sequencer & Animation",
+   "url": "https://www.udemy.com/course/unreal-engine-5-master-cinematics-sequencer-animation/",
+   "outline": "Sequencer、相机、动画、实时灯光、氛围效果与输出。",
+   "application": "先镜头预演，再表演、光色、音画、渲染；保持引擎项目可核验。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "u-cine2",
+   "platform": "Udemy",
+   "title": "Unreal 5 Cinematic Course",
+   "url": "https://www.udemy.com/course/unreal-5-cinematic-course/",
+   "outline": "环境、动画、贴花、灯光、镜头序列和渲染流程。",
+   "application": "从简单体块锁定镜头构图、预演，再提高画面品质。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "u-analytics",
+   "platform": "Udemy",
+   "title": "An Introduction To Game Analytics",
+   "url": "https://www.udemy.com/course/an-introduction-to-game-analytics/",
+   "outline": "游戏参与度、获客、留存、变现指标，SQL和可视化基础。",
+   "application": "以指标字典、用户事件表、留存漏斗和业务建议作为作品证据。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "c-sql",
+   "platform": "Coursera",
+   "title": "SQL for Data Science",
+   "url": "https://www.coursera.org/learn/sql-for-data-science",
+   "outline": "数据查询、过滤、连接、案例表达、数据质量与分析。",
+   "application": "先结构及查询再做事件聚合、用户去重、结果核验。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "u-elastic",
+   "platform": "Udemy",
+   "title": "Big Data visualization for Games using Elastic stack",
+   "url": "https://www.udemy.com/course/elastic-for-games/",
+   "outline": "从UE样例日志转换为可分析数据与指标可视化。",
+   "application": "游戏日志、数据质量、指标与可复现仪表板。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "c-bi",
+   "platform": "Coursera",
+   "title": "Data Analysis and Visualization with Power BI",
+   "url": "https://www.coursera.org/learn/data-analysis-and-visualization-with-power-bi/",
+   "outline": "Power BI分析、建模、仪表板和报告发布。",
+   "application": "连接指标、过滤、可复算图表与行动报告。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "c-marketing",
+   "platform": "Coursera",
+   "title": "Assess for Success: Marketing Analytics and Measurement",
+   "url": "https://www.coursera.org/learn/assess-for-success/",
+   "outline": "营销测量、预算分配及绩效分析。",
+   "application": "模拟渠道预算和转化指标，不暗示课堂数据是真实商业数据。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "u-market",
+   "platform": "Udemy",
+   "title": "Game Marketing for Indie Games: Steam Wishlists and Launch",
+   "url": "https://www.udemy.com/course/game-marketing-for-indie-games-steam-wishlists-and-launch/",
+   "outline": "Steam商店页、愿望单、短视频及创作者传播、发布计划。",
+   "application": "作品中区分移动游戏活动、Steam发行与不同渠道目标。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "c-agile",
+   "platform": "Coursera",
+   "title": "Agile Project Management",
+   "url": "https://www.coursera.org/learn/agile-project-management/",
+   "outline": "敏捷理念、Scrum、目标、团队角色和交付迭代。",
+   "application": "将工作包转为可跟踪的Sprint任务和跨组交付门槛。",
+   "checkedAt": "2026-12-03"
+  },
+  {
+   "id": "c-plan",
+   "platform": "Coursera",
+   "title": "Project Planning: Putting It All Together",
+   "url": "https://www.coursera.org/learn/project-planning-google/",
+   "outline": "项目计划、估时、里程碑、风险管理及沟通。",
+   "application": "先范围、WBS、依赖、负责人，再风险计划和版本复盘。",
+   "checkedAt": "2026-12-03"
+  }
+ ],
+ "roleSources": {
+  "系统策划": [
+   "c-mech",
+   "d-design",
+   "u-f2p",
+   "d-uxprod"
+  ],
+  "数值策划": [
+   "u-f2p",
+   "c-intro",
+   "u-analytics",
+   "u-gas"
+  ],
+  "战斗策划": [
+   "c-mech",
+   "u-gas",
+   "u-rpg",
+   "u-bp"
+  ],
+  "关卡策划": [
+   "c-level",
+   "u-bp",
+   "u-pcg",
+   "d-uxprod"
+  ],
+  "玩法策划": [
+   "c-intro",
+   "c-mech",
+   "d-design",
+   "c-proto",
+   "c-unity"
+  ],
+  "任务策划": [
+   "d-narr",
+   "c-story",
+   "u-bp",
+   "u-writing"
+  ],
+  "剧情/文案策划": [
+   "d-narr",
+   "c-story",
+   "c-world",
+   "u-narr"
+  ],
+  "技术策划": [
+   "u-bp",
+   "u-gas",
+   "c-proto",
+   "u-engine",
+   "d-ue"
+  ],
+  "角色原画": [
+   "d-char",
+   "d-chardev",
+   "d-charanim",
+   "c-world"
+  ],
+  "场景原画": [
+   "d-set",
+   "d-paint",
+   "c-world",
+   "u-env"
+  ],
+  "3D角色": [
+   "d-3dchar",
+   "u-3dchar",
+   "u-3dcreature",
+   "d-rig"
+  ],
+  "3D场景/道具": [
+   "u-props",
+   "u-env",
+   "d-maya",
+   "u-pcg"
+  ],
+  "地编": [
+   "u-pcg",
+   "u-houdini",
+   "c-level",
+   "u-env"
+  ],
+  "灯光": [
+   "u-lumen",
+   "u-cine",
+   "c-visual",
+   "d-paint"
+  ],
+  "绑定": [
+   "d-rig",
+   "d-rigadv",
+   "d-maya",
+   "d-anim"
+  ],
+  "动画": [
+   "d-anim",
+   "c-visual",
+   "d-rig",
+   "u-cine"
+  ],
+  "特效": [
+   "u-niagara",
+   "u-vfx",
+   "u-shader",
+   "c-visual"
+  ],
+  "游戏UI/UX": [
+   "c-uxlow",
+   "c-uxhigh",
+   "c-uxfigma",
+   "u-gameui"
+  ],
+  "技术美术": [
+   "u-shader",
+   "u-houdini",
+   "u-niagara",
+   "u-engine",
+   "u-props"
+  ],
+  "客户端开发": [
+   "c-cpp",
+   "c-unity",
+   "u-bp",
+   "u-rpg",
+   "u-multi"
+  ],
+  "服务端开发": [
+   "u-multi",
+   "u-aws",
+   "u-websocket",
+   "c-sql"
+  ],
+  "引擎/工具开发": [
+   "u-engine",
+   "c-cpp",
+   "u-houdini",
+   "u-shader"
+  ],
+  "QA测试": [
+   "u-qa",
+   "u-qa2",
+   "c-test",
+   "d-uxprod"
+  ],
+  "游戏音频": [
+   "u-fmod",
+   "u-sfx",
+   "c-visual"
+  ],
+  "CG/过场动画": [
+   "d-storyboard",
+   "d-motion",
+   "u-cine",
+   "u-cine2",
+   "c-visual"
+  ],
+  "游戏数据分析": [
+   "u-analytics",
+   "c-sql",
+   "u-elastic",
+   "c-bi",
+   "c-marketing"
+  ],
+  "运营/发行": [
+   "u-f2p",
+   "u-market",
+   "c-marketing",
+   "u-analytics"
+  ],
+  "项目管理": [
+   "c-agile",
+   "c-plan",
+   "d-uxprod",
+   "d-design"
+  ]
+ },
+ "pathReview": [
+  {
+   "role": "系统策划",
+   "hours": 80,
+   "studioHours": 32,
+   "projectHours": 16,
+   "sequence": [
+    "用户与需求定位",
+    "核心循环与功能架构",
+    "规则与状态逻辑",
+    "系统交互",
+    "养成与资源配置",
+    "数据驱动实现",
+    "上线指标与测试",
+    "评审与交付"
+   ],
+   "audit": "对照机制系统、F2P经济及UX试玩大纲：用需求与循环验证作为入口，先规则/交互原型，再数据配置和上线验证。",
+   "deliverable": "完整系统需求文档、交互原型、配置表与可玩样例",
+   "project": {
+    "brief": "设计一个原创角色成长或背包系统",
+    "scope": "至少3个状态、2类异常、1组可调整配置",
+    "acceptance": "功能流程可点击或运行，字段与需求吻合，完成边界测试"
+   }
+  },
+  {
+   "role": "数值策划",
+   "hours": 80,
+   "studioHours": 32,
+   "projectHours": 16,
+   "sequence": [
+    "基线和成长曲线",
+    "概率与随机",
+    "战斗公式",
+    "资源经济",
+    "养成与付费边界",
+    "仿真与验证",
+    "策略与平衡",
+    "文档与复盘"
+   ],
+   "audit": "结合F2P经济、游戏规则和游戏分析大纲：基础曲线、概率、伤害和产消先行，仿真工具前置于最终策略平衡。",
+   "deliverable": "成长及经济平衡模型、战斗公式、模拟报告",
+   "project": {
+    "brief": "设计小型角色养成及战斗经济模型",
+    "scope": "至少5级成长、3种资源、2个变体策略",
+    "acceptance": "公式可复算、模拟可复现、明确平衡目标与极端场景"
+   }
+  },
+  {
+   "role": "战斗策划",
+   "hours": 96,
+   "studioHours": 40,
+   "projectHours": 24,
+   "sequence": [
+    "战斗体验拆解",
+    "3C设计",
+    "动作与状态",
+    "技能设计",
+    "战斗数值",
+    "打击反馈",
+    "敌人AI",
+    "战斗遭遇",
+    "测试与调优",
+    "专业交付"
+   ],
+   "audit": "对照3C与RPG战斗原型：先控制、状态、技能和判定，再数值/反馈、敌人行为与遭遇实测。",
+   "deliverable": "原创可玩战斗Demo、动作帧表、配置与评测记录",
+   "project": {
+    "brief": "设计一个原创单敌人动作战斗遭遇",
+    "scope": "一个可控角色、3种攻击行为与技能反馈",
+    "acceptance": "移动镜头、攻防和状态切换均可玩，保留试玩数据"
+   }
+  },
+  {
+   "role": "关卡策划",
+   "hours": 96,
+   "studioHours": 40,
+   "projectHours": 24,
+   "sequence": [
+    "关卡预制作",
+    "纸面布局和流程",
+    "空间尺度与白盒",
+    "空间阅读与引导",
+    "遭遇设计",
+    "谜题与任务",
+    "脚本与演出",
+    "用户试玩迭代",
+    "美术协同和性能",
+    "白盒交付和作品集"
+   ],
+   "audit": "吸收单人、多人及开放关卡的不同设计原则：类型比较→纸面地点路径→尺度白盒→引导/遭遇→盲测→美术协同。",
+   "deliverable": "完整可玩白盒关卡、布局与尺度表、至少两轮迭代及演示",
+   "project": {
+    "brief": "设计原创10分钟以内第三人称关卡",
+    "scope": "明确3个节奏节点、主路与可选支路、两轮试玩",
+    "acceptance": "白盒可走通；视线、尺度、引导及修改证据可核验"
+   }
+  },
+  {
+   "role": "玩法策划",
+   "hours": 80,
+   "studioHours": 32,
+   "projectHours": 16,
+   "sequence": [
+    "体验假设",
+    "核心循环",
+    "规则与策略",
+    "纸面原型",
+    "数字原型",
+    "玩法变体",
+    "可玩性验证",
+    "交付与复盘"
+   ],
+   "audit": "先纸面规则和设计假设，再Unity/UE数字原型；每一种机制变体都要有公平可比较的验证。",
+   "deliverable": "可玩原创玩法、规则文档及多轮试玩改进",
+   "project": {
+    "brief": "制作原创单机制小游戏",
+    "scope": "清晰胜负或完成条件、至少3种策略情境",
+    "acceptance": "不依赖口头说明能试玩，验证并修改至少一次"
+   }
+  },
+  {
+   "role": "任务策划",
+   "hours": 72,
+   "studioHours": 24,
+   "projectHours": 16,
+   "sequence": [
+    "需求与任务结构",
+    "任务状态",
+    "剧情和交互",
+    "脚本实现",
+    "多分支任务",
+    "验收与交付"
+   ],
+   "audit": "将叙事分支与引擎实现大纲结合，按任务目标、状态、对白、实现、双路径回归组织。",
+   "deliverable": "可玩的任务链、节点逻辑、对白及异常用例",
+   "project": {
+    "brief": "实现原创NPC任务链",
+    "scope": "至少3个节点、2条分支、可重入与失败处理",
+    "acceptance": "两条路径都可完成，状态与奖励无重复"
+   }
+  },
+  {
+   "role": "剧情/文案策划",
+   "hours": 72,
+   "studioHours": 24,
+   "projectHours": 16,
+   "sequence": [
+    "世界与角色",
+    "叙事结构与节拍",
+    "游戏文本与对白",
+    "分支互动",
+    "任务和制作协同",
+    "作品与复盘"
+   ],
+   "audit": "使用线性剧本、世界设定和交互小说的不同方法；文本ID、条件、任务、制作交接均需可复核。",
+   "deliverable": "互动叙事作品、角色小传、对白脚本和文本规范",
+   "project": {
+    "brief": "制作原创短篇互动叙事",
+    "scope": "两种角色语气、至少2条选择路径",
+    "acceptance": "剧情与变量一致，文本可读，记录玩家反馈"
+   }
+  },
+  {
+   "role": "技术策划",
+   "hours": 96,
+   "studioHours": 40,
+   "projectHours": 24,
+   "sequence": [
+    "策划技术接口",
+    "脚本基础",
+    "引擎逻辑",
+    "数据驱动",
+    "任务脚本与关卡",
+    "编辑器工具",
+    "可扩展性",
+    "工具链协同",
+    "异常与性能",
+    "交付与演示"
+   ],
+   "audit": "从脚本基础、蓝图组件、配置契约到工具自助化；需要可复用、可校验、可撤销。",
+   "deliverable": "配置驱动交互系统、编辑器工具、日志测试及文档",
+   "project": {
+    "brief": "实现配置驱动的活动或任务工具",
+    "scope": "不少于3个可调字段、错误提示、能复用",
+    "acceptance": "策划无需改代码完成调整，错误配置可检测"
+   }
+  },
+  {
+   "role": "角色原画",
+   "hours": 96,
+   "studioHours": 40,
+   "projectHours": 24,
+   "sequence": [
+    "视觉定位",
+    "剪影设计",
+    "人体与结构",
+    "服饰与职业",
+    "风格一致性",
+    "制作可行性",
+    "色彩与材质",
+    "面部与细节",
+    "三视图",
+    "作品集"
+   ],
+   "audit": "从设计参考、剪影和人体到身份、表情、风格与制作约束；三视图和分件作为实际岗位交付。",
+   "deliverable": "原创角色概念设定集、三视图、拆解及迭代过程",
+   "project": {
+    "brief": "设计原创可战斗的角色概念",
+    "scope": "剪影探索不少于3种、三视图、材质与分件",
+    "acceptance": "造型辨识度、结构一致、可向模型师交付"
+   }
+  },
+  {
+   "role": "场景原画",
+   "hours": 96,
+   "studioHours": 40,
+   "projectHours": 24,
+   "sequence": [
+    "主题与情绪",
+    "空间规划",
+    "透视与构图",
+    "灰模辅助",
+    "视觉叙事",
+    "明暗分组",
+    "色彩和光影",
+    "建筑与环境细节",
+    "引擎可行性",
+    "作品集"
+   ],
+   "audit": "用世界设计与场景概念大纲建立功能平面、构图、灰模、视觉叙事、明暗色光与制作标注。",
+   "deliverable": "原创场景概念设计、平面与光影稿、制作交付",
+   "project": {
+    "brief": "设计原创可探索的关卡场景",
+    "scope": "平面、3种构图、主视图、局部材质",
+    "acceptance": "空间层次可读、氛围统一、有制作标注"
+   }
+  },
+  {
+   "role": "3D角色",
+   "hours": 104,
+   "studioHours": 48,
+   "projectHours": 24,
+   "sequence": [
+    "资产定位",
+    "基础体块",
+    "高模雕刻",
+    "头发与配件",
+    "低模拓扑",
+    "骨骼变形检查",
+    "UV展开",
+    "烘焙",
+    "PBR材质",
+    "引擎导入",
+    "资产质量与性能",
+    "呈现与交付"
+   ],
+   "audit": "吸收完整游戏资产管线：高模和附件、低模布线、变形预检、UV、烘焙、材质、UE导入与预算。",
+   "deliverable": "引擎可用原创完整角色，模型、贴图、材质与规范",
+   "project": {
+    "brief": "制作原创单角色可用资产",
+    "scope": "明确模型预算、UV贴图、材质、基本变形",
+    "acceptance": "正确导入引擎、无明显烘焙或拓扑问题"
+   }
+  },
+  {
+   "role": "3D场景/道具",
+   "hours": 96,
+   "studioHours": 40,
+   "projectHours": 24,
+   "sequence": [
+    "场景规格",
+    "模块拆分",
+    "高低模",
+    "UV与贴图",
+    "材质设计",
+    "组装场景",
+    "场景细节",
+    "LOD与碰撞",
+    "优化与规范",
+    "交付与作品"
+   ],
+   "audit": "模块从规格、网格、UV与材质入手，先组装实机，再按实际场景处理LOD和碰撞。",
+   "deliverable": "可复用模块化场景套件及引擎资产",
+   "project": {
+    "brief": "制作原创模块化小场景套件",
+    "scope": "不少于5个模块、预算、碰撞、LOD",
+    "acceptance": "可重复组装、比例一致、性能证据完整"
+   }
+  },
+  {
+   "role": "地编",
+   "hours": 96,
+   "studioHours": 40,
+   "projectHours": 24,
+   "sequence": [
+    "场景目标与动线",
+    "地形搭建",
+    "模块化场景",
+    "兴趣点与叙事",
+    "碰撞导航",
+    "植被与自然",
+    "材质与色彩",
+    "光照配合",
+    "性能",
+    "作品交付"
+   ],
+   "audit": "先空间和路径、地形及可达性，再植被、材质、光照；将PCG和Houdini思路用于可复现规则及性能。",
+   "deliverable": "引擎中可漫游、可按预算交付的场景",
+   "project": {
+    "brief": "制作原创小型可漫游场景",
+    "scope": "可行走主路、3个兴趣点、角色尺度、预算",
+    "acceptance": "导航与碰撞正常，光色引导清晰"
+   }
+  },
+  {
+   "role": "灯光",
+   "hours": 80,
+   "studioHours": 32,
+   "projectHours": 16,
+   "sequence": [
+    "光照参考",
+    "曝光与色温",
+    "灯位和轮廓",
+    "空间场景",
+    "实时渲染",
+    "氛围与后期",
+    "性能优化",
+    "交付"
+   ],
+   "audit": "从参考、固定曝光、光源与空间入手，再Lumen和反射、后期及同机位性能对照。",
+   "deliverable": "不同情绪的可比较实时灯光方案",
+   "project": {
+    "brief": "为同一原创场景设计两种氛围",
+    "scope": "保持相同机位、记录曝光参数和帧耗",
+    "acceptance": "主次焦点清楚、情绪区别明显、预算有据"
+   }
+  },
+  {
+   "role": "绑定",
+   "hours": 96,
+   "studioHours": 40,
+   "projectHours": 24,
+   "sequence": [
+    "骨骼规划",
+    "FK与IK",
+    "控制器与约束",
+    "蒙皮权重",
+    "变形测试",
+    "面部与辅助",
+    "自动化入门",
+    "引擎导出",
+    "验收和维护",
+    "交付"
+   ],
+   "audit": "从Maya骨骼、FK/IK、控制器与权重开始；通过极限姿态、纠正变形和引擎重定向核验。",
+   "deliverable": "可动画、可导出的完整角色Rig",
+   "project": {
+    "brief": "制作一套原创双足角色绑定",
+    "scope": "控制器、IK/FK、基础权重、极限姿态",
+    "acceptance": "动画可操控、无明显关节拉扯、FBX可导出"
+   }
+  },
+  {
+   "role": "动画",
+   "hours": 96,
+   "studioHours": 40,
+   "projectHours": 24,
+   "sequence": [
+    "动作参考",
+    "身体力学",
+    "时序曲线",
+    "角色表演",
+    "移动循环",
+    "战斗动作",
+    "过渡与混合",
+    "动画实现",
+    "优化与质量",
+    "作品集"
+   ],
+   "audit": "参考课程的角色表演和曲线先于循环及复杂实现，提高从动作意图到引擎状态机的连贯性。",
+   "deliverable": "游戏可用动作集及状态机演示",
+   "project": {
+    "brief": "制作原创角色动作集",
+    "scope": "待机、移动、攻击、过渡",
+    "acceptance": "动作循环无明显脚滑，状态切换可用"
+   }
+  },
+  {
+   "role": "特效",
+   "hours": 96,
+   "studioHours": 40,
+   "projectHours": 24,
+   "sequence": [
+    "战斗信息",
+    "形状与剪影",
+    "材质和贴图",
+    "粒子系统",
+    "时序与层次",
+    "引擎触发",
+    "风格与变体",
+    "性能",
+    "协作和规范",
+    "作品集"
+   ],
+   "audit": "将材质/贴图前置于粒子制作，并把预警、命中与消散连接到技能判定、性能和回归。",
+   "deliverable": "可在引擎触发、具备可读性和预算证据的技能特效",
+   "project": {
+    "brief": "制作原创技能特效",
+    "scope": "预警、命中、消散三个阶段",
+    "acceptance": "范围与事件匹配、表现清晰、帧耗有对照"
+   }
+  },
+  {
+   "role": "游戏UI/UX",
+   "hours": 80,
+   "studioHours": 32,
+   "projectHours": 16,
+   "sequence": [
+    "用户任务",
+    "信息架构",
+    "线框和流程",
+    "原型测试",
+    "视觉规范",
+    "组件和状态",
+    "引擎适配",
+    "作品集"
+   ],
+   "audit": "UX任务、信息架构与低保真测试先于视觉精修；组件系统、状态、自适应和引擎适配在后。",
+   "deliverable": "可点击游戏界面、组件库、引擎原型与可用性证据",
+   "project": {
+    "brief": "为原创游戏设计角色养成或商店界面",
+    "scope": "错误、空态、主流程、组件、两种屏幕比例",
+    "acceptance": "实现关键路径并执行同伴可用性测试"
+   }
+  },
+  {
+   "role": "技术美术",
+   "hours": 104,
+   "studioHours": 48,
+   "projectHours": 24,
+   "sequence": [
+    "实时渲染流程",
+    "图形数学",
+    "PBR和材质",
+    "Shader基础",
+    "风格化表现",
+    "引擎导入管线",
+    "资源预算",
+    "脚本工具",
+    "渲染诊断",
+    "特效与动画协同",
+    "工具可用性",
+    "交付与复盘"
+   ],
+   "audit": "图形数学和PBR前置，Shader与风格化→导入管线和资源预算→工具脚本→渲染诊断；以可重用样例和量化证据验证。",
+   "deliverable": "Shader效果、效率工具、引擎集成及量化优化",
+   "project": {
+    "brief": "实现原创可调Shader及批量资产工具",
+    "scope": "一类可调效果、错误校验、性能基线",
+    "acceptance": "工具能复用，效果可运行，有量化前后对照"
+   }
+  },
+  {
+   "role": "客户端开发",
+   "hours": 104,
+   "studioHours": 48,
+   "projectHours": 24,
+   "sequence": [
+    "项目与C++/C#基础",
+    "面向对象与数据结构",
+    "游戏循环与时间",
+    "输入和移动",
+    "状态和技能",
+    "AI和逻辑",
+    "UI和数据",
+    "资源加载",
+    "网络基础",
+    "内存与性能",
+    "工程化与回归",
+    "技术答辩"
+   ],
+   "audit": "语言、工程、组件和游戏循环先行，接入输入/状态、AI、UI/数据与资源，最后联机、性能和回归。",
+   "deliverable": "可运行游戏工程、核心模块源码、性能与测试记录",
+   "project": {
+    "brief": "实现原创小型游戏核心模块",
+    "scope": "输入、状态、AI、存储或UI；明确边界",
+    "acceptance": "工程可运行，源码可读、关键测试通过"
+   }
+  },
+  {
+   "role": "服务端开发",
+   "hours": 104,
+   "studioHours": 48,
+   "projectHours": 24,
+   "sequence": [
+    "语言与服务基础",
+    "网络通信",
+    "并发控制",
+    "数据库",
+    "游戏会话",
+    "权威状态与同步",
+    "匹配与排行",
+    "安全与输入验证",
+    "部署与监控",
+    "负载和性能",
+    "端到端联调",
+    "交付与答辩"
+   ],
+   "audit": "网络、并发控制、数据一致性先于房间、同步和匹配；部署与压测使用本地模拟环境。",
+   "deliverable": "小型多人游戏服务、协议和数据持久化、压测报告",
+   "project": {
+    "brief": "搭建原创小型多人房间服务",
+    "scope": "连接、房间、同步、断线重连与数据持久化",
+    "acceptance": "两个客户端可联通，压测记录和错误恢复完整"
+   }
+  },
+  {
+   "role": "引擎/工具开发",
+   "hours": 104,
+   "studioHours": 48,
+   "projectHours": 24,
+   "sequence": [
+    "C++工程基础",
+    "构建与CI",
+    "游戏引擎架构",
+    "图形数学",
+    "渲染基础",
+    "引擎扩展",
+    "数据与资产管线",
+    "编辑器工具",
+    "程序化生产",
+    "性能诊断",
+    "兼容性和维护",
+    "项目交付"
+   ],
+   "audit": "C++构建/测试、架构和数学渲染先于插件和数据管线；对效率和性能记录基线。",
+   "deliverable": "可复用引擎功能或编辑器插件、测试和量化效率证据",
+   "project": {
+    "brief": "制作引擎编辑器小工具或性能优化案例",
+    "scope": "可安装插件或工具、可复现实例、日志",
+    "acceptance": "效率或性能可测，正确处理无效输入"
+   }
+  },
+  {
+   "role": "QA测试",
+   "hours": 72,
+   "studioHours": 24,
+   "projectHours": 16,
+   "sequence": [
+    "需求与风险",
+    "用例设计",
+    "缺陷复现",
+    "回归与版本",
+    "自动化入门",
+    "质量评审"
+   ],
+   "audit": "先风险和覆盖、可复现缺陷与回归，再自动化；重点交付用例、证据、质量门槛和缺陷数据。",
+   "deliverable": "可追溯的游戏测试计划、缺陷报告、自动化小样与质量总结",
+   "project": {
+    "brief": "对原创或授权Demo建立测试体系",
+    "scope": "业务流程、边界、优先级、自动化样例",
+    "acceptance": "复现证据完整、回归与风险清晰"
+   }
+  },
+  {
+   "role": "游戏音频",
+   "hours": 80,
+   "studioHours": 32,
+   "projectHours": 16,
+   "sequence": [
+    "声音定位",
+    "采集与剪辑",
+    "反馈音效",
+    "混音与空间",
+    "音乐与循环",
+    "中间件事件",
+    "引擎集成",
+    "听感与交付"
+   ],
+   "audit": "从DAW采录剪辑、反馈、混音、音乐循环进入中间件事件及引擎集成；对照听感和授权。",
+   "deliverable": "可触发的游戏互动音频工程、音效素材与听感测试",
+   "project": {
+    "brief": "制作原创交互音频小场景",
+    "scope": "3种触发、一个循环、空间声源、素材授权",
+    "acceptance": "事件与动作同步，听感一致、无明显爆音"
+   }
+  },
+  {
+   "role": "CG/过场动画",
+   "hours": 96,
+   "studioHours": 40,
+   "projectHours": 24,
+   "sequence": [
+    "剧本与目标",
+    "分镜",
+    "Animatic",
+    "场景与机位",
+    "角色表演",
+    "镜头动画",
+    "灯光和材质",
+    "剪辑与音频",
+    "实时渲染与性能",
+    "交付"
+   ],
+   "audit": "锁定剧本/分镜/Animatic，再灰模机位、表演、Sequencer、灯光、音频及渲染；低分辨率先验。",
+   "deliverable": "完整原创实时过场、分镜、Animatic及源工程",
+   "project": {
+    "brief": "制作原创30–60秒实时过场",
+    "scope": "镜头分镜、Animatic、角色表演、成片",
+    "acceptance": "叙事可理解，镜头连续、源工程可核验"
+   }
+  },
+  {
+   "role": "游戏数据分析",
+   "hours": 80,
+   "studioHours": 32,
+   "projectHours": 16,
+   "sequence": [
+    "指标与口径",
+    "SQL基础",
+    "数据清洗",
+    "留存与漏斗",
+    "付费与渠道",
+    "实验设计",
+    "可视化与报告",
+    "教研实战"
+   ],
+   "audit": "从指标定义和SQL基础进入Pandas清洗、留存漏斗、付费与分群、实验和BI看板。",
+   "deliverable": "可复现SQL/Python分析、游戏指标看板与实验建议",
+   "project": {
+    "brief": "分析虚构游戏日志数据并设计实验",
+    "scope": "数据清洗、留存、漏斗及分群、指标字典",
+    "acceptance": "SQL和分析可复现，建议基于证据而非猜测"
+   }
+  },
+  {
+   "role": "运营/发行",
+   "hours": 72,
+   "studioHours": 24,
+   "projectHours": 16,
+   "sequence": [
+    "产品与用户",
+    "用户与社区",
+    "版本与活动",
+    "市场与内容",
+    "投放与数据",
+    "交付与复盘"
+   ],
+   "audit": "理解产品和社群之后设计活动与市场传播；区分手游运营和Steam单机发行，模拟预算及效果测量。",
+   "deliverable": "面向目标游戏的版本运营、推广和效果验证方案",
+   "project": {
+    "brief": "为原创游戏制定一次版本运营方案",
+    "scope": "产品用户目标、渠道、内容、活动及指标",
+    "acceptance": "目标与预算可核算，含效果验证与风险"
+   }
+  },
+  {
+   "role": "项目管理",
+   "hours": 72,
+   "studioHours": 24,
+   "projectHours": 16,
+   "sequence": [
+    "项目目标和约束",
+    "工作分解和排期",
+    "沟通和协作",
+    "风险与进度",
+    "变更与质量",
+    "复盘与交付"
+   ],
+   "audit": "项目范围、工作分解、沟通机制早于风险、变更与质量；在每次评审留下可验收证据。",
+   "deliverable": "研发项目WBS、版本计划、风险与验收体系",
+   "project": {
+    "brief": "为原创小型研发项目建立制作计划",
+    "scope": "范围、WBS、依赖、风险、里程碑、变更",
+    "acceptance": "计划可执行，明确负责人、完成定义和复盘"
+   }
+  }
+ ],
+ "validation": {
+  "lessonCount": 1688,
+  "independentProfiles": 278,
+  "projectTracks": 28,
+  "assessment": "每课时介绍、软件功能、4段60分钟活动、产出文件与验收"
+ },
+ "qa": {
+  "total": 1688,
+  "byStage": {
+   "公共基础": 24,
+   "专业基础": 64,
+   "岗位专项": 1024,
+   "就业实战": 576
+  },
+  "uniqueTasks": 1553,
+  "uniqueFunctions": 1350,
+  "sourceCount": 64,
+  "associations": 117,
+  "platforms": {
+   "Coursera": 18,
+   "Domestika": 16,
+   "Udemy": 30
+  }
+ }
+}
