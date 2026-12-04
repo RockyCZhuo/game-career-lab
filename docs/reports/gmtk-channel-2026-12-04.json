@@ -1,0 +1,4373 @@
+{
+  "source": "https://www.youtube.com/@GMTK/videos",
+  "channel": "Game Maker's Toolkit",
+  "channelId": "UCqJ-Xo29CKyLTjn6z2XwYAw",
+  "checkedAt": "2026-12-04",
+  "headerPublicCount": 238,
+  "unique": 238,
+  "pages": 8,
+  "complete": true,
+  "status": "官方 Videos 分栏逐页核验至末尾，频道标示的公开视频数与去重结果一致。频道当前未显示独立 Shorts 或 Live 分栏。",
+  "scope": "官方频道公开目录；不含私人、隐藏、删除或未列出的视频。不宣称全部逐条观看或进行字幕/逐字稿精读。中文导读为基于官方标题与视频主题的原创学习切入点；已有精选导读独立保留。",
+  "channelTabs": [
+    "Home",
+    "Videos",
+    "Shows",
+    "Playlists",
+    "Posts"
+  ],
+  "otherTabs": {
+    "shorts": "访问 /shorts 返回频道 Home，频道没有独立 Shorts 分栏；不将主页推荐重复计入。",
+    "streams": "访问 /streams 返回频道 Home，频道没有独立 Live 分栏；不将主页推荐重复计入。",
+    "uploads": "公开上传播放列表提供交叉核验，但仅以 Videos 的完整分页、频道总量作为完整性依据。"
+  },
+  "checkedAtUTC": "2026-12-04T09:27:01.764Z",
+  "completedAtUTC": "2026-12-04T09:27:24.138Z",
+  "pageAudit": [
+    {
+      "page": 1,
+      "items": 31,
+      "videoCount": 30,
+      "newCount": 30,
+      "continuations": 1
+    },
+    {
+      "page": 2,
+      "items": 31,
+      "videoCount": 30,
+      "newCount": 30,
+      "continuations": 1
+    },
+    {
+      "page": 3,
+      "items": 31,
+      "videoCount": 30,
+      "newCount": 30,
+      "continuations": 1
+    },
+    {
+      "page": 4,
+      "items": 31,
+      "videoCount": 30,
+      "newCount": 30,
+      "continuations": 1
+    },
+    {
+      "page": 5,
+      "items": 31,
+      "videoCount": 30,
+      "newCount": 30,
+      "continuations": 1
+    },
+    {
+      "page": 6,
+      "items": 31,
+      "videoCount": 30,
+      "newCount": 30,
+      "continuations": 1
+    },
+    {
+      "page": 7,
+      "items": 31,
+      "videoCount": 30,
+      "newCount": 30,
+      "continuations": 1
+    },
+    {
+      "page": 8,
+      "items": 28,
+      "videoCount": 28,
+      "newCount": 28,
+      "continuations": 0
+    }
+  ],
+  "first": "Dbgdi7BzMR0",
+  "last": "b0gvM4q2hdI",
+  "rows": [
+    {
+      "id": "Dbgdi7BzMR0",
+      "title": "The History of Every Video Game Genre",
+      "duration": "2:18:38",
+      "published": "1mo ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "G"
+      ],
+      "guide": "游戏类型发展史：对照平台、机制和市场变化，建立类型演化时间轴",
+      "source": "https://www.youtube.com/watch?v=Dbgdi7BzMR0",
+      "officialMetadata": [
+        "1.3M",
+        "1mo ago"
+      ]
+    },
+    {
+      "id": "awegilW3DTc",
+      "title": "My Favourite Games From GMTK Game Jam 2026",
+      "duration": "20:50",
+      "published": "3mo ago",
+      "kind": "videos",
+      "series": "GMTK Game Jam / 创作挑战",
+      "codes": [
+        "J",
+        "P"
+      ],
+      "guide": "2026 Game Jam 参赛作品：观察倒计时主题如何转化成不同规则与时间压力",
+      "source": "https://www.youtube.com/watch?v=awegilW3DTc",
+      "officialMetadata": [
+        "479K",
+        "3mo ago"
+      ]
+    },
+    {
+      "id": "JFG0GMCMLgs",
+      "title": "Word Play is now available on iOS!",
+      "duration": "2:19",
+      "published": "4mo ago",
+      "kind": "videos",
+      "series": "独立游戏开发与发布",
+      "codes": [
+        "O"
+      ],
+      "guide": "Word Play iOS 发行动态：了解独立游戏移动端上线公告与渠道定位",
+      "source": "https://www.youtube.com/watch?v=JFG0GMCMLgs",
+      "officialMetadata": [
+        "28K",
+        "4mo ago"
+      ]
+    },
+    {
+      "id": "usF4cpcxbZc",
+      "title": "100 Steam Games that started life during GMTK Game Jam",
+      "duration": "29:53",
+      "published": "4mo ago",
+      "kind": "videos",
+      "series": "GMTK Game Jam / 创作挑战",
+      "codes": [
+        "J",
+        "O"
+      ],
+      "guide": "从 Game Jam 到 Steam：分析短期原型后续商业化、范围扩大与产品完成度",
+      "source": "https://www.youtube.com/watch?v=usF4cpcxbZc",
+      "officialMetadata": [
+        "259K",
+        "4mo ago"
+      ]
+    },
+    {
+      "id": "n1cd1FhVAWY",
+      "title": "How I Coded the Perks in my Roguelike",
+      "duration": "12:30",
+      "published": "5mo ago",
+      "kind": "videos",
+      "series": "工具与交互实践",
+      "codes": [
+        "E",
+        "S",
+        "N"
+      ],
+      "guide": "Roguelike 增益编程：观察效果模块、触发条件、数据驱动配置与组合边界",
+      "source": "https://www.youtube.com/watch?v=n1cd1FhVAWY",
+      "officialMetadata": [
+        "101K",
+        "5mo ago"
+      ]
+    },
+    {
+      "id": "NlAFWaa9UQo",
+      "title": "The Secrets Behind THAT Cyberpunk 2077 Montage",
+      "duration": "9:45",
+      "published": "6mo ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "T",
+        "V"
+      ],
+      "guide": "赛博朋克2077蒙太奇：关注镜头、时间压缩、表演与叙事信息的组织",
+      "source": "https://www.youtube.com/watch?v=NlAFWaa9UQo",
+      "officialMetadata": [
+        "285K",
+        "6mo ago"
+      ]
+    },
+    {
+      "id": "cIbCxbrBCys",
+      "title": "How Rockstar fit an entire city into PlayStation 2 memory",
+      "duration": "25:43",
+      "published": "6mo ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "E",
+        "L"
+      ],
+      "guide": "GTA III 内存与城市流式加载：关注资源预算、分区、加载时机及可见性",
+      "source": "https://www.youtube.com/watch?v=cIbCxbrBCys",
+      "officialMetadata": [
+        "1.8M",
+        "6mo ago"
+      ]
+    },
+    {
+      "id": "MILJzR0x3IY",
+      "title": "Has Zelda Changed Forever?",
+      "duration": "22:28",
+      "published": "8mo ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "L",
+        "G"
+      ],
+      "guide": "塞尔达系列设计变化：比较传统地牢结构与开放世界探索框架",
+      "source": "https://www.youtube.com/watch?v=MILJzR0x3IY",
+      "officialMetadata": [
+        "393K",
+        "8mo ago"
+      ]
+    },
+    {
+      "id": "l7xXW0EbK4g",
+      "title": "The World Design of Hollow Knight: Silksong",
+      "duration": "1:05:51",
+      "published": "11mo ago",
+      "kind": "videos",
+      "series": "Boss Keys / 世界与地牢",
+      "codes": [
+        "L"
+      ],
+      "guide": "空洞骑士：丝之歌世界结构：绘制区域连接、能力门、分叉及回访路线",
+      "source": "https://www.youtube.com/watch?v=l7xXW0EbK4g",
+      "officialMetadata": [
+        "791K",
+        "11mo ago"
+      ]
+    },
+    {
+      "id": "8tHJgtbj6rs",
+      "title": "What's the Point of Prototyping?",
+      "duration": "17:02",
+      "published": "1y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "P",
+        "S"
+      ],
+      "guide": "原型为何重要：区分待验证假设、最快可用测试和最终产品制作",
+      "source": "https://www.youtube.com/watch?v=8tHJgtbj6rs",
+      "officialMetadata": [
+        "372K",
+        "1y ago"
+      ]
+    },
+    {
+      "id": "JZ9GRFD-mSc",
+      "title": "How Games Do Destruction",
+      "duration": "19:08",
+      "published": "1y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "E",
+        "C"
+      ],
+      "guide": "破坏系统：观察破坏反馈、碰撞规则、材质和性能成本",
+      "source": "https://www.youtube.com/watch?v=JZ9GRFD-mSc",
+      "officialMetadata": [
+        "569K",
+        "1y ago"
+      ]
+    },
+    {
+      "id": "Ip5pYl-MuYs",
+      "title": "What's The Point Of Hard Games, Anyway?",
+      "duration": "12:22",
+      "published": "1y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "N",
+        "C"
+      ],
+      "guide": "高难度设计意义：区分挑战、惩罚、学习机会与拒绝玩家的障碍",
+      "source": "https://www.youtube.com/watch?v=Ip5pYl-MuYs",
+      "officialMetadata": [
+        "761K",
+        "1y ago"
+      ]
+    },
+    {
+      "id": "kG3LWpuiLqg",
+      "title": "My Favourite Games from GMTK Game Jam 2025",
+      "duration": "21:22",
+      "published": "1y ago",
+      "kind": "videos",
+      "series": "GMTK Game Jam / 创作挑战",
+      "codes": [
+        "J"
+      ],
+      "guide": "2025 Game Jam 作品：比较统一主题下规则创新、信息清晰度与原型完成度",
+      "source": "https://www.youtube.com/watch?v=kG3LWpuiLqg",
+      "officialMetadata": [
+        "595K",
+        "1y ago"
+      ]
+    },
+    {
+      "id": "lgG_vfbDPeo",
+      "title": "I've waited my whole life for this",
+      "duration": "1:38",
+      "published": "1y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "P"
+      ],
+      "guide": "创作者个人动态：从创作目标与经历思考独立研发的里程碑，具体内容以视频为准",
+      "source": "https://www.youtube.com/watch?v=lgG_vfbDPeo",
+      "officialMetadata": [
+        "120K",
+        "1y ago"
+      ]
+    },
+    {
+      "id": "uuXrwA9nzM8",
+      "title": "How I Made Word Play",
+      "duration": "18:03",
+      "published": "1y ago",
+      "kind": "videos",
+      "series": "独立游戏开发与发布",
+      "codes": [
+        "P",
+        "S"
+      ],
+      "guide": "Word Play 制作复盘：关注词语机制、原型迭代与范围决策",
+      "source": "https://www.youtube.com/watch?v=uuXrwA9nzM8",
+      "officialMetadata": [
+        "175K",
+        "1y ago"
+      ]
+    },
+    {
+      "id": "chWr87u3Gdc",
+      "title": "Word Play Trailer - Out Now!",
+      "duration": "1:04",
+      "published": "1y ago",
+      "kind": "videos",
+      "series": "独立游戏开发与发布",
+      "codes": [
+        "O"
+      ],
+      "guide": "Word Play 发布预告：识别商店宣传材料如何表达核心玩法与产品卖点",
+      "source": "https://www.youtube.com/watch?v=chWr87u3Gdc",
+      "officialMetadata": [
+        "63K",
+        "1y ago"
+      ]
+    },
+    {
+      "id": "29kb8ouCGLA",
+      "title": "How I got my demo ready for Steam Next Fest",
+      "duration": "12:00",
+      "published": "1y ago",
+      "kind": "videos",
+      "series": "独立游戏开发与发布",
+      "codes": [
+        "O",
+        "P"
+      ],
+      "guide": "Steam新品节 Demo 准备：观察首段体验、反馈收集、版本范围与发布检查",
+      "source": "https://www.youtube.com/watch?v=29kb8ouCGLA",
+      "officialMetadata": [
+        "106K",
+        "1y ago"
+      ]
+    },
+    {
+      "id": "SHZpaNdpJWo",
+      "title": "Let's Play Word Play!",
+      "duration": "41:42",
+      "published": "1y ago",
+      "kind": "videos",
+      "series": "独立游戏开发与发布",
+      "codes": [
+        "S"
+      ],
+      "guide": "Word Play 实机演示：记录词语选择、资源、反馈和多局决策变化",
+      "source": "https://www.youtube.com/watch?v=SHZpaNdpJWo",
+      "officialMetadata": [
+        "148K",
+        "1y ago"
+      ]
+    },
+    {
+      "id": "MHKRWmfcMBw",
+      "title": "Sorry I stopped posting, but I made another game",
+      "duration": "15:42",
+      "published": "1y ago",
+      "kind": "videos",
+      "series": "独立游戏开发与发布",
+      "codes": [
+        "P"
+      ],
+      "guide": "独立开发新作动态：观察开发时间投入、内容产出与创作者取舍",
+      "source": "https://www.youtube.com/watch?v=MHKRWmfcMBw",
+      "officialMetadata": [
+        "398K",
+        "1y ago"
+      ]
+    },
+    {
+      "id": "9K7zYN6_-2I",
+      "title": "Blue Prince: Can a random puzzle game actually work?",
+      "duration": "13:32",
+      "published": "1y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "Q",
+        "N"
+      ],
+      "guide": "Blue Prince 随机谜题：关注随机结构与线索可用性、可解性和失败恢复",
+      "source": "https://www.youtube.com/watch?v=9K7zYN6_-2I",
+      "officialMetadata": [
+        "359K",
+        "1y ago"
+      ]
+    },
+    {
+      "id": "qywq_1GVIGI",
+      "title": "Why Monolith Mattered",
+      "duration": "11:44",
+      "published": "1y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "G",
+        "H"
+      ],
+      "guide": "Monolith 工作室历史：研究工作室代表作品与设计创新的行业背景",
+      "source": "https://www.youtube.com/watch?v=qywq_1GVIGI",
+      "officialMetadata": [
+        "319K",
+        "1y ago"
+      ]
+    },
+    {
+      "id": "0m60QbT85Tc",
+      "title": "How to find amazing game ideas",
+      "duration": "27:09",
+      "published": "1y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "P",
+        "S"
+      ],
+      "guide": "游戏创意寻找方法：区分灵感来源、可实现性与可测试核心机制",
+      "source": "https://www.youtube.com/watch?v=0m60QbT85Tc",
+      "officialMetadata": [
+        "1M",
+        "1y ago"
+      ]
+    },
+    {
+      "id": "e4vsgC41bYg",
+      "title": "Can I fix Zelda's UI using Unity?",
+      "duration": "24:00",
+      "published": "1y ago",
+      "kind": "videos",
+      "series": "工具与交互实践",
+      "codes": [
+        "U",
+        "E"
+      ],
+      "guide": "用 Unity 改进塞尔达 UI：拆分交互、信息层级、布局与可运行原型",
+      "source": "https://www.youtube.com/watch?v=e4vsgC41bYg",
+      "officialMetadata": [
+        "537K",
+        "1y ago"
+      ]
+    },
+    {
+      "id": "-Bn-7bbuucA",
+      "title": "A detective demo inspired by Geoguessr",
+      "duration": "5:55",
+      "published": "1y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "Q",
+        "T",
+        "P"
+      ],
+      "guide": "受 GeoGuessr 启发的侦探 Demo：观察线索、空间推理和原型验证",
+      "source": "https://www.youtube.com/watch?v=-Bn-7bbuucA",
+      "officialMetadata": [
+        "165K",
+        "1y ago"
+      ]
+    },
+    {
+      "id": "_TjTBE9ii8k",
+      "title": "How a Super Smash Bros. Fighter is Designed",
+      "duration": "27:05",
+      "published": "1y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "C",
+        "V"
+      ],
+      "guide": "大乱斗角色设计：分析角色动作、差异化招式、反制与表现可读性",
+      "source": "https://www.youtube.com/watch?v=_TjTBE9ii8k",
+      "officialMetadata": [
+        "397K",
+        "1y ago"
+      ]
+    },
+    {
+      "id": "5ycSvC0ZM0k",
+      "title": "What it's like to release a game on Steam",
+      "duration": "39:50",
+      "published": "1y ago",
+      "kind": "videos",
+      "series": "独立游戏开发与发布",
+      "codes": [
+        "O",
+        "P"
+      ],
+      "guide": "Steam 独立游戏发行经历：关注上线流程、商店、反馈与制作风险",
+      "source": "https://www.youtube.com/watch?v=5ycSvC0ZM0k",
+      "officialMetadata": [
+        "529K",
+        "1y ago"
+      ]
+    },
+    {
+      "id": "dWe1pm5zbPw",
+      "title": "I made a game about magnets (Developing 16)",
+      "duration": "8:54",
+      "published": "2y ago",
+      "kind": "videos",
+      "series": "Developing / 独立游戏研发",
+      "codes": [
+        "P",
+        "Q",
+        "S"
+      ],
+      "guide": "磁铁解谜项目开发总结：对照原型机制与最终作品的演变",
+      "source": "https://www.youtube.com/watch?v=dWe1pm5zbPw",
+      "officialMetadata": [
+        "182K",
+        "2y ago"
+      ]
+    },
+    {
+      "id": "Cm2_drGLGbc",
+      "title": "10 Game Design Lessons from 10 Years of GMTK",
+      "duration": "15:38",
+      "published": "2y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "P",
+        "S"
+      ],
+      "guide": "十年游戏设计经验回顾：从多个案例整理可复用的设计方法与反例",
+      "source": "https://www.youtube.com/watch?v=Cm2_drGLGbc",
+      "officialMetadata": [
+        "424K",
+        "2y ago"
+      ]
+    },
+    {
+      "id": "ilnq1ZNmhoM",
+      "title": "What Makes a Game Feel Mysterious?",
+      "duration": "29:37",
+      "published": "2y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "T",
+        "Q",
+        "L"
+      ],
+      "guide": "神秘感设计：观察信息揭示、不确定性、环境线索与玩家推理",
+      "source": "https://www.youtube.com/watch?v=ilnq1ZNmhoM",
+      "officialMetadata": [
+        "854K",
+        "2y ago"
+      ]
+    },
+    {
+      "id": "gqCAeFjB8Uo",
+      "title": "The Best Games from GMTK Game Jam 2024",
+      "duration": "23:45",
+      "published": "2y ago",
+      "kind": "videos",
+      "series": "GMTK Game Jam / 创作挑战",
+      "codes": [
+        "J"
+      ],
+      "guide": "2024 Game Jam 作品：比较主题转译、原型规模与玩法说明",
+      "source": "https://www.youtube.com/watch?v=gqCAeFjB8Uo",
+      "officialMetadata": [
+        "1M",
+        "2y ago"
+      ]
+    },
+    {
+      "id": "rIUkuB4WLss",
+      "title": "The hardest thing about finishing a game (Developing 15)",
+      "duration": "13:01",
+      "published": "2y ago",
+      "kind": "videos",
+      "series": "Developing / 独立游戏研发",
+      "codes": [
+        "P"
+      ],
+      "guide": "独立游戏完成阶段难题：思考内容收尾、质量门槛和范围控制",
+      "source": "https://www.youtube.com/watch?v=rIUkuB4WLss",
+      "officialMetadata": [
+        "329K",
+        "2y ago"
+      ]
+    },
+    {
+      "id": "1aB23SbsZa4",
+      "title": "Was Steam Next Fest worth it? (Developing 14)",
+      "duration": "24:01",
+      "published": "2y ago",
+      "kind": "videos",
+      "series": "Developing / 独立游戏研发",
+      "codes": [
+        "O",
+        "P"
+      ],
+      "guide": "Steam新品节效果复盘：区分可观察玩家反馈与无法仅靠曝光解释的结果",
+      "source": "https://www.youtube.com/watch?v=1aB23SbsZa4",
+      "officialMetadata": [
+        "329K",
+        "2y ago"
+      ]
+    },
+    {
+      "id": "VD9TX9qGQOo",
+      "title": "An excellent block-pushing puzzler on an open ocean",
+      "duration": "7:00",
+      "published": "2y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "Q",
+        "L"
+      ],
+      "guide": "海上推箱谜题：观察空间连通性、物件移动限制与解法可读性",
+      "source": "https://www.youtube.com/watch?v=VD9TX9qGQOo",
+      "officialMetadata": [
+        "199K",
+        "2y ago"
+      ]
+    },
+    {
+      "id": "gWNXGfXOrro",
+      "title": "The 100 Games That Taught Me Game Design",
+      "duration": "2:13:14",
+      "published": "2y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "G"
+      ],
+      "guide": "百款游戏设计学习回顾：按机制、类型和体验主题建立个人案例索引",
+      "source": "https://www.youtube.com/watch?v=gWNXGfXOrro",
+      "officialMetadata": [
+        "2.5M",
+        "2y ago"
+      ]
+    },
+    {
+      "id": "zk3S3o1qOHo",
+      "title": "Balatro's 'Cursed' Design Problem",
+      "duration": "13:31",
+      "published": "2y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "S",
+        "N"
+      ],
+      "guide": "Balatro 设计难题：观察规则协同、组合上限与策略失衡",
+      "source": "https://www.youtube.com/watch?v=zk3S3o1qOHo",
+      "officialMetadata": [
+        "1.2M",
+        "2y ago"
+      ]
+    },
+    {
+      "id": "UlzgvZqig40",
+      "title": "I just changed my entire game (Developing 13)",
+      "duration": "15:24",
+      "published": "2y ago",
+      "kind": "videos",
+      "series": "Developing / 独立游戏研发",
+      "codes": [
+        "P",
+        "S"
+      ],
+      "guide": "独立游戏重大改版：研究何时放弃已有方案、如何验证新方向",
+      "source": "https://www.youtube.com/watch?v=UlzgvZqig40",
+      "officialMetadata": [
+        "392K",
+        "2y ago"
+      ]
+    },
+    {
+      "id": "71MzN_vYEgo",
+      "title": "Get Mind Over Magnet on Steam!",
+      "duration": "1:15",
+      "published": "2y ago",
+      "kind": "videos",
+      "series": "独立游戏开发与发布",
+      "codes": [
+        "O"
+      ],
+      "guide": "Mind Over Magnet Steam 上线材料：分析产品定位与首要体验卖点",
+      "source": "https://www.youtube.com/watch?v=71MzN_vYEgo",
+      "officialMetadata": [
+        "147K",
+        "2y ago"
+      ]
+    },
+    {
+      "id": "tYk0BS84ItY",
+      "title": "Why Spec Ops: The Line Mattered",
+      "duration": "11:41",
+      "published": "2y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "T",
+        "G"
+      ],
+      "guide": "Spec Ops: The Line：比较机制、玩家行为和战争题材叙事表达",
+      "source": "https://www.youtube.com/watch?v=tYk0BS84ItY",
+      "officialMetadata": [
+        "613K",
+        "2y ago"
+      ]
+    },
+    {
+      "id": "gkvyYTSKTQY",
+      "title": "Super Mario's Invisible Difficulty Settings",
+      "duration": "29:16",
+      "published": "2y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "N",
+        "Q"
+      ],
+      "guide": "马里奥的隐性难度调节：观察系统如何依据表现调整挑战与帮助",
+      "source": "https://www.youtube.com/watch?v=gkvyYTSKTQY",
+      "officialMetadata": [
+        "1.6M",
+        "2y ago"
+      ]
+    },
+    {
+      "id": "GtYDhcVTNxo",
+      "title": "How Jusant Makes Rock-Climbing More Immersive",
+      "duration": "19:12",
+      "published": "2y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "C",
+        "V",
+        "L"
+      ],
+      "guide": "Jusant 攀爬沉浸感：关注输入、耐力、动画反馈、环境路径和身体感",
+      "source": "https://www.youtube.com/watch?v=GtYDhcVTNxo",
+      "officialMetadata": [
+        "684K",
+        "2y ago"
+      ]
+    },
+    {
+      "id": "n8bqjpq0MIw",
+      "title": "How I polished my indie magnet puzzle game (Developing 12)",
+      "duration": "16:53",
+      "published": "2y ago",
+      "kind": "videos",
+      "series": "Developing / 独立游戏研发",
+      "codes": [
+        "P",
+        "Q",
+        "U"
+      ],
+      "guide": "独立磁铁游戏打磨：观察关卡、反馈与交互细节的最终质量检查",
+      "source": "https://www.youtube.com/watch?v=n8bqjpq0MIw",
+      "officialMetadata": [
+        "291K",
+        "2y ago"
+      ]
+    },
+    {
+      "id": "B6auN-GIUeM",
+      "title": "The one thing you need to finish your game (Developing 11)",
+      "duration": "16:31",
+      "published": "3y ago",
+      "kind": "videos",
+      "series": "Developing / 独立游戏研发",
+      "codes": [
+        "P"
+      ],
+      "guide": "完成游戏的关键条件：研究任务收敛、目标和开发决策",
+      "source": "https://www.youtube.com/watch?v=B6auN-GIUeM",
+      "officialMetadata": [
+        "354K",
+        "3y ago"
+      ]
+    },
+    {
+      "id": "2ZYAew_4tsc",
+      "title": "A puzzle game where your tools are completely random",
+      "duration": "7:23",
+      "published": "3y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "Q",
+        "N"
+      ],
+      "guide": "随机工具谜题：分析玩家适应随机资源、规则约束及可解性",
+      "source": "https://www.youtube.com/watch?v=2ZYAew_4tsc",
+      "officialMetadata": [
+        "293K",
+        "3y ago"
+      ]
+    },
+    {
+      "id": "pvOqTunOQB8",
+      "title": "How Nintendo Designed Ultrahand",
+      "duration": "9:25",
+      "published": "3y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "S",
+        "E"
+      ],
+      "guide": "王国之泪究极手：观察组合、物件物理交互、约束与可涌现玩法",
+      "source": "https://www.youtube.com/watch?v=pvOqTunOQB8",
+      "officialMetadata": [
+        "379K",
+        "3y ago"
+      ]
+    },
+    {
+      "id": "36wclKt4vdk",
+      "title": "The World Design of Banjo-Kazooie",
+      "duration": "31:53",
+      "published": "3y ago",
+      "kind": "videos",
+      "series": "Boss Keys / 世界与地牢",
+      "codes": [
+        "L"
+      ],
+      "guide": "Banjo-Kazooie 世界设计：分析枢纽、收集目标、空间组织和探索门槛",
+      "source": "https://www.youtube.com/watch?v=36wclKt4vdk",
+      "officialMetadata": [
+        "743K",
+        "3y ago"
+      ]
+    },
+    {
+      "id": "PeDNuITuJPA",
+      "title": "A puzzle game where you decipher languages",
+      "duration": "6:14",
+      "published": "3y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "Q",
+        "T",
+        "U"
+      ],
+      "guide": "语言破译谜题：关注语义线索、记忆记录、界面支持和推理梯度",
+      "source": "https://www.youtube.com/watch?v=PeDNuITuJPA",
+      "officialMetadata": [
+        "428K",
+        "3y ago"
+      ]
+    },
+    {
+      "id": "TdWFzpgnljs",
+      "title": "How to Make a Good 2D Camera",
+      "duration": "11:38",
+      "published": "3y ago",
+      "kind": "videos",
+      "series": "工具与交互实践",
+      "codes": [
+        "E",
+        "U"
+      ],
+      "guide": "2D 相机：观察跟随区域、前视、平滑、边界和镜头可读性",
+      "source": "https://www.youtube.com/watch?v=TdWFzpgnljs",
+      "officialMetadata": [
+        "523K",
+        "3y ago"
+      ]
+    },
+    {
+      "id": "I7q363Ic26o",
+      "title": "The 3 Types of Detective Game",
+      "duration": "23:44",
+      "published": "3y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "Q",
+        "T"
+      ],
+      "guide": "侦探游戏三种类型：比较线索呈现、推断方式及玩家主动程度",
+      "source": "https://www.youtube.com/watch?v=I7q363Ic26o",
+      "officialMetadata": [
+        "979K",
+        "3y ago"
+      ]
+    },
+    {
+      "id": "tYxZ_LOlFnU",
+      "title": "The Best Games from GMTK Game Jam 2023",
+      "duration": "16:05",
+      "published": "3y ago",
+      "kind": "videos",
+      "series": "GMTK Game Jam / 创作挑战",
+      "codes": [
+        "J"
+      ],
+      "guide": "2023 Game Jam 作品：研究低成本机制验证与单主题变体",
+      "source": "https://www.youtube.com/watch?v=tYxZ_LOlFnU",
+      "officialMetadata": [
+        "1.4M",
+        "3y ago"
+      ]
+    },
+    {
+      "id": "9gf2MT-IOsg",
+      "title": "The Genius AI Behind The Sims",
+      "duration": "21:38",
+      "published": "3y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "I",
+        "S"
+      ],
+      "guide": "模拟人生 AI：观察角色需求、对象选择、状态优先级和可解释行为",
+      "source": "https://www.youtube.com/watch?v=9gf2MT-IOsg",
+      "officialMetadata": [
+        "1.2M",
+        "3y ago"
+      ]
+    },
+    {
+      "id": "9Yomqk0C6kE",
+      "title": "Valve's \"Secret Weapon\"",
+      "duration": "17:32",
+      "published": "3y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "P",
+        "G"
+      ],
+      "guide": "Valve 的独特优势：关注设计开发方法及行业经验，核查视频所述背景",
+      "source": "https://www.youtube.com/watch?v=9Yomqk0C6kE",
+      "officialMetadata": [
+        "1.9M",
+        "3y ago"
+      ]
+    },
+    {
+      "id": "CZzcVs8tNfE",
+      "title": "How Nintendo Solved Zelda's Open World Problem",
+      "duration": "9:31",
+      "published": "3y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "L"
+      ],
+      "guide": "塞尔达开放世界难题：分析地标可见性、探索方向与内容发现",
+      "source": "https://www.youtube.com/watch?v=CZzcVs8tNfE",
+      "officialMetadata": [
+        "3.1M",
+        "3y ago"
+      ]
+    },
+    {
+      "id": "baV1fTQBDyo",
+      "title": "Why Capcom is the King of Remakes",
+      "duration": "13:29",
+      "published": "3y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "G",
+        "P"
+      ],
+      "guide": "卡普空重制经验：比较保留核心体验与现代化控制、作品范围",
+      "source": "https://www.youtube.com/watch?v=baV1fTQBDyo",
+      "officialMetadata": [
+        "500K",
+        "3y ago"
+      ]
+    },
+    {
+      "id": "2G84mU3WPaE",
+      "title": "Don't make this assumption about your players (Developing 10)",
+      "duration": "17:35",
+      "published": "3y ago",
+      "kind": "videos",
+      "series": "Developing / 独立游戏研发",
+      "codes": [
+        "P",
+        "U"
+      ],
+      "guide": "不要预设玩家知识：观察首次试玩、误解、引导与测试反馈",
+      "source": "https://www.youtube.com/watch?v=2G84mU3WPaE",
+      "officialMetadata": [
+        "818K",
+        "3y ago"
+      ]
+    },
+    {
+      "id": "iIOIT3dCy5w",
+      "title": "How To Think Like A Game Designer",
+      "duration": "13:07",
+      "published": "3y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "P",
+        "S"
+      ],
+      "guide": "像设计师一样思考：从玩家问题构建假设、原型和验证",
+      "source": "https://www.youtube.com/watch?v=iIOIT3dCy5w",
+      "officialMetadata": [
+        "1M",
+        "3y ago"
+      ]
+    },
+    {
+      "id": "akeVPZLZejY",
+      "title": "How I make puzzles for my indie magnet game (Developing 9)",
+      "duration": "12:08",
+      "published": "3y ago",
+      "kind": "videos",
+      "series": "Developing / 独立游戏研发",
+      "codes": [
+        "Q",
+        "P"
+      ],
+      "guide": "磁铁游戏谜题制作：研究约束组合、逐级教学和测试迭代",
+      "source": "https://www.youtube.com/watch?v=akeVPZLZejY",
+      "officialMetadata": [
+        "425K",
+        "3y ago"
+      ]
+    },
+    {
+      "id": "xi8ZT2h8z9k",
+      "title": "How Neon White Lets You Speedrun Speedrunning",
+      "duration": "9:48",
+      "published": "3y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "L",
+        "N",
+        "S"
+      ],
+      "guide": "Neon White 速通设计：观察路线选择、时间目标、排名与重复尝试",
+      "source": "https://www.youtube.com/watch?v=xi8ZT2h8z9k",
+      "officialMetadata": [
+        "576K",
+        "3y ago"
+      ]
+    },
+    {
+      "id": "V1kbBcm9XRI",
+      "title": "How Fortnite Exploits Your FOMO",
+      "duration": "9:26",
+      "published": "3y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "O",
+        "N",
+        "H"
+      ],
+      "guide": "堡垒之夜 FOMO：分析限时策略、玩家压力和伦理边界",
+      "source": "https://www.youtube.com/watch?v=V1kbBcm9XRI",
+      "officialMetadata": [
+        "473K",
+        "3y ago"
+      ]
+    },
+    {
+      "id": "XtQMytORBmM",
+      "title": "The Unity Tutorial For Complete Beginners",
+      "duration": "46:39",
+      "published": "4y ago",
+      "kind": "videos",
+      "series": "工具与交互实践",
+      "codes": [
+        "E"
+      ],
+      "guide": "Unity 零基础：关注编辑器、场景、组件和运行时脚本原型",
+      "source": "https://www.youtube.com/watch?v=XtQMytORBmM",
+      "officialMetadata": [
+        "7.5M",
+        "4y ago"
+      ]
+    },
+    {
+      "id": "cZgjRcYGkY8",
+      "title": "Why do God of War's Characters Keep Spoiling Puzzles?",
+      "duration": "8:03",
+      "published": "4y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "Q",
+        "U"
+      ],
+      "guide": "战神角色谜题提示：观察提示时机、玩家自主性和无障碍选择",
+      "source": "https://www.youtube.com/watch?v=cZgjRcYGkY8",
+      "officialMetadata": [
+        "559K",
+        "4y ago"
+      ]
+    },
+    {
+      "id": "LvnlvB9n6ic",
+      "title": "The World Design of Elden Ring",
+      "duration": "19:50",
+      "published": "4y ago",
+      "kind": "videos",
+      "series": "Boss Keys / 世界与地牢",
+      "codes": [
+        "L"
+      ],
+      "guide": "艾尔登法环世界设计：比较开放地图、地标、路径门槛和挑战布局",
+      "source": "https://www.youtube.com/watch?v=LvnlvB9n6ic",
+      "officialMetadata": [
+        "1.2M",
+        "4y ago"
+      ]
+    },
+    {
+      "id": "xDsJgB3uzPM",
+      "title": "You Should Play Rollerdrome",
+      "duration": "10:12",
+      "published": "4y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "C"
+      ],
+      "guide": "Rollerdrome 推荐案例：关注轮滑移动、射击节奏和动作资源",
+      "source": "https://www.youtube.com/watch?v=xDsJgB3uzPM",
+      "officialMetadata": [
+        "475K",
+        "4y ago"
+      ]
+    },
+    {
+      "id": "rJZyPdYIbZI",
+      "title": "How Game Designers Solved These 11 Problems",
+      "duration": "15:41",
+      "published": "4y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "P",
+        "S",
+        "U"
+      ],
+      "guide": "十一项设计问题案例：对照设计目标、解决方案和验证方式",
+      "source": "https://www.youtube.com/watch?v=rJZyPdYIbZI",
+      "officialMetadata": [
+        "3.1M",
+        "4y ago"
+      ]
+    },
+    {
+      "id": "05qcUU9DzQE",
+      "title": "Three things that inspired me to finish my game (Developing 8)",
+      "duration": "19:20",
+      "published": "4y ago",
+      "kind": "videos",
+      "series": "Developing / 独立游戏研发",
+      "codes": [
+        "P"
+      ],
+      "guide": "完成独立游戏的灵感来源：思考个人创作动力、计划和反馈",
+      "source": "https://www.youtube.com/watch?v=05qcUU9DzQE",
+      "officialMetadata": [
+        "367K",
+        "4y ago"
+      ]
+    },
+    {
+      "id": "H63Bqex1Urs",
+      "title": "How To Combine Video Game Genres",
+      "duration": "13:11",
+      "published": "4y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "G",
+        "S"
+      ],
+      "guide": "类型组合：比较不同核心循环之间的兼容性、优先级与冲突",
+      "source": "https://www.youtube.com/watch?v=H63Bqex1Urs",
+      "officialMetadata": [
+        "864K",
+        "4y ago"
+      ]
+    },
+    {
+      "id": "XNCGdi2A6fQ",
+      "title": "The Best Games from GMTK Game Jam 2022",
+      "duration": "21:45",
+      "published": "4y ago",
+      "kind": "videos",
+      "series": "GMTK Game Jam / 创作挑战",
+      "codes": [
+        "J"
+      ],
+      "guide": "2022 Game Jam 作品：分析创意、机制清晰度和短期制作策略",
+      "source": "https://www.youtube.com/watch?v=XNCGdi2A6fQ",
+      "officialMetadata": [
+        "1M",
+        "4y ago"
+      ]
+    },
+    {
+      "id": "zWi0jgghGcI",
+      "title": "Can you fix this platformer?",
+      "duration": "2:22",
+      "published": "4y ago",
+      "kind": "videos",
+      "series": "工具与交互实践",
+      "codes": [
+        "C",
+        "Q",
+        "E"
+      ],
+      "guide": "可否修好平台跳跃游戏：观察可调移动、碰撞、反馈与关卡测试",
+      "source": "https://www.youtube.com/watch?v=zWi0jgghGcI",
+      "officialMetadata": [
+        "415K",
+        "4y ago"
+      ]
+    },
+    {
+      "id": "iAxSqi5LBDM",
+      "title": "The stuff no one tells you about game development (Developing 7)",
+      "duration": "12:53",
+      "published": "4y ago",
+      "kind": "videos",
+      "series": "Developing / 独立游戏研发",
+      "codes": [
+        "P"
+      ],
+      "guide": "独立开发中不常讨论的工作：关注隐性成本、长期制作和维护",
+      "source": "https://www.youtube.com/watch?v=iAxSqi5LBDM",
+      "officialMetadata": [
+        "556K",
+        "4y ago"
+      ]
+    },
+    {
+      "id": "lfJ-vGXX9ag",
+      "title": "Making Hitman 3's Best Level",
+      "duration": "9:01",
+      "published": "4y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "L",
+        "T"
+      ],
+      "guide": "Hitman 3 关卡制作：观察开放任务空间、多个进入方式和目标设计",
+      "source": "https://www.youtube.com/watch?v=lfJ-vGXX9ag",
+      "officialMetadata": [
+        "451K",
+        "4y ago"
+      ]
+    },
+    {
+      "id": "Zrf1cou_yVo",
+      "title": "How Video Game Economies are Designed",
+      "duration": "16:12",
+      "published": "4y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "N",
+        "S"
+      ],
+      "guide": "游戏经济：绘制资源来源、消耗、库存、交换和通胀风险",
+      "source": "https://www.youtube.com/watch?v=Zrf1cou_yVo",
+      "officialMetadata": [
+        "1.2M",
+        "4y ago"
+      ]
+    },
+    {
+      "id": "ep_9RtAbwog",
+      "title": "How to make a good platforming character (Developing 6)",
+      "duration": "14:50",
+      "published": "4y ago",
+      "kind": "videos",
+      "series": "Developing / 独立游戏研发",
+      "codes": [
+        "C",
+        "E"
+      ],
+      "guide": "平台动作角色制作：调节移动、跳跃、落地与输入宽容度",
+      "source": "https://www.youtube.com/watch?v=ep_9RtAbwog",
+      "officialMetadata": [
+        "481K",
+        "4y ago"
+      ]
+    },
+    {
+      "id": "OyWtPQfehKc",
+      "title": "What did people think of my game demo? (Developing 5)",
+      "duration": "20:52",
+      "published": "4y ago",
+      "kind": "videos",
+      "series": "Developing / 独立游戏研发",
+      "codes": [
+        "P",
+        "U"
+      ],
+      "guide": "独立 Demo 玩家反馈：观察样本、有效问题和后续迭代优先级",
+      "source": "https://www.youtube.com/watch?v=OyWtPQfehKc",
+      "officialMetadata": [
+        "445K",
+        "4y ago"
+      ]
+    },
+    {
+      "id": "UXQ6uBw2ycU",
+      "title": "Wait, Didn't Arkane Already Make Deathloop?",
+      "duration": "25:27",
+      "published": "4y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "G",
+        "S"
+      ],
+      "guide": "Arkane 与 Deathloop：比较既有作品的机制继承与类型组合",
+      "source": "https://www.youtube.com/watch?v=UXQ6uBw2ycU",
+      "officialMetadata": [
+        "905K",
+        "4y ago"
+      ]
+    },
+    {
+      "id": "0lhjLNYopHM",
+      "title": "Did I complete my 30 day game making challenge? (Developing 4)",
+      "duration": "22:27",
+      "published": "4y ago",
+      "kind": "videos",
+      "series": "Developing / 独立游戏研发",
+      "codes": [
+        "J",
+        "P"
+      ],
+      "guide": "30天制作挑战：区分制作期限、最小目标和完成度",
+      "source": "https://www.youtube.com/watch?v=0lhjLNYopHM",
+      "officialMetadata": [
+        "523K",
+        "4y ago"
+      ]
+    },
+    {
+      "id": "6HZuSzlN2eI",
+      "title": "The Power of Invisible Choices",
+      "duration": "12:58",
+      "published": "4y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "S",
+        "T"
+      ],
+      "guide": "隐性选择：分析行为、后果、系统记忆与叙事反馈",
+      "source": "https://www.youtube.com/watch?v=6HZuSzlN2eI",
+      "officialMetadata": [
+        "1M",
+        "4y ago"
+      ]
+    },
+    {
+      "id": "8W_WHbZDBKU",
+      "title": "How The Forgotten City Creates The Perfect Mystery",
+      "duration": "17:11",
+      "published": "4y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "Q",
+        "T"
+      ],
+      "guide": "The Forgotten City 谜团：研究线索分布、时间结构和解谜信息",
+      "source": "https://www.youtube.com/watch?v=8W_WHbZDBKU",
+      "officialMetadata": [
+        "426K",
+        "4y ago"
+      ]
+    },
+    {
+      "id": "-IhQl1CBj9U",
+      "title": "How Accessible Were 2021's Games?",
+      "duration": "16:46",
+      "published": "4y ago",
+      "kind": "videos",
+      "series": "Designing for Disability / 无障碍",
+      "codes": [
+        "A"
+      ],
+      "guide": "2021年游戏无障碍评估：观察设置、操作、感知和字幕支持",
+      "source": "https://www.youtube.com/watch?v=-IhQl1CBj9U",
+      "officialMetadata": [
+        "350K",
+        "4y ago"
+      ]
+    },
+    {
+      "id": "eE05LjNNenQ",
+      "title": "Why is it so hard to make game design decisions? (Developing 3)",
+      "duration": "21:24",
+      "published": "5y ago",
+      "kind": "videos",
+      "series": "Developing / 独立游戏研发",
+      "codes": [
+        "P",
+        "S"
+      ],
+      "guide": "游戏设计决策难点：比较备选方案、信息不足和验证成本",
+      "source": "https://www.youtube.com/watch?v=eE05LjNNenQ",
+      "officialMetadata": [
+        "623K",
+        "5y ago"
+      ]
+    },
+    {
+      "id": "5pop-cc9kmY",
+      "title": "Why You (Probably) Didn't Get Lost in Metroid Dread",
+      "duration": "17:33",
+      "published": "5y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "L",
+        "Q",
+        "U"
+      ],
+      "guide": "Metroid Dread 导航：关注路径封闭、线索、地图和节奏",
+      "source": "https://www.youtube.com/watch?v=5pop-cc9kmY",
+      "officialMetadata": [
+        "1.2M",
+        "5y ago"
+      ]
+    },
+    {
+      "id": "ZMbIvmv25u0",
+      "title": "The mistake every new game developer makes (Developing 2)",
+      "duration": "20:42",
+      "published": "5y ago",
+      "kind": "videos",
+      "series": "Developing / 独立游戏研发",
+      "codes": [
+        "P"
+      ],
+      "guide": "新开发者常见错误：观察初始范围与学习顺序，建立风险清单",
+      "source": "https://www.youtube.com/watch?v=ZMbIvmv25u0",
+      "officialMetadata": [
+        "1M",
+        "5y ago"
+      ]
+    },
+    {
+      "id": "vFjXKOXdgGo",
+      "title": "How I learned Unity without following tutorials (Developing 1)",
+      "duration": "18:11",
+      "published": "5y ago",
+      "kind": "videos",
+      "series": "Developing / 独立游戏研发",
+      "codes": [
+        "E",
+        "P"
+      ],
+      "guide": "不靠教程学习Unity：把问题驱动学习拆为可运行的小实验",
+      "source": "https://www.youtube.com/watch?v=vFjXKOXdgGo",
+      "officialMetadata": [
+        "2.5M",
+        "5y ago"
+      ]
+    },
+    {
+      "id": "QbMF1nCiIkQ",
+      "title": "Making It Takes Two's Best Level",
+      "duration": "28:43",
+      "published": "5y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "L",
+        "C"
+      ],
+      "guide": "双人成行关卡制作：观察双人互补动作、合作信息和节奏",
+      "source": "https://www.youtube.com/watch?v=QbMF1nCiIkQ",
+      "officialMetadata": [
+        "407K",
+        "5y ago"
+      ]
+    },
+    {
+      "id": "4Q7eU3VUi14",
+      "title": "What's next for GMTK?",
+      "duration": "7:40",
+      "published": "5y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "H"
+      ],
+      "guide": "GMTK 频道发展动态：作为行业创作背景阅读，不作专业技术教程",
+      "source": "https://www.youtube.com/watch?v=4Q7eU3VUi14",
+      "officialMetadata": [
+        "380K",
+        "5y ago"
+      ]
+    },
+    {
+      "id": "JIZTk4QRRFE",
+      "title": "Dishonored 2 Devs Explain the Clockwork Mansion",
+      "duration": "23:22",
+      "published": "5y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "L",
+        "Q"
+      ],
+      "guide": "羞辱2 发条宅邸开发者解说：观察空间变化、交互和路线连通性",
+      "source": "https://www.youtube.com/watch?v=JIZTk4QRRFE",
+      "officialMetadata": [
+        "435K",
+        "5y ago"
+      ]
+    },
+    {
+      "id": "9U4Zoagd_40",
+      "title": "The Best Games from GMTK Game Jam 2021",
+      "duration": "20:05",
+      "published": "5y ago",
+      "kind": "videos",
+      "series": "GMTK Game Jam / 创作挑战",
+      "codes": [
+        "J"
+      ],
+      "guide": "2021 Game Jam 作品：分析低成本创新、作品规则与主题表达",
+      "source": "https://www.youtube.com/watch?v=9U4Zoagd_40",
+      "officialMetadata": [
+        "1.4M",
+        "5y ago"
+      ]
+    },
+    {
+      "id": "-GV814cWiAw",
+      "title": "Can we Improve Tutorials for Complex Games?",
+      "duration": "21:27",
+      "published": "5y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "U",
+        "Q",
+        "S"
+      ],
+      "guide": "复杂游戏教程：拆解规则顺序、交互反馈、提示和首次成功",
+      "source": "https://www.youtube.com/watch?v=-GV814cWiAw",
+      "officialMetadata": [
+        "1.5M",
+        "5y ago"
+      ]
+    },
+    {
+      "id": "gIdHTL18kTU",
+      "title": "Making Ori and The Will of the Wisps' Best Level",
+      "duration": "18:29",
+      "published": "5y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "L",
+        "C"
+      ],
+      "guide": "奥日与萤火意志关卡：观察移动能力、危险节奏与可见路线",
+      "source": "https://www.youtube.com/watch?v=gIdHTL18kTU",
+      "officialMetadata": [
+        "534K",
+        "5y ago"
+      ]
+    },
+    {
+      "id": "4Bv45aPMGyI",
+      "title": "The Power of Video Game HUDs",
+      "duration": "16:30",
+      "published": "5y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "U"
+      ],
+      "guide": "HUD 设计：绘制重要信息、视线位置、反馈时机和屏幕负担",
+      "source": "https://www.youtube.com/watch?v=4Bv45aPMGyI",
+      "officialMetadata": [
+        "1M",
+        "5y ago"
+      ]
+    },
+    {
+      "id": "PMXf0e8n2Oc",
+      "title": "How to Get a Job as a Game Designer",
+      "duration": "15:08",
+      "published": "5y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "H",
+        "P",
+        "S"
+      ],
+      "guide": "游戏策划求职：关注作品证据、沟通及岗位方法；当前要求以企业JD为准",
+      "source": "https://www.youtube.com/watch?v=PMXf0e8n2Oc",
+      "officialMetadata": [
+        "1.2M",
+        "5y ago"
+      ]
+    },
+    {
+      "id": "rlmVxrq-3Go",
+      "title": "How to Turn Movement into a Game Mechanic",
+      "duration": "13:27",
+      "published": "5y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "C",
+        "S"
+      ],
+      "guide": "移动作为机制：比较移动动词、规则约束与关卡组合",
+      "source": "https://www.youtube.com/watch?v=rlmVxrq-3Go",
+      "officialMetadata": [
+        "940K",
+        "5y ago"
+      ]
+    },
+    {
+      "id": "Lm_AzK27mZY",
+      "title": "How the Nemesis System Creates Stories",
+      "duration": "22:29",
+      "published": "5y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "S",
+        "T",
+        "I"
+      ],
+      "guide": "Nemesis 动态叙事：追踪角色状态、关系、事件和玩家行为",
+      "source": "https://www.youtube.com/watch?v=Lm_AzK27mZY",
+      "officialMetadata": [
+        "3.3M",
+        "5y ago"
+      ]
+    },
+    {
+      "id": "oYUZp4I3ksE",
+      "title": "How Watch Dogs: Legion Generates Infinite Londoners",
+      "duration": "13:30",
+      "published": "5y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "I",
+        "E",
+        "S"
+      ],
+      "guide": "看门狗军团角色生成：关注角色数据、程序化变化和一致性",
+      "source": "https://www.youtube.com/watch?v=oYUZp4I3ksE",
+      "officialMetadata": [
+        "456K",
+        "5y ago"
+      ]
+    },
+    {
+      "id": "RWQcuBigOj0",
+      "title": "How Accessible Were 2020's Biggest Games?",
+      "duration": "18:37",
+      "published": "5y ago",
+      "kind": "videos",
+      "series": "Designing for Disability / 无障碍",
+      "codes": [
+        "A"
+      ],
+      "guide": "2020年游戏无障碍评估：比较输入、视觉、听觉和导航支持",
+      "source": "https://www.youtube.com/watch?v=RWQcuBigOj0",
+      "officialMetadata": [
+        "359K",
+        "5y ago"
+      ]
+    },
+    {
+      "id": "pwHqY_4nsJ4",
+      "title": "How Zelda's Puzzle Box Dungeons Work",
+      "duration": "12:47",
+      "published": "6y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "L",
+        "Q"
+      ],
+      "guide": "塞尔达谜盒地牢：关注空间机关状态、回路、地图和解法依赖",
+      "source": "https://www.youtube.com/watch?v=pwHqY_4nsJ4",
+      "officialMetadata": [
+        "969K",
+        "6y ago"
+      ]
+    },
+    {
+      "id": "XSvclSkmdyY",
+      "title": "Who Gets to be Awesome in Games?",
+      "duration": "14:02",
+      "published": "6y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "H",
+        "T"
+      ],
+      "guide": "游戏中角色表现与代表性：讨论角色选择、题材视角和玩家认同",
+      "source": "https://www.youtube.com/watch?v=XSvclSkmdyY",
+      "officialMetadata": [
+        "704K",
+        "6y ago"
+      ]
+    },
+    {
+      "id": "c2CLO8CcBjg",
+      "title": "Are Lives Outdated Game Design?",
+      "duration": "8:45",
+      "published": "6y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "N",
+        "S"
+      ],
+      "guide": "生命次数机制：比较失败代价、检查点、风险和重复学习",
+      "source": "https://www.youtube.com/watch?v=c2CLO8CcBjg",
+      "officialMetadata": [
+        "1.1M",
+        "6y ago"
+      ]
+    },
+    {
+      "id": "n79SYpEVMgM",
+      "title": "The Rise and Fall of Britain's Bedroom Coders | Design Icons",
+      "duration": "10:28",
+      "published": "6y ago",
+      "kind": "videos",
+      "series": "Design Icons / 设计史",
+      "codes": [
+        "G",
+        "H"
+      ],
+      "guide": "英国卧室程序员历史：作为小团队开发、技术和行业演进背景",
+      "source": "https://www.youtube.com/watch?v=n79SYpEVMgM",
+      "officialMetadata": [
+        "287K",
+        "6y ago"
+      ]
+    },
+    {
+      "id": "1ypOUn6rThM",
+      "title": "This Psychological Trick Makes Rewards Backfire",
+      "duration": "11:27",
+      "published": "6y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "S",
+        "N",
+        "H"
+      ],
+      "guide": "奖励反作用：关注内在动机、外部奖励与行为边界",
+      "source": "https://www.youtube.com/watch?v=1ypOUn6rThM",
+      "officialMetadata": [
+        "1.2M",
+        "6y ago"
+      ]
+    },
+    {
+      "id": "kMDe7_YwVKI",
+      "title": "The Games That Designed Themselves",
+      "duration": "12:15",
+      "published": "6y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "S",
+        "P"
+      ],
+      "guide": "可涌现设计：观察少量规则的多种组合、意外状态与测试",
+      "source": "https://www.youtube.com/watch?v=kMDe7_YwVKI",
+      "officialMetadata": [
+        "1.3M",
+        "6y ago"
+      ]
+    },
+    {
+      "id": "KW4JlxAEAE0",
+      "title": "Making The Last of Us Part II's Best Level",
+      "duration": "18:16",
+      "published": "6y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "L",
+        "T"
+      ],
+      "guide": "最后生还者2关卡制作：关注环境路线、遭遇、节奏和叙事",
+      "source": "https://www.youtube.com/watch?v=KW4JlxAEAE0",
+      "officialMetadata": [
+        "560K",
+        "6y ago"
+      ]
+    },
+    {
+      "id": "RGeAkU2wu4o",
+      "title": "The Best Games from GMTK Game Jam 2020",
+      "duration": "23:57",
+      "published": "6y ago",
+      "kind": "videos",
+      "series": "GMTK Game Jam / 创作挑战",
+      "codes": [
+        "J"
+      ],
+      "guide": "2020 Game Jam 作品：研究主题下的机制对比及快速交付",
+      "source": "https://www.youtube.com/watch?v=RGeAkU2wu4o",
+      "officialMetadata": [
+        "2.7M",
+        "6y ago"
+      ]
+    },
+    {
+      "id": "fJiwn8iXqOI",
+      "title": "The Birth of the Japanese RPG | Design Icons",
+      "duration": "15:52",
+      "published": "6y ago",
+      "kind": "videos",
+      "series": "Design Icons / 设计史",
+      "codes": [
+        "G",
+        "H"
+      ],
+      "guide": "日式 RPG 起源：比较早期角色成长、战斗结构与市场历史",
+      "source": "https://www.youtube.com/watch?v=fJiwn8iXqOI",
+      "officialMetadata": [
+        "717K",
+        "6y ago"
+      ]
+    },
+    {
+      "id": "bm0S4cn_rfw",
+      "title": "Commanding Shepard",
+      "duration": "53:37",
+      "published": "6y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "T",
+        "C"
+      ],
+      "guide": "质量效应 Shepard 操作与角色体验：关注玩家控制、行动和角色表达",
+      "source": "https://www.youtube.com/watch?v=bm0S4cn_rfw",
+      "officialMetadata": [
+        "1M",
+        "6y ago"
+      ]
+    },
+    {
+      "id": "uF6c8KJuuEk",
+      "title": "How do Stealth Games Deal with Detection? - School of Stealth Part 3",
+      "duration": "13:27",
+      "published": "6y ago",
+      "kind": "videos",
+      "series": "School of Stealth / 潜行学校",
+      "codes": [
+        "C",
+        "I",
+        "L"
+      ],
+      "guide": "潜行学校3：发现与警戒状态，分析暴露后的反馈和恢复",
+      "source": "https://www.youtube.com/watch?v=uF6c8KJuuEk",
+      "officialMetadata": [
+        "570K",
+        "6y ago"
+      ]
+    },
+    {
+      "id": "P05ONfLOqmY",
+      "title": "Should Designers Listen to Negative Feedback?",
+      "duration": "16:46",
+      "published": "6y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "P",
+        "U"
+      ],
+      "guide": "是否听取负面反馈：区分观察到的问题、玩家建议和验证",
+      "source": "https://www.youtube.com/watch?v=P05ONfLOqmY",
+      "officialMetadata": [
+        "995K",
+        "6y ago"
+      ]
+    },
+    {
+      "id": "QLWC081dDpc",
+      "title": "The Five Types of Stealth Game Gadget - School of Stealth Part 2",
+      "duration": "11:44",
+      "published": "6y ago",
+      "kind": "videos",
+      "series": "School of Stealth / 潜行学校",
+      "codes": [
+        "C",
+        "S",
+        "L"
+      ],
+      "guide": "潜行学校2：五类道具，观察用途、资源约束、路径和反制",
+      "source": "https://www.youtube.com/watch?v=QLWC081dDpc",
+      "officialMetadata": [
+        "617K",
+        "6y ago"
+      ]
+    },
+    {
+      "id": "I9ZsFT_eqXY",
+      "title": "The 4 \"P\"s of DOOM's Amazing Combat",
+      "duration": "12:31",
+      "published": "6y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "C",
+        "L"
+      ],
+      "guide": "DOOM 战斗：分析移动、敌人、资源和空间的协同",
+      "source": "https://www.youtube.com/watch?v=I9ZsFT_eqXY",
+      "officialMetadata": [
+        "572K",
+        "6y ago"
+      ]
+    },
+    {
+      "id": "Ay-5g36oFfc",
+      "title": "How Stealth Game Guards See and Hear - School of Stealth Part 1",
+      "duration": "12:43",
+      "published": "6y ago",
+      "kind": "videos",
+      "series": "School of Stealth / 潜行学校",
+      "codes": [
+        "I",
+        "C",
+        "L"
+      ],
+      "guide": "潜行学校1：守卫视觉听觉，观察感知范围、威胁反馈和关卡遮挡",
+      "source": "https://www.youtube.com/watch?v=Ay-5g36oFfc",
+      "officialMetadata": [
+        "855K",
+        "6y ago"
+      ]
+    },
+    {
+      "id": "aJ9x3AtGADM",
+      "title": "The Genius of Prey's Gloo Cannon",
+      "duration": "8:35",
+      "published": "6y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "C",
+        "S",
+        "Q"
+      ],
+      "guide": "Prey 泡沫枪：分析同一工具的战斗、移动和空间解谜用途",
+      "source": "https://www.youtube.com/watch?v=aJ9x3AtGADM",
+      "officialMetadata": [
+        "740K",
+        "6y ago"
+      ]
+    },
+    {
+      "id": "RwlnCn2EB9o",
+      "title": "How Level Design Can Tell a Story",
+      "duration": "18:11",
+      "published": "6y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "L",
+        "T"
+      ],
+      "guide": "关卡叙事：从环境构图、动线、物件及事件推断故事",
+      "source": "https://www.youtube.com/watch?v=RwlnCn2EB9o",
+      "officialMetadata": [
+        "1.1M",
+        "6y ago"
+      ]
+    },
+    {
+      "id": "8fjCKMIE1Pg",
+      "title": "Shovel Knight's Signature Moves",
+      "duration": "17:52",
+      "published": "6y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "C"
+      ],
+      "guide": "铲子骑士标志动作：观察输入、动作差异和组合用途",
+      "source": "https://www.youtube.com/watch?v=8fjCKMIE1Pg",
+      "officialMetadata": [
+        "730K",
+        "6y ago"
+      ]
+    },
+    {
+      "id": "dwI5b-wRLic",
+      "title": "The Two Types of Random in Game Design",
+      "duration": "19:18",
+      "published": "6y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "N",
+        "S"
+      ],
+      "guide": "两类随机性：区分行动前后随机、决策信息和风险",
+      "source": "https://www.youtube.com/watch?v=dwI5b-wRLic",
+      "officialMetadata": [
+        "3.6M",
+        "6y ago"
+      ]
+    },
+    {
+      "id": "7zLwa4bztWs",
+      "title": "How Baba Is You Makes Brain Busting Puzzles",
+      "duration": "15:52",
+      "published": "6y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "Q",
+        "S"
+      ],
+      "guide": "Baba Is You 解谜：观察规则文本、规则改变与可解性",
+      "source": "https://www.youtube.com/watch?v=7zLwa4bztWs",
+      "officialMetadata": [
+        "1.9M",
+        "6y ago"
+      ]
+    },
+    {
+      "id": "vi98rAn4uXE",
+      "title": "How Accessible Were 2019’s Biggest Games?",
+      "duration": "19:32",
+      "published": "7y ago",
+      "kind": "videos",
+      "series": "Designing for Disability / 无障碍",
+      "codes": [
+        "A"
+      ],
+      "guide": "2019年游戏无障碍评估：观察功能与玩家障碍的对应关系",
+      "source": "https://www.youtube.com/watch?v=vi98rAn4uXE",
+      "officialMetadata": [
+        "546K",
+        "7y ago"
+      ]
+    },
+    {
+      "id": "7ITtPPE-pXE",
+      "title": "The World Design of Hollow Knight | Boss Keys",
+      "duration": "40:00",
+      "published": "7y ago",
+      "kind": "videos",
+      "series": "Boss Keys / 世界与地牢",
+      "codes": [
+        "L"
+      ],
+      "guide": "空洞骑士世界：关注地图循环、能力门、探索奖励和区域衔接",
+      "source": "https://www.youtube.com/watch?v=7ITtPPE-pXE",
+      "officialMetadata": [
+        "4.1M",
+        "7y ago"
+      ]
+    },
+    {
+      "id": "S4RHbnBkyh0",
+      "title": "What Pac-Man Brought to Game Design | Design Icons",
+      "duration": "16:01",
+      "published": "7y ago",
+      "kind": "videos",
+      "series": "Design Icons / 设计史",
+      "codes": [
+        "G",
+        "H"
+      ],
+      "guide": "吃豆人设计史：观察迷宫、敌人行为、目标和游戏类型影响",
+      "source": "https://www.youtube.com/watch?v=S4RHbnBkyh0",
+      "officialMetadata": [
+        "394K",
+        "7y ago"
+      ]
+    },
+    {
+      "id": "CI-4cumMC-Y",
+      "title": "Clockwork Games and Time Loops",
+      "duration": "13:35",
+      "published": "7y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "S",
+        "T",
+        "Q"
+      ],
+      "guide": "时钟式游戏与时间循环：绘制事件时间表、状态重置及线索保留",
+      "source": "https://www.youtube.com/watch?v=CI-4cumMC-Y",
+      "officialMetadata": [
+        "859K",
+        "7y ago"
+      ]
+    },
+    {
+      "id": "Vi4fhAdndYA",
+      "title": "The World Design of Metroid Prime 3: Corruption | Boss Keys",
+      "duration": "14:53",
+      "published": "7y ago",
+      "kind": "videos",
+      "series": "Boss Keys / 世界与地牢",
+      "codes": [
+        "L"
+      ],
+      "guide": "银河战士 Prime 3 世界：比较区域结构、路径和进度锁",
+      "source": "https://www.youtube.com/watch?v=Vi4fhAdndYA",
+      "officialMetadata": [
+        "569K",
+        "7y ago"
+      ]
+    },
+    {
+      "id": "Jbn8IRmSq8M",
+      "title": "How Space Invaders Birthed Japanese Games",
+      "duration": "8:16",
+      "published": "7y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "G",
+        "H"
+      ],
+      "guide": "太空侵略者与日本游戏史：研究技术、规则和文化传播",
+      "source": "https://www.youtube.com/watch?v=Jbn8IRmSq8M",
+      "officialMetadata": [
+        "318K",
+        "7y ago"
+      ]
+    },
+    {
+      "id": "o-WrQ77zUvA",
+      "title": "The Best Games from GMTK Game Jam 2019",
+      "duration": "24:41",
+      "published": "7y ago",
+      "kind": "videos",
+      "series": "GMTK Game Jam / 创作挑战",
+      "codes": [
+        "J"
+      ],
+      "guide": "2019 Game Jam 作品：观察玩法简洁度、主题利用和反馈",
+      "source": "https://www.youtube.com/watch?v=o-WrQ77zUvA",
+      "officialMetadata": [
+        "2.1M",
+        "7y ago"
+      ]
+    },
+    {
+      "id": "yorTG9at90g",
+      "title": "Why Does Celeste Feel So Good to Play?",
+      "duration": "17:34",
+      "published": "7y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "C",
+        "E"
+      ],
+      "guide": "Celeste 操作手感：观察输入缓冲、宽容机制、跳跃轨迹与反馈",
+      "source": "https://www.youtube.com/watch?v=yorTG9at90g",
+      "officialMetadata": [
+        "3M",
+        "7y ago"
+      ]
+    },
+    {
+      "id": "l9TzqNQBmr0",
+      "title": "Can We Make Talking as Much Fun as Shooting?",
+      "duration": "12:43",
+      "published": "7y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "T",
+        "S"
+      ],
+      "guide": "对话像射击一样有趣：比较交互动词、信息、风险和反馈",
+      "source": "https://www.youtube.com/watch?v=l9TzqNQBmr0",
+      "officialMetadata": [
+        "884K",
+        "7y ago"
+      ]
+    },
+    {
+      "id": "Vwj3On5o58U",
+      "title": "How to Make Your First Super Mario Maker 2 Level",
+      "duration": "12:59",
+      "published": "7y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "L",
+        "Q"
+      ],
+      "guide": "马里奥制造2首个关卡：关注机制教学、组合、节奏与测试",
+      "source": "https://www.youtube.com/watch?v=Vwj3On5o58U",
+      "officialMetadata": [
+        "693K",
+        "7y ago"
+      ]
+    },
+    {
+      "id": "8geGHbWIMXA",
+      "title": "Why Metro Exodus is so Immersive",
+      "duration": "14:15",
+      "published": "7y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "L",
+        "V",
+        "T"
+      ],
+      "guide": "Metro Exodus 沉浸感：关注地图、资源、界面与环境叙事",
+      "source": "https://www.youtube.com/watch?v=8geGHbWIMXA",
+      "officialMetadata": [
+        "4.2M",
+        "7y ago"
+      ]
+    },
+    {
+      "id": "GBAQTd2MJFQ",
+      "title": "The World Design of Metroid Prime 2: Echoes | Boss Keys",
+      "duration": "13:58",
+      "published": "7y ago",
+      "kind": "videos",
+      "series": "Boss Keys / 世界与地牢",
+      "codes": [
+        "L"
+      ],
+      "guide": "银河战士 Prime 2 世界：分析区域切换、门槛与回访",
+      "source": "https://www.youtube.com/watch?v=GBAQTd2MJFQ",
+      "officialMetadata": [
+        "602K",
+        "7y ago"
+      ]
+    },
+    {
+      "id": "4CSYA9R70R8",
+      "title": "How to Make an Indie Game Trailer",
+      "duration": "14:32",
+      "published": "7y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "O",
+        "V"
+      ],
+      "guide": "独立游戏预告片：观察核心卖点、镜头排序和玩法展示",
+      "source": "https://www.youtube.com/watch?v=4CSYA9R70R8",
+      "officialMetadata": [
+        "1.1M",
+        "7y ago"
+      ]
+    },
+    {
+      "id": "bHdi5Ar8GXw",
+      "title": "The Challenge of Cameras",
+      "duration": "12:03",
+      "published": "7y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "E",
+        "U"
+      ],
+      "guide": "游戏相机难点：关注追踪、遮挡、信息和控制权",
+      "source": "https://www.youtube.com/watch?v=bHdi5Ar8GXw",
+      "officialMetadata": [
+        "1.1M",
+        "7y ago"
+      ]
+    },
+    {
+      "id": "3jJT7mxSy1c",
+      "title": "The Tragedy of Halo 3: ODST",
+      "duration": "12:30",
+      "published": "7y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "T",
+        "G"
+      ],
+      "guide": "Halo 3 ODST：关注作品题材、叙事体验与系列设计",
+      "source": "https://www.youtube.com/watch?v=3jJT7mxSy1c",
+      "officialMetadata": [
+        "788K",
+        "7y ago"
+      ]
+    },
+    {
+      "id": "WXQzdXPTb2A",
+      "title": "How Games Get Balanced",
+      "duration": "15:35",
+      "published": "7y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "N",
+        "S"
+      ],
+      "guide": "游戏平衡：分析策略收益、数据、测试及调整目标",
+      "source": "https://www.youtube.com/watch?v=WXQzdXPTb2A",
+      "officialMetadata": [
+        "1.3M",
+        "7y ago"
+      ]
+    },
+    {
+      "id": "zyoGD6uwCmk",
+      "title": "The World Design of Metroid Prime | Boss Keys",
+      "duration": "15:48",
+      "published": "7y ago",
+      "kind": "videos",
+      "series": "Boss Keys / 世界与地牢",
+      "codes": [
+        "L"
+      ],
+      "guide": "银河战士 Prime 世界：研究能力解锁、路线连通和地图结构",
+      "source": "https://www.youtube.com/watch?v=zyoGD6uwCmk",
+      "officialMetadata": [
+        "840K",
+        "7y ago"
+      ]
+    },
+    {
+      "id": "terD4Bk3L_8",
+      "title": "How Synergies Make Slay the Spire Fun",
+      "duration": "10:16",
+      "published": "7y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "N",
+        "S"
+      ],
+      "guide": "杀戮尖塔协同：观察卡牌组合、选择时机、收益和策略多样性",
+      "source": "https://www.youtube.com/watch?v=terD4Bk3L_8",
+      "officialMetadata": [
+        "748K",
+        "7y ago"
+      ]
+    },
+    {
+      "id": "56iiP2xQn74",
+      "title": "Making Hitman 2's Best Level",
+      "duration": "19:16",
+      "published": "7y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "L",
+        "T"
+      ],
+      "guide": "Hitman 2 关卡制作：分析路线、任务目标、工具及玩家自由",
+      "source": "https://www.youtube.com/watch?v=56iiP2xQn74",
+      "officialMetadata": [
+        "1.4M",
+        "7y ago"
+      ]
+    },
+    {
+      "id": "ObhvacfIOg0",
+      "title": "Improving Games for Those with Cognitive Disabilities | Designing for Disability",
+      "duration": "9:21",
+      "published": "7y ago",
+      "kind": "videos",
+      "series": "Designing for Disability / 无障碍",
+      "codes": [
+        "A",
+        "U"
+      ],
+      "guide": "认知障碍友好设计：注意阅读负担、信息结构、记忆与导航",
+      "source": "https://www.youtube.com/watch?v=ObhvacfIOg0",
+      "officialMetadata": [
+        "313K",
+        "7y ago"
+      ]
+    },
+    {
+      "id": "G9FB5R4wVno",
+      "title": "Roguelikes, Persistency, and Progression",
+      "duration": "11:37",
+      "published": "7y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "N",
+        "S"
+      ],
+      "guide": "Roguelike 的持续进度：比较局内循环、局外解锁和长期成长",
+      "source": "https://www.youtube.com/watch?v=G9FB5R4wVno",
+      "officialMetadata": [
+        "1.2M",
+        "7y ago"
+      ]
+    },
+    {
+      "id": "Iz-XTR3pwrE",
+      "title": "The Year Stealth Games Got Serious",
+      "duration": "12:11",
+      "published": "7y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "G",
+        "C"
+      ],
+      "guide": "潜行类型演进：比较检测、道具、空间与类型惯例",
+      "source": "https://www.youtube.com/watch?v=Iz-XTR3pwrE",
+      "officialMetadata": [
+        "489K",
+        "7y ago"
+      ]
+    },
+    {
+      "id": "V0qxLrFycrc",
+      "title": "How Return of the Obra Dinn Turns You Into a Detective",
+      "duration": "9:41",
+      "published": "7y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "Q",
+        "T"
+      ],
+      "guide": "奥伯拉丁回归：研究证据关联、信息验证和侦探角色",
+      "source": "https://www.youtube.com/watch?v=V0qxLrFycrc",
+      "officialMetadata": [
+        "629K",
+        "7y ago"
+      ]
+    },
+    {
+      "id": "wsmEuHa1eL8",
+      "title": "Building Better Skill Trees",
+      "duration": "9:50",
+      "published": "8y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "N",
+        "S",
+        "U"
+      ],
+      "guide": "技能树：分析分支、前置条件、选择代价与可读性",
+      "source": "https://www.youtube.com/watch?v=wsmEuHa1eL8",
+      "officialMetadata": [
+        "1M",
+        "8y ago"
+      ]
+    },
+    {
+      "id": "a1hHOVIkrcc",
+      "title": "The World Design of Castlevania: Symphony of the Night | Boss Keys",
+      "duration": "13:49",
+      "published": "8y ago",
+      "kind": "videos",
+      "series": "Boss Keys / 世界与地牢",
+      "codes": [
+        "L"
+      ],
+      "guide": "恶魔城月下夜想曲地图：分析地图循环、能力门和重访结构",
+      "source": "https://www.youtube.com/watch?v=a1hHOVIkrcc",
+      "officialMetadata": [
+        "1M",
+        "8y ago"
+      ]
+    },
+    {
+      "id": "nYxHMZX6lN8",
+      "title": "How Mega Man 11's Levels Do More With Less",
+      "duration": "11:45",
+      "published": "8y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "L"
+      ],
+      "guide": "Mega Man 11 关卡：观察少量机制如何组合成多样挑战",
+      "source": "https://www.youtube.com/watch?v=nYxHMZX6lN8",
+      "officialMetadata": [
+        "563K",
+        "8y ago"
+      ]
+    },
+    {
+      "id": "Ufe0i26DGiA",
+      "title": "Making Games Better for Players with Motor Disabilities | Designing for Disability",
+      "duration": "10:17",
+      "published": "8y ago",
+      "kind": "videos",
+      "series": "Designing for Disability / 无障碍",
+      "codes": [
+        "A",
+        "U"
+      ],
+      "guide": "运动障碍友好设计：关注按键重映射、输入替代和操作负担",
+      "source": "https://www.youtube.com/watch?v=Ufe0i26DGiA",
+      "officialMetadata": [
+        "288K",
+        "8y ago"
+      ]
+    },
+    {
+      "id": "DKSpE2PGJjI",
+      "title": "Does Spidey's Web-Swinging 'Make You Feel Like Spider-Man'?",
+      "duration": "13:14",
+      "published": "8y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "C",
+        "E",
+        "V"
+      ],
+      "guide": "蜘蛛侠摆荡：分析移动控制、速度、可预测性和动作反馈",
+      "source": "https://www.youtube.com/watch?v=DKSpE2PGJjI",
+      "officialMetadata": [
+        "496K",
+        "8y ago"
+      ]
+    },
+    {
+      "id": "C3M8BvWcJQY",
+      "title": "How Overcooked’s Kitchens Force You to Communicate",
+      "duration": "8:16",
+      "published": "8y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "L",
+        "S"
+      ],
+      "guide": "胡闹厨房协作：观察岗位分工、空间瓶颈、任务交接和沟通",
+      "source": "https://www.youtube.com/watch?v=C3M8BvWcJQY",
+      "officialMetadata": [
+        "520K",
+        "8y ago"
+      ]
+    },
+    {
+      "id": "s2ebZXQ_J8Q",
+      "title": "The Best Games from GMTK Game Jam 2018",
+      "duration": "12:52",
+      "published": "8y ago",
+      "kind": "videos",
+      "series": "GMTK Game Jam / 创作挑战",
+      "codes": [
+        "J"
+      ],
+      "guide": "2018 Game Jam 作品：观察短期开发、规则创新和主题目标",
+      "source": "https://www.youtube.com/watch?v=s2ebZXQ_J8Q",
+      "officialMetadata": [
+        "1.3M",
+        "8y ago"
+      ]
+    },
+    {
+      "id": "Go0BQugwGgM",
+      "title": "Playing Past Your Mistakes",
+      "duration": "10:11",
+      "published": "8y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "N",
+        "S"
+      ],
+      "guide": "失误后继续游戏：分析失败成本、恢复机制和策略调整",
+      "source": "https://www.youtube.com/watch?v=Go0BQugwGgM",
+      "officialMetadata": [
+        "760K",
+        "8y ago"
+      ]
+    },
+    {
+      "id": "nn2MXwplMZA",
+      "title": "The World Design of Super Metroid | Boss Keys",
+      "duration": "22:35",
+      "published": "8y ago",
+      "kind": "videos",
+      "series": "Boss Keys / 世界与地牢",
+      "codes": [
+        "L"
+      ],
+      "guide": "超级银河战士世界：研究地图路径、能力门与探索引导",
+      "source": "https://www.youtube.com/watch?v=nn2MXwplMZA",
+      "officialMetadata": [
+        "1.3M",
+        "8y ago"
+      ]
+    },
+    {
+      "id": "xrqdU4cZaLw",
+      "title": "Making Games Better for Gamers with Colourblindness & Low Vision | Designing for Disability",
+      "duration": "13:56",
+      "published": "8y ago",
+      "kind": "videos",
+      "series": "Designing for Disability / 无障碍",
+      "codes": [
+        "A",
+        "U"
+      ],
+      "guide": "色觉与低视力友好设计：关注色彩冗余、对比度和缩放",
+      "source": "https://www.youtube.com/watch?v=xrqdU4cZaLw",
+      "officialMetadata": [
+        "392K",
+        "8y ago"
+      ]
+    },
+    {
+      "id": "kUT60DKaEGc",
+      "title": "The World Design of Metroid 1 and Zero Mission | Boss Keys",
+      "duration": "14:48",
+      "published": "8y ago",
+      "kind": "videos",
+      "series": "Boss Keys / 世界与地牢",
+      "codes": [
+        "L"
+      ],
+      "guide": "银河战士初代与 Zero Mission：比较同源地图的结构与引导",
+      "source": "https://www.youtube.com/watch?v=kUT60DKaEGc",
+      "officialMetadata": [
+        "894K",
+        "8y ago"
+      ]
+    },
+    {
+      "id": "4NGe4dzlukc",
+      "title": "Making Games Better for the Deaf and Hard of Hearing | Designing for Disability",
+      "duration": "12:55",
+      "published": "8y ago",
+      "kind": "videos",
+      "series": "Designing for Disability / 无障碍",
+      "codes": [
+        "A",
+        "M",
+        "U"
+      ],
+      "guide": "听障友好设计：关注字幕、方向提示和音频信息的视觉替代",
+      "source": "https://www.youtube.com/watch?v=4NGe4dzlukc",
+      "officialMetadata": [
+        "381K",
+        "8y ago"
+      ]
+    },
+    {
+      "id": "vwbz9gxoQFg",
+      "title": "Forging God of War's Leviathan Axe",
+      "duration": "12:26",
+      "published": "8y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "C",
+        "V"
+      ],
+      "guide": "战神利维坦战斧：观察挥击、投掷、召回、冲击与表现反馈",
+      "source": "https://www.youtube.com/watch?v=vwbz9gxoQFg",
+      "officialMetadata": [
+        "526K",
+        "8y ago"
+      ]
+    },
+    {
+      "id": "K6y9PJipfpk",
+      "title": "Are Score Systems Still Relevant?",
+      "duration": "10:53",
+      "published": "8y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "N",
+        "S"
+      ],
+      "guide": "积分系统是否仍有价值：分析目标、策略激励和分数反馈",
+      "source": "https://www.youtube.com/watch?v=K6y9PJipfpk",
+      "officialMetadata": [
+        "484K",
+        "8y ago"
+      ]
+    },
+    {
+      "id": "8X4fx-YncqA",
+      "title": "What Makes a Good Combat System?",
+      "duration": "17:25",
+      "published": "8y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "C",
+        "N"
+      ],
+      "guide": "战斗系统：关注动作选择、响应、风险、反制和节奏",
+      "source": "https://www.youtube.com/watch?v=8X4fx-YncqA",
+      "officialMetadata": [
+        "2M",
+        "8y ago"
+      ]
+    },
+    {
+      "id": "QhWdBhc3Wjc",
+      "title": "The World Design of Dark Souls | Boss Keys",
+      "duration": "21:21",
+      "published": "8y ago",
+      "kind": "videos",
+      "series": "Boss Keys / 世界与地牢",
+      "codes": [
+        "L"
+      ],
+      "guide": "黑暗之魂世界：绘制区域连通、捷径、回路及回访",
+      "source": "https://www.youtube.com/watch?v=QhWdBhc3Wjc",
+      "officialMetadata": [
+        "1.9M",
+        "8y ago"
+      ]
+    },
+    {
+      "id": "hbzGO_Qonu0",
+      "title": "How to Keep Players Engaged (Without Being Evil)",
+      "duration": "10:46",
+      "published": "8y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "O",
+        "N",
+        "H"
+      ],
+      "guide": "健康的玩家参与设计：区分长期乐趣与强迫性留存",
+      "source": "https://www.youtube.com/watch?v=hbzGO_Qonu0",
+      "officialMetadata": [
+        "2.7M",
+        "8y ago"
+      ]
+    },
+    {
+      "id": "zsjC6fa_YBg",
+      "title": "What Makes a Good Puzzle?",
+      "duration": "17:42",
+      "published": "8y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "Q",
+        "S"
+      ],
+      "guide": "优质谜题：分析规则、信息、关键洞察与难度梯度",
+      "source": "https://www.youtube.com/watch?v=zsjC6fa_YBg",
+      "officialMetadata": [
+        "2.1M",
+        "8y ago"
+      ]
+    },
+    {
+      "id": "NInNVEHj_G4",
+      "title": "What Makes Celeste's Assist Mode Special",
+      "duration": "14:05",
+      "published": "8y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "A",
+        "N"
+      ],
+      "guide": "Celeste 辅助模式：讨论挑战可调、玩家自主和无障碍",
+      "source": "https://www.youtube.com/watch?v=NInNVEHj_G4",
+      "officialMetadata": [
+        "1.4M",
+        "8y ago"
+      ]
+    },
+    {
+      "id": "SnpAAX9CkIc",
+      "title": "The Rise of the Systemic Game",
+      "duration": "12:50",
+      "published": "8y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "S",
+        "I"
+      ],
+      "guide": "系统化游戏兴起：分析规则交互、可涌现行为和异常组合",
+      "source": "https://www.youtube.com/watch?v=SnpAAX9CkIc",
+      "officialMetadata": [
+        "1.6M",
+        "8y ago"
+      ]
+    },
+    {
+      "id": "Ea6XJRqHUU4",
+      "title": "Breaking Down the Best World in Rayman Legends",
+      "duration": "7:49",
+      "published": "8y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "L",
+        "C"
+      ],
+      "guide": "雷曼传奇代表世界：观察节奏、机制教学、变奏与复用",
+      "source": "https://www.youtube.com/watch?v=Ea6XJRqHUU4",
+      "officialMetadata": [
+        "699K",
+        "8y ago"
+      ]
+    },
+    {
+      "id": "GudeeRVNo5U",
+      "title": "The Legend of Zelda: Breath of the Wild's dungeon design | Boss Keys",
+      "duration": "18:57",
+      "published": "8y ago",
+      "kind": "videos",
+      "series": "Boss Keys / 世界与地牢",
+      "codes": [
+        "L",
+        "Q"
+      ],
+      "guide": "旷野之息地牢：比较谜题依赖、空间结构和开放式设计",
+      "source": "https://www.youtube.com/watch?v=GudeeRVNo5U",
+      "officialMetadata": [
+        "1M",
+        "8y ago"
+      ]
+    },
+    {
+      "id": "H4kbJObhcHw",
+      "title": "How Games Use Feedback Loops",
+      "duration": "13:11",
+      "published": "8y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "N",
+        "S"
+      ],
+      "guide": "反馈循环：画出正反馈、负反馈与失控条件",
+      "source": "https://www.youtube.com/watch?v=H4kbJObhcHw",
+      "officialMetadata": [
+        "1.1M",
+        "8y ago"
+      ]
+    },
+    {
+      "id": "4NNPr2Ay4OM",
+      "title": "How Snake Pass Became a Platformer Without Jumping",
+      "duration": "10:38",
+      "published": "8y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "C",
+        "S"
+      ],
+      "guide": "Snake Pass 无跳跃平台动作：关注独特移动动词与空间约束",
+      "source": "https://www.youtube.com/watch?v=4NNPr2Ay4OM",
+      "officialMetadata": [
+        "780K",
+        "8y ago"
+      ]
+    },
+    {
+      "id": "lamAqI8v7Y0",
+      "title": "5 Amazing Levels from 2017",
+      "duration": "20:03",
+      "published": "8y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "L"
+      ],
+      "guide": "2017代表关卡：比较不同产品的教学、路径、节奏和体验目标",
+      "source": "https://www.youtube.com/watch?v=lamAqI8v7Y0",
+      "officialMetadata": [
+        "883K",
+        "8y ago"
+      ]
+    },
+    {
+      "id": "emtlJ5SXLM4",
+      "title": "The Legend of Zelda / Zelda II's dungeon design | Boss Keys",
+      "duration": "12:41",
+      "published": "9y ago",
+      "kind": "videos",
+      "series": "Boss Keys / 世界与地牢",
+      "codes": [
+        "L",
+        "Q"
+      ],
+      "guide": "塞尔达初代及二代地牢：分析房间拓扑、门锁和攻击路线",
+      "source": "https://www.youtube.com/watch?v=emtlJ5SXLM4",
+      "officialMetadata": [
+        "541K",
+        "9y ago"
+      ]
+    },
+    {
+      "id": "z_KVEjhT4wQ",
+      "title": "The Design Behind Super Mario Odyssey",
+      "duration": "12:53",
+      "published": "9y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "S",
+        "C",
+        "L"
+      ],
+      "guide": "超级马里奥奥德赛：观察移动能力、关卡探索和目标结构",
+      "source": "https://www.youtube.com/watch?v=z_KVEjhT4wQ",
+      "officialMetadata": [
+        "1.3M",
+        "9y ago"
+      ]
+    },
+    {
+      "id": "F8T6Ul4aHTI",
+      "title": "How Cuphead's Bosses (Try to) Kill You",
+      "duration": "10:19",
+      "published": "9y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "C",
+        "L"
+      ],
+      "guide": "茶杯头 Boss：关注攻击读招、节奏、空间和难度",
+      "source": "https://www.youtube.com/watch?v=F8T6Ul4aHTI",
+      "officialMetadata": [
+        "1.9M",
+        "9y ago"
+      ]
+    },
+    {
+      "id": "QAVf7rb0IwM",
+      "title": "Three Other Approaches to Turn Timers | GMTK Extra",
+      "duration": "6:13",
+      "published": "9y ago",
+      "kind": "videos",
+      "series": "GMTK Extra / 补充专题",
+      "codes": [
+        "N",
+        "S"
+      ],
+      "guide": "回合计时的其他方式：比较时间限制、行动机会与决策压力",
+      "source": "https://www.youtube.com/watch?v=QAVf7rb0IwM",
+      "officialMetadata": [
+        "448K",
+        "9y ago"
+      ]
+    },
+    {
+      "id": "7L8vAGGitr8",
+      "title": "How Game Designers Protect Players From Themselves",
+      "duration": "11:52",
+      "published": "9y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "N",
+        "S",
+        "H"
+      ],
+      "guide": "防止玩家自损体验：分析优势策略、限制、激励和自主性",
+      "source": "https://www.youtube.com/watch?v=7L8vAGGitr8",
+      "officialMetadata": [
+        "5.6M",
+        "9y ago"
+      ]
+    },
+    {
+      "id": "8WkEoYvlUF0",
+      "title": "How AM2R and Samus Returns remade Metroid 2",
+      "duration": "18:07",
+      "published": "9y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "G",
+        "L"
+      ],
+      "guide": "AM2R 与 Samus Returns：比较重制地图、机制和系列约束",
+      "source": "https://www.youtube.com/watch?v=8WkEoYvlUF0",
+      "officialMetadata": [
+        "1M",
+        "9y ago"
+      ]
+    },
+    {
+      "id": "gwV_mA2cv_0",
+      "title": "What Makes a Good Detective Game?",
+      "duration": "19:31",
+      "published": "9y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "Q",
+        "T"
+      ],
+      "guide": "侦探游戏设计：研究线索、证据、推论、验证和反馈",
+      "source": "https://www.youtube.com/watch?v=gwV_mA2cv_0",
+      "officialMetadata": [
+        "1.4M",
+        "9y ago"
+      ]
+    },
+    {
+      "id": "E7sm-0nGV34",
+      "title": "The Legend of Zelda: A Link Between Worlds' dungeon design | Boss Keys",
+      "duration": "14:10",
+      "published": "9y ago",
+      "kind": "videos",
+      "series": "Boss Keys / 世界与地牢",
+      "codes": [
+        "L",
+        "Q"
+      ],
+      "guide": "众神的三角力量2地牢：分析非线性选项、机关和进度结构",
+      "source": "https://www.youtube.com/watch?v=E7sm-0nGV34",
+      "officialMetadata": [
+        "623K",
+        "9y ago"
+      ]
+    },
+    {
+      "id": "VQ_KrRq4UiA",
+      "title": "Deconstructing Ori and the Blind Forest's Best Bit",
+      "duration": "8:50",
+      "published": "9y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "L",
+        "C"
+      ],
+      "guide": "奥日与黑暗森林精选片段：分析关卡节奏、能力和风险",
+      "source": "https://www.youtube.com/watch?v=VQ_KrRq4UiA",
+      "officialMetadata": [
+        "601K",
+        "9y ago"
+      ]
+    },
+    {
+      "id": "yDmjt-UfybM",
+      "title": "The Best Games from GMTK Game Jam 2017",
+      "duration": "12:27",
+      "published": "9y ago",
+      "kind": "videos",
+      "series": "GMTK Game Jam / 创作挑战",
+      "codes": [
+        "J"
+      ],
+      "guide": "2017 Game Jam 作品：研究主题转化与原型创作",
+      "source": "https://www.youtube.com/watch?v=yDmjt-UfybM",
+      "officialMetadata": [
+        "920K",
+        "9y ago"
+      ]
+    },
+    {
+      "id": "Lx7BWayWu08",
+      "title": "Do We Need a Soulslike Genre?",
+      "duration": "13:53",
+      "published": "9y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "G",
+        "C"
+      ],
+      "guide": "是否需要类魂类型：比较标签、机制特征和设计边界",
+      "source": "https://www.youtube.com/watch?v=Lx7BWayWu08",
+      "officialMetadata": [
+        "1.3M",
+        "9y ago"
+      ]
+    },
+    {
+      "id": "JqHcE6B4OP4",
+      "title": "Donkey Kong Country: Tropical Freeze - Mario's Level Design, Evolved",
+      "duration": "12:34",
+      "published": "9y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "L"
+      ],
+      "guide": "大金刚热带寒流：比较平台关卡教学、级进和主题变奏",
+      "source": "https://www.youtube.com/watch?v=JqHcE6B4OP4",
+      "officialMetadata": [
+        "877K",
+        "9y ago"
+      ]
+    },
+    {
+      "id": "9bbhJi0NBkk",
+      "title": "What Makes Good AI?",
+      "duration": "15:42",
+      "published": "9y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "I",
+        "C"
+      ],
+      "guide": "优质AI：观察可预测性、挑战、感知与玩家可读反馈",
+      "source": "https://www.youtube.com/watch?v=9bbhJi0NBkk",
+      "officialMetadata": [
+        "3.1M",
+        "9y ago"
+      ]
+    },
+    {
+      "id": "1ewa26q76fE",
+      "title": "The Legend of Zelda: Skyward Sword's dungeon design | Boss Keys",
+      "duration": "15:12",
+      "published": "9y ago",
+      "kind": "videos",
+      "series": "Boss Keys / 世界与地牢",
+      "codes": [
+        "L",
+        "Q"
+      ],
+      "guide": "御天之剑地牢：分析机关状态、地图和路线组织",
+      "source": "https://www.youtube.com/watch?v=1ewa26q76fE",
+      "officialMetadata": [
+        "761K",
+        "9y ago"
+      ]
+    },
+    {
+      "id": "edcBLDNR2Ig",
+      "title": "The Design of Dead Space - Part 3",
+      "duration": "13:32",
+      "published": "9y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "G",
+        "C",
+        "L"
+      ],
+      "guide": "死亡空间设计第三部分：观察恐怖、战斗和空间体验，具体论点看原片",
+      "source": "https://www.youtube.com/watch?v=edcBLDNR2Ig",
+      "officialMetadata": [
+        "454K",
+        "9y ago"
+      ]
+    },
+    {
+      "id": "A1x6Jy2CYNo",
+      "title": "The Design of Dead Space - Part 2",
+      "duration": "12:23",
+      "published": "9y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "G",
+        "C",
+        "L"
+      ],
+      "guide": "死亡空间设计第二部分：观察资源风险、敌人及关卡张力，具体论点看原片",
+      "source": "https://www.youtube.com/watch?v=A1x6Jy2CYNo",
+      "officialMetadata": [
+        "515K",
+        "9y ago"
+      ]
+    },
+    {
+      "id": "m5A0qttazXo",
+      "title": "The Design of Dead Space - Part 1",
+      "duration": "12:05",
+      "published": "9y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "G",
+        "C",
+        "L"
+      ],
+      "guide": "死亡空间设计第一部分：观察恐怖体验建立及系统协同，具体论点看原片",
+      "source": "https://www.youtube.com/watch?v=m5A0qttazXo",
+      "officialMetadata": [
+        "796K",
+        "9y ago"
+      ]
+    },
+    {
+      "id": "5I4vD2S01d0",
+      "title": "What Made Psychonauts Special",
+      "duration": "9:25",
+      "published": "9y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "G",
+        "T"
+      ],
+      "guide": "Psychonauts 特色：比较角色主题、幻想空间、机制与叙事",
+      "source": "https://www.youtube.com/watch?v=5I4vD2S01d0",
+      "officialMetadata": [
+        "777K",
+        "9y ago"
+      ]
+    },
+    {
+      "id": "DJWRXVh6GIU",
+      "title": "The Legend of Zelda: Phantom Hourglass and Spirit Tracks' dungeon design | Boss Keys",
+      "duration": "11:09",
+      "published": "9y ago",
+      "kind": "videos",
+      "series": "Boss Keys / 世界与地牢",
+      "codes": [
+        "L",
+        "Q"
+      ],
+      "guide": "幻影沙漏与大地的汽笛地牢：比较触控/移动约束和谜题路径",
+      "source": "https://www.youtube.com/watch?v=DJWRXVh6GIU",
+      "officialMetadata": [
+        "531K",
+        "9y ago"
+      ]
+    },
+    {
+      "id": "3FWVKu1gnWs",
+      "title": "The Music of Breath of the Wild | GMTK Extra",
+      "duration": "11:06",
+      "published": "9y ago",
+      "kind": "videos",
+      "series": "GMTK Extra / 补充专题",
+      "codes": [
+        "M"
+      ],
+      "guide": "旷野之息音乐：关注探索、环境声、配乐进入和离开时机",
+      "source": "https://www.youtube.com/watch?v=3FWVKu1gnWs",
+      "officialMetadata": [
+        "736K",
+        "9y ago"
+      ]
+    },
+    {
+      "id": "vmIgjAM0uh0",
+      "title": "Legend of Zelda: Breath of the Wild - An Open World Adventure",
+      "duration": "11:30",
+      "published": "9y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "L"
+      ],
+      "guide": "旷野之息开放世界：分析可达性、地标和探索自由",
+      "source": "https://www.youtube.com/watch?v=vmIgjAM0uh0",
+      "officialMetadata": [
+        "1.2M",
+        "9y ago"
+      ]
+    },
+    {
+      "id": "7daTGyVZ60I",
+      "title": "The Secret of Mario's Jump (and other Versatile Verbs)",
+      "duration": "12:32",
+      "published": "9y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "C",
+        "S"
+      ],
+      "guide": "马里奥跳跃等多用途动词：从一个动作构建多种挑战",
+      "source": "https://www.youtube.com/watch?v=7daTGyVZ60I",
+      "officialMetadata": [
+        "780K",
+        "9y ago"
+      ]
+    },
+    {
+      "id": "KHbQ6ti5BQ0",
+      "title": "The Magic of the First Legend of Zelda",
+      "duration": "13:14",
+      "published": "9y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "G",
+        "L"
+      ],
+      "guide": "初代塞尔达：研究开放探索、信息和玩家自发目标",
+      "source": "https://www.youtube.com/watch?v=KHbQ6ti5BQ0",
+      "officialMetadata": [
+        "1.1M",
+        "9y ago"
+      ]
+    },
+    {
+      "id": "-Bx5t0baXhc",
+      "title": "Finding the Fun in FPS Campaigns",
+      "duration": "11:49",
+      "published": "9y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "C",
+        "L"
+      ],
+      "guide": "FPS 单人战役：关注战斗空间、敌人组合和遭遇节奏",
+      "source": "https://www.youtube.com/watch?v=-Bx5t0baXhc",
+      "officialMetadata": [
+        "954K",
+        "9y ago"
+      ]
+    },
+    {
+      "id": "BTsgWepH3GY",
+      "title": "The Legend of Zelda: Twilight Princess' dungeon design | Boss Keys",
+      "duration": "10:59",
+      "published": "9y ago",
+      "kind": "videos",
+      "series": "Boss Keys / 世界与地牢",
+      "codes": [
+        "L",
+        "Q"
+      ],
+      "guide": "黄昏公主地牢：研究钥匙、机关、房间结构和解锁",
+      "source": "https://www.youtube.com/watch?v=BTsgWepH3GY",
+      "officialMetadata": [
+        "764K",
+        "9y ago"
+      ]
+    },
+    {
+      "id": "Qot5_rMB8Jc",
+      "title": "The Last Guardian and the Language of Games",
+      "duration": "11:36",
+      "published": "9y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "T",
+        "S"
+      ],
+      "guide": "最后的守护者：关注动作、行为反馈与非文字交流",
+      "source": "https://www.youtube.com/watch?v=Qot5_rMB8Jc",
+      "officialMetadata": [
+        "606K",
+        "9y ago"
+      ]
+    },
+    {
+      "id": "bCJw4hQkPj4",
+      "title": "How Event[0]'s AI Puzzle Assistant Works",
+      "duration": "9:20",
+      "published": "9y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "I",
+        "Q",
+        "T"
+      ],
+      "guide": "Event[0] AI 谜题助手：分析自然语言交互、反馈和线索系统",
+      "source": "https://www.youtube.com/watch?v=bCJw4hQkPj4",
+      "officialMetadata": [
+        "591K",
+        "9y ago"
+      ]
+    },
+    {
+      "id": "kzfKnI8x5SE",
+      "title": "5 Game Design Innovations from 2016",
+      "duration": "11:05",
+      "published": "9y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "G",
+        "S",
+        "P"
+      ],
+      "guide": "2016设计创新：记录多个案例的新机制和约束",
+      "source": "https://www.youtube.com/watch?v=kzfKnI8x5SE",
+      "officialMetadata": [
+        "607K",
+        "9y ago"
+      ]
+    },
+    {
+      "id": "KEVJXqV7XMc",
+      "title": "The Legend of Zelda: The Minish Cap's dungeon design | Boss Keys",
+      "duration": "15:43",
+      "published": "10y ago",
+      "kind": "videos",
+      "series": "Boss Keys / 世界与地牢",
+      "codes": [
+        "L",
+        "Q"
+      ],
+      "guide": "缩小帽地牢：分析尺度变化、空间连接和障碍",
+      "source": "https://www.youtube.com/watch?v=KEVJXqV7XMc",
+      "officialMetadata": [
+        "631K",
+        "10y ago"
+      ]
+    },
+    {
+      "id": "2u6HTG8LuXQ",
+      "title": "Nintendo - Putting Play First",
+      "duration": "12:02",
+      "published": "10y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "G",
+        "S"
+      ],
+      "guide": "任天堂的玩法优先：比较体验目标、原型和题材关系",
+      "source": "https://www.youtube.com/watch?v=2u6HTG8LuXQ",
+      "officialMetadata": [
+        "998K",
+        "10y ago"
+      ]
+    },
+    {
+      "id": "DuU6ojvBIic",
+      "title": "The Legend of Zelda: The Wind Waker's dungeon design | Boss Keys",
+      "duration": "12:07",
+      "published": "10y ago",
+      "kind": "videos",
+      "series": "Boss Keys / 世界与地牢",
+      "codes": [
+        "L",
+        "Q"
+      ],
+      "guide": "风之杖地牢：分析空间组织、道具能力与进度锁",
+      "source": "https://www.youtube.com/watch?v=DuU6ojvBIic",
+      "officialMetadata": [
+        "631K",
+        "10y ago"
+      ]
+    },
+    {
+      "id": "AffpO05p4V8",
+      "title": "Why We Remember Bioshock's Fort Frolic",
+      "duration": "11:13",
+      "published": "10y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "L",
+        "T"
+      ],
+      "guide": "BioShock Fort Frolic：观察角色、目标、空间氛围和叙事",
+      "source": "https://www.youtube.com/watch?v=AffpO05p4V8",
+      "officialMetadata": [
+        "963K",
+        "10y ago"
+      ]
+    },
+    {
+      "id": "fqKGl6exyyY",
+      "title": "The Legend of Zelda: Oracle of Ages and Seasons' dungeon design | Boss Keys",
+      "duration": "10:46",
+      "published": "10y ago",
+      "kind": "videos",
+      "series": "Boss Keys / 世界与地牢",
+      "codes": [
+        "L",
+        "Q"
+      ],
+      "guide": "时空之章与大地之章地牢：比较状态变化、区域连接和谜题规则",
+      "source": "https://www.youtube.com/watch?v=fqKGl6exyyY",
+      "officialMetadata": [
+        "582K",
+        "10y ago"
+      ]
+    },
+    {
+      "id": "USVr936aKzs",
+      "title": "Deus Ex: Mankind Divided's Amazing Open World",
+      "duration": "10:10",
+      "published": "10y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "L",
+        "T"
+      ],
+      "guide": "Deus Ex: Mankind Divided 开放区域：观察路线、环境叙事与选择",
+      "source": "https://www.youtube.com/watch?v=USVr936aKzs",
+      "officialMetadata": [
+        "1M",
+        "10y ago"
+      ]
+    },
+    {
+      "id": "rHhX5GtWNr8",
+      "title": "Shovel Knight and Nailing Nostalgia",
+      "duration": "9:21",
+      "published": "10y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "G",
+        "V"
+      ],
+      "guide": "铲子骑士怀旧：关注复古约束、视觉语言和现代体验",
+      "source": "https://www.youtube.com/watch?v=rHhX5GtWNr8",
+      "officialMetadata": [
+        "810K",
+        "10y ago"
+      ]
+    },
+    {
+      "id": "pmOVS-qLG6o",
+      "title": "The Legend of Zelda: Majora's Mask's dungeon design | Boss Keys",
+      "duration": "9:17",
+      "published": "10y ago",
+      "kind": "videos",
+      "series": "Boss Keys / 世界与地牢",
+      "codes": [
+        "L",
+        "Q"
+      ],
+      "guide": "梅祖拉的假面地牢：分析时间、能力和机关依赖",
+      "source": "https://www.youtube.com/watch?v=pmOVS-qLG6o",
+      "officialMetadata": [
+        "647K",
+        "10y ago"
+      ]
+    },
+    {
+      "id": "kbyTOAlhRHk",
+      "title": "The Comeback of the Immersive Sim",
+      "duration": "11:29",
+      "published": "10y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "G",
+        "S"
+      ],
+      "guide": "沉浸式模拟的回归：分析多解规则、系统互动和玩家策略",
+      "source": "https://www.youtube.com/watch?v=kbyTOAlhRHk",
+      "officialMetadata": [
+        "596K",
+        "10y ago"
+      ]
+    },
+    {
+      "id": "4AEKbBF3URE",
+      "title": "How Games Do Health",
+      "duration": "7:37",
+      "published": "10y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "N",
+        "C"
+      ],
+      "guide": "生命值机制：比较治疗、危险反馈、资源与恢复",
+      "source": "https://www.youtube.com/watch?v=4AEKbBF3URE",
+      "officialMetadata": [
+        "1.4M",
+        "10y ago"
+      ]
+    },
+    {
+      "id": "6LO8Z1DkDqc",
+      "title": "The Legend of Zelda: Ocarina of Time's dungeon design | Boss Keys",
+      "duration": "10:47",
+      "published": "10y ago",
+      "kind": "videos",
+      "series": "Boss Keys / 世界与地牢",
+      "codes": [
+        "L",
+        "Q"
+      ],
+      "guide": "时之笛地牢：绘制路线、钥匙、道具与谜题依赖",
+      "source": "https://www.youtube.com/watch?v=6LO8Z1DkDqc",
+      "officialMetadata": [
+        "809K",
+        "10y ago"
+      ]
+    },
+    {
+      "id": "i5C1Uj7jJCg",
+      "title": "Downwell's Dual Purpose Design",
+      "duration": "6:07",
+      "published": "10y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "C",
+        "S"
+      ],
+      "guide": "Downwell 双重用途：比较移动、攻击及资源互相支持",
+      "source": "https://www.youtube.com/watch?v=i5C1Uj7jJCg",
+      "officialMetadata": [
+        "568K",
+        "10y ago"
+      ]
+    },
+    {
+      "id": "AezAN2RcO8Y",
+      "title": "The Legend of Zelda: Link's Awakening's dungeon design | Boss Keys",
+      "duration": "8:53",
+      "published": "10y ago",
+      "kind": "videos",
+      "series": "Boss Keys / 世界与地牢",
+      "codes": [
+        "L",
+        "Q"
+      ],
+      "guide": "梦见岛地牢：分析房间、钥匙、导航与进度",
+      "source": "https://www.youtube.com/watch?v=AezAN2RcO8Y",
+      "officialMetadata": [
+        "520K",
+        "10y ago"
+      ]
+    },
+    {
+      "id": "gg0Nbfzo_00",
+      "title": "What Mirror's Edge Catalyst Should Have Learned From Burnout Paradise",
+      "duration": "10:20",
+      "published": "10y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "L",
+        "C"
+      ],
+      "guide": "镜之边缘Catalyst与Burnout Paradise：比较开放空间动线、速度和路线",
+      "source": "https://www.youtube.com/watch?v=gg0Nbfzo_00",
+      "officialMetadata": [
+        "793K",
+        "10y ago"
+      ]
+    },
+    {
+      "id": "ouO1R6vFDBo",
+      "title": "The Legend of Zelda: A Link to the Past's dungeon design | Boss Keys",
+      "duration": "8:02",
+      "published": "10y ago",
+      "kind": "videos",
+      "series": "Boss Keys / 世界与地牢",
+      "codes": [
+        "L",
+        "Q"
+      ],
+      "guide": "众神的三角力量地牢：研究路径、能力道具和门锁",
+      "source": "https://www.youtube.com/watch?v=ouO1R6vFDBo",
+      "officialMetadata": [
+        "782K",
+        "10y ago"
+      ]
+    },
+    {
+      "id": "5N4U46QOyeA",
+      "title": "Hitman, and the Art of Repetition",
+      "duration": "7:49",
+      "published": "10y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "L",
+        "T"
+      ],
+      "guide": "Hitman 的重复玩法：分析关卡复用、目标和进阶路线",
+      "source": "https://www.youtube.com/watch?v=5N4U46QOyeA",
+      "officialMetadata": [
+        "764K",
+        "10y ago"
+      ]
+    },
+    {
+      "id": "m544qfVMIPs",
+      "title": "A Deep Dive into Star Fox Zero's Controls",
+      "duration": "14:05",
+      "published": "10y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "E",
+        "U"
+      ],
+      "guide": "Star Fox Zero 控制方式：观察输入映射、相机和操作负担",
+      "source": "https://www.youtube.com/watch?v=m544qfVMIPs",
+      "officialMetadata": [
+        "460K",
+        "10y ago"
+      ]
+    },
+    {
+      "id": "VJGKDyrR8qc",
+      "title": "Controllers Control Everything",
+      "duration": "9:20",
+      "published": "10y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "E",
+        "U"
+      ],
+      "guide": "控制器如何影响玩法：比较实体输入与虚拟动作、反馈和限制",
+      "source": "https://www.youtube.com/watch?v=VJGKDyrR8qc",
+      "officialMetadata": [
+        "772K",
+        "10y ago"
+      ]
+    },
+    {
+      "id": "K5tPJDZv_VE",
+      "title": "Should Dark Souls Have an Easy Mode? (See Pinned Comment)",
+      "duration": "9:47",
+      "published": "10y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "A",
+        "C",
+        "N"
+      ],
+      "guide": "黑暗之魂是否需要简单模式：区分挑战设计、玩家差异和辅助选项；参考置顶更新",
+      "source": "https://www.youtube.com/watch?v=K5tPJDZv_VE",
+      "officialMetadata": [
+        "753K",
+        "10y ago"
+      ]
+    },
+    {
+      "id": "Uqk5Zf0tw3o",
+      "title": "How (and Why) Spelunky Makes its Own Levels",
+      "duration": "7:13",
+      "published": "10y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "L",
+        "E"
+      ],
+      "guide": "Spelunky 程序生成关卡：分析空间约束、可解通路和随机组合",
+      "source": "https://www.youtube.com/watch?v=Uqk5Zf0tw3o",
+      "officialMetadata": [
+        "846K",
+        "10y ago"
+      ]
+    },
+    {
+      "id": "IG8LVpuzYls",
+      "title": "Depth, Mastery, and Vanquish",
+      "duration": "9:00",
+      "published": "10y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "C",
+        "S"
+      ],
+      "guide": "Vanquish 深度与精通：关注动作组合、效率、风险和技能掌握",
+      "source": "https://www.youtube.com/watch?v=IG8LVpuzYls",
+      "officialMetadata": [
+        "548K",
+        "10y ago"
+      ]
+    },
+    {
+      "id": "2zK8ItePe3Y",
+      "title": "How Jonathan Blow Designs a Puzzle",
+      "duration": "8:35",
+      "published": "10y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "Q",
+        "S"
+      ],
+      "guide": "Jonathan Blow 谜题设计：观察规则、关键洞察与教学顺序",
+      "source": "https://www.youtube.com/watch?v=2zK8ItePe3Y",
+      "officialMetadata": [
+        "721K",
+        "10y ago"
+      ]
+    },
+    {
+      "id": "6RHH7M4siPM",
+      "title": "Morality in the Mechanics",
+      "duration": "8:59",
+      "published": "10y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "T",
+        "S",
+        "H"
+      ],
+      "guide": "机制中的道德选择：比较行为、后果、价值表达和玩家自主性",
+      "source": "https://www.youtube.com/watch?v=6RHH7M4siPM",
+      "officialMetadata": [
+        "1.3M",
+        "10y ago"
+      ]
+    },
+    {
+      "id": "yuOObGjCA7Q",
+      "title": "What We Can Learn From DOOM",
+      "duration": "7:59",
+      "published": "10y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "C",
+        "L"
+      ],
+      "guide": "DOOM 设计可借鉴点：关注遭遇、动作动词、敌人与资源布局",
+      "source": "https://www.youtube.com/watch?v=yuOObGjCA7Q",
+      "officialMetadata": [
+        "639K",
+        "10y ago"
+      ]
+    },
+    {
+      "id": "yM1yR7WYqgM",
+      "title": "Anatomy of a Side Quest: Beyond the Beef",
+      "duration": "10:10",
+      "published": "10y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "T",
+        "Q"
+      ],
+      "guide": "Fallout 支线 Beyond the Beef：研究任务状态、分支及结果",
+      "source": "https://www.youtube.com/watch?v=yM1yR7WYqgM",
+      "officialMetadata": [
+        "899K",
+        "10y ago"
+      ]
+    },
+    {
+      "id": "EFvbN3K6EA8",
+      "title": "How Her Story Turns Video Clips into Clues",
+      "duration": "11:44",
+      "published": "10y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "Q",
+        "T",
+        "U"
+      ],
+      "guide": "Her Story 片段线索：观察关键词检索、自由发现与证据关联",
+      "source": "https://www.youtube.com/watch?v=EFvbN3K6EA8",
+      "officialMetadata": [
+        "424K",
+        "10y ago"
+      ]
+    },
+    {
+      "id": "c5EcpT3O0r8",
+      "title": "5 Bits of Good Game Design from 2015",
+      "duration": "7:40",
+      "published": "10y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "G",
+        "S",
+        "P"
+      ],
+      "guide": "2015代表设计点：比较具体创新、体验目标和可迁移方法",
+      "source": "https://www.youtube.com/watch?v=c5EcpT3O0r8",
+      "officialMetadata": [
+        "390K",
+        "10y ago"
+      ]
+    },
+    {
+      "id": "lQRr3pXxsGo",
+      "title": "Climbing in Games",
+      "duration": "8:38",
+      "published": "11y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "C",
+        "L"
+      ],
+      "guide": "游戏攀爬动作：观察移动规则、空间路线、输入和反馈",
+      "source": "https://www.youtube.com/watch?v=lQRr3pXxsGo",
+      "officialMetadata": [
+        "937K",
+        "11y ago"
+      ]
+    },
+    {
+      "id": "FzOCkXsyIqo",
+      "title": "Following the Little Dotted Line",
+      "duration": "8:00",
+      "published": "11y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "L",
+        "U"
+      ],
+      "guide": "路径小虚线提示：关注导航信息、UI显隐和玩家探索",
+      "source": "https://www.youtube.com/watch?v=FzOCkXsyIqo",
+      "officialMetadata": [
+        "1M",
+        "11y ago"
+      ]
+    },
+    {
+      "id": "k70_jvVOcG0",
+      "title": "Why Nathan Drake Doesn't Need a Compass",
+      "duration": "8:16",
+      "published": "11y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "L",
+        "U"
+      ],
+      "guide": "神秘海域 Nathan Drake 导航：分析环境构图、路径暗示与交互",
+      "source": "https://www.youtube.com/watch?v=k70_jvVOcG0",
+      "officialMetadata": [
+        "849K",
+        "11y ago"
+      ]
+    },
+    {
+      "id": "AmSBIyT0ih0",
+      "title": "Ico, and Design by Subtraction",
+      "duration": "6:51",
+      "published": "11y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "S",
+        "P"
+      ],
+      "guide": "ICO 减法设计：关注移除机制、聚焦体验、范围和情绪",
+      "source": "https://www.youtube.com/watch?v=AmSBIyT0ih0",
+      "officialMetadata": [
+        "559K",
+        "11y ago"
+      ]
+    },
+    {
+      "id": "1OG5S5GDouo",
+      "title": "Bonus: Playing your Super Mario Maker Levels | GMTK Extra",
+      "duration": "5:15",
+      "published": "11y ago",
+      "kind": "videos",
+      "series": "GMTK Extra / 补充专题",
+      "codes": [
+        "L",
+        "J"
+      ],
+      "guide": "玩家 Super Mario Maker 关卡试玩：观察玩家作品、关卡表达和反馈",
+      "source": "https://www.youtube.com/watch?v=1OG5S5GDouo",
+      "officialMetadata": [
+        "289K",
+        "11y ago"
+      ]
+    },
+    {
+      "id": "AmkTRAvMYmM",
+      "title": "Is Until Dawn a Good Horror Movie?",
+      "duration": "10:03",
+      "published": "11y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "T",
+        "V"
+      ],
+      "guide": "Until Dawn 恐怖电影体验：比较镜头、互动选择、恐怖节奏和叙事",
+      "source": "https://www.youtube.com/watch?v=AmkTRAvMYmM",
+      "officialMetadata": [
+        "344K",
+        "11y ago"
+      ]
+    },
+    {
+      "id": "1ythOI5yEqw",
+      "title": "3 Lessons from a Real-time, Turn-based Game",
+      "duration": "5:59",
+      "published": "11y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "S",
+        "N",
+        "C"
+      ],
+      "guide": "实时与回合制结合：分析行动窗口、时间资源与决策节奏",
+      "source": "https://www.youtube.com/watch?v=1ythOI5yEqw",
+      "officialMetadata": [
+        "340K",
+        "11y ago"
+      ]
+    },
+    {
+      "id": "e0c5Le1vGp4",
+      "title": "Analysing Mario to Master Super Mario Maker",
+      "duration": "15:03",
+      "published": "11y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "L",
+        "Q"
+      ],
+      "guide": "以马里奥案例学习Mario Maker：观察机制引入、变化和关卡编排",
+      "source": "https://www.youtube.com/watch?v=e0c5Le1vGp4",
+      "officialMetadata": [
+        "903K",
+        "11y ago"
+      ]
+    },
+    {
+      "id": "EDt6XXsRXag",
+      "title": "Point and Click Puzzle Design",
+      "duration": "9:40",
+      "published": "11y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "Q",
+        "T"
+      ],
+      "guide": "点击冒险谜题：分析道具、信息线索、逻辑与验证",
+      "source": "https://www.youtube.com/watch?v=EDt6XXsRXag",
+      "officialMetadata": [
+        "819K",
+        "11y ago"
+      ]
+    },
+    {
+      "id": "cUbyNJKsi7E",
+      "title": "Is The Swindle the First Great Heist Game?",
+      "duration": "5:53",
+      "published": "11y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "C",
+        "S",
+        "L"
+      ],
+      "guide": "The Swindle 抢劫玩法：观察风险、潜入路线、时间和收益",
+      "source": "https://www.youtube.com/watch?v=cUbyNJKsi7E",
+      "officialMetadata": [
+        "630K",
+        "11y ago"
+      ]
+    },
+    {
+      "id": "Kvbnc-7Y0fE",
+      "title": "Batman Arkham Knight and the Scourge of Scale",
+      "duration": "6:16",
+      "published": "11y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "L",
+        "P"
+      ],
+      "guide": "Batman Arkham Knight 与规模：观察内容数量、体验密度和制作取舍",
+      "source": "https://www.youtube.com/watch?v=Kvbnc-7Y0fE",
+      "officialMetadata": [
+        "696K",
+        "11y ago"
+      ]
+    },
+    {
+      "id": "w1_zmx-wU0U",
+      "title": "Puzzle Solving... or Problem Solving?",
+      "duration": "6:34",
+      "published": "11y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "Q",
+        "S"
+      ],
+      "guide": "解谜与开放问题解决：比较唯一解、多个策略和约束",
+      "source": "https://www.youtube.com/watch?v=w1_zmx-wU0U",
+      "officialMetadata": [
+        "713K",
+        "11y ago"
+      ]
+    },
+    {
+      "id": "zFv6KAdQ5SE",
+      "title": "What Capcom Didn't Tell You About Resident Evil 4",
+      "duration": "6:00",
+      "published": "11y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "C",
+        "N",
+        "L"
+      ],
+      "guide": "生化危机4 隐性设计：关注挑战调节、资源与遭遇安排",
+      "source": "https://www.youtube.com/watch?v=zFv6KAdQ5SE",
+      "officialMetadata": [
+        "2M",
+        "11y ago"
+      ]
+    },
+    {
+      "id": "NyMndWpihTM",
+      "title": "Telling Stories with Systems",
+      "duration": "7:23",
+      "published": "11y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "S",
+        "T"
+      ],
+      "guide": "系统讲故事：关注事件、状态和玩家行为如何形成叙事",
+      "source": "https://www.youtube.com/watch?v=NyMndWpihTM",
+      "officialMetadata": [
+        "670K",
+        "11y ago"
+      ]
+    },
+    {
+      "id": "ZGWHxQ2WcBE",
+      "title": "Getting Lost in Axiom Verge",
+      "duration": "7:05",
+      "published": "11y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "L",
+        "Q"
+      ],
+      "guide": "Axiom Verge 迷路体验：分析地图、提示、能力门和探索",
+      "source": "https://www.youtube.com/watch?v=ZGWHxQ2WcBE",
+      "officialMetadata": [
+        "603K",
+        "11y ago"
+      ]
+    },
+    {
+      "id": "6WyalnKQIpg",
+      "title": "Redesigning Death",
+      "duration": "5:32",
+      "published": "11y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "N",
+        "S"
+      ],
+      "guide": "重新设计死亡：比较失败代价、重试、学习和进度保留",
+      "source": "https://www.youtube.com/watch?v=6WyalnKQIpg",
+      "officialMetadata": [
+        "1M",
+        "11y ago"
+      ]
+    },
+    {
+      "id": "dBmIkEvEBtA",
+      "title": "Super Mario 3D World's 4 Step Level Design",
+      "duration": "5:10",
+      "published": "11y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "L",
+        "Q"
+      ],
+      "guide": "超级马里奥3D世界四步关卡：分析引入、变化、组合和收束",
+      "source": "https://www.youtube.com/watch?v=dBmIkEvEBtA",
+      "officialMetadata": [
+        "1M",
+        "11y ago"
+      ]
+    },
+    {
+      "id": "216_5nu4aVQ",
+      "title": "Secrets of Game Feel and Juice",
+      "duration": "5:19",
+      "published": "11y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "C",
+        "V"
+      ],
+      "guide": "游戏手感与Juice：观察输入到反馈、动作、音画和时序",
+      "source": "https://www.youtube.com/watch?v=216_5nu4aVQ",
+      "officialMetadata": [
+        "1.1M",
+        "11y ago"
+      ]
+    },
+    {
+      "id": "MMggqenxuZc",
+      "title": "Half-Life 2's Invisible Tutorial",
+      "duration": "6:36",
+      "published": "11y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "L",
+        "U"
+      ],
+      "guide": "Half-Life 2 隐形教程：研究环境引导、行为示范和反馈",
+      "source": "https://www.youtube.com/watch?v=MMggqenxuZc",
+      "officialMetadata": [
+        "1.4M",
+        "11y ago"
+      ]
+    },
+    {
+      "id": "Xm5myQWcJxc",
+      "title": "Theme and Mechanics in Far Cry 2 and Far Cry 4",
+      "duration": "5:14",
+      "published": "11y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "S",
+        "T"
+      ],
+      "guide": "Far Cry 2 与4的主题机制：观察玩法规则如何表达或偏离主题",
+      "source": "https://www.youtube.com/watch?v=Xm5myQWcJxc",
+      "officialMetadata": [
+        "452K",
+        "11y ago"
+      ]
+    },
+    {
+      "id": "084BUNlI7Gk",
+      "title": "Sequence Breaking with Toki Tori 2",
+      "duration": "4:50",
+      "published": "11y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "L",
+        "Q",
+        "S"
+      ],
+      "guide": "Toki Tori 2 顺序突破：研究知识门、非线性探索与规则教学",
+      "source": "https://www.youtube.com/watch?v=084BUNlI7Gk",
+      "officialMetadata": [
+        "334K",
+        "11y ago"
+      ]
+    },
+    {
+      "id": "b0gvM4q2hdI",
+      "title": "Adaptive Soundtracks in Games",
+      "duration": "9:25",
+      "published": "12y ago",
+      "kind": "videos",
+      "series": "设计专题 / 作品解析",
+      "codes": [
+        "M"
+      ],
+      "guide": "自适应游戏配乐：关注状态、音乐层、切换与过渡",
+      "source": "https://www.youtube.com/watch?v=b0gvM4q2hdI",
+      "officialMetadata": [
+        "1M",
+        "12y ago"
+      ]
+    }
+  ],
+  "uploadsCrossCheck": {
+    "source": "https://www.youtube.com/playlist?list=UUqJ-Xo29CKyLTjn6z2XwYAw",
+    "visibleSample": 100,
+    "matched": 100,
+    "unmatched": [],
+    "note": "上传播放列表初次公开加载的全部条目与 Videos 完整目录交叉核对，不以播放列表初次返回判定频道总量。"
+  }
+}

@@ -1,0 +1,8 @@
+/* GMTK shares the tested GDC archival layout and adds a warm reading panel. */
+.gmtk-catalog-card>h3{line-height:1.45}
+.gmtk-catalog-card .v20-gmtk-guide{border-left:3px solid #f0a35f;background:#28231f;padding:10px 13px;border-radius:7px;margin:10px 0;color:#f4eee8}
+.v20-gmtk-guide>b{color:#ffc18a;font-size:13px;letter-spacing:.02em}
+.v20-gmtk-guide p{color:#e4dad1;line-height:1.7;margin:6px 0;font-size:14px}
+.v20-gmtk-catalog .gdc-all-filters{margin-top:16px}
+.gmtk-catalog-card .gdc-topic-tags span{border-color:#645046;color:#f0ceaf;background:#312720}
+@media(max-width:700px){.gmtk-catalog-card .v20-gmtk-guide{padding:10px}.v20-gmtk-catalog .gdc-catalog-heading h2{font-size:24px}}
