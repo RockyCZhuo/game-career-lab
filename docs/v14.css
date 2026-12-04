@@ -1,7 +1,12 @@
-/* V14: preserve V12 orange/black visual language; distinguish source and teaching evidence. */
-.v14-teaching-source{border:1px solid #e7d8c8;border-left:4px solid #f58a31;background:#fffaf4;color:#2a2420;border-radius:10px;padding:12px 14px;margin:12px 0;overflow-wrap:anywhere}
-.v14-source-label{display:inline-block;color:#9a3d00;background:#ffedd9;border-radius:4px;padding:3px 7px;font-size:11px;font-weight:800;letter-spacing:.03em}
-.v14-teaching-source p{margin:6px 0;font-size:13px;line-height:1.65}.v14-teaching-source a,.v14-research-panel a{color:#9c3f03;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+/* Teach/research evidence cards use the same charcoal/orange palette as the course lessons. */
+.v14-teaching-source{border:1px solid #5d4e41;border-left:4px solid #f58a31;background:#252321;color:#f4eee8;border-radius:10px;padding:15px 17px;margin:12px 0;overflow-wrap:anywhere}
+.v14-source-label{display:inline-block;color:#ffd1a4;background:#3d2c22;border:1px solid #71503a;border-radius:5px;padding:4px 8px;font-size:12px;font-weight:800;letter-spacing:.03em}
+.v14-teaching-source p{color:#e3dcd4;margin:8px 0;font-size:14px;line-height:1.8}
+.v14-teaching-source p strong,.v14-teaching-source>b{color:#fff4ea;font-weight:700}
+.v14-teaching-source .career-source,.v14-teaching-source small{color:#c8bfb6;font-size:13px;line-height:1.75}
+.v14-teaching-source a,.v14-research-panel a{color:#ffc18a;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.v14-teaching-source a:hover,.v14-research-panel a:hover{color:#ffdfbc}
+.v14-teaching-source a:focus-visible,.v14-research-panel a:focus-visible{outline:2px solid #ffc18a;outline-offset:3px;border-radius:2px}
 .v14-research-panel{border-top:4px solid #f58a31}.v14-research-panel h3{margin-top:6px}.v14-research-panel details li{margin:8px 0;line-height:1.6}.v14-source-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .v8-lesson-detail .lesson-intro{line-height:1.84}.v8-agenda article p{line-height:1.75}
-@media(max-width:700px){.v14-source-grid{grid-template-columns:1fr}.v14-teaching-source{padding:10px 11px}}
+@media(max-width:700px){.v14-source-grid{grid-template-columns:1fr}.v14-teaching-source{padding:12px 13px}}
