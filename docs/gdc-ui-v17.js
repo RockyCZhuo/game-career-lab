@@ -34,7 +34,7 @@ const v17PreviousResources=v7Resources;
 v7Resources=function(){return v17PreviousResources().replace('<button id="study-videos">视频与在线资料</button>','<button id="study-videos">精选视频与在线资料</button><button class="secondary" id="study-gdc">GDC 官方全量目录 · '+gdcChannelRows.length.toLocaleString('zh-CN')+'</button>').replace('<div id="resource-results"></div>','<div id="resource-results"></div>'+v17CatalogHtml()).replace('GDC YouTube 视频</div>','GDC 精选 YouTube 视频</div>').replace('本次新增 30 条 GMTK、65 条 GDC 官方 YouTube 视频','精选库新增 30 条 GMTK、65 条 GDC 官方 YouTube 视频')};
 const v17PreviousResourceInit=v7ResourceInit;
 v7ResourceInit=function(pref=""){
- const directGames=pref==="games-all"||pref.startsWith("games-all/");const initialRole=directGames?(pref.split("/").slice(1).join("/")):pref;v17PreviousResourceInit(initialRole);let p=1,learned=new Set();try{learned=new Set(JSON.parse(localStorage.getItem('gcl-gdc-catalog-v17')||'[]'))}catch{}
+ const directGames=pref==="games-all"||pref.startsWith("games-all/"),directBooks=pref==="books-all"||pref.startsWith("books-all/");const initialRole=(directGames||directBooks)?(pref.split("/").slice(1).join("/")):pref;v17PreviousResourceInit(initialRole);let p=1,learned=new Set();try{learned=new Set(JSON.parse(localStorage.getItem('gcl-gdc-catalog-v17')||'[]'))}catch{}
  const role=$('#gdc-role');const directRole=pref.startsWith('gdc-all/')?pref.slice('gdc-all/'.length):pref;if(directRole&&curriculumV2.tracks.some(t=>t.name===directRole))role.value=directRole;
  const filters=['gdc-role','gdc-topic','gdc-kind','gdc-query','gdc-curated','gdc-unlearned'];
  function redraw(){let q=($('#gdc-query').value||'').toLowerCase().trim(),r=role.value||'',topic=$('#gdc-topic').value||'',kind=$('#gdc-kind').value||'';
@@ -50,7 +50,7 @@ v7ResourceInit=function(pref=""){
  $('#study-gdc').onclick=()=>{['resource-results','book-section','game-section','resource-target'].forEach(id=>$('#'+id).hidden=true);tabs.forEach(x=>$('#study-'+x).classList.add('secondary'));$('#study-gdc').classList.remove('secondary');const f=document.querySelector('.resource-filter');if(f)f.hidden=true;$('#gdc-catalog').hidden=false;const n=curriculumV2.tracks[(+previousRole.value||0)-1]?.name;if(n)role.value=n;redraw()};
  // Restore the regular role information panel when changing away from the archive.
  for(const x of tabs){const b=$('#study-'+x),old=b.onclick;b.onclick=()=>{$('#resource-target').hidden=false;old()}}
- if(pref==='gdc-all'||pref.startsWith('gdc-all/'))$('#study-gdc').onclick();else if(directGames)$('#study-games').onclick();
+ if(pref==='gdc-all'||pref.startsWith('gdc-all/'))$('#study-gdc').onclick();else if(directGames)$('#study-games').onclick();else if(directBooks)$('#study-books').onclick();
 };
 
 
