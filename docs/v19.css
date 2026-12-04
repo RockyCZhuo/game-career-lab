@@ -1,0 +1,51 @@
+/* V19: restrained orange, blue and violet grouping on a charcoal base */
+.v19-genre-intro,.v19-genre-overview,.v19-engine-intro{margin-bottom:22px;border-top:3px solid var(--orange)}
+.v19-genre-select,.v19-game-filter,.v19-engine-entry{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;margin:15px 0}
+.v19-genre-select label,.v19-game-filter label,.v19-engine-intro label{display:flex;flex-direction:column;flex:1;min-width:min(240px,100%);gap:5px}
+.v19-engine-intro label{margin:12px 0}
+.v19-genre-chips{display:flex;flex-wrap:wrap;gap:6px}
+.v19-genre-chips button{font-size:13px;padding:8px 12px;margin:0;line-height:1.4}
+.v19-genre-chips button.active,.v19-genre-chips button[aria-pressed=true]{background:var(--accent);color:#21160c}
+#genre-detail>.block,#genre-comparison{margin:20px 0}
+.v19-market-grid,.v19-engine-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.v19-market-game{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.v19-market-game h3{font-size:21px;line-height:1.38;overflow-wrap:anywhere}
+.v19-market-game dl{font-size:14px;line-height:1.55;margin:6px 0;width:100%}
+.v19-market-game dt{font-size:12px;font-weight:700;color:var(--muted);margin-top:8px}
+.v19-market-game dd{margin:3px 0;color:var(--ink);overflow-wrap:anywhere}
+.v19-market-game .role-chips{display:flex;flex-wrap:wrap;gap:5px}
+.v19-market-game .btn{margin-top:auto}
+.v19-market-tier{font-weight:800;font-size:12px;padding:3px 8px;border:1px solid currentColor;border-radius:5px}
+.v19-tier-0{color:var(--orange)}.v19-tier-1{color:var(--blue)}.v19-tier-2{color:var(--purple)}
+.v19-tier-title{border-left:4px solid currentColor;padding-left:10px;margin:18px 0 12px}
+.v19-market-evidence{padding:9px 12px;width:100%;font-size:13px;margin:0}
+.v19-market-evidence ul{padding-left:20px}
+.v19-tier-note,.v19-market-game .career-source{font-size:12px;line-height:1.65}
+.v19-roles-grid,.v19-evidence-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.v19-genre-role{padding:18px;background:var(--surface);border:1px solid var(--line);border-radius:10px;border-top:3px solid var(--blue)}
+.v19-role-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
+.v19-genre-role ol{padding-left:24px}.v19-genre-role li{margin-bottom:8px}
+.v19-deliverable{border-left:3px solid var(--orange);padding-left:10px}
+.v19-compare-grid{display:grid;grid-template-columns:minmax(0,.65fr) repeat(2,minmax(0,1fr));gap:8px}
+.v19-compare-label,.v19-compare-caption{padding:12px;font-weight:700;background:#33291f;border-radius:8px}
+.v19-compare-caption{background:#27333e;color:var(--blue)}
+.v19-compare-cell{background:var(--surface);border:1px solid var(--line);padding:12px;border-radius:6px;overflow-wrap:anywhere}
+.v19-compare-cell small{color:var(--blue);font-size:12px;font-weight:700}.v19-compare-cell b{font-size:13px;color:var(--orange)}
+.v19-engine-topic{padding:18px 0;margin:16px 0;border-bottom:1px solid var(--line)}
+#engine-results .v19-engine-topic{background:var(--panel);border:1px solid var(--line);padding:22px;border-radius:12px}
+.v19-engine-col{border:1px solid var(--line);border-radius:10px;padding:14px;background:#1d2229}
+.v19-engine-0{border-top:3px solid var(--orange)}.v19-engine-1{border-top:3px solid var(--blue)}.v19-engine-2{border-top:3px solid var(--purple)}
+.v19-engine-col h4{margin:0 0 10px;font-size:15px}.v19-engine-doc{padding:8px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}
+.v19-engine-doc a{font-weight:700}.v19-engine-doc p{font-size:13px;margin:5px 0}.v19-engine-doc details{padding:10px}
+.v19-engine-doc img{max-width:100%;height:auto}.v19-engine-lesson{border-left:3px solid var(--blue);padding:12px;background:#20252d}
+.v19-engine-lesson>summary,.v19-role-research>summary{display:flex;align-items:center;justify-content:space-between;gap:10px;list-style:none;flex-wrap:wrap}
+.v19-engine-lesson>summary:before,.v19-role-research>summary:before{content:'▸';color:var(--accent)}.v19-engine-lesson[open]>summary:before,.v19-role-research[open]>summary:before{content:'▾'}
+.v19-role-research>summary>span,.v19-engine-lesson>summary>span:first-of-type{flex:1}
+.v19-role-research>summary small{font-size:12px;color:var(--muted);font-weight:400}
+.v19-role-research-inner{padding-top:12px}
+.v19-role-research-inner .block{padding:14px}
+.v19-course-history{border-top:3px solid var(--orange);margin:28px 0 0}
+.v19-course-history li{padding:8px 0;border-bottom:1px solid var(--line)}.v19-course-history li b{color:var(--orange)}.v19-course-history li p{margin:3px 0}
+@media(max-width:1260px){header{gap:12px}nav{gap:2px}nav a{padding:6px 7px;font-size:13px}}
+@media(max-width:1000px){.v19-market-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.v19-engine-grid{grid-template-columns:1fr}}
+@media(max-width:680px){.v19-market-grid,.v19-roles-grid,.v19-evidence-grid,.v19-compare-grid{grid-template-columns:1fr}.v19-compare-label,.v19-compare-caption{display:none}.v19-compare-cell:nth-child(3n+1){margin-top:10px;border-top:3px solid var(--orange)}.v19-genre-role,.v19-market-game,.v19-engine-col{padding:13px}.v19-role-research>summary small{flex-basis:100%}#engine-results .v19-engine-topic{padding:14px}}

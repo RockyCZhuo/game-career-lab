@@ -81,10 +81,7 @@ function v11DocsFor(it,m,t,stage,p=v8Plan(it,m,t,stage)){
 function v11DocCard(d){
  return '<article class="v11-doc-card '+(d.engine==='Godot'?'v11-godot':'v11-unity')+'" data-doc="'+esc(d.id)+'"><div class="v11-doc-engine">'+esc(d.engine)+' · 官方</div><h5>'+esc(d.title)+'</h5><p><b>文档技术功能：</b>'+esc(d.functions)+'</p><p><b>与本课对应的操作：</b>'+esc(d.practice)+'</p><a href="'+esc(d.url)+'" target="_blank" rel="noopener noreferrer">打开官方技术文档 ↗</a><small>'+esc(d.version)+' · 2026-12-04 链接核验</small></article>';
 }
-function v11DocsHtml(docs){
- if(!docs.length)return '';
- return '<details class="v11-doc-section"><summary><span>Unity / Godot 官方技术参考</span><span class="tag">'+docs.length+' 篇</span></summary><p class="career-source">以下为同一研发目标的跨引擎参考，并非要求学生同时学习三个引擎。保留本课指定软件与 UE 5.9 原文，API与行为以各版本官方文档为准。</p><div class="v11-doc-grid">'+docs.map(v11DocCard).join('')+'</div></details>';
-}
+function v11DocsHtml(docs){return ""} // V19 supplies one three-engine panel.
 const v11PreviousLesson=v8LessonHtml;
 v8LessonHtml=function(it,m,t,stage){
  const p=v8Plan(it,m,t,stage);
@@ -92,6 +89,6 @@ v8LessonHtml=function(it,m,t,stage){
 };
 const v11PreviousIndex=v6VisualIndex;
 v6VisualIndex=function(){
- return '<section class="block v11-library"><h2>研发术语词典与跨引擎技术参考</h2><p>术语按课时实际标题、操作、交付与软件语境匹配。定义为教研改写，开发示例为自拟可复现实例；遇到引擎特有名词，标明对应引擎，不混用API。</p><details><summary>中英术语词典 · '+glossaryV11.length+' 项 <span class="tag">可搜索</span></summary><label class="v11-search-label">查找术语<input type="search" placeholder="输入中文、英文或缩写，如 NavMesh" oninput="v11FilterTermLibrary(this)"></label><div class="v11-term-grid v11-all-terms">'+glossaryV11.map(v11TermCard).join('')+'</div></details><details><summary>Unity 6 官方手册与包文档 · '+unityDocRowsV11.length+' 篇</summary><div class="v11-doc-grid">'+v11EngineDocs.filter(x=>x.engine==='Unity 6.0').map(v11DocCard).join('')+'</div></details><details><summary>Godot stable 官方文档 · '+godotDocRowsV11.length+' 篇</summary><div class="v11-doc-grid">'+v11EngineDocs.filter(x=>x.engine==='Godot').map(v11DocCard).join('')+'</div></details></section>'+v11PreviousIndex();
+ return '<section class="block v11-library"><h2>研发术语词典</h2><p>术语按课时实际标题、操作、交付与软件语境匹配。定义为教研改写，开发示例为自拟可复现实例；遇到引擎特有名词，标明对应引擎，不混用API。</p><details><summary>中英术语词典 · '+glossaryV11.length+' 项 <span class="tag">可搜索</span></summary><label class="v11-search-label">查找术语<input type="search" placeholder="输入中文、英文或缩写，如 NavMesh" oninput="v11FilterTermLibrary(this)"></label><div class="v11-term-grid v11-all-terms">'+glossaryV11.map(v11TermCard).join('')+'</div></details><p><a href="#engines">三引擎官方手册 · 按功能检索 ↗</a></p></section>'+v11PreviousIndex();
 };
 function v11FilterTermLibrary(el){let q=el.value.toLowerCase().trim(),list=el.closest('details').querySelectorAll('[data-search]');for(const x of list)x.hidden=q!==''&&!x.dataset.search.includes(q)}
