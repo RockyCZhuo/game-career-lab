@@ -1,0 +1,7585 @@
+{
+ "date": "2026-12-04",
+ "version": "V15",
+ "newOfficialCompanies": 11,
+ "additionalDirectories": 6,
+ "newPlatforms": 2,
+ "newRecords": 139,
+ "officialDetailed": 31,
+ "secondaryDetailed": 5,
+ "leads": 103,
+ "totalRecords": 386,
+ "originalNodes": 73,
+ "originalParagraphCount": 538,
+ "originalOverviewNodes": 35,
+ "numberedOriginalOverviewItems": 292,
+ "tracks": [
+  {
+   "name": "系统策划",
+   "group": "策划",
+   "roleIds": [
+    51
+   ],
+   "specialties": [
+    [
+     "功能与交互系统",
+     "背包、角色、装备、任务、社交及功能入口的规则、流程、状态与异常；实现配置与验收。"
+    ],
+    [
+     "新手/前期体验",
+     "新手引导、首日目标、任务链、功能开放；依据首局、漏斗和玩家反馈调优。"
+    ],
+    [
+     "养成/长期循环",
+     "成长目标、资源消耗、解锁、功能联动及活动节奏；与数值配合验证长期压力。"
+    ],
+    [
+     "社交与多人系统",
+     "公会、联盟、匹配、协作与回流机制，平衡玩家目标、关系和长线生态。"
+    ],
+    [
+     "LiveOps/活动系统",
+     "限时规则、奖励、参与资格、重置及补偿；需同运营、QA确保上线状态。"
+    ]
+   ],
+   "exits": [
+    [
+     "资深系统专家（IC）",
+     "负责复杂系统架构、循环依赖、接口、配置与长期验证；形成规范和方案评审能力，不一定带人。"
+    ],
+    [
+     "系统策划负责人 / 主策划",
+     "统一系统目标、范围、优先级及体验验收，指导组员并推进跨部门交付。"
+    ],
+    [
+     "创意总监 / 制作人（跨方向）",
+     "承担更广产品愿景和资源取舍，需要其他设计模块、制作及商业约束经验。"
+    ]
+   ],
+   "exitIds": [
+    5,
+    533,
+    535
+   ],
+   "managementSamples": [
+    {
+     "company": "2K Games",
+     "role": "Lead Designer（主设计/策划负责人）",
+     "url": "https://job-boards.greenhouse.io/2k/jobs/7919518003",
+     "evidence": "A",
+     "tier": "管理出口"
+    },
+    {
+     "company": "Scopely",
+     "role": "Lead Systems Designer - Star Trek Fleet Command",
+     "url": "https://job-boards.greenhouse.io/scopely/jobs/5388806008?gh_jid=5388806008",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "育碧 Ubisoft（国际）",
+     "role": "Lead Game Designer",
+     "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000160135969-lead-game-designer",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "Blizzard Entertainment 暴雪",
+     "role": "Design Director, Systems - Diablo（系统设计总监）",
+     "url": "https://careers.blizzard.com/global/en/game-design",
+     "evidence": "C",
+     "tier": "管理出口"
+    },
+    {
+     "company": "友谊时光",
+     "role": "游戏主策划",
+     "url": "https://www.friendtimes.cn/product/20191209/22836cd17b771da77391.html",
+     "evidence": "A",
+     "tier": "管理出口"
+    }
+   ]
+  },
+  {
+   "name": "数值策划",
+   "group": "策划",
+   "roleIds": [
+    95
+   ],
+   "specialties": [
+    [
+     "基础/成长数值",
+     "建立等级、经验、属性、装备、技能/天赋成长，按时间和目标强度反推预算。"
+    ],
+    [
+     "战斗数值",
+     "结算顺序、命中暴击、伤害及减伤、职业和敌人强度；对局矩阵、TTK及敏感性。"
+    ],
+    [
+     "经济数值",
+     "币种、资源I/O、兑换、定价、产耗、投放与回收，仿真不同参与策略。"
+    ],
+    [
+     "平衡/数据调优",
+     "依据上线及模拟数据做经济、成长、战斗复盘；控制变量、异常核验及配置回归。"
+    ]
+   ],
+   "exits": [
+    [
+     "数值专家（IC）",
+     "牵头跨模块模型、基线、统计及复盘体系，审查计算链、配置和异常，仍承担专业技术。"
+    ],
+    [
+     "数值组长 / 数值负责人",
+     "分配全局数值预算，协调系统、战斗、运营及程序并指导模型维护与测试。"
+    ],
+    [
+     "主策划 / 制作人（跨方向）",
+     "从数值延伸至完整产品设计、版本目标及团队协作；不是所有数值专家必须转管理。"
+    ]
+   ],
+   "exitIds": [
+    5,
+    535
+   ],
+   "managementSamples": [
+    {
+     "company": "Scopely",
+     "role": "Lead Systems Designer - Star Trek Fleet Command",
+     "url": "https://job-boards.greenhouse.io/scopely/jobs/5388806008?gh_jid=5388806008",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "育碧 Ubisoft（国际）",
+     "role": "Lead Game Designer",
+     "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000160135969-lead-game-designer",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "Blizzard Entertainment 暴雪",
+     "role": "Design Director, Systems - Diablo（系统设计总监）",
+     "url": "https://careers.blizzard.com/global/en/game-design",
+     "evidence": "C",
+     "tier": "管理出口"
+    },
+    {
+     "company": "友谊时光",
+     "role": "游戏主策划",
+     "url": "https://www.friendtimes.cn/product/20191209/22836cd17b771da77391.html",
+     "evidence": "A",
+     "tier": "管理出口"
+    },
+    {
+     "company": "2K Games",
+     "role": "Expert Technical Designer（专家技术策划）",
+     "url": "https://job-boards.greenhouse.io/2k/jobs/7994804003",
+     "evidence": "A",
+     "tier": "管理出口"
+    }
+   ]
+  },
+  {
+   "name": "战斗策划",
+   "group": "策划",
+   "roleIds": [
+    7,
+    458,
+    459,
+    460,
+    461
+   ],
+   "specialties": [
+    [
+     "3C/操控手感",
+     "Character、Camera、Control的移动、输入、镜头、锁定与反馈，测试响应及可读性。"
+    ],
+    [
+     "角色/技能设计",
+     "攻击、技能、资源、状态、取消、判定、打击感与职能定位；配合动画、音频、VFX落地。"
+    ],
+    [
+     "怪物/AI设计",
+     "敌人职责、感知、行为树、攻击前兆、反制窗口与遭遇组合。"
+    ],
+    [
+     "战斗平衡",
+     "与数值合作者设计HP、伤害、TTK、技能收益与不同对局；以原型、帧表和数据复测。"
+    ]
+   ],
+   "exits": [
+    [
+     "战斗专家（IC）",
+     "承担关键角色、AI或完整战斗机制的方案与调优，建立动作帧、判定和玩法规范。"
+    ],
+    [
+     "战斗组长 / Combat Lead",
+     "统筹攻防机制、角色和敌人设计、3C、反馈及跨工种制作验收。"
+    ],
+    [
+     "主策划 / 创意总监",
+     "管理更广体验架构及跨系统取舍，需解决产品、制作、团队的整体约束。"
+    ]
+   ],
+   "exitIds": [
+    5,
+    533
+   ],
+   "managementSamples": [
+    {
+     "company": "Riot Games 拳头游戏",
+     "role": "Principal Animation Artist（动画首席艺术家）",
+     "url": "https://www.riotgames.com/en/j/8279692",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "2K Games",
+     "role": "Lead Designer（主设计/策划负责人）",
+     "url": "https://job-boards.greenhouse.io/2k/jobs/7919518003",
+     "evidence": "A",
+     "tier": "管理出口"
+    },
+    {
+     "company": "Blizzard Entertainment 暴雪",
+     "role": "Principal Encounter Designer, STARCRAFT（首席遭遇设计）",
+     "url": "https://careers.blizzard.com/global/en/job/R028143",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "CD PROJEKT RED",
+     "role": "Lead Gameplay Engineer（玩法程序负责人）",
+     "url": "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000154074959-lead-gameplay-engineer",
+     "evidence": "A",
+     "tier": "管理出口"
+    },
+    {
+     "company": "网易",
+     "role": "Lead Animation Technical Artist",
+     "url": "https://job-boards.greenhouse.io/neteasegames/jobs/5226056007",
+     "evidence": "A",
+     "tier": "资深"
+    }
+   ]
+  },
+  {
+   "name": "关卡策划",
+   "group": "策划",
+   "roleIds": [
+    29,
+    73
+   ],
+   "specialties": [
+    [
+     "关卡原型/布局",
+     "玩家动词、机制矩阵、节点拓扑、布局、主支路和尺度，以白盒和实际视角验证。"
+    ],
+    [
+     "遭遇/战斗关卡",
+     "构建教学、敌群、掩体与资源节奏，设置PVE/PVP目标、难度、刷新和失败恢复。"
+    ],
+    [
+     "探索/开放世界",
+     "区域地标、兴趣点、回环、导航和生态/任务连接，关注空间阅读与移动体验。"
+    ],
+    [
+     "谜题/任务/脚本关卡",
+     "事件、条件、目标、演出、交互和存档联动，检测软锁及跳过条件。"
+    ]
+   ],
+   "exits": [
+    [
+     "关卡专家（IC）",
+     "拥有复杂关卡、多个机制或区域架构的制作经验，建立白盒、节奏及测试标准。"
+    ],
+    [
+     "关卡负责人 / Lead Level Designer",
+     "规划关卡节奏和质量，组织团队布局及内容分工，协调策划、美术、程序。"
+    ],
+    [
+     "主策划/创意总监",
+     "拓展至全产品体验和内容战略；与制作人共同管理范围、交付及风险。"
+    ]
+   ],
+   "exitIds": [
+    5,
+    533
+   ],
+   "managementSamples": [
+    {
+     "company": "Blizzard Entertainment 暴雪",
+     "role": "Principal Encounter Designer, STARCRAFT（首席遭遇设计）",
+     "url": "https://careers.blizzard.com/global/en/job/R028143",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "网易",
+     "role": "Singularity - Level Design Expert / Lead",
+     "url": "https://job-boards.greenhouse.io/neteasegames/jobs/5313914007",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "育碧 Ubisoft（国际）",
+     "role": "Lead Level Designer - BGE2 - (H/F/NB)",
+     "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000158752199-lead-level-designer-bge2-h-f-nb-",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "友谊时光",
+     "role": "游戏主策划",
+     "url": "https://www.friendtimes.cn/product/20191209/22836cd17b771da77391.html",
+     "evidence": "A",
+     "tier": "管理出口"
+    },
+    {
+     "company": "Riot Games 拳头游戏",
+     "role": "Manager, Narrative Writing（叙事写作经理）",
+     "url": "https://www.riotgames.com/en/j/8187620",
+     "evidence": "A",
+     "tier": "管理出口"
+    }
+   ]
+  },
+  {
+   "name": "玩法策划",
+   "group": "策划",
+   "roleIds": [
+    7,
+    51,
+    161
+   ],
+   "specialties": [
+    [
+     "核心玩法",
+     "明确玩家行为、规则、目标、输赢及风险收益，以最小纸面或数字原型验证。"
+    ],
+    [
+     "模式/规则设计",
+     "关卡模式、多人规则、活动玩法、挑战和变体；构建可复用情境并测试策略空间。"
+    ],
+    [
+     "休闲/竞技玩法",
+     "验证上手、可重复性、操作与策略深度，关注首局理解、公平性及模式差异。"
+    ],
+    [
+     "原型与迭代",
+     "以UE/Unity/Godot等快速实现，观察玩家选择、失败原因、数据及反馈并持续修订。"
+    ]
+   ],
+   "exits": [
+    [
+     "玩法专家（IC）",
+     "负责高风险机制、核心循环及跨系统玩法的创新和验证，输出可复现原型。"
+    ],
+    [
+     "玩法组长 / 主策划",
+     "统一玩法方向、研发范围及原型评审，指导组员、协调实现和上线调优。"
+    ],
+    [
+     "创意总监（跨职能）",
+     "面向产品差异、整体体验和内容方向，必须具备项目级决策及协作经验。"
+    ]
+   ],
+   "exitIds": [
+    5,
+    533
+   ],
+   "managementSamples": [
+    {
+     "company": "2K Games",
+     "role": "Expert Technical Designer（专家技术策划）",
+     "url": "https://job-boards.greenhouse.io/2k/jobs/7994804003",
+     "evidence": "A",
+     "tier": "管理出口"
+    },
+    {
+     "company": "2K Games",
+     "role": "Lead Designer（主设计/策划负责人）",
+     "url": "https://job-boards.greenhouse.io/2k/jobs/7919518003",
+     "evidence": "A",
+     "tier": "管理出口"
+    },
+    {
+     "company": "Blizzard Entertainment 暴雪",
+     "role": "Principal Encounter Designer, STARCRAFT（首席遭遇设计）",
+     "url": "https://careers.blizzard.com/global/en/job/R028143",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "Scopely",
+     "role": "Lead Systems Designer - Star Trek Fleet Command",
+     "url": "https://job-boards.greenhouse.io/scopely/jobs/5388806008?gh_jid=5388806008",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "Scopely",
+     "role": "Principal Technical Designer, Tools",
+     "url": "https://job-boards.greenhouse.io/scopely/jobs/5475584008?gh_jid=5475584008",
+     "evidence": "A",
+     "tier": "资深"
+    }
+   ]
+  },
+  {
+   "name": "任务策划",
+   "group": "策划",
+   "roleIds": [
+    73,
+    117
+   ],
+   "specialties": [
+    [
+     "任务结构设计",
+     "规划接取、阶段目标、前置、奖励、失败与合流，兼顾玩家动机、叙事与节奏。"
+    ],
+    [
+     "任务编辑器/脚本",
+     "实现NPC、事件、条件、计数、任务追踪、存档与重置；维护资源ID和状态。"
+    ],
+    [
+     "开放世界/叙事任务",
+     "将探索、互动、环境提示和表演整合到分支或非线性任务，验证顺序。"
+    ],
+    [
+     "任务串测验收",
+     "覆盖未接先做、并行、重复领取、退出、断线和重入状态。"
+    ]
+   ],
+   "exits": [
+    [
+     "资深任务专家（IC）",
+     "设计高复杂度任务网络与可复用脚本模板，解决内容量产、状态及存档问题。"
+    ],
+    [
+     "任务负责人 / Lead Mission Designer",
+     "规划任务内容、节奏、质量和资源，统一配置与交接流程，指导跨专业制作。"
+    ],
+    [
+     "主策划/叙事或关卡负责人",
+     "需跨玩法、文案与空间设计能力，企业实际分工差异较大。"
+    ]
+   ],
+   "exitIds": [
+    5,
+    533
+   ],
+   "managementSamples": [
+    {
+     "company": "Riot Games 拳头游戏",
+     "role": "Manager, Narrative Writing（叙事写作经理）",
+     "url": "https://www.riotgames.com/en/j/8187620",
+     "evidence": "A",
+     "tier": "管理出口"
+    },
+    {
+     "company": "育碧 Ubisoft（国际）",
+     "role": "Lead Narrative Designer - H/F/NB",
+     "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000163650839-lead-narrative-designer-h-f-nb",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "友谊时光",
+     "role": "游戏主策划",
+     "url": "https://www.friendtimes.cn/product/20191209/22836cd17b771da77391.html",
+     "evidence": "A",
+     "tier": "管理出口"
+    },
+    {
+     "company": "2K Games",
+     "role": "Expert Technical Designer（专家技术策划）",
+     "url": "https://job-boards.greenhouse.io/2k/jobs/7994804003",
+     "evidence": "A",
+     "tier": "管理出口"
+    },
+    {
+     "company": "2K Games",
+     "role": "Lead Designer（主设计/策划负责人）",
+     "url": "https://job-boards.greenhouse.io/2k/jobs/7919518003",
+     "evidence": "A",
+     "tier": "管理出口"
+    }
+   ]
+  },
+  {
+   "name": "剧情/文案策划",
+   "group": "策划",
+   "roleIds": [
+    117,
+    73
+   ],
+   "specialties": [
+    [
+     "世界观/角色设定",
+     "构建世界规则、人物、派系、主题和长期叙事背景；保持设定及游戏玩法自洽。"
+    ],
+    [
+     "剧情与对白",
+     "写主支线、角色语气、物品和技能文本、环境线索；明确文本ID及触发条件。"
+    ],
+    [
+     "互动叙事/分支",
+     "用状态变量、选择、合流和玩家行动表达事件，配合任务及关卡实现。"
+    ],
+    [
+     "演出/本地化配合",
+     "标记镜头、配音、字幕、文化适配及占位；验证多语言、节奏和内容一致。"
+    ]
+   ],
+   "exits": [
+    [
+     "叙事专家/资深编剧（IC）",
+     "负责复杂世界和关键故事线、文本标准及互动叙事的品质。"
+    ],
+    [
+     "叙事负责人 / Narrative Lead / 文案组长",
+     "统筹故事架构、内容排期、审稿及文本/演出协作，培养文案成员。"
+    ],
+    [
+     "创意总监（跨职能）",
+     "将叙事方向延伸到玩法、视觉及整体体验愿景；并非单靠文学资历即可晋升。"
+    ]
+   ],
+   "exitIds": [
+    5,
+    533,
+    490
+   ],
+   "managementSamples": [
+    {
+     "company": "Riot Games 拳头游戏",
+     "role": "Manager, Narrative Writing（叙事写作经理）",
+     "url": "https://www.riotgames.com/en/j/8187620",
+     "evidence": "A",
+     "tier": "管理出口"
+    },
+    {
+     "company": "育碧 Ubisoft（国际）",
+     "role": "Lead Narrative Designer - H/F/NB",
+     "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000163650839-lead-narrative-designer-h-f-nb",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "友谊时光",
+     "role": "游戏主策划",
+     "url": "https://www.friendtimes.cn/product/20191209/22836cd17b771da77391.html",
+     "evidence": "A",
+     "tier": "管理出口"
+    },
+    {
+     "company": "2K Games",
+     "role": "Expert Technical Designer（专家技术策划）",
+     "url": "https://job-boards.greenhouse.io/2k/jobs/7994804003",
+     "evidence": "A",
+     "tier": "管理出口"
+    },
+    {
+     "company": "2K Games",
+     "role": "Lead Designer（主设计/策划负责人）",
+     "url": "https://job-boards.greenhouse.io/2k/jobs/7919518003",
+     "evidence": "A",
+     "tier": "管理出口"
+    }
+   ]
+  },
+  {
+   "name": "技术策划",
+   "group": "策划",
+   "roleIds": [
+    161,
+    469,
+    470,
+    473
+   ],
+   "specialties": [
+    [
+     "规则实现/技术设计",
+     "将需求拆成状态、接口、事件和参数契约，用引擎验证可行性。"
+    ],
+    [
+     "数据驱动/配表",
+     "设计配置Schema、ID、类型、导入、校验和热调，支持策划自助。"
+    ],
+    [
+     "任务/关卡脚本",
+     "通过Blueprint、Lua或引擎工具实现交互、触发、任务及异常恢复。"
+    ],
+    [
+     "编辑器与流程工具",
+     "处理批量操作、预览、回退、日志、资源验证、工具可用性和性能。"
+    ]
+   ],
+   "exits": [
+    [
+     "高级技术设计专家（IC）",
+     "牵头复杂玩法实现、系统接口或可复用工具，制定可测试技术规范。"
+    ],
+    [
+     "技术策划组长 / Technical Design Lead",
+     "管理脚本/工具计划、设计与技术接口质量，协调程序、策划、TA及QA。"
+    ],
+    [
+     "主策划或技术负责人（跨方向）",
+     "若转技术管理须积累工程架构和管理责任，不将技术策划等同于主程。"
+    ]
+   ],
+   "exitIds": [
+    5,
+    453
+   ],
+   "managementSamples": [
+    {
+     "company": "Riot Games 拳头游戏",
+     "role": "Principal Software Engineer, Engine & Tools（引擎与工具首席工程师）",
+     "url": "https://www.riotgames.com/en/j/8274571",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "2K Games",
+     "role": "Expert Technical Designer（专家技术策划）",
+     "url": "https://job-boards.greenhouse.io/2k/jobs/7994804003",
+     "evidence": "A",
+     "tier": "管理出口"
+    },
+    {
+     "company": "Scopely",
+     "role": "Principal Technical Designer, Tools",
+     "url": "https://job-boards.greenhouse.io/scopely/jobs/5475584008?gh_jid=5475584008",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "广州超游网络科技有限公司",
+     "role": "研发技术负责人",
+     "url": "https://www.liepin.com/job/1975725423.shtml",
+     "evidence": "B",
+     "tier": "管理出口"
+    },
+    {
+     "company": "2K Games",
+     "role": "Lead UI Technical Designer（UI技术设计负责人）",
+     "url": "https://job-boards.greenhouse.io/2k",
+     "evidence": "C",
+     "tier": "管理出口"
+    }
+   ]
+  },
+  {
+   "name": "角色原画",
+   "group": "美术",
+   "roleIds": [
+    200,
+    196
+   ],
+   "specialties": [
+    [
+     "角色概念设计",
+     "身份、剪影、体块、人设、服装、配饰和材质；用草图探索风格。"
+    ],
+    [
+     "角色设定/三视",
+     "正侧背、结构、表情、武器及分件，标注比例、连接和运动空间。"
+    ],
+    [
+     "商业立绘/插图",
+     "依据IP和宣传需求构图、表情、光色，清晰区分展示图与可制作设计图。"
+    ],
+    [
+     "视觉风格研发",
+     "根据项目定位与已有资产制定共享造型语言、细节密度和颜色体系。"
+    ]
+   ],
+   "exits": [
+    [
+     "首席角色原画/Principal Concept Artist（IC）",
+     "主导关键角色视觉方案，制定角色语言及制作标准，评审复杂概念。"
+    ],
+    [
+     "角色原画组长 / Concept Art Lead",
+     "安排角色方向、评审和技术交接，指导团队并跟踪下游修改。"
+    ],
+    [
+     "主美 / Art Director",
+     "扩展至场景、特效、UI、资产、预算与完整美术制作体系。"
+    ]
+   ],
+   "exitIds": [
+    194,
+    448
+   ],
+   "managementSamples": [
+    {
+     "company": "Riot Games 拳头游戏",
+     "role": "Principal Concept Artist - VALORANT Mobile（首席概念设计师）",
+     "url": "https://www.riotgames.com/en/j/8376279",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "Riot Games 拳头游戏",
+     "role": "Environment Concept Art Lead（场景原画组长）",
+     "url": "https://www.riotgames.com/en/j/8406822",
+     "evidence": "A",
+     "tier": "管理出口"
+    },
+    {
+     "company": "Scopely",
+     "role": "Lead 2D Artist",
+     "url": "https://job-boards.greenhouse.io/scopely/jobs/5409495008?gh_jid=5409495008",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "匿名委托企业（猎聘猎头）",
+     "role": "主美/美术总监（猎头发布）",
+     "url": "https://www.liepin.com/a/77134945.shtml",
+     "evidence": "B",
+     "tier": "管理出口"
+    },
+    {
+     "company": "友谊时光",
+     "role": "主美",
+     "url": "https://www.friendtimes.cn/arts/20191209/2270955dc87fd0605745.html",
+     "evidence": "A",
+     "tier": "管理出口"
+    }
+   ]
+  },
+  {
+   "name": "场景原画",
+   "group": "美术",
+   "roleIds": [
+    221,
+    196
+   ],
+   "specialties": [
+    [
+     "环境概念",
+     "结合世界观、探索目标、地图功能及玩家视距设计空间和气氛。"
+    ],
+    [
+     "建筑/道具/自然设定",
+     "考据材料、结构、模块、运动尺度和材质标签，提供局部详图。"
+    ],
+    [
+     "场景色稿/光影",
+     "使用灰模、透视、远近层级、焦点、明暗和色温，维持空间可读性。"
+    ],
+    [
+     "环境视觉体系",
+     "统一地貌、文明、资产语汇及区域差异；与地编、模型、灯光验证可制作性。"
+    ]
+   ],
+   "exits": [
+    [
+     "资深场景概念专家（IC）",
+     "负责关键区域、环境视觉规范及复杂制作研究。"
+    ],
+    [
+     "场景概念负责人 / Environment Concept Lead",
+     "统一区域风格、规划交付并组织跨部门灰模与美术评审。"
+    ],
+    [
+     "主美/美术总监",
+     "管理完整项目视觉和制作质量，协调成本、排期、外包与技术。"
+    ]
+   ],
+   "exitIds": [
+    194,
+    448
+   ],
+   "managementSamples": [
+    {
+     "company": "Riot Games 拳头游戏",
+     "role": "Principal Concept Artist - VALORANT Mobile（首席概念设计师）",
+     "url": "https://www.riotgames.com/en/j/8376279",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "Riot Games 拳头游戏",
+     "role": "Environment Concept Art Lead（场景原画组长）",
+     "url": "https://www.riotgames.com/en/j/8406822",
+     "evidence": "A",
+     "tier": "管理出口"
+    },
+    {
+     "company": "Scopely",
+     "role": "Lead 2D Artist",
+     "url": "https://job-boards.greenhouse.io/scopely/jobs/5409495008?gh_jid=5409495008",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "匿名委托企业（猎聘猎头）",
+     "role": "主美/美术总监（猎头发布）",
+     "url": "https://www.liepin.com/a/77134945.shtml",
+     "evidence": "B",
+     "tier": "管理出口"
+    },
+    {
+     "company": "友谊时光",
+     "role": "主美",
+     "url": "https://www.friendtimes.cn/arts/20191209/2270955dc87fd0605745.html",
+     "evidence": "A",
+     "tier": "管理出口"
+    }
+   ]
+  },
+  {
+   "name": "3D角色",
+   "group": "美术",
+   "roleIds": [
+    267,
+    244
+   ],
+   "specialties": [
+    [
+     "高模雕刻",
+     "掌握人体结构、角色体块、五官、服饰、高模细节及风格化造型。"
+    ],
+    [
+     "实时低模与材质",
+     "拓扑、UV、烘焙、PBR、发片、材质实例和引擎导入，控制预算。"
+    ],
+    [
+     "变形/技术品质",
+     "与绑定和动画协调关节、装备、表情和姿势，验证穿模、LOD和不同光照。"
+    ],
+    [
+     "角色资产量产",
+     "维护命名、资产规格、共享部件、外包样件和版本，确保引擎可用。"
+    ]
+   ],
+   "exits": [
+    [
+     "角色模型专家 / Principal Character Artist（IC）",
+     "负责关键角色品质、复杂资产技术与造型规范。"
+    ],
+    [
+     "角色组长 / Character Art Lead",
+     "分配角色资产，评审高低模、变形、材质及预算；指导组员和外包。"
+    ],
+    [
+     "主美 / Art Director",
+     "跨角色、场景、UI、动画等全流程管理及风格决策。"
+    ]
+   ],
+   "exitIds": [
+    194,
+    448
+   ],
+   "managementSamples": [
+    {
+     "company": "育碧 Ubisoft（国际）",
+     "role": "Lead Character Artist [Tom Clancy's The Division 2]",
+     "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000158772959-lead-character-artist-tom-clancy-s-the-division-2-",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "Riot Games 拳头游戏",
+     "role": "Manager, 3D Character Art（3D角色艺术经理）",
+     "url": "https://www.riotgames.com/en/work-with-us/jobs",
+     "evidence": "C",
+     "tier": "管理出口"
+    },
+    {
+     "company": "友谊时光",
+     "role": "主美",
+     "url": "https://www.friendtimes.cn/arts/20191209/2270955dc87fd0605745.html",
+     "evidence": "A",
+     "tier": "管理出口"
+    },
+    {
+     "company": "Riot Games 拳头游戏",
+     "role": "Manager, VFX Art - Teamfight Tactics（特效美术经理）",
+     "url": "https://www.riotgames.com/en/j/7312899",
+     "evidence": "A",
+     "tier": "管理出口"
+    },
+    {
+     "company": "Riot Games 拳头游戏",
+     "role": "Principal Concept Artist - VALORANT Mobile（首席概念设计师）",
+     "url": "https://www.riotgames.com/en/j/8376279",
+     "evidence": "A",
+     "tier": "资深"
+    }
+   ]
+  },
+  {
+   "name": "3D场景/道具",
+   "group": "美术",
+   "roleIds": [
+    246,
+    244,
+    290
+   ],
+   "specialties": [
+    [
+     "硬表面/道具模型",
+     "建筑、武器、载具、设备及可互动道具的结构、比例、高低模与烘焙。"
+    ],
+    [
+     "自然环境模型",
+     "岩石、植物、地形相关网格、纹理及材质，按可复用和平台预算组织。"
+    ],
+    [
+     "模块化与材质",
+     "网格、Pivot、模块连接、UV密度、平铺纹理、共享PBR及材质实例。"
+    ],
+    [
+     "引擎质量/优化",
+     "碰撞、LOD、Draw Call、纹理内存和不同光照，验证两种可组装布局。"
+    ]
+   ],
+   "exits": [
+    [
+     "资深环境/道具专家（IC）",
+     "负责核心套件、复杂硬表面或自然资产规范与引擎质量。"
+    ],
+    [
+     "场景模型组长 / Environment Art Lead",
+     "管理模块化资产库、预算、外包验收及与地编协作。"
+    ],
+    [
+     "主美 / Art Director",
+     "承担项目整体视觉质量及跨美术专业生产资源。"
+    ]
+   ],
+   "exitIds": [
+    194,
+    448
+   ],
+   "managementSamples": [
+    {
+     "company": "育碧 Ubisoft（国际）",
+     "role": "Lead Level Artist - (F/H/NB) [AAA PROJECT]",
+     "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000158477465-lead-level-artist-f-h-nb-aaa-project-",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "Epic Games",
+     "role": "Hard Surface Outsource Lead（硬表面外包负责人）",
+     "url": "https://www.epicgames.com/site/careers/jobs",
+     "evidence": "C",
+     "tier": "管理出口"
+    },
+    {
+     "company": "友谊时光",
+     "role": "主美",
+     "url": "https://www.friendtimes.cn/arts/20191209/2270955dc87fd0605745.html",
+     "evidence": "A",
+     "tier": "管理出口"
+    },
+    {
+     "company": "Riot Games 拳头游戏",
+     "role": "Manager, VFX Art - Teamfight Tactics（特效美术经理）",
+     "url": "https://www.riotgames.com/en/j/7312899",
+     "evidence": "A",
+     "tier": "管理出口"
+    },
+    {
+     "company": "Riot Games 拳头游戏",
+     "role": "Principal Concept Artist - VALORANT Mobile（首席概念设计师）",
+     "url": "https://www.riotgames.com/en/j/8376279",
+     "evidence": "A",
+     "tier": "资深"
+    }
+   ]
+  },
+  {
+   "name": "地编",
+   "group": "美术",
+   "roleIds": [
+    290,
+    246,
+    29
+   ],
+   "specialties": [
+    [
+     "地形与景观",
+     "根据关卡白盒设计地形、路径、坡度和空间关系，处理植被及地表。"
+    ],
+    [
+     "模块化场景组装",
+     "依据美术资产库、网格和Pivot构建功能空间，兼顾建筑与自然生态。"
+    ],
+    [
+     "环境叙事与兴趣点",
+     "安排地标、资源、叙事痕迹、远近景、灯光和游戏空间阅读。"
+    ],
+    [
+     "引擎落地与性能",
+     "验证主支路、碰撞、导航、植被/材质和帧时，进行LOD/实例化优化。"
+    ]
+   ],
+   "exits": [
+    [
+     "环境制作专家（IC）",
+     "负责大型区域、资源组合与可玩场景品质，建立地编技术及性能规范。"
+    ],
+    [
+     "地编/场景负责人",
+     "统筹区域量产、美术/关卡依赖、资产需求、导航及性能验收。"
+    ],
+    [
+     "Art Lead / 主美（跨方向）",
+     "更广视觉和美术制作决策；不可将地编直接等同关卡策划或美术总监。"
+    ]
+   ],
+   "exitIds": [
+    194,
+    448
+   ],
+   "managementSamples": [
+    {
+     "company": "Blizzard Entertainment 暴雪",
+     "role": "Principal Encounter Designer, STARCRAFT（首席遭遇设计）",
+     "url": "https://careers.blizzard.com/global/en/job/R028143",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "网易",
+     "role": "Singularity - Level Design Expert / Lead",
+     "url": "https://job-boards.greenhouse.io/neteasegames/jobs/5313914007",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "育碧 Ubisoft（国际）",
+     "role": "Lead Level Designer - BGE2 - (H/F/NB)",
+     "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000158752199-lead-level-designer-bge2-h-f-nb-",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "育碧 Ubisoft（国际）",
+     "role": "Lead Level Artist - (F/H/NB) [AAA PROJECT]",
+     "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000158477465-lead-level-artist-f-h-nb-aaa-project-",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "Epic Games",
+     "role": "Hard Surface Outsource Lead（硬表面外包负责人）",
+     "url": "https://www.epicgames.com/site/careers/jobs",
+     "evidence": "C",
+     "tier": "管理出口"
+    }
+   ]
+  },
+  {
+   "name": "灯光",
+   "group": "美术",
+   "roleIds": [
+    380,
+    290
+   ],
+   "specialties": [
+    [
+     "游戏实时照明",
+     "室内外照明、主辅光、曝光、色温、阴影和反射，保证玩家视距及功能可读。"
+    ],
+    [
+     "气氛及后期",
+     "体积雾、昼夜、后处理、色彩分级、场景情绪与视觉焦点。"
+    ],
+    [
+     "渲染支持",
+     "与TA、引擎和美术协调光照类型、Lumen/其他GI技术、性能预算与设备适配。"
+    ],
+    [
+     "镜头/过场灯光",
+     "配合影像叙事、角色和机位，控制动态切换与输出规格。"
+    ]
+   ],
+   "exits": [
+    [
+     "资深灯光专家（IC）",
+     "负责复杂区域或关键镜头的光照方案及跨平台画质性能标准。"
+    ],
+    [
+     "灯光负责人 / Lighting Lead",
+     "统一项目灯光风格、策略、镜头及区域资源，把关质量与成本。"
+    ],
+    [
+     "主美/视觉总监（跨方向）",
+     "拓展到美术风格及各环节质量；须具备更全面的制作与协作。"
+    ]
+   ],
+   "exitIds": [
+    194,
+    490
+   ],
+   "managementSamples": [
+    {
+     "company": "育碧 Ubisoft（国际）",
+     "role": "Lead Level Artist - (F/H/NB) [AAA PROJECT]",
+     "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000158477465-lead-level-artist-f-h-nb-aaa-project-",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "友谊时光",
+     "role": "主美",
+     "url": "https://www.friendtimes.cn/arts/20191209/2270955dc87fd0605745.html",
+     "evidence": "A",
+     "tier": "管理出口"
+    },
+    {
+     "company": "Riot Games 拳头游戏",
+     "role": "Manager, VFX Art - Teamfight Tactics（特效美术经理）",
+     "url": "https://www.riotgames.com/en/j/7312899",
+     "evidence": "A",
+     "tier": "管理出口"
+    },
+    {
+     "company": "Riot Games 拳头游戏",
+     "role": "Principal Concept Artist - VALORANT Mobile（首席概念设计师）",
+     "url": "https://www.riotgames.com/en/j/8376279",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "Riot Games 拳头游戏",
+     "role": "Manager, Technical Art, Rendering（渲染技术美术经理）",
+     "url": "https://www.riotgames.com/en/j/8401280",
+     "evidence": "A",
+     "tier": "管理出口"
+    }
+   ]
+  },
+  {
+   "name": "绑定",
+   "group": "美术",
+   "roleIds": [
+    312,
+    267
+   ],
+   "specialties": [
+    [
+     "角色Rig搭建",
+     "骨骼层级、关节轴、FK/IK、控制器、约束、空间切换和默认姿态。"
+    ],
+    [
+     "蒙皮与变形",
+     "权重、肩肘膝、扭转、穿模、辅助骨和表情/面部变形。"
+    ],
+    [
+     "动画技术/引擎",
+     "动作捕捉重定向、根骨、骨架导出和引擎Skeleton；与动画状态配合。"
+    ],
+    [
+     "绑定自动化工具",
+     "脚本批量命名、生成控制器、检查约束、预览和安全恢复。"
+    ]
+   ],
+   "exits": [
+    [
+     "绑定/技术动画专家（IC）",
+     "承担复杂骨架、变形及标准化工具开发，协助跨项目动作复用。"
+    ],
+    [
+     "绑定负责人 / Technical Animation Lead",
+     "规划角色骨架规格、动画管线、工具、测试及技术协同，指导组员。"
+    ],
+    [
+     "技术美术或动画负责人（跨方向）",
+     "根据岗位实际覆盖动画实现/管线；需补足渲染或动作管理相关能力。"
+    ]
+   ],
+   "exitIds": [
+    194,
+    425,
+    453
+   ],
+   "managementSamples": [
+    {
+     "company": "Riot Games 拳头游戏",
+     "role": "Principal Animation Artist（动画首席艺术家）",
+     "url": "https://www.riotgames.com/en/j/8279692",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "网易",
+     "role": "Lead Animation Technical Artist",
+     "url": "https://job-boards.greenhouse.io/neteasegames/jobs/5226056007",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "育碧 Ubisoft（国际）",
+     "role": "Lead Character Artist [Tom Clancy's The Division 2]",
+     "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000158772959-lead-character-artist-tom-clancy-s-the-division-2-",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "Riot Games 拳头游戏",
+     "role": "Manager, 3D Character Art（3D角色艺术经理）",
+     "url": "https://www.riotgames.com/en/work-with-us/jobs",
+     "evidence": "C",
+     "tier": "管理出口"
+    },
+    {
+     "company": "Epic Games",
+     "role": "Lead Technical Animator（技术动画负责人）",
+     "url": "https://www.epicgames.com/site/careers/jobs",
+     "evidence": "C",
+     "tier": "管理出口"
+    }
+   ]
+  },
+  {
+   "name": "动画",
+   "group": "美术",
+   "roleIds": [
+    334,
+    459
+   ],
+   "specialties": [
+    [
+     "角色动作/战斗",
+     "K帧动作、身体力学、攻击前兆、打击与受击；与战斗帧段及判定同步。"
+    ],
+    [
+     "移动/3C动画",
+     "待机、走跑、跳跃、转身、根运动、过渡及Blend Space，减少脚滑。"
+    ],
+    [
+     "表演/过场动画",
+     "角色意图、重心、视线、手势、动作捕捉清理及镜头节拍。"
+    ],
+    [
+     "引擎技术动画",
+     "AnimGraph、状态机、Montage、Notify、重定向、压缩和性能回归。"
+    ]
+   ],
+   "exits": [
+    [
+     "动画专家 / Principal Animator（IC）",
+     "负责关键动作或复杂表演，建立运动及事件标准和专业评审。"
+    ],
+    [
+     "动画组长 / Animation Lead",
+     "统筹角色动作、表演、技术动画、资源和迭代；协调战斗、绑定、程序。"
+    ],
+    [
+     "动画导演 / 主美（跨方向）",
+     "对更广影像或美术品质负责，需项目管理、表演方向及生产经验。"
+    ]
+   ],
+   "exitIds": [
+    194,
+    490
+   ],
+   "managementSamples": [
+    {
+     "company": "Riot Games 拳头游戏",
+     "role": "Principal Animation Artist（动画首席艺术家）",
+     "url": "https://www.riotgames.com/en/j/8279692",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "网易",
+     "role": "Lead Animation Technical Artist",
+     "url": "https://job-boards.greenhouse.io/neteasegames/jobs/5226056007",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "网易游戏（海外）",
+     "role": "Principal / Senior Animator",
+     "url": "https://job-boards.greenhouse.io/neteasegames/jobs/5195349007",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "育碧 Ubisoft（国际）",
+     "role": "Lead Animator",
+     "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000158551049-lead-animator",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "Epic Games",
+     "role": "Lead Technical Animator（技术动画负责人）",
+     "url": "https://www.epicgames.com/site/careers/jobs",
+     "evidence": "C",
+     "tier": "管理出口"
+    }
+   ]
+  },
+  {
+   "name": "特效",
+   "group": "美术",
+   "roleIds": [
+    358,
+    425
+   ],
+   "specialties": [
+    [
+     "战斗VFX",
+     "预警、命中、消散、技能范围、友敌及强弱信息，与动画、战斗和音频时序一致。"
+    ],
+    [
+     "环境/角色特效",
+     "环境气氛、粒子、风、火、水、天气、角色状态及交互效果，关注场景阅读。"
+    ],
+    [
+     "Shader/技术特效",
+     "材质、纹理、模型、粒子系统和参数化；使用UE Niagara/Unity VFX Graph等。"
+    ],
+    [
+     "实时VFX优化",
+     "过绘、同屏数量、生命周期、Draw Call与帧耗；保持关键表现和触发完整。"
+    ]
+   ],
+   "exits": [
+    [
+     "资深特效专家（IC）",
+     "负责关键技能、大规模场景效果及风格/性能标准，研究技术方案。"
+    ],
+    [
+     "VFX Lead / 特效组长",
+     "制定效果质量、制作标准、资源预算，评审团队并协调策划/动画/音频/程序。"
+    ],
+    [
+     "主美/技术美术负责人（跨方向）",
+     "根据视觉统筹或技术管线侧重点扩展，不是特效专家只有一条晋升线。"
+    ]
+   ],
+   "exitIds": [
+    194,
+    425
+   ],
+   "managementSamples": [
+    {
+     "company": "Riot Games 拳头游戏",
+     "role": "Manager, VFX Art - Teamfight Tactics（特效美术经理）",
+     "url": "https://www.riotgames.com/en/j/7312899",
+     "evidence": "A",
+     "tier": "管理出口"
+    },
+    {
+     "company": "Riot Games 拳头游戏",
+     "role": "Manager, Technical Art, Rendering（渲染技术美术经理）",
+     "url": "https://www.riotgames.com/en/j/8401280",
+     "evidence": "A",
+     "tier": "管理出口"
+    },
+    {
+     "company": "网易",
+     "role": "Lead Animation Technical Artist",
+     "url": "https://job-boards.greenhouse.io/neteasegames/jobs/5226056007",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "Epic Games",
+     "role": "Lead Technical Animator（技术动画负责人）",
+     "url": "https://www.epicgames.com/site/careers/jobs",
+     "evidence": "C",
+     "tier": "管理出口"
+    },
+    {
+     "company": "Gameloft",
+     "role": "Lead VFX Artist（特效负责人）",
+     "url": "https://www.gameloft.com/jobs",
+     "evidence": "C",
+     "tier": "管理出口"
+    }
+   ]
+  },
+  {
+   "name": "游戏UI/UX",
+   "group": "美术",
+   "roleIds": [
+    139,
+    403
+   ],
+   "specialties": [
+    [
+     "UX交互设计",
+     "用户任务、信息架构、流程、导航、空/错误态、可访问性和原型盲测。"
+    ],
+    [
+     "UI视觉设计",
+     "HUD、功能界面、字体、图标、布局、动效、色彩和风格规范。"
+    ],
+    [
+     "UI组件与引擎实现",
+     "组件状态、数据绑定、安全区、分辨率、手柄/触屏焦点及性能。"
+    ],
+    [
+     "用户研究/体验",
+     "访谈、行为观察、漏斗和可用性测试，为体验改版提供证据。"
+    ]
+   ],
+   "exits": [
+    [
+     "资深交互/视觉专家（IC）",
+     "负责复杂界面、信息体系、设计系统和体验品质，提供可验证规范。"
+    ],
+    [
+     "UI/UX负责人 / Lead UI Artist",
+     "统一视觉与交互质量、组件体系和跨岗实现，指导团队。"
+    ],
+    [
+     "美术总监或体验设计负责人（跨方向）",
+     "前者重整体视觉，后者重体验流程及研究；升任依据实际组织。"
+    ]
+   ],
+   "exitIds": [
+    194,
+    528,
+    533
+   ],
+   "managementSamples": [
+    {
+     "company": "Riot Games 拳头游戏",
+     "role": "Principal Concept Artist - VALORANT Mobile（首席概念设计师）",
+     "url": "https://www.riotgames.com/en/j/8376279",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "Scopely",
+     "role": "Lead UI Artist - MONOPOLY GO!",
+     "url": "https://job-boards.greenhouse.io/scopely/jobs/5396799008?gh_jid=5396799008",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "Scopely",
+     "role": "Lead UX Designer - Star Trek Fleet Command",
+     "url": "https://job-boards.greenhouse.io/scopely/jobs/5449845008?gh_jid=5449845008",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "IGG中国",
+     "role": "主UI（欧美卡通）",
+     "url": "https://cn-jobs.igg.com/public/careers.html",
+     "evidence": "C",
+     "tier": "管理出口"
+    },
+    {
+     "company": "2K Games",
+     "role": "Lead UI Technical Designer（UI技术设计负责人）",
+     "url": "https://job-boards.greenhouse.io/2k",
+     "evidence": "C",
+     "tier": "管理出口"
+    }
+   ]
+  },
+  {
+   "name": "技术美术",
+   "group": "美术",
+   "roleIds": [
+    425,
+    464,
+    465,
+    467,
+    469
+   ],
+   "specialties": [
+    [
+     "渲染/Shader TA",
+     "实时材质、风格化、光照、图形数学、着色器与平台性能。"
+    ],
+    [
+     "资产/管线TA",
+     "FBX、贴图、LOD、资源规范、导入、DCC和引擎流水线及自动校验。"
+    ],
+    [
+     "工具/自动化TA",
+     "Python、C#、C++、编辑器脚本、批处理、可用性和错误回退。"
+    ],
+    [
+     "动画/特效TA",
+     "绑定、动画实现、Niagara/VFX、效果和性能问题，协作推动视觉落地。"
+    ]
+   ],
+   "exits": [
+    [
+     "高级/Principal TA（IC）",
+     "承担大型渲染或管线问题及跨项目工具、性能和规范，可不带团队。"
+    ],
+    [
+     "TA Lead / TA Manager",
+     "分配技术支持、工具和渲染策略，统筹美术与程序优先级，培养成员。"
+    ],
+    [
+     "技术总监 / 美术技术负责人（跨方向）",
+     "需要工程、资产全流程和平台决策积累；并不等价主美或主程。"
+    ]
+   ],
+   "exitIds": [
+    194,
+    453
+   ],
+   "managementSamples": [
+    {
+     "company": "Riot Games 拳头游戏",
+     "role": "Principal Software Engineer, Client - Wild Rift（客户端首席工程师）",
+     "url": "https://www.riotgames.com/en/j/7015284",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "Riot Games 拳头游戏",
+     "role": "Manager, Technical Art, Rendering（渲染技术美术经理）",
+     "url": "https://www.riotgames.com/en/j/8401280",
+     "evidence": "A",
+     "tier": "管理出口"
+    },
+    {
+     "company": "Riot Games 拳头游戏",
+     "role": "Principal Software Engineer, Engine & Tools（引擎与工具首席工程师）",
+     "url": "https://www.riotgames.com/en/j/8274571",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "2K Games",
+     "role": "Expert Technical Designer（专家技术策划）",
+     "url": "https://job-boards.greenhouse.io/2k/jobs/7994804003",
+     "evidence": "A",
+     "tier": "管理出口"
+    },
+    {
+     "company": "三七互娱",
+     "role": "UE4技术专家",
+     "url": "https://zhaopin.37.com/index.php?a=viewPublishDetail&c=index&id=1519&m=mobile",
+     "evidence": "A",
+     "tier": "资深"
+    }
+   ]
+  },
+  {
+   "name": "客户端开发",
+   "group": "程序",
+   "roleIds": [
+    455,
+    457,
+    458,
+    459,
+    460,
+    461,
+    467
+   ],
+   "specialties": [
+    [
+     "Gameplay/玩法程序",
+     "实现3C、移动、输入、相机、技能、AI、动画和战斗逻辑，组织组件及生命周期。"
+    ],
+    [
+     "系统/UI程序",
+     "背包、任务、养成、UI与数据绑定、存档、配置和状态/异常处理。"
+    ],
+    [
+     "客户端基础/性能",
+     "资源加载、热更新、内存、对象池、多端适配及CPU/GPU性能分析。"
+    ],
+    [
+     "联机客户端",
+     "输入预测、快照插值、协议、状态同步及断线恢复，配合服务端权威逻辑。"
+    ]
+   ],
+   "exits": [
+    [
+     "客户端专家 / Principal Engineer（IC）",
+     "承担复杂模块、架构、性能、技术标准及技术指导，不一定负责人员管理。"
+    ],
+    [
+     "客户端主程 / Gameplay Engineering Lead",
+     "负责客户端模块架构、团队分工、代码评审和跨职能交付，仍可能参与核心开发。"
+    ],
+    [
+     "技术总监/主程",
+     "扩展到引擎、服务端、平台、工程生产和项目级技术风险。"
+    ]
+   ],
+   "exitIds": [
+    453
+   ],
+   "managementSamples": [
+    {
+     "company": "Riot Games 拳头游戏",
+     "role": "Principal Software Engineer, Client - Wild Rift（客户端首席工程师）",
+     "url": "https://www.riotgames.com/en/j/7015284",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "Riot Games 拳头游戏",
+     "role": "Principal Animation Artist（动画首席艺术家）",
+     "url": "https://www.riotgames.com/en/j/8279692",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "Blizzard Entertainment 暴雪",
+     "role": "Principal Encounter Designer, STARCRAFT（首席遭遇设计）",
+     "url": "https://careers.blizzard.com/global/en/job/R028143",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "CD PROJEKT RED",
+     "role": "Lead Gameplay Engineer（玩法程序负责人）",
+     "url": "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000154074959-lead-gameplay-engineer",
+     "evidence": "A",
+     "tier": "管理出口"
+    },
+    {
+     "company": "三七互娱",
+     "role": "UE4技术专家",
+     "url": "https://zhaopin.37.com/index.php?a=viewPublishDetail&c=index&id=1519&m=mobile",
+     "evidence": "A",
+     "tier": "资深"
+    }
+   ]
+  },
+  {
+   "name": "服务端开发",
+   "group": "程序",
+   "roleIds": [
+    474,
+    476,
+    477
+   ],
+   "specialties": [
+    [
+     "游戏逻辑服务",
+     "会话、房间、战斗结算、活动、任务、排行、匹配及权威状态。"
+    ],
+    [
+     "网络同步",
+     "TCP/UDP或项目协议、快照、Tick、序号、预测/补偿、断线和重连。"
+    ],
+    [
+     "数据库/后端",
+     "玩家数据、库存、事务、幂等、缓存、后台接口、日志及运营工具。"
+    ],
+    [
+     "稳定性/安全",
+     "并发、队列、压测、监控、输入校验、权限及故障恢复。"
+    ]
+   ],
+   "exits": [
+    [
+     "资深服务端/架构专家（IC）",
+     "负责大型状态一致性、分布式系统、容量及异常恢复标准，攻关性能。"
+    ],
+    [
+     "服务端主程 / Backend/Services Lead",
+     "统筹协议、服务器架构、数据库、版本与稳定性风险，指导团队并协调客户端。"
+    ],
+    [
+     "技术总监 / 技术负责人",
+     "对完整项目技术决策、质量、资源及管理负责。"
+    ]
+   ],
+   "exitIds": [
+    453
+   ],
+   "managementSamples": [
+    {
+     "company": "2K Games",
+     "role": "Lead Game Services Engineer（游戏服务端负责人）",
+     "url": "https://job-boards.greenhouse.io/2k/jobs/8035080003",
+     "evidence": "A",
+     "tier": "管理出口"
+    },
+    {
+     "company": "2K Games",
+     "role": "Director of Data Engineering（数据工程总监）",
+     "url": "https://job-boards.greenhouse.io/2k",
+     "evidence": "C",
+     "tier": "管理出口"
+    },
+    {
+     "company": "Epic Games",
+     "role": "Principal Backend Programmer (Developer Platform)（首席后端程序）",
+     "url": "https://www.epicgames.com/site/careers/jobs",
+     "evidence": "C",
+     "tier": "资深"
+    },
+    {
+     "company": "Riot Games 拳头游戏",
+     "role": "Principal Software Engineer, Client - Wild Rift（客户端首席工程师）",
+     "url": "https://www.riotgames.com/en/j/7015284",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "CD PROJEKT RED",
+     "role": "Lead Gameplay Engineer（玩法程序负责人）",
+     "url": "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000154074959-lead-gameplay-engineer",
+     "evidence": "A",
+     "tier": "管理出口"
+    }
+   ]
+  },
+  {
+   "name": "引擎/工具开发",
+   "group": "程序",
+   "roleIds": [
+    462,
+    464,
+    465,
+    466,
+    467,
+    468,
+    469,
+    470,
+    471,
+    472
+   ],
+   "specialties": [
+    [
+     "引擎与架构",
+     "底层代码、组件、生命周期、资源管理、引擎扩展、构建与平台适配。"
+    ],
+    [
+     "图形/渲染程序",
+     "3D渲染、Shader、图形API、光照、GPU/CPU分析与渲染优化。"
+    ],
+    [
+     "编辑器/工具链",
+     "插件、资产导入、批量校验、数据表格、可视化调试、CI和测试提升。"
+    ],
+    [
+     "程序化/UGC技术",
+     "PCG参数、资源生成、关卡编辑及玩家创作；校验结构、种子、资源、权限。"
+    ]
+   ],
+   "exits": [
+    [
+     "资深引擎/工具专家（IC）",
+     "负责性能、渲染、构建或生产效率关键技术，维护兼容性和技术标准。"
+    ],
+    [
+     "引擎主程 / Tools Engineering Lead",
+     "规划核心系统、编辑器工具、人员和版本路线，主持代码评审并协调TA及设计用户。"
+    ],
+    [
+     "技术总监/技术负责人",
+     "负责技术架构、技术投资、风险以及跨团队交付质量。"
+    ]
+   ],
+   "exitIds": [
+    453
+   ],
+   "managementSamples": [
+    {
+     "company": "Riot Games 拳头游戏",
+     "role": "Principal Software Engineer, Client - Wild Rift（客户端首席工程师）",
+     "url": "https://www.riotgames.com/en/j/7015284",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "Riot Games 拳头游戏",
+     "role": "Manager, Technical Art, Rendering（渲染技术美术经理）",
+     "url": "https://www.riotgames.com/en/j/8401280",
+     "evidence": "A",
+     "tier": "管理出口"
+    },
+    {
+     "company": "Riot Games 拳头游戏",
+     "role": "Principal Software Engineer, Engine & Tools（引擎与工具首席工程师）",
+     "url": "https://www.riotgames.com/en/j/8274571",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "2K Games",
+     "role": "Expert Technical Designer（专家技术策划）",
+     "url": "https://job-boards.greenhouse.io/2k/jobs/7994804003",
+     "evidence": "A",
+     "tier": "管理出口"
+    },
+    {
+     "company": "三七互娱",
+     "role": "UE4技术专家",
+     "url": "https://zhaopin.37.com/index.php?a=viewPublishDetail&c=index&id=1519&m=mobile",
+     "evidence": "A",
+     "tier": "资深"
+    }
+   ]
+  },
+  {
+   "name": "QA测试",
+   "group": "测试",
+   "roleIds": [
+    482,
+    481
+   ],
+   "specialties": [
+    [
+     "功能/黑盒测试",
+     "需求、测试用例、等价类、边界、状态、缺陷复现及回归。"
+    ],
+    [
+     "专项测试",
+     "兼容、性能、网络、稳定性、存档、支付/资产或本地化；留实际版本证据。"
+    ],
+    [
+     "测试开发/自动化",
+     "接口、断言、脚本、流水线、自动运行、报告及异常采集。"
+    ],
+    [
+     "质量分析与发布",
+     "风险矩阵、冒烟、通过率/失败/阻塞/未测、发版门槛及玩家问题趋势。"
+    ]
+   ],
+   "exits": [
+    [
+     "资深QA/测试开发专家（IC）",
+     "负责复杂专项、错误根因和方法工具体系，改善覆盖和证据质量。"
+    ],
+    [
+     "QA Lead / 功能测试负责人",
+     "负责模块测试计划、报告质量、风险同步、测试分工及带教；未必为人事经理。"
+    ],
+    [
+     "QA Manager / 质量经理",
+     "统筹QA策略、人员、持续改进、跨团队风险及发版决策支持。"
+    ]
+   ],
+   "exitIds": [
+    481,
+    483
+   ],
+   "managementSamples": [
+    {
+     "company": "Riot Games 拳头游戏",
+     "role": "Manager, Quality Assurance - VALORANT（质量保证经理）",
+     "url": "https://www.riotgames.com/en/j/8302722",
+     "evidence": "A",
+     "tier": "管理出口"
+    },
+    {
+     "company": "Scopely",
+     "role": "Lead QA Engineer - Mobile Games",
+     "url": "https://job-boards.greenhouse.io/scopely/jobs/5371149008?gh_jid=5371149008",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "2K Games",
+     "role": "Manager, Test（测试经理）",
+     "url": "https://job-boards.greenhouse.io/2k",
+     "evidence": "C",
+     "tier": "管理出口"
+    }
+   ]
+  },
+  {
+   "name": "游戏音频",
+   "group": "音频",
+   "roleIds": [
+    485,
+    486,
+    487,
+    488
+   ],
+   "specialties": [
+    [
+     "音效设计",
+     "战斗、交互、环境、技能反馈、声音空间与混音；设计清晰听觉信息。"
+    ],
+    [
+     "音乐制作/编辑",
+     "作曲、编曲、主题动机、无缝循环、动态音乐、过场音画同步。"
+    ],
+    [
+     "对白/配音",
+     "角色语气、录音导演、台本、语言版本、剪辑、字幕及事件触发。"
+    ],
+    [
+     "互动音频实现",
+     "Wwise/FMOD或引擎事件、RTPC、随机变体、3D衰减、遮挡、停止和听测。"
+    ]
+   ],
+   "exits": [
+    [
+     "高级声音/互动音频专家（IC）",
+     "负责复杂音频设计与中间件实现、技术/品质标准。"
+    ],
+    [
+     "音频负责人 / Audio Lead",
+     "统筹音乐、音效、对白、混音、引擎集成与授权，评审和协调制作。"
+    ],
+    [
+     "音频总监/音乐制作人",
+     "前者负责全游戏声音策略，后者组织音乐项目；岗位范围以具体企业为准。"
+    ]
+   ],
+   "exitIds": [
+    485,
+    487,
+    488
+   ],
+   "managementSamples": [
+    {
+     "company": "Riot Games 拳头游戏",
+     "role": "Music Supervision & Partnerships Lead, CN/APAC（音乐监制与合作负责人）",
+     "url": "https://www.riotgames.com/en/j/8351154",
+     "evidence": "A",
+     "tier": "资深"
+    }
+   ]
+  },
+  {
+   "name": "CG/过场动画",
+   "group": "CG",
+   "roleIds": [
+    491,
+    493,
+    494,
+    490
+   ],
+   "specialties": [
+    [
+     "分镜/预演",
+     "剧本、分镜、Animatic、镜头节奏、轴线和视觉叙事。"
+    ],
+    [
+     "角色表演/动作",
+     "Pose、力学、情绪、视线、手势、动作捕捉和镜头连续性。"
+    ],
+    [
+     "实时过场",
+     "UE Sequencer或相应引擎的相机、角色、灯光、材质、事件及交互恢复。"
+    ],
+    [
+     "离线渲染/后期",
+     "镜头渲染、合成、剪辑、声音、输出规格、帧序及画质。"
+    ]
+   ],
+   "exits": [
+    [
+     "资深CG/实时影像专家（IC）",
+     "负责关键镜头、复杂制作与技术品质，沉淀知识和制作规范。"
+    ],
+    [
+     "分镜导演 / 影像导演 / Cinematic Lead",
+     "设镜头和叙事方向，组织表演、灯光、VFX、声音与镜头评审。"
+    ],
+    [
+     "CG制作负责人/制作人",
+     "统筹多个镜头的排期、资源、外包和交付，并协调叙事和游戏内容。"
+    ]
+   ],
+   "exitIds": [
+    490,
+    492,
+    535
+   ],
+   "managementSamples": [
+    {
+     "company": "三七互娱",
+     "role": "CG负责人",
+     "url": "https://zhaopin.37.com/index.php?a=viewPublishDetail&c=index&id=1694&m=mobile",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "Epic Games",
+     "role": "Cinematics Director（影像导演）",
+     "url": "https://www.epicgames.com/site/careers/jobs",
+     "evidence": "C",
+     "tier": "管理出口"
+    },
+    {
+     "company": "友谊时光",
+     "role": "游戏主策划",
+     "url": "https://www.friendtimes.cn/product/20191209/22836cd17b771da77391.html",
+     "evidence": "A",
+     "tier": "管理出口"
+    },
+    {
+     "company": "成都乐曼多科技有限公司",
+     "role": "游戏主策划（资深主策/制作人）",
+     "url": "https://www.liepin.com/job/1963241113.shtml",
+     "evidence": "B",
+     "tier": "管理出口"
+    },
+    {
+     "company": "友谊时光",
+     "role": "项目经理/制作人",
+     "url": "https://www.friendtimes.cn/careers/index.html",
+     "evidence": "C",
+     "tier": "管理出口"
+    }
+   ]
+  },
+  {
+   "name": "游戏数据分析",
+   "group": "运营数据",
+   "roleIds": [
+    525,
+    528
+   ],
+   "specialties": [
+    [
+     "产品/行为分析",
+     "事件定义、留存、活跃、转化、漏斗、功能参与和人群分层，定位体验问题。"
+    ],
+    [
+     "数据与BI工程协作",
+     "SQL/Python、清洗、指标字典、质量校验、看板与可复现查询。"
+    ],
+    [
+     "收入/渠道分析",
+     "付费、ARPU、ARPPU、买量和回收，保持窗口、分母和归因一致。"
+    ],
+    [
+     "实验/用户研究",
+     "A/B、护栏、样本偏差、置信区间、访谈/试玩和定量定性证据结合。"
+    ]
+   ],
+   "exits": [
+    [
+     "数据分析专家 / Principal Insights Analyst（IC）",
+     "牵头复杂业务洞察、统计方法、实验体系及跨产品指标规范。"
+    ],
+    [
+     "数据分析/用户研究组长",
+     "规划研究议题、质量与指标治理，指导分析员并推动研发/运营决策。"
+    ],
+    [
+     "数据/洞察负责人",
+     "统筹分析、数据工程和业务战略；须依公司角色区分，不一定晋升为技术总监。"
+    ]
+   ],
+   "exitIds": [
+    525,
+    528,
+    534
+   ],
+   "managementSamples": [
+    {
+     "company": "莉莉丝",
+     "role": "游戏评测负责人",
+     "url": "https://lilithgames.jobs.feishu.cn/index/position/7709813136144566569/detail",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "Scopely",
+     "role": "Lead Data Analyst",
+     "url": "https://job-boards.greenhouse.io/scopely/jobs/5471036008?gh_jid=5471036008",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "Riot Games 拳头游戏",
+     "role": "Principal Insights Analyst（首席洞察分析师）",
+     "url": "https://www.riotgames.com/en/work-with-us/jobs",
+     "evidence": "C",
+     "tier": "资深"
+    },
+    {
+     "company": "Riot Games 拳头游戏",
+     "role": "Director, Insights（洞察总监）",
+     "url": "https://www.riotgames.com/en/work-with-us/jobs",
+     "evidence": "C",
+     "tier": "管理出口"
+    },
+    {
+     "company": "2K Games",
+     "role": "Director of Data Engineering（数据工程总监）",
+     "url": "https://job-boards.greenhouse.io/2k",
+     "evidence": "C",
+     "tier": "管理出口"
+    }
+   ]
+  },
+  {
+   "name": "运营/发行",
+   "group": "运营数据",
+   "roleIds": [
+    498,
+    501,
+    504,
+    510,
+    513,
+    516,
+    522
+   ],
+   "specialties": [
+    [
+     "产品/版本运营",
+     "活动规则、版本内容、目标/奖励、用户反馈、资源成本与效果验证。"
+    ],
+    [
+     "用户/社区/客服",
+     "用户分群、回流、社群、反馈闭环、本地化、服务与风险应对。"
+    ],
+    [
+     "市场/品牌/创意",
+     "产品卖点、传播、内容、品牌、买量创意及可试玩广告，按真实体验表达。"
+    ],
+    [
+     "投放/渠道商务",
+     "渠道合作、CPI/CTR/转化、ROI与归因窗口、预算、实验及商务对接。"
+    ],
+    [
+     "海外/本地化发行",
+     "区域产品定位、本地化、语种、文化、平台、发行节奏和跨国协作。"
+    ]
+   ],
+   "exits": [
+    [
+     "运营/发行专家（IC）",
+     "负责复杂版本或区域/投放/品牌等专项策略，建立数据和执行规范。"
+    ],
+    [
+     "运营负责人 / 发行组长",
+     "管理产品生命周期、版本及推广目标、团队分工、预算、渠道和风险。"
+    ],
+    [
+     "发行制作人 / Publishing Director",
+     "统筹多个产品、资源、商业与质量目标，协调研发、渠道、品牌及区域团队。"
+    ]
+   ],
+   "exitIds": [
+    496,
+    534,
+    532
+   ],
+   "managementSamples": [
+    {
+     "company": "Riot Games 拳头游戏",
+     "role": "Music Supervision & Partnerships Lead, CN/APAC（音乐监制与合作负责人）",
+     "url": "https://www.riotgames.com/en/j/8351154",
+     "evidence": "A",
+     "tier": "资深"
+    },
+    {
+     "company": "IGG中国",
+     "role": "日本运营主管",
+     "url": "https://cn-jobs.igg.com/public/careers.html",
+     "evidence": "C",
+     "tier": "管理出口"
+    },
+    {
+     "company": "IGG中国",
+     "role": "巴西运营主管",
+     "url": "https://cn-jobs.igg.com/public/careers.html",
+     "evidence": "C",
+     "tier": "管理出口"
+    },
+    {
+     "company": "创梦天地",
+     "role": "商务经理（战略）",
+     "url": "https://idreamsky.jobs.feishu.cn/",
+     "evidence": "C",
+     "tier": "管理出口"
+    },
+    {
+     "company": "Riot Games 拳头游戏",
+     "role": "Brand Manager - VALORANT Mobile（品牌经理）",
+     "url": "https://www.riotgames.com/en/work-with-us/jobs",
+     "evidence": "C",
+     "tier": "管理出口"
+    }
+   ]
+  },
+  {
+   "name": "项目管理",
+   "group": "项目管理",
+   "roleIds": [
+    535,
+    534
+   ],
+   "specialties": [
+    [
+     "研发项目管理",
+     "范围、WBS、依赖、排期、关键路径、版本、风险、资源和验收。"
+    ],
+    [
+     "美术/技术/内容PM",
+     "对接资产、程序、设计、外包或内容流水线，理解实际制作前置及质量规格。"
+    ],
+    [
+     "发行/运营项目管理",
+     "上线节奏、市场/渠道/本地化、研发联动、审批和发行风险。"
+    ],
+    [
+     "制作管理/PMO",
+     "里程碑、决策记录、资源冲突、质量门槛、变更与交付复盘。"
+    ]
+   ],
+   "exits": [
+    [
+     "高级项目管理专家（IC）",
+     "牵头复杂跨组交付、风险管理和效率体系，支撑多个负责人决策。"
+    ],
+    [
+     "项目经理 / Producer / 项目总监",
+     "负责更完整项目范围、资源、里程碑、成本及质量，协调专业负责人。"
+    ],
+    [
+     "工作室总监 / Head of Studio",
+     "管理产品组合、组织、人才、预算和长期战略；与创意总监职责不同，可因企业结构组合。"
+    ]
+   ],
+   "exitIds": [
+    535,
+    534,
+    532,
+    533
+   ],
+   "managementSamples": [
+    {
+     "company": "友谊时光",
+     "role": "游戏主策划",
+     "url": "https://www.friendtimes.cn/product/20191209/22836cd17b771da77391.html",
+     "evidence": "A",
+     "tier": "管理出口"
+    },
+    {
+     "company": "成都乐曼多科技有限公司",
+     "role": "游戏主策划（资深主策/制作人）",
+     "url": "https://www.liepin.com/job/1963241113.shtml",
+     "evidence": "B",
+     "tier": "管理出口"
+    },
+    {
+     "company": "广州四三九九游戏",
+     "role": "游戏运营总监/高级经理（对接研发、调优）",
+     "url": "https://www.liepin.com/job/1981114033.shtml",
+     "evidence": "C",
+     "tier": "管理出口"
+    },
+    {
+     "company": "友谊时光",
+     "role": "项目经理/制作人",
+     "url": "https://www.friendtimes.cn/careers/index.html",
+     "evidence": "C",
+     "tier": "管理出口"
+    },
+    {
+     "company": "Riot Games 拳头游戏",
+     "role": "Director, Insights（洞察总监）",
+     "url": "https://www.riotgames.com/en/work-with-us/jobs",
+     "evidence": "C",
+     "tier": "管理出口"
+    }
+   ]
+  }
+ ],
+ "professionalSubDirections": 114,
+ "careerExitDescriptions": 84,
+ "sourceChannels": {
+  "企业招聘官网": 121,
+  "猎聘": 4,
+  "高校就业平台": 13,
+  "58同城": 1
+ },
+ "coverage": {
+  "official": 91,
+  "secondary": 3,
+  "document": 23,
+  "related": 23,
+  "none": 0
+ },
+ "roleCounts": [
+  {
+   "role": "系统策划",
+   "professional": 5,
+   "exits": 3
+  },
+  {
+   "role": "数值策划",
+   "professional": 4,
+   "exits": 3
+  },
+  {
+   "role": "战斗策划",
+   "professional": 4,
+   "exits": 3
+  },
+  {
+   "role": "关卡策划",
+   "professional": 4,
+   "exits": 3
+  },
+  {
+   "role": "玩法策划",
+   "professional": 4,
+   "exits": 3
+  },
+  {
+   "role": "任务策划",
+   "professional": 4,
+   "exits": 3
+  },
+  {
+   "role": "剧情/文案策划",
+   "professional": 4,
+   "exits": 3
+  },
+  {
+   "role": "技术策划",
+   "professional": 4,
+   "exits": 3
+  },
+  {
+   "role": "角色原画",
+   "professional": 4,
+   "exits": 3
+  },
+  {
+   "role": "场景原画",
+   "professional": 4,
+   "exits": 3
+  },
+  {
+   "role": "3D角色",
+   "professional": 4,
+   "exits": 3
+  },
+  {
+   "role": "3D场景/道具",
+   "professional": 4,
+   "exits": 3
+  },
+  {
+   "role": "地编",
+   "professional": 4,
+   "exits": 3
+  },
+  {
+   "role": "灯光",
+   "professional": 4,
+   "exits": 3
+  },
+  {
+   "role": "绑定",
+   "professional": 4,
+   "exits": 3
+  },
+  {
+   "role": "动画",
+   "professional": 4,
+   "exits": 3
+  },
+  {
+   "role": "特效",
+   "professional": 4,
+   "exits": 3
+  },
+  {
+   "role": "游戏UI/UX",
+   "professional": 4,
+   "exits": 3
+  },
+  {
+   "role": "技术美术",
+   "professional": 4,
+   "exits": 3
+  },
+  {
+   "role": "客户端开发",
+   "professional": 4,
+   "exits": 3
+  },
+  {
+   "role": "服务端开发",
+   "professional": 4,
+   "exits": 3
+  },
+  {
+   "role": "引擎/工具开发",
+   "professional": 4,
+   "exits": 3
+  },
+  {
+   "role": "QA测试",
+   "professional": 4,
+   "exits": 3
+  },
+  {
+   "role": "游戏音频",
+   "professional": 4,
+   "exits": 3
+  },
+  {
+   "role": "CG/过场动画",
+   "professional": 4,
+   "exits": 3
+  },
+  {
+   "role": "游戏数据分析",
+   "professional": 4,
+   "exits": 3
+  },
+  {
+   "role": "运营/发行",
+   "professional": 5,
+   "exits": 3
+  },
+  {
+   "role": "项目管理",
+   "professional": 4,
+   "exits": 3
+  }
+ ],
+ "scope": "原始职业路径说明编号化、73节点专业与管理归纳、28条岗位方向及真实招聘拓展；课程保持1688课时不变。",
+ "evidencePolicy": "A为官方细节可查且具职责/要求；B为第三方详细公开索引或高校公告，未独立担保雇主；C为官网/第三方列表、仅部分职责或标题正文冲突。官网和高校公告分别标识。管理/IC分开、按原文经验及标题谨慎映射；不把国际职级当国内统一标准。所有JD均为摘要/教研转述；公开索引与历史详情不能保证当前开放。58同城与猎聘均纳入，培训、实训、代练/陪练不作游戏研发JD。",
+ "originalDoc": "游戏开发岗位职业路径-1.docx；已用Word正文XML核对538段非空文本全部与先前提取一致；网站原文保持原意与文字、仅移除重复编号后用语义化顺序列表。",
+ "portals": [
+  {
+   "id": "friend",
+   "company": "友谊时光",
+   "url": "https://zp.friendtimes.cn/",
+   "region": "中国 · 苏州",
+   "evidenceUrl": "https://www.friendtimes.cn/careers/index.html",
+   "note": "官网列表与详情：主策划、主美、剧情、数值、技术美术、动作及制作岗位；部分官网详情仍是旧页面，投递前复核。",
+   "kind": "positions"
+  },
+  {
+   "id": "igg",
+   "company": "IGG中国",
+   "url": "https://cn-jobs.igg.com/public/careers.html",
+   "region": "中国 · 福州/成都等",
+   "evidenceUrl": "https://cn-jobs.igg.com/contact.php",
+   "note": "官方公开招聘索引展示UI、数值、系统、动作、场景、角色原画及海外运营等职位与更新日；动态详情未完整提取。",
+   "kind": "positions"
+  },
+  {
+   "id": "dream",
+   "company": "创梦天地",
+   "url": "https://idreamsky.jobs.feishu.cn/",
+   "region": "中国 · 深圳",
+   "evidenceUrl": "https://idreamsky.jobs.feishu.cn/",
+   "note": "企业招聘索引公开玩法、项目管理、Unity专家、游戏测试实习、角色原画实习及运营岗位的职责摘要，详情条件并未全部显示。",
+   "kind": "positions"
+  },
+  {
+   "id": "xd",
+   "company": "心动（XD）",
+   "url": "https://xd-legacy.jobs.feishu.cn/",
+   "region": "中国 · 上海等",
+   "evidenceUrl": "https://xd-legacy.jobs.feishu.cn/index/m/position/7641436385471531307/detail",
+   "note": "企业招聘索引及游戏交互设计师详情标题可见；正文未完整返回，作为专业方向线索。",
+   "kind": "positions"
+  },
+  {
+   "id": "lingxi",
+   "company": "灵犀互娱",
+   "url": "https://talent.lingxigames.com/",
+   "region": "中国 · 广州/上海等",
+   "evidenceUrl": "https://zhaopin.lingxigames.com/",
+   "note": "官方校招列表公开数值&系统、文案、开发、测试、运营、数据、音效、音乐、GUI等岗位；具体要求需登录官方职位页核对。",
+   "kind": "positions"
+  },
+  {
+   "id": "riot",
+   "company": "Riot Games 拳头游戏",
+   "url": "https://www.riotgames.com/en/work-with-us/jobs",
+   "region": "中国 · 上海/广州；国际补充",
+   "evidenceUrl": "https://www.riotgames.com/en/work-with-us/jobs",
+   "note": "官方职位及独立详情；中国岗位包括战斗、系统、玩法制作、客户端专家；另有海外QA、TA、VFX、叙事等管理职位。",
+   "kind": "positions"
+  },
+  {
+   "id": "2k",
+   "company": "2K Games",
+   "url": "https://job-boards.greenhouse.io/2k",
+   "region": "中国 · 成都；国际补充",
+   "evidenceUrl": "https://job-boards.greenhouse.io/2k",
+   "note": "企业官方招聘板，包括成都QA功能负责人及海外技术设计、主美、主设计、发行制作、后端负责人。",
+   "kind": "positions"
+  },
+  {
+   "id": "epic",
+   "company": "Epic Games",
+   "url": "https://www.epicgames.com/site/careers/jobs",
+   "region": "国际 · 美国/加拿大等",
+   "evidenceUrl": "https://www.epicgames.com/site/careers/jobs",
+   "note": "官网公开职位列表，含影像导演、资产外包负责人、Lead Gameplay Programmer、技术动画、关卡实习等；详情动态，未完整读取。",
+   "kind": "positions"
+  },
+  {
+   "id": "gl",
+   "company": "Gameloft",
+   "url": "https://www.gameloft.com/jobs",
+   "region": "国际 · 法国/西班牙/加拿大等",
+   "evidenceUrl": "https://www.gameloft.com/careers",
+   "note": "官网列表显示叙事制作、Embedded QA、VFX Lead、Lead UI Artist、网络玩法程序及3D角色等；部分详情仅返回职位属性。",
+   "kind": "positions"
+  },
+  {
+   "id": "bliz",
+   "company": "Blizzard Entertainment 暴雪",
+   "url": "https://careers.blizzard.com/global/en/game-design",
+   "region": "国际 · 美国等",
+   "evidenceUrl": "https://careers.blizzard.com/global/en/search-results",
+   "note": "官网游戏设计职能页含系统设计总监、资深遭遇、任务、系统内容等具体职位；部分取得完整详情。",
+   "kind": "positions"
+  },
+  {
+   "id": "cdpr",
+   "company": "CD PROJEKT RED",
+   "url": "https://careers.smartrecruiters.com/CDPROJEKTRED",
+   "region": "国际 · 波兰/北美等",
+   "evidenceUrl": "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000154074959-lead-gameplay-engineer",
+   "note": "企业官方招聘页与Lead Gameplay Engineer详细岗位，涉及核心玩法技术、3C、战斗、NPC、导航与团队管理。",
+   "kind": "positions"
+  },
+  {
+   "id": "duoyi",
+   "company": "多益网络",
+   "url": "https://xz.duoyi.com/v40/sz-index.html",
+   "region": "中国 · 广州等",
+   "evidenceUrl": "https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=3acf755789c14b7ea2695b7e776d477b",
+   "note": "官方招聘方向可见；2027校招游戏策划助理由高校就业平台发布详细说明，本次不计入已从官网取得具体岗位的11家。",
+   "kind": "directory"
+  },
+  {
+   "id": "arch",
+   "company": "祖龙娱乐",
+   "url": "https://zulong.com/",
+   "region": "中国 · 北京/上海",
+   "evidenceUrl": "https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=5C85F8FE7B522BFFE0653A68DD0E9B18",
+   "note": "公司官网提供招聘联系方式；2027校招由高校就业平台发布方向，校招入口 campus.zulong.com；动态详情未取到。",
+   "kind": "directory"
+  },
+  {
+   "id": "shiyue",
+   "company": "诗悦网络",
+   "url": "https://www.shiyue.com/m/join.html",
+   "region": "中国 · 广州",
+   "evidenceUrl": "https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=5AA6D8F20ADDD31CE0653A68DD0E9B18",
+   "note": "官方加入页及高校2027校招岗位清单，方向包含3C、叙事、技术策划、灯光、地编、QA、PM；未把高校清单当官网详细JD。",
+   "kind": "directory"
+  },
+  {
+   "id": "king",
+   "company": "恺英网络",
+   "url": "https://www.kingnet.com/other/contacts",
+   "region": "中国 · 上海/杭州等",
+   "evidenceUrl": "https://app.mokahr.com/apply/kingnet",
+   "note": "公司官网明确链接至招聘入口；职位详情未读取，不计入官网具体岗位数。",
+   "kind": "directory"
+  },
+  {
+   "id": "virtuos",
+   "company": "维塔士 Virtuos",
+   "url": "https://www.virtuosgames.com/zh/careers/",
+   "region": "中国及国际",
+   "evidenceUrl": "https://www.virtuosgames.com/zh/careers/",
+   "note": "官方招聘页和各工作室信息可见；职位动态列表未取出，不计入官网具体岗位数。",
+   "kind": "directory"
+  },
+  {
+   "id": "funplus",
+   "company": "FunPlus 趣加",
+   "url": "https://funplus.com/careers/",
+   "region": "中国及国际",
+   "evidenceUrl": "https://funplus.com/careers/",
+   "note": "企业职业入口及员工职业案例可见；本次未取出招聘列表，不以员工故事冒充在招岗位。",
+   "kind": "directory"
+  }
+ ],
+ "platforms": [
+  {
+   "id": "liepin",
+   "name": "猎聘",
+   "url": "https://www.liepin.com/",
+   "category": "https://www.liepin.com/zpyouxi2dyuanhua/",
+   "note": "可按游戏开发、测试、运营、UI、原画、3D、特效、TA、主美等职业分类检索；猎头及企业发布均属于第三方平台，不等同企业官网。"
+  },
+  {
+   "id": "58",
+   "name": "58同城",
+   "url": "https://www.58.com/",
+   "category": "https://58.com/youxisheji/",
+   "note": "游戏设计/开发分类公开索引；按城市检索。搜索结果可能混入陪练、代练、培训、实训和其他行业，已取得一条IAA游戏策划的公开职责及要求摘要；存在筛选必要性，不把广告当招聘证据。"
+  }
+ ],
+ "jobs": [
+  {
+   "company": "友谊时光",
+   "role": "剧情策划",
+   "roleIds": [
+    117,
+    73
+   ],
+   "tier": "普通社招",
+   "years": "未标年限",
+   "level": "普通社招",
+   "city": "苏州（企业招聘页）",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.friendtimes.cn/product/20191209/22869d65058fe34e9713.html",
+   "officialUrl": "https://zp.friendtimes.cn/",
+   "description": "构思世界设定与故事线，使剧情支撑玩法和系统；围绕产品需求开展知识研究与素材收集。",
+   "requirements": "丰富游戏经验、写作与世界架构能力，能制作策划文档并协同；文学作品经历优先。",
+   "tools": "策划文档工具",
+   "portfolio": "简历附作品/链接",
+   "confidence": "A｜企业官网详细JD",
+   "evidence": "A",
+   "status": "官网旧版招聘页可读取且入口仍列相应职位；页面路径含2019，发布日期及当前投递状态未确认。",
+   "levelBasis": "官网公开岗位描述；按标题/经验映射，历史样本",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "friend",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "友谊时光",
+   "role": "游戏主策划",
+   "roleIds": [
+    5,
+    535
+   ],
+   "tier": "管理出口",
+   "years": "至少3年团队管理经验",
+   "level": "管理出口",
+   "city": "苏州（企业招聘页）",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.friendtimes.cn/product/20191209/22836cd17b771da77391.html",
+   "officialUrl": "https://zp.friendtimes.cn/",
+   "description": "明确研发方向、组织项目目标和计划；把控质量、进度及成本；协调策划、美术、程序、测试与管理层。",
+   "requirements": "主导过上线产品；熟悉手游设计、运营、开发流程及团队管理。",
+   "tools": "原文未指定",
+   "portfolio": "上线项目主导经历",
+   "confidence": "A｜企业官网详细JD",
+   "evidence": "A",
+   "status": "官网旧版招聘页可读取且入口仍列相应职位；页面路径含2019，发布日期及当前投递状态未确认。",
+   "levelBasis": "官网公开岗位描述；按标题/经验映射，历史样本",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "friend",
+   "management": true,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "友谊时光",
+   "role": "主美",
+   "roleIds": [
+    194,
+    448
+   ],
+   "tier": "管理出口",
+   "years": "8年以上游戏美术设计",
+   "level": "管理出口",
+   "city": "苏州（企业招聘页）",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.friendtimes.cn/arts/20191209/2270955dc87fd0605745.html",
+   "officialUrl": "https://zp.friendtimes.cn/",
+   "description": "建立视觉风格、制作方式和风格统一标准；审核产出、资源、团队工作及外包进度和质量，偏制作型美术负责。",
+   "requirements": "美术基础和审美扎实；过往项目中的总监、主美、指导或核心风格制定经验优先；具备协调能力。",
+   "tools": "原文未指定",
+   "portfolio": "附作品/链接；关键项目证据",
+   "confidence": "A｜企业官网详细JD",
+   "evidence": "A",
+   "status": "官网旧版招聘页可读取且入口仍列相应职位；页面路径含2019，发布日期及当前投递状态未确认。",
+   "levelBasis": "官网公开岗位描述；按标题/经验映射，历史样本",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "friend",
+   "management": true,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "友谊时光",
+   "role": "技术美术",
+   "roleIds": [
+    425,
+    469,
+    464,
+    466
+   ],
+   "tier": "普通社招",
+   "years": "3年以上游戏开发、2年以上TA",
+   "level": "普通社招",
+   "city": "苏州（企业招聘页）",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.friendtimes.cn/technology/20191209/22604b9d39fc3104bd06.html",
+   "officialUrl": "https://zp.friendtimes.cn/",
+   "description": "研究DCC与引擎工具，开发增效功能；支持美术制作规范、流程与引擎效果，维护技术文档并协调各部门。",
+   "requirements": "至少一种主流DCC、引擎和脚本语言；具备制作流程、艺术及沟通能力；软件编程和Substance Designer经验优先。",
+   "tools": "Maya、3ds Max、Blender、UE、Unity、Python/MEL等",
+   "portfolio": "附作品/链接",
+   "confidence": "A｜企业官网详细JD",
+   "evidence": "A",
+   "status": "官网旧版招聘页可读取且入口仍列相应职位；页面路径含2019，发布日期及当前投递状态未确认。",
+   "levelBasis": "官网公开岗位描述；按标题/经验映射，历史样本",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "friend",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "友谊时光",
+   "role": "数值策划",
+   "roleIds": [
+    95
+   ],
+   "tier": "普通社招",
+   "years": "3年以上数值经验",
+   "level": "普通社招",
+   "city": "苏州（企业招聘页）",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.friendtimes.cn/product/20191209/2285d10b6c886981755d.html",
+   "officialUrl": "https://zp.friendtimes.cn/",
+   "description": "建立战斗数值、经济及各系统数值原型，校核资源投放、平衡、长期追求和整体资源循环。",
+   "requirements": "至少完整上线项目；数据分析、逻辑、市场及线上结构调整；实时战斗、养成和经济设计经验优先。",
+   "tools": "原文未指定",
+   "portfolio": "附作品/链接；上线项目",
+   "confidence": "A｜企业官网详细JD",
+   "evidence": "A",
+   "status": "官网旧版招聘页可读取且入口仍列相应职位；页面路径含2019，发布日期及当前投递状态未确认。",
+   "levelBasis": "官网公开岗位描述；按标题/经验映射，历史样本",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "friend",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "友谊时光",
+   "role": "3D动作",
+   "roleIds": [
+    334,
+    312
+   ],
+   "tier": "普通社招",
+   "years": "3年以上动作制作",
+   "level": "普通社招",
+   "city": "苏州（企业招聘页）",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.friendtimes.cn/arts/20191209/227568fe4bc58e0af3cc.html",
+   "officialUrl": "https://zp.friendtimes.cn/",
+   "description": "从角色风格出发制作移动、攻击等动作，同时负责绑定及动作修正。",
+   "requirements": "熟悉3D动作、流畅度及打击感，能制作骨骼绑定和蒙皮。",
+   "tools": "Unity3D",
+   "portfolio": "附作品/链接",
+   "confidence": "A｜企业官网详细JD",
+   "evidence": "A",
+   "status": "官网旧版招聘页可读取且入口仍列相应职位；页面路径含2019，发布日期及当前投递状态未确认。",
+   "levelBasis": "官网公开岗位描述；按标题/经验映射，历史样本",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "friend",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "友谊时光",
+   "role": "客户端开发主程",
+   "roleIds": [
+    453,
+    455
+   ],
+   "tier": "管理出口",
+   "years": "未标明",
+   "level": "管理出口",
+   "city": "企业官网列表未标城市",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.friendtimes.cn/careers/index.html",
+   "officialUrl": "https://zp.friendtimes.cn/",
+   "description": "招聘列表展示该岗位名称，负责范围与条件需查阅原页。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原标题明确Lead、Director、Manager或负责人；管理与专业资深分开",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "friend",
+   "management": true,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "友谊时光",
+   "role": "项目经理/制作人",
+   "roleIds": [
+    535,
+    534
+   ],
+   "tier": "管理出口",
+   "years": "未标明",
+   "level": "管理出口",
+   "city": "企业官网列表未标城市",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.friendtimes.cn/careers/index.html",
+   "officialUrl": "https://zp.friendtimes.cn/",
+   "description": "招聘列表展示该岗位名称，负责范围与条件需查阅原页。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原标题明确Lead、Director、Manager或负责人；管理与专业资深分开",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "friend",
+   "management": true,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "友谊时光",
+   "role": "动画分镜设计师",
+   "roleIds": [
+    491
+   ],
+   "tier": "普通社招",
+   "years": "未标明",
+   "level": "普通社招",
+   "city": "企业官网列表未标城市",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.friendtimes.cn/careers/index.html",
+   "officialUrl": "https://zp.friendtimes.cn/",
+   "description": "招聘列表展示该岗位名称，负责范围与条件需查阅原页。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原文未明确五阶段层次，保留普通社招",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "friend",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "友谊时光",
+   "role": "海外市场策划",
+   "roleIds": [
+    510,
+    501
+   ],
+   "tier": "普通社招",
+   "years": "未标明",
+   "level": "普通社招",
+   "city": "企业官网列表未标城市",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.friendtimes.cn/careers/index.html",
+   "officialUrl": "https://zp.friendtimes.cn/",
+   "description": "招聘列表展示该岗位名称，负责范围与条件需查阅原页。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原文未明确五阶段层次，保留普通社招",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "friend",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "友谊时光",
+   "role": "引擎客户端开发工程师",
+   "roleIds": [
+    462,
+    455
+   ],
+   "tier": "普通社招",
+   "years": "未标明",
+   "level": "普通社招",
+   "city": "企业官网列表未标城市",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.friendtimes.cn/careers/index.html",
+   "officialUrl": "https://zp.friendtimes.cn/",
+   "description": "招聘列表展示该岗位名称，负责范围与条件需查阅原页。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原文未明确五阶段层次，保留普通社招",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "friend",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "友谊时光",
+   "role": "海外运营",
+   "roleIds": [
+    501,
+    498
+   ],
+   "tier": "普通社招",
+   "years": "未标明",
+   "level": "普通社招",
+   "city": "企业官网列表未标城市",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.friendtimes.cn/careers/index.html",
+   "officialUrl": "https://zp.friendtimes.cn/",
+   "description": "招聘列表展示该岗位名称，负责范围与条件需查阅原页。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原文未明确五阶段层次，保留普通社招",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "friend",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "友谊时光",
+   "role": "版本运营",
+   "roleIds": [
+    498
+   ],
+   "tier": "普通社招",
+   "years": "未标明",
+   "level": "普通社招",
+   "city": "企业官网列表未标城市",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.friendtimes.cn/careers/index.html",
+   "officialUrl": "https://zp.friendtimes.cn/",
+   "description": "招聘列表展示该岗位名称，负责范围与条件需查阅原页。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原文未明确五阶段层次，保留普通社招",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "friend",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "友谊时光",
+   "role": "3D特效",
+   "roleIds": [
+    358
+   ],
+   "tier": "普通社招",
+   "years": "未标明",
+   "level": "普通社招",
+   "city": "企业官网列表未标城市",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.friendtimes.cn/careers/index.html",
+   "officialUrl": "https://zp.friendtimes.cn/",
+   "description": "招聘列表展示该岗位名称，负责范围与条件需查阅原页。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原文未明确五阶段层次，保留普通社招",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "friend",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "友谊时光",
+   "role": "引擎服务端开发工程师",
+   "roleIds": [
+    474,
+    462
+   ],
+   "tier": "普通社招",
+   "years": "未标明",
+   "level": "普通社招",
+   "city": "企业官网列表未标城市",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.friendtimes.cn/careers/index.html",
+   "officialUrl": "https://zp.friendtimes.cn/",
+   "description": "招聘列表展示该岗位名称，负责范围与条件需查阅原页。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原文未明确五阶段层次，保留普通社招",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "friend",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "IGG中国",
+   "role": "主UI（欧美卡通）",
+   "roleIds": [
+    403,
+    194
+   ],
+   "tier": "管理出口",
+   "years": "未标明",
+   "level": "管理出口",
+   "city": "福州",
+   "publishedAt": "2026-11-02",
+   "checkedAt": "2026-12-04",
+   "url": "https://cn-jobs.igg.com/public/careers.html",
+   "officialUrl": "https://cn-jobs.igg.com/public/careers.html",
+   "description": "官网招聘索引列示职位、地点及更新时间；未取得具体任职条件。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原标题明确Lead、Director、Manager或负责人；管理与专业资深分开",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "igg",
+   "management": true,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "IGG中国",
+   "role": "高级UI设计师（欧美卡通）",
+   "roleIds": [
+    403
+   ],
+   "tier": "高级",
+   "years": "未标明",
+   "level": "高级",
+   "city": "福州",
+   "publishedAt": "2026-11-02",
+   "checkedAt": "2026-12-04",
+   "url": "https://cn-jobs.igg.com/public/careers.html",
+   "officialUrl": "https://cn-jobs.igg.com/public/careers.html",
+   "description": "官网招聘索引列示职位、地点及更新时间；未取得具体任职条件。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "按原标题高级/Senior或明确经验下限5年以上参照",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "igg",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "IGG中国",
+   "role": "游戏数值策划（SLG）",
+   "roleIds": [
+    95
+   ],
+   "tier": "普通社招",
+   "years": "未标明",
+   "level": "普通社招",
+   "city": "福州",
+   "publishedAt": "2026-11-02",
+   "checkedAt": "2026-12-04",
+   "url": "https://cn-jobs.igg.com/public/careers.html",
+   "officialUrl": "https://cn-jobs.igg.com/public/careers.html",
+   "description": "官网招聘索引列示职位、地点及更新时间；未取得具体任职条件。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原文未明确五阶段层次，保留普通社招",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "igg",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "IGG中国",
+   "role": "高级3D动作",
+   "roleIds": [
+    334
+   ],
+   "tier": "高级",
+   "years": "未标明",
+   "level": "高级",
+   "city": "成都",
+   "publishedAt": "2026-09-08",
+   "checkedAt": "2026-12-04",
+   "url": "https://cn-jobs.igg.com/public/careers.html",
+   "officialUrl": "https://cn-jobs.igg.com/public/careers.html",
+   "description": "官网招聘索引列示职位、地点及更新时间；未取得具体任职条件。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "按原标题高级/Senior或明确经验下限5年以上参照",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "igg",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "IGG中国",
+   "role": "高级3D场景",
+   "roleIds": [
+    246
+   ],
+   "tier": "高级",
+   "years": "未标明",
+   "level": "高级",
+   "city": "成都",
+   "publishedAt": "2026-09-08",
+   "checkedAt": "2026-12-04",
+   "url": "https://cn-jobs.igg.com/public/careers.html",
+   "officialUrl": "https://cn-jobs.igg.com/public/careers.html",
+   "description": "官网招聘索引列示职位、地点及更新时间；未取得具体任职条件。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "按原标题高级/Senior或明确经验下限5年以上参照",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "igg",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "IGG中国",
+   "role": "高级角色原画",
+   "roleIds": [
+    200
+   ],
+   "tier": "高级",
+   "years": "未标明",
+   "level": "高级",
+   "city": "成都",
+   "publishedAt": "2026-09-08",
+   "checkedAt": "2026-12-04",
+   "url": "https://cn-jobs.igg.com/public/careers.html",
+   "officialUrl": "https://cn-jobs.igg.com/public/careers.html",
+   "description": "官网招聘索引列示职位、地点及更新时间；未取得具体任职条件。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "按原标题高级/Senior或明确经验下限5年以上参照",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "igg",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "IGG中国",
+   "role": "高级商业化策划",
+   "roleIds": [
+    51,
+    95
+   ],
+   "tier": "高级",
+   "years": "未标明",
+   "level": "高级",
+   "city": "福州",
+   "publishedAt": "2026-05-25",
+   "checkedAt": "2026-12-04",
+   "url": "https://cn-jobs.igg.com/public/careers.html",
+   "officialUrl": "https://cn-jobs.igg.com/public/careers.html",
+   "description": "官网招聘索引列示职位、地点及更新时间；未取得具体任职条件。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "按原标题高级/Senior或明确经验下限5年以上参照",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "igg",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "IGG中国",
+   "role": "系统策划（SLG）",
+   "roleIds": [
+    51
+   ],
+   "tier": "普通社招",
+   "years": "未标明",
+   "level": "普通社招",
+   "city": "福州",
+   "publishedAt": "2026-05-08",
+   "checkedAt": "2026-12-04",
+   "url": "https://cn-jobs.igg.com/public/careers.html",
+   "officialUrl": "https://cn-jobs.igg.com/public/careers.html",
+   "description": "官网招聘索引列示职位、地点及更新时间；未取得具体任职条件。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原文未明确五阶段层次，保留普通社招",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "igg",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "IGG中国",
+   "role": "高级系统策划",
+   "roleIds": [
+    51
+   ],
+   "tier": "高级",
+   "years": "未标明",
+   "level": "高级",
+   "city": "福州",
+   "publishedAt": "2025-11-05",
+   "checkedAt": "2026-12-04",
+   "url": "https://cn-jobs.igg.com/public/careers.html",
+   "officialUrl": "https://cn-jobs.igg.com/public/careers.html",
+   "description": "官网招聘索引列示职位、地点及更新时间；未取得具体任职条件。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "按原标题高级/Senior或明确经验下限5年以上参照",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "igg",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "IGG中国",
+   "role": "高级数值策划",
+   "roleIds": [
+    95
+   ],
+   "tier": "高级",
+   "years": "未标明",
+   "level": "高级",
+   "city": "福州",
+   "publishedAt": "2025-10-29",
+   "checkedAt": "2026-12-04",
+   "url": "https://cn-jobs.igg.com/public/careers.html",
+   "officialUrl": "https://cn-jobs.igg.com/public/careers.html",
+   "description": "官网招聘索引列示职位、地点及更新时间；未取得具体任职条件。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "按原标题高级/Senior或明确经验下限5年以上参照",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "igg",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "IGG中国",
+   "role": "广告优化师",
+   "roleIds": [
+    516
+   ],
+   "tier": "普通社招",
+   "years": "未标明",
+   "level": "普通社招",
+   "city": "福州",
+   "publishedAt": "2026-01-20",
+   "checkedAt": "2026-12-04",
+   "url": "https://cn-jobs.igg.com/public/careers.html",
+   "officialUrl": "https://cn-jobs.igg.com/public/careers.html",
+   "description": "官网招聘索引列示职位、地点及更新时间；未取得具体任职条件。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原文未明确五阶段层次，保留普通社招",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "igg",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "IGG中国",
+   "role": "日本运营主管",
+   "roleIds": [
+    501,
+    498,
+    496
+   ],
+   "tier": "管理出口",
+   "years": "未标明",
+   "level": "管理出口",
+   "city": "福州",
+   "publishedAt": "2026-10-12",
+   "checkedAt": "2026-12-04",
+   "url": "https://cn-jobs.igg.com/public/careers.html",
+   "officialUrl": "https://cn-jobs.igg.com/public/careers.html",
+   "description": "官网招聘索引列示职位、地点及更新时间；未取得具体任职条件。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原标题明确Lead、Director、Manager或负责人；管理与专业资深分开",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "igg",
+   "management": true,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "IGG中国",
+   "role": "巴西运营主管",
+   "roleIds": [
+    501,
+    498,
+    496
+   ],
+   "tier": "管理出口",
+   "years": "未标明",
+   "level": "管理出口",
+   "city": "福州",
+   "publishedAt": "2026-10-12",
+   "checkedAt": "2026-12-04",
+   "url": "https://cn-jobs.igg.com/public/careers.html",
+   "officialUrl": "https://cn-jobs.igg.com/public/careers.html",
+   "description": "官网招聘索引列示职位、地点及更新时间；未取得具体任职条件。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原标题明确Lead、Director、Manager或负责人；管理与专业资深分开",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "igg",
+   "management": true,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "IGG中国",
+   "role": "UE视频设计师",
+   "roleIds": [
+    493,
+    494,
+    513
+   ],
+   "tier": "普通社招",
+   "years": "未标明",
+   "level": "普通社招",
+   "city": "福州",
+   "publishedAt": "2026-09-23",
+   "checkedAt": "2026-12-04",
+   "url": "https://cn-jobs.igg.com/public/careers.html",
+   "officialUrl": "https://cn-jobs.igg.com/public/careers.html",
+   "description": "官网招聘索引列示职位、地点及更新时间；未取得具体任职条件。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原文未明确五阶段层次，保留普通社招",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "igg",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "IGG中国",
+   "role": "运营专员",
+   "roleIds": [
+    498
+   ],
+   "tier": "普通社招",
+   "years": "未标明",
+   "level": "普通社招",
+   "city": "福州",
+   "publishedAt": "2026-07-13",
+   "checkedAt": "2026-12-04",
+   "url": "https://cn-jobs.igg.com/public/careers.html",
+   "officialUrl": "https://cn-jobs.igg.com/public/careers.html",
+   "description": "官网招聘索引列示职位、地点及更新时间；未取得具体任职条件。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原文未明确五阶段层次，保留普通社招",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "igg",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "创梦天地",
+   "role": "玩法策划（休闲竞技项目）",
+   "roleIds": [
+    7,
+    51
+   ],
+   "tier": "普通社招",
+   "years": "未标明",
+   "level": "普通社招",
+   "city": "深圳",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://idreamsky.jobs.feishu.cn/",
+   "officialUrl": "https://idreamsky.jobs.feishu.cn/",
+   "description": "独立设计玩法及迭代，编写方案并推进开发与美术、测试；利用上线数据和玩家意见调优，并带教初级策划。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "企业官方招聘索引公开职责摘要；未取得完整任职要求，不能视为详细JD。",
+   "levelBasis": "按标题及官网招聘列表；未取完整条件",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "dream",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "创梦天地",
+   "role": "角色原画实习生（卡拉彼丘）",
+   "roleIds": [
+    200,
+    196
+   ],
+   "tier": "实习",
+   "years": "未标明",
+   "level": "实习",
+   "city": "深圳",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://idreamsky.jobs.feishu.cn/",
+   "officialUrl": "https://idreamsky.jobs.feishu.cn/",
+   "description": "配合项目团队完成美宣插画和相关美术需求。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "企业官方招聘索引公开职责摘要；未取得完整任职要求，不能视为详细JD。",
+   "levelBasis": "原职位注明实习",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "dream",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "创梦天地",
+   "role": "质效工程师（发行-游戏测试实习）",
+   "roleIds": [
+    482
+   ],
+   "tier": "实习",
+   "years": "未标明",
+   "level": "实习",
+   "city": "深圳",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://idreamsky.jobs.feishu.cn/",
+   "officialUrl": "https://idreamsky.jobs.feishu.cn/",
+   "description": "功能、兼容、性能及稳定性测试；维护用例、数据与报告；跟进缺陷复现、解决和反馈。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "企业官方招聘索引公开职责摘要；未取得完整任职要求，不能视为详细JD。",
+   "levelBasis": "原职位注明实习",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "dream",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "创梦天地",
+   "role": "Unity客户端技术专家",
+   "roleIds": [
+    455,
+    467,
+    462
+   ],
+   "tier": "资深",
+   "years": "未标明",
+   "level": "资深",
+   "city": "深圳",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://idreamsky.jobs.feishu.cn/",
+   "officialUrl": "https://idreamsky.jobs.feishu.cn/",
+   "description": "承担发行线客户端技术、启动/包体/内存/CPU-GPU优化、资源与更新工程化、性能标准及复杂问题攻关。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "企业官方招聘索引公开职责摘要；未取得完整任职要求，不能视为详细JD。",
+   "levelBasis": "原标题技术专家；不推定带人",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "dream",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "创梦天地",
+   "role": "项目管理-（卡拉彼丘）",
+   "roleIds": [
+    535
+   ],
+   "tier": "普通社招",
+   "years": "未标明",
+   "level": "普通社招",
+   "city": "深圳",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://idreamsky.jobs.feishu.cn/",
+   "officialUrl": "https://idreamsky.jobs.feishu.cn/",
+   "description": "组织多专业同步、评审与复盘，制定进度、识别风险并优化协作流程；利用上线数据推动迭代。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "企业官方招聘索引公开职责摘要；未取得完整任职要求，不能视为详细JD。",
+   "levelBasis": "按标题及官网招聘列表；未取完整条件",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "dream",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "创梦天地",
+   "role": "UE蓝图设计师（买量视频方向）",
+   "roleIds": [
+    161,
+    513,
+    493,
+    469
+   ],
+   "tier": "普通社招",
+   "years": "未标明",
+   "level": "普通社招",
+   "city": "深圳",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://idreamsky.jobs.feishu.cn/",
+   "officialUrl": "https://idreamsky.jobs.feishu.cn/",
+   "description": "利用蓝图及引擎制作可试玩广告、小游戏交互、UI引导及视频素材；管理工程并适配移动端及投放数据迭代。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "企业官方招聘索引公开职责摘要；未取得完整任职要求，不能视为详细JD。",
+   "levelBasis": "按标题及官网招聘列表；未取完整条件",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "dream",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "创梦天地",
+   "role": "高级游戏运营",
+   "roleIds": [
+    498,
+    496,
+    522
+   ],
+   "tier": "高级",
+   "years": "未标明",
+   "level": "高级",
+   "city": "深圳",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://idreamsky.jobs.feishu.cn/",
+   "officialUrl": "https://idreamsky.jobs.feishu.cn/",
+   "description": "做休闲游戏新品评估、引进及发行计划，规划版本、活动及商业化；跨研发和推广团队协调数据与验收。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "企业官方招聘索引公开职责摘要；未取得完整任职要求，不能视为详细JD。",
+   "levelBasis": "按标题及官网招聘列表；未取完整条件",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "dream",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "创梦天地",
+   "role": "商务经理（战略）",
+   "roleIds": [
+    522,
+    496
+   ],
+   "tier": "管理出口",
+   "years": "未标明",
+   "level": "管理出口",
+   "city": "深圳",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://idreamsky.jobs.feishu.cn/",
+   "officialUrl": "https://idreamsky.jobs.feishu.cn/",
+   "description": "拓展新品代理、发行与研发合作，维护外部资源、评估项目与市场机会并协调合作落地。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "企业官方招聘索引公开职责摘要；未取得完整任职要求，不能视为详细JD。",
+   "levelBasis": "按标题及官网招聘列表；未取完整条件",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "dream",
+   "management": true,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "心动（XD）",
+   "role": "游戏交互设计师",
+   "roleIds": [
+    139,
+    403
+   ],
+   "tier": "普通社招",
+   "years": "未标明",
+   "level": "普通社招",
+   "city": "详情页未显示地点",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://xd-legacy.jobs.feishu.cn/index/m/position/7641436385471531307/detail",
+   "officialUrl": "https://xd-legacy.jobs.feishu.cn/",
+   "description": "企业职位详情标题可查；需求与职责正文未返回。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原文未明确五阶段层次，保留普通社招",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "xd",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "灵犀互娱",
+   "role": "游戏策划师（数值&系统方向）",
+   "roleIds": [
+    95,
+    51
+   ],
+   "tier": "校招",
+   "years": "未标明",
+   "level": "校招",
+   "city": "广州、上海",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://zhaopin.lingxigames.com/",
+   "officialUrl": "https://talent.lingxigames.com/",
+   "description": "官方校招职位列表公开此岗位类别及城市；正文未提取。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原招聘渠道、职位标题或就业形式",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "lingxi",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "灵犀互娱",
+   "role": "游戏策划师（文案方向）",
+   "roleIds": [
+    117
+   ],
+   "tier": "校招",
+   "years": "未标明",
+   "level": "校招",
+   "city": "广州、上海",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://zhaopin.lingxigames.com/",
+   "officialUrl": "https://talent.lingxigames.com/",
+   "description": "官方校招职位列表公开此岗位类别及城市；正文未提取。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原招聘渠道、职位标题或就业形式",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "lingxi",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "灵犀互娱",
+   "role": "游戏开发工程师",
+   "roleIds": [
+    455,
+    474
+   ],
+   "tier": "校招",
+   "years": "未标明",
+   "level": "校招",
+   "city": "广州、上海",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://zhaopin.lingxigames.com/",
+   "officialUrl": "https://talent.lingxigames.com/",
+   "description": "官方校招职位列表公开此岗位类别及城市；正文未提取。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原招聘渠道、职位标题或就业形式",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "lingxi",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "灵犀互娱",
+   "role": "游戏测试开发工程师",
+   "roleIds": [
+    482
+   ],
+   "tier": "校招",
+   "years": "未标明",
+   "level": "校招",
+   "city": "广州、上海",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://zhaopin.lingxigames.com/",
+   "officialUrl": "https://talent.lingxigames.com/",
+   "description": "官方校招职位列表公开此岗位类别及城市；正文未提取。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原招聘渠道、职位标题或就业形式",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "lingxi",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "灵犀互娱",
+   "role": "海外发行管培生",
+   "roleIds": [
+    496,
+    501
+   ],
+   "tier": "校招",
+   "years": "未标明",
+   "level": "校招",
+   "city": "广州",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://zhaopin.lingxigames.com/",
+   "officialUrl": "https://talent.lingxigames.com/",
+   "description": "官方校招职位列表公开此岗位类别及城市；正文未提取。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原招聘渠道、职位标题或就业形式",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "lingxi",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "灵犀互娱",
+   "role": "游戏产品运营",
+   "roleIds": [
+    498
+   ],
+   "tier": "校招",
+   "years": "未标明",
+   "level": "校招",
+   "city": "广州",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://zhaopin.lingxigames.com/",
+   "officialUrl": "https://talent.lingxigames.com/",
+   "description": "官方校招职位列表公开此岗位类别及城市；正文未提取。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原招聘渠道、职位标题或就业形式",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "lingxi",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "灵犀互娱",
+   "role": "游戏产品分析师",
+   "roleIds": [
+    525
+   ],
+   "tier": "校招",
+   "years": "未标明",
+   "level": "校招",
+   "city": "广州",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://zhaopin.lingxigames.com/",
+   "officialUrl": "https://talent.lingxigames.com/",
+   "description": "官方校招职位列表公开此岗位类别及城市；正文未提取。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原招聘渠道、职位标题或就业形式",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "lingxi",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "灵犀互娱",
+   "role": "游戏市场及用户分析师",
+   "roleIds": [
+    528,
+    525
+   ],
+   "tier": "校招",
+   "years": "未标明",
+   "level": "校招",
+   "city": "广州、上海",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://zhaopin.lingxigames.com/",
+   "officialUrl": "https://talent.lingxigames.com/",
+   "description": "官方校招职位列表公开此岗位类别及城市；正文未提取。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原招聘渠道、职位标题或就业形式",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "lingxi",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "灵犀互娱",
+   "role": "游戏数据分析师",
+   "roleIds": [
+    525
+   ],
+   "tier": "校招",
+   "years": "未标明",
+   "level": "校招",
+   "city": "广州、上海",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://zhaopin.lingxigames.com/",
+   "officialUrl": "https://talent.lingxigames.com/",
+   "description": "官方校招职位列表公开此岗位类别及城市；正文未提取。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原招聘渠道、职位标题或就业形式",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "lingxi",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "灵犀互娱",
+   "role": "游戏美术设计师",
+   "roleIds": [
+    196,
+    244
+   ],
+   "tier": "校招",
+   "years": "未标明",
+   "level": "校招",
+   "city": "广州、上海",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://zhaopin.lingxigames.com/",
+   "officialUrl": "https://talent.lingxigames.com/",
+   "description": "官方校招职位列表公开此岗位类别及城市；正文未提取。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原招聘渠道、职位标题或就业形式",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "lingxi",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "灵犀互娱",
+   "role": "游戏动效设计师（VX）",
+   "roleIds": [
+    358,
+    403
+   ],
+   "tier": "校招",
+   "years": "未标明",
+   "level": "校招",
+   "city": "广州",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://zhaopin.lingxigames.com/",
+   "officialUrl": "https://talent.lingxigames.com/",
+   "description": "官方校招职位列表公开此岗位类别及城市；正文未提取。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原招聘渠道、职位标题或就业形式",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "lingxi",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "灵犀互娱",
+   "role": "游戏音频设计师（音效向）",
+   "roleIds": [
+    486
+   ],
+   "tier": "校招",
+   "years": "未标明",
+   "level": "校招",
+   "city": "广州",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://zhaopin.lingxigames.com/",
+   "officialUrl": "https://talent.lingxigames.com/",
+   "description": "官方校招职位列表公开此岗位类别及城市；正文未提取。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原招聘渠道、职位标题或就业形式",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "lingxi",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "灵犀互娱",
+   "role": "游戏音频设计师（音乐向）",
+   "roleIds": [
+    485,
+    488
+   ],
+   "tier": "校招",
+   "years": "未标明",
+   "level": "校招",
+   "city": "广州",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://zhaopin.lingxigames.com/",
+   "officialUrl": "https://talent.lingxigames.com/",
+   "description": "官方校招职位列表公开此岗位类别及城市；正文未提取。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原招聘渠道、职位标题或就业形式",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "lingxi",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "灵犀互娱",
+   "role": "GUI设计师",
+   "roleIds": [
+    403
+   ],
+   "tier": "校招",
+   "years": "未标明",
+   "level": "校招",
+   "city": "广州、上海",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://zhaopin.lingxigames.com/",
+   "officialUrl": "https://talent.lingxigames.com/",
+   "description": "官方校招职位列表公开此岗位类别及城市；正文未提取。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原招聘渠道、职位标题或就业形式",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "lingxi",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "灵犀互娱",
+   "role": "体验设计师",
+   "roleIds": [
+    139
+   ],
+   "tier": "校招",
+   "years": "未标明",
+   "level": "校招",
+   "city": "广州",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://zhaopin.lingxigames.com/",
+   "officialUrl": "https://talent.lingxigames.com/",
+   "description": "官方校招职位列表公开此岗位类别及城市；正文未提取。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原招聘渠道、职位标题或就业形式",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "lingxi",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "灵犀互娱",
+   "role": "品牌管培生",
+   "roleIds": [
+    510
+   ],
+   "tier": "校招",
+   "years": "未标明",
+   "level": "校招",
+   "city": "广州",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://zhaopin.lingxigames.com/",
+   "officialUrl": "https://talent.lingxigames.com/",
+   "description": "官方校招职位列表公开此岗位类别及城市；正文未提取。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原招聘渠道、职位标题或就业形式",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "lingxi",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "灵犀互娱",
+   "role": "视频编导",
+   "roleIds": [
+    491,
+    494,
+    513
+   ],
+   "tier": "校招",
+   "years": "未标明",
+   "level": "校招",
+   "city": "广州",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://zhaopin.lingxigames.com/",
+   "officialUrl": "https://talent.lingxigames.com/",
+   "description": "官方校招职位列表公开此岗位类别及城市；正文未提取。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原招聘渠道、职位标题或就业形式",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "lingxi",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Riot Games 拳头游戏",
+   "role": "Game Designer, Combat（战斗策划，Contract）",
+   "roleIds": [
+    7,
+    458,
+    459,
+    460,
+    461
+   ],
+   "tier": "普通社招",
+   "years": "3年以上设计，2年以上Unreal",
+   "level": "普通社招",
+   "city": "上海",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.riotgames.com/en/j/7102266",
+   "officialUrl": "https://www.riotgames.com/en/work-with-us/jobs",
+   "description": "在小型R&D团队亲自实现并调校战斗，提出可选设计及其风险；快速做出原型、试玩、迭代，与工程和美术沟通。",
+   "requirements": "战斗机制、手感、战斗AI或3C至少精通一项；熟练技能/关卡编辑器、GAS与Blueprint；已发行游戏脚本经验加分。",
+   "tools": "UE、GAS、Blueprint、关卡/技能编辑器",
+   "portfolio": "原文未明确",
+   "confidence": "A｜企业官网详细JD",
+   "evidence": "A",
+   "status": "官方职位详情可核查；原文注明与FESCO Adecco签订劳动合同。投递及用工状态以原页为准。",
+   "levelBasis": "原文未明确五阶段层次，保留普通社招",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "riot",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Riot Games 拳头游戏",
+   "role": "Game Designer, System（系统策划，Contract）",
+   "roleIds": [
+    51,
+    95
+   ],
+   "tier": "初级",
+   "years": "2年以上系统策划",
+   "level": "初级",
+   "city": "广州",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.riotgames.com/en/j/7921706",
+   "officialUrl": "https://www.riotgames.com/en/work-with-us/jobs",
+   "description": "把系统创新转成原型，完善城池发展、资源结构和成长节奏；协调UI、美术、技术、数值，并用数据和反馈持续改进。",
+   "requirements": "能独立承担重点模块，具备流程梳理、玩法设计、文档与长期体验分析能力；上线产品和海外用户经验优先。",
+   "tools": "系统文档、原型",
+   "portfolio": "上线核心系统经验优先",
+   "confidence": "A｜企业官网详细JD",
+   "evidence": "A",
+   "status": "官方职位详情可核查；原文注明与FESCO Adecco签订劳动合同。投递及用工状态以原页为准。",
+   "levelBasis": "按原文经验下限1–2年作初级参考，不是官方内部职级",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "riot",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Riot Games 拳头游戏",
+   "role": "Game Producer, Gameplay - Wild Rift（玩法制作人）",
+   "roleIds": [
+    535,
+    534,
+    7
+   ],
+   "tier": "高级",
+   "years": "5年以上制作/项目管理等",
+   "level": "高级",
+   "city": "上海",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.riotgames.com/en/j/8279467",
+   "officialUrl": "https://www.riotgames.com/en/work-with-us/jobs",
+   "description": "把玩法优先级转为包含范围、里程碑、负责人、依赖、上线条件的生产方案；协调跨组和外部研发，评估风险及产能并持续复盘。",
+   "requirements": "有多方交付领导经验，熟悉范围、进度、费用、质量与风险管理，能无直接行政权推动协作；完整玩法模块和上线经验优先。",
+   "tools": "项目计划、交付指标",
+   "portfolio": "完整模块经历优先",
+   "confidence": "A｜企业官网详细JD",
+   "evidence": "A",
+   "status": "官方详情可核查；当前开放状态以原页为准",
+   "levelBasis": "原文为Producer、5+经验；交付负责不等同正式人员管理",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "riot",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Riot Games 拳头游戏",
+   "role": "Manager, Narrative Writing（叙事写作经理）",
+   "roleIds": [
+    117,
+    533
+   ],
+   "tier": "管理出口",
+   "years": "6年以上行业；4年以上游戏写作；1年以上直接管理",
+   "level": "管理出口",
+   "city": "美国 · 洛杉矶",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.riotgames.com/en/j/8187620",
+   "officialUrl": "https://www.riotgames.com/en/work-with-us/jobs",
+   "description": "管理写作专业团队和创作反馈，保障不同产品与媒介的叙事品质，并协同全球多语言内容流程。",
+   "requirements": "具备游戏写作及其他叙事媒介经验、跨创意团队交付、团队管理及可本地化内容经验；指导及live game经验加分。",
+   "tools": "写作与编辑",
+   "portfolio": "叙事交付与管理经验",
+   "confidence": "A｜企业官网详细JD",
+   "evidence": "A",
+   "status": "官方详情可核查；当前开放状态以原页为准",
+   "levelBasis": "原标题明确Lead、Director、Manager或负责人；管理与专业资深分开",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "riot",
+   "management": true,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Riot Games 拳头游戏",
+   "role": "Manager, Quality Assurance - VALORANT（质量保证经理）",
+   "roleIds": [
+    483,
+    481,
+    482
+   ],
+   "tier": "管理出口",
+   "years": "5年以上QA及领导角色",
+   "level": "管理出口",
+   "city": "澳大利亚 · 悉尼",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.riotgames.com/en/j/8302722",
+   "officialUrl": "https://www.riotgames.com/en/work-with-us/jobs",
+   "description": "为引擎、TA和发布工程等多个技术域制定测试策略；管理QA质量负责人、风险、覆盖、缺陷趋势、遥测和发布品质，并指导团队。",
+   "requirements": "具备性能测试工具、自动化、测试策略、QA人员管理、远程测试及质量指标经验；主机测试、引擎与发布管线经验加分。",
+   "tools": "性能测试、自动化、遥测",
+   "portfolio": "质量策略与管理经历",
+   "confidence": "A｜企业官网详细JD",
+   "evidence": "A",
+   "status": "官方详情可核查；当前开放状态以原页为准",
+   "levelBasis": "原标题明确Lead、Director、Manager或负责人；管理与专业资深分开",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "riot",
+   "management": true,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Riot Games 拳头游戏",
+   "role": "Manager, Technical Art, Rendering（渲染技术美术经理）",
+   "roleIds": [
+    425,
+    464,
+    465,
+    194
+   ],
+   "tier": "管理出口",
+   "years": "7年以上TA/实时图形；2年以上直接人员管理",
+   "level": "管理出口",
+   "city": "新加坡",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.riotgames.com/en/j/8401280",
+   "officialUrl": "https://www.riotgames.com/en/work-with-us/jobs",
+   "description": "协调美术、工程、QA及制作，在视觉、玩法阅读、GPU与内存之间取舍；管理渲染团队产能、Shader/材质规范、外协技术评审与管线。",
+   "requirements": "实时渲染、Shader、材质、灯光、PBR及GPU调优，完成大型项目；具备人员管理与外部研发合作。",
+   "tools": "HLSL、GLSL、节点材质、GPU profiling；RenderDoc等加分",
+   "portfolio": "已发布大型项目与管理证据",
+   "confidence": "A｜企业官网详细JD",
+   "evidence": "A",
+   "status": "官方详情可核查；当前开放状态以原页为准",
+   "levelBasis": "原标题明确Lead、Director、Manager或负责人；管理与专业资深分开",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "riot",
+   "management": true,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Riot Games 拳头游戏",
+   "role": "Manager, VFX Art - Teamfight Tactics（特效美术经理）",
+   "roleIds": [
+    358,
+    194,
+    448
+   ],
+   "tier": "管理出口",
+   "years": "5年以上VFX；2年以上带队/指导",
+   "level": "管理出口",
+   "city": "新加坡（协同中国团队）",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.riotgames.com/en/j/7312899",
+   "officialUrl": "https://www.riotgames.com/en/work-with-us/jobs",
+   "description": "对特效团队交付品质负责，给出视觉方向及反馈，同时关注玩家读取信息；组织评审、培养外部与内部艺术人员，处理制作问题。",
+   "requirements": "高质量风格化实时VFX，手绘表现、时序、构图、形状与Shader能力；曾以高级或Lead特效职位交付作品，具备管理经验。",
+   "tools": "Maya、3ds Max、Photoshop",
+   "portfolio": "已发行项目和带队经历",
+   "confidence": "A｜企业官网详细JD",
+   "evidence": "A",
+   "status": "官方详情可核查；当前开放状态以原页为准",
+   "levelBasis": "原标题明确Lead、Director、Manager或负责人；管理与专业资深分开",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "riot",
+   "management": true,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Riot Games 拳头游戏",
+   "role": "Music Supervision & Partnerships Lead, CN/APAC（音乐监制与合作负责人）",
+   "roleIds": [
+    485,
+    488,
+    522
+   ],
+   "tier": "资深",
+   "years": "10年以上音乐相关领域",
+   "level": "资深",
+   "city": "上海",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.riotgames.com/en/j/8351154",
+   "officialUrl": "https://www.riotgames.com/en/work-with-us/jobs",
+   "description": "规划区域原创、授权及艺术家合作音乐；协调发行、音乐平台、法务、预算、进度与知识沉淀，以听众及项目反馈优化。",
+   "requirements": "在音乐监制、合作、发行、制作或许可拥有资深实践；区域战略、高影响项目、版权及平台经验。",
+   "tools": "原文未指定",
+   "portfolio": "音乐合作与战略交付经历",
+   "confidence": "A｜企业官网详细JD",
+   "evidence": "A",
+   "status": "官方详情可核查；当前开放状态以原页为准",
+   "levelBasis": "原标题Lead；明确无正式人员管理责任，归资深IC而非管理出口",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "riot",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Riot Games 拳头游戏",
+   "role": "Principal Software Engineer, Client - Wild Rift（客户端首席工程师）",
+   "roleIds": [
+    455,
+    462,
+    467,
+    453
+   ],
+   "tier": "资深",
+   "years": "8年以上Unity大型移动客户端；4年以上技术Lead/Principal",
+   "level": "资深",
+   "city": "上海",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.riotgames.com/en/j/7015284",
+   "officialUrl": "https://www.riotgames.com/en/work-with-us/jobs",
+   "description": "制定客户端架构与多年技术路线；负责帧时、内存、启动、崩溃、发热、分档质量；引领Unity系统、UI、资源、渲染、引擎优化及工程门槛。",
+   "requirements": "有大规模Unity iOS/Android经验或商业引擎等价经历；现代C#、移动端性能、硬件分档及跨团队技术评审。",
+   "tools": "Unity、C#、CPU/GPU/内存分析",
+   "portfolio": "可量化性能改进",
+   "confidence": "A｜企业官网详细JD",
+   "evidence": "A",
+   "status": "官方详情可核查；当前开放状态以原页为准",
+   "levelBasis": "原标题Principal；技术领导不推定行政管理",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "riot",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Riot Games 拳头游戏",
+   "role": "Principal Software Engineer, Engine & Tools（引擎与工具首席工程师）",
+   "roleIds": [
+    462,
+    469,
+    466,
+    472
+   ],
+   "tier": "资深",
+   "years": "8年以上游戏/引擎/工具；5年以上C++",
+   "level": "资深",
+   "city": "美国 · 洛杉矶",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.riotgames.com/en/j/8274571",
+   "officialUrl": "https://www.riotgames.com/en/work-with-us/jobs",
+   "description": "维护核心引擎架构和研发体验，设计可扩展工具；推动代码评审、测试、文档、版本控制、构建和线上问题处理，指导不同资历工程师。",
+   "requirements": "深度C++及工具/引擎架构，跨平台软件交付与跨专业协作；工程规范、测试和生产流程经验。",
+   "tools": "C++、版本控制、构建、测试",
+   "portfolio": "大规模软件交付经历",
+   "confidence": "A｜企业官网详细JD",
+   "evidence": "A",
+   "status": "官方详情可核查；当前开放状态以原页为准",
+   "levelBasis": "原标题资深、专家、Principal；不等同有管理职责",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "riot",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Riot Games 拳头游戏",
+   "role": "Technical Artist, Tools & Pipeline（技术美术·工具与管线）",
+   "roleIds": [
+    425,
+    469,
+    466,
+    472,
+    312
+   ],
+   "tier": "普通社招",
+   "years": "3年以上TA",
+   "level": "普通社招",
+   "city": "澳大利亚 · 悉尼",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.riotgames.com/en/j/8398161",
+   "officialUrl": "https://www.riotgames.com/en/work-with-us/jobs",
+   "description": "改善角色、环境、动画、音频和VFX生产；开发可规模化的艺术工具，收集实际使用数据、支持用户并维护文档。",
+   "requirements": "熟悉DCC工具生产及工具开发、UE5、Python和现代UI框架；将美术需求转为工程要求；Houdini、绑定或C++加分。",
+   "tools": "Maya、Substance、UE5、Python、PySide/PyQt",
+   "portfolio": "原文未明确",
+   "confidence": "A｜企业官网详细JD",
+   "evidence": "A",
+   "status": "官方详情可核查；当前开放状态以原页为准",
+   "levelBasis": "原文未明确五阶段层次，保留普通社招",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "riot",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Riot Games 拳头游戏",
+   "role": "3D Character Artist (Contract)（3D角色）",
+   "roleIds": [
+    267
+   ],
+   "tier": "普通社招",
+   "years": "未标明",
+   "level": "普通社招",
+   "city": "上海",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.riotgames.com/en/j/8282210",
+   "officialUrl": "https://www.riotgames.com/en/work-with-us/jobs",
+   "description": "官网标题为3D Character Artist，但职责段落写场景地编与资源整合；标题与正文不一致。",
+   "requirements": "详细要求需向招聘方核实；不据该记录推断3D角色职责或阶段。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "官网标题-正文冲突，保留为待核实线索，不计入3D角色详细证据。",
+   "levelBasis": "原文未明确五阶段层次，保留普通社招",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "riot",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Riot Games 拳头游戏",
+   "role": "Brand Manager - VALORANT Mobile（品牌经理）",
+   "roleIds": [
+    510
+   ],
+   "tier": "管理出口",
+   "years": "未标明",
+   "level": "管理出口",
+   "city": "上海",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.riotgames.com/en/work-with-us/jobs",
+   "officialUrl": "https://www.riotgames.com/en/work-with-us/jobs",
+   "description": "官方招聘列表公开此岗位名称、专业领域及地点；未在本记录复核完整条件。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原标题明确Lead、Director、Manager或负责人；管理与专业资深分开",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "riot",
+   "management": true,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Riot Games 拳头游戏",
+   "role": "Localization Operations Manager（本地化运营经理）",
+   "roleIds": [
+    501
+   ],
+   "tier": "管理出口",
+   "years": "未标明",
+   "level": "管理出口",
+   "city": "上海",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.riotgames.com/en/work-with-us/jobs",
+   "officialUrl": "https://www.riotgames.com/en/work-with-us/jobs",
+   "description": "官方招聘列表公开此岗位名称、专业领域及地点；未在本记录复核完整条件。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原标题明确Lead、Director、Manager或负责人；管理与专业资深分开",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "riot",
+   "management": true,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Riot Games 拳头游戏",
+   "role": "Principal Insights Analyst（首席洞察分析师）",
+   "roleIds": [
+    525,
+    528
+   ],
+   "tier": "资深",
+   "years": "未标明",
+   "level": "资深",
+   "city": "美国 · 洛杉矶",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.riotgames.com/en/work-with-us/jobs",
+   "officialUrl": "https://www.riotgames.com/en/work-with-us/jobs",
+   "description": "官方招聘列表公开此岗位名称、专业领域及地点；未在本记录复核完整条件。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原标题资深、专家、Principal；不等同有管理职责",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "riot",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Riot Games 拳头游戏",
+   "role": "Director, Insights（洞察总监）",
+   "roleIds": [
+    525,
+    528,
+    534
+   ],
+   "tier": "管理出口",
+   "years": "未标明",
+   "level": "管理出口",
+   "city": "美国 · 洛杉矶",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.riotgames.com/en/work-with-us/jobs",
+   "officialUrl": "https://www.riotgames.com/en/work-with-us/jobs",
+   "description": "官方招聘列表公开此岗位名称、专业领域及地点；未在本记录复核完整条件。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原标题明确Lead、Director、Manager或负责人；管理与专业资深分开",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "riot",
+   "management": true,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Riot Games 拳头游戏",
+   "role": "Manager, 3D Character Art（3D角色艺术经理）",
+   "roleIds": [
+    267,
+    194
+   ],
+   "tier": "管理出口",
+   "years": "未标明",
+   "level": "管理出口",
+   "city": "新加坡",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.riotgames.com/en/work-with-us/jobs",
+   "officialUrl": "https://www.riotgames.com/en/work-with-us/jobs",
+   "description": "官方招聘列表公开此岗位名称、专业领域及地点；未在本记录复核完整条件。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原标题明确Lead、Director、Manager或负责人；管理与专业资深分开",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "riot",
+   "management": true,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Riot Games 拳头游戏",
+   "role": "Staff Software Engineer, Engine Performance（引擎性能程序）",
+   "roleIds": [
+    462,
+    467
+   ],
+   "tier": "资深",
+   "years": "未标明",
+   "level": "资深",
+   "city": "美国 · Mercer Island",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.riotgames.com/en/work-with-us/jobs",
+   "officialUrl": "https://www.riotgames.com/en/work-with-us/jobs",
+   "description": "官方招聘列表公开此岗位名称、专业领域及地点；未在本记录复核完整条件。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原标题资深、专家、Principal；不等同有管理职责",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "riot",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Riot Games 拳头游戏",
+   "role": "Technical Game Design Intern（技术设计实习）",
+   "roleIds": [
+    161,
+    469
+   ],
+   "tier": "实习",
+   "years": "未标明",
+   "level": "实习",
+   "city": "美国 · 洛杉矶",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.riotgames.com/en/work-with-us/jobs",
+   "officialUrl": "https://www.riotgames.com/en/work-with-us/jobs",
+   "description": "官方招聘列表公开此岗位名称、专业领域及地点；未在本记录复核完整条件。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原招聘渠道、职位标题或就业形式",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "riot",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Riot Games 拳头游戏",
+   "role": "Technical Producer（技术制作人）",
+   "roleIds": [
+    535,
+    462
+   ],
+   "tier": "普通社招",
+   "years": "未标明",
+   "level": "普通社招",
+   "city": "澳大利亚 · 悉尼",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.riotgames.com/en/work-with-us/jobs",
+   "officialUrl": "https://www.riotgames.com/en/work-with-us/jobs",
+   "description": "官方招聘列表公开此岗位名称、专业领域及地点；未在本记录复核完整条件。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原文未明确五阶段层次，保留普通社招",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "riot",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "2K Games",
+   "role": "Associate Feature Lead（QA功能负责人）",
+   "roleIds": [
+    481,
+    482
+   ],
+   "tier": "普通社招",
+   "years": "通常3年以上相关经验",
+   "level": "普通社招",
+   "city": "成都",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://job-boards.greenhouse.io/2k/jobs/7761716003",
+   "officialUrl": "https://job-boards.greenhouse.io/2k",
+   "description": "安排游戏模块测试用例和计划，报告跟踪缺陷、回归以及重大风险；向QA Lead同步进度，指导测试员并改善测试方法。",
+   "requirements": "游戏或软件测试知识，中英文沟通，计算机/Office工具；NBA/WWE等经验优先。",
+   "tools": "Microsoft Office、图像编辑",
+   "portfolio": "原文未明确",
+   "confidence": "A｜企业官网详细JD",
+   "evidence": "A",
+   "status": "官方详情可核查；当前开放状态以原页为准",
+   "levelBasis": "原文同时称初级IC、有直接指导；不据Associate/Lead标题推定正式管理或初级社招",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "2k",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "2K Games",
+   "role": "Senior User Researcher - 2K Sports（资深用户研究）",
+   "roleIds": [
+    528,
+    525
+   ],
+   "tier": "高级",
+   "years": "明确Senior；专业IC",
+   "level": "高级",
+   "city": "英国 · 伦敦",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://job-boards.greenhouse.io/2k/jobs/8059602003",
+   "officialUrl": "https://job-boards.greenhouse.io/2k",
+   "description": "独立规划并执行体育游戏的定性/定量研究、测试与报告；管理样本代表性、研究优先级及供应商，与多个工作室沟通产品改进。",
+   "requirements": "具备严谨用户研究方法、游戏/体育领域洞察、跨团队沟通和项目组织能力；原文强调为Senior Individual Contributor。",
+   "tools": "研究方法及可用性分析",
+   "portfolio": "研究交付经历",
+   "confidence": "A｜企业官网详细JD",
+   "evidence": "A",
+   "status": "官方详情可核查；当前开放状态以原页为准",
+   "levelBasis": "原标题Senior、明确IC；不推定人员管理",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "2k",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "2K Games",
+   "role": "Publishing Producer（发行制作人）",
+   "roleIds": [
+    496,
+    535,
+    534
+   ],
+   "tier": "普通社招",
+   "years": "4–5年以上研发相关",
+   "level": "普通社招",
+   "city": "美国 · Novato",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://job-boards.greenhouse.io/2k/jobs/8046878003",
+   "officialUrl": "https://job-boards.greenhouse.io/2k",
+   "description": "支持研发和发行共同的内容生产、阶段评审、后台服务接入、内部评测及认证提交；协调QA、发布、市场并管理指定预算。",
+   "requirements": "熟悉AAA或持续运营游戏生命周期，有把游戏或主要功能从构思推进到发行、上线后支持的经验，具备制作、财务和跨团队能力。",
+   "tools": "生产管理与评审",
+   "portfolio": "完整交付经历",
+   "confidence": "A｜企业官网详细JD",
+   "evidence": "A",
+   "status": "官方详情可核查；当前开放状态以原页为准",
+   "levelBasis": "Producer为发行制作岗位；未明确人事管理，不强行划入管理层",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "2k",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "2K Games",
+   "role": "Expert Technical Designer（专家技术策划）",
+   "roleIds": [
+    161,
+    469,
+    470,
+    5
+   ],
+   "tier": "管理出口",
+   "years": "7年以上技术设计或实现",
+   "level": "管理出口",
+   "city": "加拿大 · Burnaby",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://job-boards.greenhouse.io/2k/jobs/7994804003",
+   "officialUrl": "https://job-boards.greenhouse.io/2k",
+   "description": "原型和实现核心循环、视觉脚本及复杂功能；改善工具、模板及集成；技术指导、审查与带领技术设计团队，并承担人员管理。",
+   "requirements": "精通脚本（如UE Blueprint）、完成复杂玩法从原型到发布、熟悉系统互动，与工程团队解决依赖。",
+   "tools": "UE Blueprint、视觉脚本",
+   "portfolio": "复杂功能交付",
+   "confidence": "A｜企业官网详细JD",
+   "evidence": "A",
+   "status": "官方详情可核查；当前开放状态以原页为准",
+   "levelBasis": "原标题Expert，正文明确带团队和people management，列管理出口",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "2k",
+   "management": true,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "2K Games",
+   "role": "Art Director（美术总监）",
+   "roleIds": [
+    194,
+    448
+   ],
+   "tier": "管理出口",
+   "years": "10年以上AAA；至少2款发行项目；3年以上领导角色",
+   "level": "管理出口",
+   "city": "美国 · San Mateo",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://job-boards.greenhouse.io/2k/jobs/8204081003",
+   "officialUrl": "https://job-boards.greenhouse.io/2k",
+   "description": "负责视觉方向、风格指南、质量评审和美术预算；培养美术组长并招聘，联动技术/工具、制作、叙事和创意，管理外包风险。",
+   "requirements": "有从概念到发行的AAA流程经验，美术或同等教育与审美、领导能力，具备近期UE开发经验。",
+   "tools": "UE、风格规范",
+   "portfolio": "发行作品及美术领导经历",
+   "confidence": "A｜企业官网详细JD",
+   "evidence": "A",
+   "status": "官方详情可核查；当前开放状态以原页为准",
+   "levelBasis": "原标题明确Lead、Director、Manager或负责人；管理与专业资深分开",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "2k",
+   "management": true,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "2K Games",
+   "role": "Lead Designer（主设计/策划负责人）",
+   "roleIds": [
+    5,
+    51,
+    7
+   ],
+   "tier": "管理出口",
+   "years": "8年以上设计；至少2年多人管理/指导",
+   "level": "管理出口",
+   "city": "美国 · San Mateo",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://job-boards.greenhouse.io/2k/jobs/7919518003",
+   "officialUrl": "https://job-boards.greenhouse.io/2k",
+   "description": "为功能团队制定范围、设计目标和迭代节点；指导设计成员，评估问题与取舍，建立引擎内实现、脚本及文档标准。",
+   "requirements": "AAA多人/持续运营项目设计与整合经验，理解模式、角色、经济、成长及跨美术技术音频等协作。",
+   "tools": "引擎脚本、设计文档",
+   "portfolio": "上线功能/设计管理经历",
+   "confidence": "A｜企业官网详细JD",
+   "evidence": "A",
+   "status": "官方详情可核查；当前开放状态以原页为准",
+   "levelBasis": "原标题明确Lead、Director、Manager或负责人；管理与专业资深分开",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "2k",
+   "management": true,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "2K Games",
+   "role": "Lead Game Services Engineer（游戏服务端负责人）",
+   "roleIds": [
+    474,
+    476,
+    453
+   ],
+   "tier": "管理出口",
+   "years": "10年以上服务端开发",
+   "level": "管理出口",
+   "city": "美国 · San Mateo",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://job-boards.greenhouse.io/2k/jobs/8035080003",
+   "officialUrl": "https://job-boards.greenhouse.io/2k",
+   "description": "管理后台工程师和开发计划，负责服务架构、API、数据模型及部署；制定代码评审、监控、值班、压测、容灾、热修及CI流程。",
+   "requirements": "曾领导或管理已发行AAA项目后端工程师，掌握分布式、并发与扩展设计；C#及Python或Go。",
+   "tools": "C#、Python/Go、CI、监控",
+   "portfolio": "已发布项目与团队领导经验",
+   "confidence": "A｜企业官网详细JD",
+   "evidence": "A",
+   "status": "官方详情可核查；当前开放状态以原页为准",
+   "levelBasis": "原标题明确Lead、Director、Manager或负责人；管理与专业资深分开",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "2k",
+   "management": true,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "2K Games",
+   "role": "Manager, Test（测试经理）",
+   "roleIds": [
+    483,
+    481
+   ],
+   "tier": "管理出口",
+   "years": "未标明",
+   "level": "管理出口",
+   "city": "成都",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://job-boards.greenhouse.io/2k",
+   "officialUrl": "https://job-boards.greenhouse.io/2k",
+   "description": "招聘列表展示该岗位名称，负责范围与条件需查阅原页。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原标题明确Lead、Director、Manager或负责人；管理与专业资深分开",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "2k",
+   "management": true,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "2K Games",
+   "role": "Test Analyst III（测试分析）",
+   "roleIds": [
+    482
+   ],
+   "tier": "普通社招",
+   "years": "未标明",
+   "level": "普通社招",
+   "city": "成都",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://job-boards.greenhouse.io/2k",
+   "officialUrl": "https://job-boards.greenhouse.io/2k",
+   "description": "招聘列表展示该岗位名称，负责范围与条件需查阅原页。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原文未明确五阶段层次，保留普通社招",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "2k",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "2K Games",
+   "role": "Senior UI/UX Designer（高级交互设计）",
+   "roleIds": [
+    139,
+    403
+   ],
+   "tier": "高级",
+   "years": "未标明",
+   "level": "高级",
+   "city": "加拿大 · Burnaby",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://job-boards.greenhouse.io/2k",
+   "officialUrl": "https://job-boards.greenhouse.io/2k",
+   "description": "招聘列表展示该岗位名称，负责范围与条件需查阅原页。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "按原标题高级/Senior或明确经验下限5年以上参照",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "2k",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "2K Games",
+   "role": "Game Designer (Systems)（系统策划）",
+   "roleIds": [
+    51
+   ],
+   "tier": "普通社招",
+   "years": "未标明",
+   "level": "普通社招",
+   "city": "加拿大 · Burnaby",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://job-boards.greenhouse.io/2k",
+   "officialUrl": "https://job-boards.greenhouse.io/2k",
+   "description": "招聘列表展示该岗位名称，负责范围与条件需查阅原页。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原文未明确五阶段层次，保留普通社招",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "2k",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "2K Games",
+   "role": "Senior Shader Technical Artist（高级Shader技术美术）",
+   "roleIds": [
+    425,
+    465
+   ],
+   "tier": "高级",
+   "years": "未标明",
+   "level": "高级",
+   "city": "美国 · San Mateo",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://job-boards.greenhouse.io/2k",
+   "officialUrl": "https://job-boards.greenhouse.io/2k",
+   "description": "招聘列表展示该岗位名称，负责范围与条件需查阅原页。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "按原标题高级/Senior或明确经验下限5年以上参照",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "2k",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "2K Games",
+   "role": "Lead UI Technical Designer（UI技术设计负责人）",
+   "roleIds": [
+    161,
+    403
+   ],
+   "tier": "管理出口",
+   "years": "未标明",
+   "level": "管理出口",
+   "city": "美国 · San Mateo",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://job-boards.greenhouse.io/2k",
+   "officialUrl": "https://job-boards.greenhouse.io/2k",
+   "description": "招聘列表展示该岗位名称，负责范围与条件需查阅原页。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原标题明确Lead、Director、Manager或负责人；管理与专业资深分开",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "2k",
+   "management": true,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "2K Games",
+   "role": "Localization Coordinator, Simplified Chinese（简中本地化协调）",
+   "roleIds": [
+    501
+   ],
+   "tier": "普通社招",
+   "years": "未标明",
+   "level": "普通社招",
+   "city": "加拿大 · Montréal",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://job-boards.greenhouse.io/2k",
+   "officialUrl": "https://job-boards.greenhouse.io/2k",
+   "description": "招聘列表展示该岗位名称，负责范围与条件需查阅原页。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原文未明确五阶段层次，保留普通社招",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "2k",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "2K Games",
+   "role": "Director of Data Engineering（数据工程总监）",
+   "roleIds": [
+    525,
+    476,
+    453
+   ],
+   "tier": "管理出口",
+   "years": "未标明",
+   "level": "管理出口",
+   "city": "爱尔兰 · Dublin",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://job-boards.greenhouse.io/2k",
+   "officialUrl": "https://job-boards.greenhouse.io/2k",
+   "description": "招聘列表展示该岗位名称，负责范围与条件需查阅原页。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原标题明确Lead、Director、Manager或负责人；管理与专业资深分开",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "2k",
+   "management": true,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "2K Games",
+   "role": "Gameplay Animator（游戏动画师）",
+   "roleIds": [
+    334
+   ],
+   "tier": "普通社招",
+   "years": "未标明",
+   "level": "普通社招",
+   "city": "加拿大 · Burnaby",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://job-boards.greenhouse.io/2k",
+   "officialUrl": "https://job-boards.greenhouse.io/2k",
+   "description": "招聘列表展示该岗位名称，负责范围与条件需查阅原页。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原文未明确五阶段层次，保留普通社招",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "2k",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Epic Games",
+   "role": "Cinematics Director（影像导演）",
+   "roleIds": [
+    490,
+    494
+   ],
+   "tier": "管理出口",
+   "years": "未标明",
+   "level": "管理出口",
+   "city": "美国 · Cary",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.epicgames.com/site/careers/jobs",
+   "officialUrl": "https://www.epicgames.com/site/careers/jobs",
+   "description": "官方岗位列表名称与地点可见；使用动态详情，未获取完整职责和要求。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原标题明确Lead、Director、Manager或负责人；管理与专业资深分开",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "epic",
+   "management": true,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Epic Games",
+   "role": "Hard Surface Outsource Lead（硬表面外包负责人）",
+   "roleIds": [
+    448,
+    246
+   ],
+   "tier": "管理出口",
+   "years": "未标明",
+   "level": "管理出口",
+   "city": "美国 · Cary",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.epicgames.com/site/careers/jobs",
+   "officialUrl": "https://www.epicgames.com/site/careers/jobs",
+   "description": "官方岗位列表名称与地点可见；使用动态详情，未获取完整职责和要求。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原标题明确Lead、Director、Manager或负责人；管理与专业资深分开",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "epic",
+   "management": true,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Epic Games",
+   "role": "Director, Production - Fortnite Ecosystem（制作总监）",
+   "roleIds": [
+    534,
+    535,
+    532
+   ],
+   "tier": "管理出口",
+   "years": "未标明",
+   "level": "管理出口",
+   "city": "多地点",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.epicgames.com/site/careers/jobs",
+   "officialUrl": "https://www.epicgames.com/site/careers/jobs",
+   "description": "官方岗位列表名称与地点可见；使用动态详情，未获取完整职责和要求。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原标题明确Lead、Director、Manager或负责人；管理与专业资深分开",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "epic",
+   "management": true,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Epic Games",
+   "role": "Lead Gameplay Programmer（玩法主程）",
+   "roleIds": [
+    455,
+    453
+   ],
+   "tier": "管理出口",
+   "years": "未标明",
+   "level": "管理出口",
+   "city": "巴西 · Porto Alegre",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.epicgames.com/site/careers/jobs",
+   "officialUrl": "https://www.epicgames.com/site/careers/jobs",
+   "description": "官方岗位列表名称与地点可见；使用动态详情，未获取完整职责和要求。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原标题明确Lead、Director、Manager或负责人；管理与专业资深分开",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "epic",
+   "management": true,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Epic Games",
+   "role": "Lead Technical Animator（技术动画负责人）",
+   "roleIds": [
+    334,
+    312,
+    425
+   ],
+   "tier": "管理出口",
+   "years": "未标明",
+   "level": "管理出口",
+   "city": "多地点",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.epicgames.com/site/careers/jobs",
+   "officialUrl": "https://www.epicgames.com/site/careers/jobs",
+   "description": "官方岗位列表名称与地点可见；使用动态详情，未获取完整职责和要求。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原标题明确Lead、Director、Manager或负责人；管理与专业资深分开",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "epic",
+   "management": true,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Epic Games",
+   "role": "Level Design Intern（关卡设计实习）",
+   "roleIds": [
+    29
+   ],
+   "tier": "实习",
+   "years": "未标明",
+   "level": "实习",
+   "city": "美国 · Cary",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.epicgames.com/site/careers/jobs",
+   "officialUrl": "https://www.epicgames.com/site/careers/jobs",
+   "description": "官方岗位列表名称与地点可见；使用动态详情，未获取完整职责和要求。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原招聘渠道、职位标题或就业形式",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "epic",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Epic Games",
+   "role": "Principal Backend Programmer (Developer Platform)（首席后端程序）",
+   "roleIds": [
+    476,
+    474
+   ],
+   "tier": "资深",
+   "years": "未标明",
+   "level": "资深",
+   "city": "加拿大 · Montréal",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.epicgames.com/site/careers/jobs",
+   "officialUrl": "https://www.epicgames.com/site/careers/jobs",
+   "description": "官方岗位列表名称与地点可见；使用动态详情，未获取完整职责和要求。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原标题资深、专家、Principal；不等同有管理职责",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "epic",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Epic Games",
+   "role": "AI Programmer Intern（AI程序实习）",
+   "roleIds": [
+    458,
+    455
+   ],
+   "tier": "实习",
+   "years": "未标明",
+   "level": "实习",
+   "city": "美国 · Cary",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.epicgames.com/site/careers/jobs",
+   "officialUrl": "https://www.epicgames.com/site/careers/jobs",
+   "description": "官方岗位列表名称与地点可见；使用动态详情，未获取完整职责和要求。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原招聘渠道、职位标题或就业形式",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "epic",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Epic Games",
+   "role": "Influencer Marketing Director（达人营销总监）",
+   "roleIds": [
+    510,
+    519,
+    496
+   ],
+   "tier": "管理出口",
+   "years": "未标明",
+   "level": "管理出口",
+   "city": "美国 · Cary",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.epicgames.com/site/careers/jobs",
+   "officialUrl": "https://www.epicgames.com/site/careers/jobs",
+   "description": "官方岗位列表名称与地点可见；使用动态详情，未获取完整职责和要求。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原标题明确Lead、Director、Manager或负责人；管理与专业资深分开",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "epic",
+   "management": true,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Epic Games",
+   "role": "Principal Animator（首席动画师）",
+   "roleIds": [
+    334
+   ],
+   "tier": "资深",
+   "years": "未标明",
+   "level": "资深",
+   "city": "多地点",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.epicgames.com/site/careers/jobs",
+   "officialUrl": "https://www.epicgames.com/site/careers/jobs",
+   "description": "官方岗位列表名称与地点可见；使用动态详情，未获取完整职责和要求。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原标题资深、专家、Principal；不等同有管理职责",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "epic",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Gameloft",
+   "role": "Game Producer (Narrative team)（叙事制作人）",
+   "roleIds": [
+    535,
+    117
+   ],
+   "tier": "普通社招",
+   "years": "未标明",
+   "level": "普通社招",
+   "city": "乌克兰 · Lviv",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.gameloft.com/jobs",
+   "officialUrl": "https://www.gameloft.com/jobs",
+   "description": "企业招聘页公开岗位名称及地点，部分详情列合同和经验属性但未取得完整要求。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原文未明确五阶段层次，保留普通社招",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "gl",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Gameloft",
+   "role": "Embedded QA（嵌入式QA）",
+   "roleIds": [
+    482
+   ],
+   "tier": "普通社招",
+   "years": "未标明",
+   "level": "普通社招",
+   "city": "法国 · 巴黎",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.gameloft.com/jobs/Embedded%20QA-744000164828133",
+   "officialUrl": "https://www.gameloft.com/jobs",
+   "description": "企业招聘页公开岗位名称及地点，部分详情列合同和经验属性但未取得完整要求。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原文未明确五阶段层次，保留普通社招",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "gl",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Gameloft",
+   "role": "Lead VFX Artist（特效负责人）",
+   "roleIds": [
+    358,
+    194
+   ],
+   "tier": "管理出口",
+   "years": "未标明",
+   "level": "管理出口",
+   "city": "西班牙 · Barcelona",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.gameloft.com/jobs",
+   "officialUrl": "https://www.gameloft.com/jobs",
+   "description": "企业招聘页公开岗位名称及地点，部分详情列合同和经验属性但未取得完整要求。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原标题明确Lead、Director、Manager或负责人；管理与专业资深分开",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "gl",
+   "management": true,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Gameloft",
+   "role": "VFX Artist（特效师）",
+   "roleIds": [
+    358
+   ],
+   "tier": "普通社招",
+   "years": "未标明",
+   "level": "普通社招",
+   "city": "乌克兰 · Lviv",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.gameloft.com/jobs",
+   "officialUrl": "https://www.gameloft.com/jobs",
+   "description": "企业招聘页公开岗位名称及地点，部分详情列合同和经验属性但未取得完整要求。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原文未明确五阶段层次，保留普通社招",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "gl",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Gameloft",
+   "role": "3D Advanced Character artist（3D角色）",
+   "roleIds": [
+    267
+   ],
+   "tier": "普通社招",
+   "years": "未标明",
+   "level": "普通社招",
+   "city": "加拿大 · Montréal",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.gameloft.com/jobs",
+   "officialUrl": "https://www.gameloft.com/jobs",
+   "description": "企业招聘页公开岗位名称及地点，部分详情列合同和经验属性但未取得完整要求。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原文未明确五阶段层次，保留普通社招",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "gl",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Gameloft",
+   "role": "Lead UI Artist（UI负责人）",
+   "roleIds": [
+    403,
+    194
+   ],
+   "tier": "管理出口",
+   "years": "未标明",
+   "level": "管理出口",
+   "city": "西班牙 · Barcelona",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.gameloft.com/jobs",
+   "officialUrl": "https://www.gameloft.com/jobs",
+   "description": "企业招聘页公开岗位名称及地点，部分详情列合同和经验属性但未取得完整要求。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原标题明确Lead、Director、Manager或负责人；管理与专业资深分开",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "gl",
+   "management": true,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Gameloft",
+   "role": "Senior Gameplay/Network Programmer（高级玩法/网络程序）",
+   "roleIds": [
+    455,
+    477
+   ],
+   "tier": "高级",
+   "years": "未标明",
+   "level": "高级",
+   "city": "法国 · 巴黎",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.gameloft.com/jobs/Senior%20Gameplay%2FNetwork%20Programmer-744000163701689",
+   "officialUrl": "https://www.gameloft.com/jobs",
+   "description": "企业招聘页公开岗位名称及地点，部分详情列合同和经验属性但未取得完整要求。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "按原标题高级/Senior或明确经验下限5年以上参照",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "gl",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Blizzard Entertainment 暴雪",
+   "role": "Principal Encounter Designer, STARCRAFT（首席遭遇设计）",
+   "roleIds": [
+    7,
+    29,
+    458
+   ],
+   "tier": "资深",
+   "years": "原标题Principal；经验要求见原页",
+   "level": "资深",
+   "city": "美国 · Irvine",
+   "publishedAt": "2026-09-18",
+   "checkedAt": "2026-12-04",
+   "url": "https://careers.blizzard.com/global/en/job/R028143",
+   "officialUrl": "https://careers.blizzard.com/global/en/game-design",
+   "description": "设定战斗体验及遭遇设计方向，设计反制、玩家策略、敌人与战斗系统；与技术及各专业制作协作，推进原型、试玩与反复调校。",
+   "requirements": "高级战斗设计经历、动作/战斗玩法与系统平衡、原型和测试方法、跨团队实现，并能指导同事；现代引擎含UE。",
+   "tools": "Unreal、原型和试玩",
+   "portfolio": "战斗设计作品、上线功能、迭代过程",
+   "confidence": "A｜企业官网详细JD",
+   "evidence": "A",
+   "status": "官方详情可核查；当前开放状态以原页为准",
+   "levelBasis": "原标题Principal；仅归资深专业路线",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "bliz",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Blizzard Entertainment 暴雪",
+   "role": "Design Director, Systems - Diablo（系统设计总监）",
+   "roleIds": [
+    5,
+    51,
+    95
+   ],
+   "tier": "管理出口",
+   "years": "未标明",
+   "level": "管理出口",
+   "city": "美国（具体地点见原页）",
+   "publishedAt": "2026-08-24",
+   "checkedAt": "2026-12-04",
+   "url": "https://careers.blizzard.com/global/en/game-design",
+   "officialUrl": "https://careers.blizzard.com/global/en/game-design",
+   "description": "官网职业分类页列出该职位及概要：负责成长、社交和大型系统，并领导系统设计团队。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原标题明确Lead、Director、Manager或负责人；管理与专业资深分开",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "bliz",
+   "management": true,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Blizzard Entertainment 暴雪",
+   "role": "Senior Game Designer, Systems & Content (Contract) - World of Warcraft（高级系统与内容设计）",
+   "roleIds": [
+    51,
+    73
+   ],
+   "tier": "高级",
+   "years": "未标明",
+   "level": "高级",
+   "city": "美国（具体地点见原页）",
+   "publishedAt": "2026-10-01",
+   "checkedAt": "2026-12-04",
+   "url": "https://careers.blizzard.com/global/en/game-design",
+   "officialUrl": "https://careers.blizzard.com/global/en/game-design",
+   "description": "官网职位概要：负责系统、功能和持续运营内容制作；完整任职要求未取到。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "按原标题高级/Senior或明确经验下限5年以上参照",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "bliz",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Blizzard Entertainment 暴雪",
+   "role": "Senior Mission Designer - STARCRAFT（高级任务设计）",
+   "roleIds": [
+    73,
+    29
+   ],
+   "tier": "高级",
+   "years": "未标明",
+   "level": "高级",
+   "city": "美国（具体地点见原页）",
+   "publishedAt": "2026-09-17",
+   "checkedAt": "2026-12-04",
+   "url": "https://careers.blizzard.com/global/en/game-design",
+   "officialUrl": "https://careers.blizzard.com/global/en/game-design",
+   "description": "官网职位概要：故事驱动任务、布局、玩法机制，联动跨职能团队；提及UE。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "按原标题高级/Senior或明确经验下限5年以上参照",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "bliz",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Blizzard Entertainment 暴雪",
+   "role": "Mission Designer - STARCRAFT（任务设计）",
+   "roleIds": [
+    73,
+    29
+   ],
+   "tier": "普通社招",
+   "years": "未标明",
+   "level": "普通社招",
+   "city": "美国（具体地点见原页）",
+   "publishedAt": "2026-09-17",
+   "checkedAt": "2026-12-04",
+   "url": "https://careers.blizzard.com/global/en/game-design",
+   "officialUrl": "https://careers.blizzard.com/global/en/game-design",
+   "description": "官网职位概要：设计实现任务和地点，与技术、美术等合作；完整条件未取到。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原文未明确五阶段层次，保留普通社招",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "bliz",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Blizzard Entertainment 暴雪",
+   "role": "Voice Over Designer | STARCRAFT（对白声音设计）",
+   "roleIds": [
+    487,
+    486
+   ],
+   "tier": "普通社招",
+   "years": "未标明",
+   "level": "普通社招",
+   "city": "美国（具体地点见原页）",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://careers.blizzard.com/global/en/game-design",
+   "officialUrl": "https://careers.blizzard.com/global/en/game-design",
+   "description": "官网搜索结果列该职位；完整任职条件未取得。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜官网岗位列表/部分职责",
+   "evidence": "C",
+   "status": "公开列表/索引可见；具体职责、要求或可投状态待复核",
+   "levelBasis": "原文未明确五阶段层次，保留普通社招",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "bliz",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "CD PROJEKT RED",
+   "role": "Lead Gameplay Engineer（玩法程序负责人）",
+   "roleIds": [
+    453,
+    455,
+    457,
+    458,
+    460,
+    461
+   ],
+   "tier": "管理出口",
+   "years": "7年以上AA/AAA玩法系统开发",
+   "level": "管理出口",
+   "city": "波兰 · 华沙",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000154074959-lead-gameplay-engineer",
+   "officialUrl": "https://careers.smartrecruiters.com/CDPROJEKTRED",
+   "description": "建立并带领玩法技术团队，涵盖3C、战斗、导航、NPC与开放世界；参与核心调试、性能、技术规范、代码审查、原型及跨专业范围/排期决策。",
+   "requirements": "交付至少一款游戏并有团队领导经验，C++工程能力；UE4/5优先，具备风险管理、英语沟通及敏捷协作。",
+   "tools": "C++、UE4/5（优先）",
+   "portfolio": "已发行项目与团队经验",
+   "confidence": "A｜企业官网详细JD",
+   "evidence": "A",
+   "status": "官方详情可核查；当前开放状态以原页为准",
+   "levelBasis": "原标题明确Lead、Director、Manager或负责人；管理与专业资深分开",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "cdpr",
+   "management": true,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "成都乐曼多科技有限公司",
+   "role": "游戏主策划（资深主策/制作人）",
+   "roleIds": [
+    5,
+    535,
+    534
+   ],
+   "tier": "管理出口",
+   "years": "5年以上行业、2年以上管理",
+   "level": "管理出口",
+   "city": "成都",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.liepin.com/job/1963241113.shtml",
+   "officialUrl": "",
+   "description": "统筹产品方向、核心规则及设计品质，制定开发计划，协调策划美术程序并进行竞品研究、管理层沟通。",
+   "requirements": "曾主导完整上线项目，深度理解游戏开发及运营，具备团队管理、人才培养及跨岗协作。",
+   "tools": "原文未指定",
+   "portfolio": "上线项目经历",
+   "confidence": "B｜第三方详细岗位",
+   "evidence": "B",
+   "status": "猎聘公开详细职位；页面索引较早，当前开放状态及招聘主体需核实。",
+   "levelBasis": "原标题明确Lead、Director、Manager或负责人；管理与专业资深分开",
+   "sourceChannel": "猎聘",
+   "portalId": "liepin",
+   "management": true,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "匿名委托企业（猎聘猎头）",
+   "role": "主美/美术总监（猎头发布）",
+   "roleIds": [
+    194,
+    196,
+    448
+   ],
+   "tier": "管理出口",
+   "years": "5年以上",
+   "level": "管理出口",
+   "city": "北京",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.liepin.com/a/77134945.shtml",
+   "officialUrl": "",
+   "description": "制定并审核角色、场景、特效、交互等美术风格及品质，跟进制作流程，进行团队绩效、成长及协作管理。",
+   "requirements": "卡通角色原画、休闲项目经验及团队带教；掌握美术流程与3D协作；作品按照个人、团队等分类。",
+   "tools": "原文未指定",
+   "portfolio": "分类作品集",
+   "confidence": "B｜第三方详细岗位",
+   "evidence": "B",
+   "status": "猎聘猎头公开详情；真实雇主未披露，不按明确公司官网证据计算。",
+   "levelBasis": "原标题明确Lead、Director、Manager或负责人；管理与专业资深分开",
+   "sourceChannel": "猎聘",
+   "portalId": "liepin",
+   "management": true,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "广州超游网络科技有限公司",
+   "role": "研发技术负责人",
+   "roleIds": [
+    453,
+    455,
+    462,
+    469
+   ],
+   "tier": "管理出口",
+   "years": "5年以上手游开发、3年以上技术管理",
+   "level": "管理出口",
+   "city": "广州",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.liepin.com/job/1975725423.shtml",
+   "officialUrl": "",
+   "description": "负责研发技术方向及团队建设，覆盖手游工程、引擎和优化；实际职责以猎聘原文为准。",
+   "requirements": "熟悉手机游戏全流程，精通Cocos，有引擎二次开发及优化能力，有技术管理经验。",
+   "tools": "Cocos",
+   "portfolio": "技术负责人及游戏研发经历",
+   "confidence": "B｜第三方详细岗位",
+   "evidence": "B",
+   "status": "第三方公开职位摘要及任职条件；更新与投递状态需核实。",
+   "levelBasis": "原标题明确Lead、Director、Manager或负责人；管理与专业资深分开",
+   "sourceChannel": "猎聘",
+   "portalId": "liepin",
+   "management": true,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "多益网络",
+   "role": "游戏策划助理（2027届校招）",
+   "roleIds": [
+    7,
+    51,
+    95,
+    117
+   ],
+   "tier": "校招",
+   "years": "2027届",
+   "level": "校招",
+   "city": "广州",
+   "publishedAt": "2026-10-14",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=3acf755789c14b7ea2695b7e776d477b",
+   "officialUrl": "https://xz.duoyi.com/v40/sz-index.html",
+   "description": "参与规则玩法设计与研发跟进、文档及资源配置；可向数值建模、文案世界观及调研等专精方向发展。",
+   "requirements": "游戏经历、学习能力及团队合作；具体选拔及条件查看正式招聘信息。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "B｜第三方详细岗位",
+   "evidence": "B",
+   "status": "高校官网发布的企业招聘公告；投递需走企业招聘官网，未当作企业官网JD。",
+   "levelBasis": "原招聘渠道、职位标题或就业形式",
+   "sourceChannel": "高校就业平台",
+   "portalId": "duoyi",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Riot Games 拳头游戏",
+   "role": "3D Environment Artist（3D环境/地编，Contract）",
+   "roleIds": [
+    290,
+    246
+   ],
+   "tier": "初级",
+   "years": "2年以上环境美术/地编；半年以上UE5场景搭建",
+   "level": "初级",
+   "city": "广州",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.riotgames.com/en/j/7271195",
+   "officialUrl": "https://www.riotgames.com/en/work-with-us/jobs",
+   "description": "依据设计和美术需要进行实时场景搭建、资源整合及环境表现；优化资源和简单工具，结合试玩与反馈提升场景品质。",
+   "requirements": "有独立布局、气氛和UE5整合经验，熟悉3D与贴图工具、空间构成及性能；PBR和编辑器工具经验为加分项。",
+   "tools": "UE5、3ds Max、Maya、Blender、Substance",
+   "portfolio": "原文未明确",
+   "confidence": "A｜企业官网详细JD",
+   "evidence": "A",
+   "status": "官方职位详情可核查；原文注明与FESCO Adecco签订劳动合同。投递及用工状态以原页为准。",
+   "levelBasis": "按原文经验下限1–2年作初级参考，不是官方内部职级",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "riot",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Riot Games 拳头游戏",
+   "role": "Concept Artist, Character（角色原画，Contract）",
+   "roleIds": [
+    200,
+    196
+   ],
+   "tier": "普通社招",
+   "years": "3年以上角色设计",
+   "level": "普通社招",
+   "city": "广州",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.riotgames.com/en/j/8051555",
+   "officialUrl": "https://www.riotgames.com/en/work-with-us/jobs",
+   "description": "从草图、细化到设定完成角色设计；输出结构、材质和细节说明，配合3D、动画及TA控制复杂度和交付。",
+   "requirements": "人体、透视、造型和色彩基础；熟悉项目风格及完整角色设计流程，理解3D制作；能快速迭代，有商业项目/外协经验加分。",
+   "tools": "Photoshop或同类；3D辅助优先",
+   "portfolio": "2–4个角色案例，草图、细化、最终设定；有3D对照更好",
+   "confidence": "A｜企业官网详细JD",
+   "evidence": "A",
+   "status": "官方职位详情可核查；原文注明与FESCO Adecco签订劳动合同。投递及用工状态以原页为准。",
+   "levelBasis": "原文未明确五阶段层次，保留普通社招",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "riot",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Riot Games 拳头游戏",
+   "role": "Environment Concept Art Lead（场景原画组长）",
+   "roleIds": [
+    221,
+    196,
+    194
+   ],
+   "tier": "管理出口",
+   "years": "8年以上概念艺术",
+   "level": "管理出口",
+   "city": "美国 · 洛杉矶",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.riotgames.com/en/j/8406822",
+   "officialUrl": "https://www.riotgames.com/en/work-with-us/jobs",
+   "description": "带领与培养场景概念艺术家，制定环境、架构、道具及世界构建标准；实际制作、评审与跨下游合作，平衡团队产能、艺术和交付。",
+   "requirements": "场景概念作品集包括建筑、道具、叙事等；透视、构图、光色形状语言，领导/指导艺术成员与制作协作经验。",
+   "tools": "Photoshop或等价工具",
+   "portfolio": "环境设计作品集与管理经历",
+   "confidence": "A｜企业官网详细JD",
+   "evidence": "A",
+   "status": "官方详情可核查；当前开放状态以原页为准",
+   "levelBasis": "原标题明确Lead、Director、Manager或负责人；管理与专业资深分开",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "riot",
+   "management": true,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Riot Games 拳头游戏",
+   "role": "Principal Animation Artist（动画首席艺术家）",
+   "roleIds": [
+    334,
+    459,
+    312
+   ],
+   "tier": "资深",
+   "years": "10年以上游戏或娱乐动画",
+   "level": "资深",
+   "city": "上海",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.riotgames.com/en/j/8279692",
+   "officialUrl": "https://www.riotgames.com/en/work-with-us/jobs",
+   "description": "主导多个玩家可见的动画系统，保证响应、阅读和风格；定义动画标准和流程，与设计工程及TA衔接，实现可靠性/性能并指导动画师。",
+   "requirements": "Maya专家与UE经验，理解实时动画、状态机与复杂动画系统全过程；具有流程标准制定和带教经验。",
+   "tools": "Maya、Unreal、状态机",
+   "portfolio": "角色驱动、互动动画作品与流程证据",
+   "confidence": "A｜企业官网详细JD",
+   "evidence": "A",
+   "status": "官方详情可核查；当前开放状态以原页为准",
+   "levelBasis": "Principal为资深专业方向；不把指导同事直接视为人事管理",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "riot",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "广州掌盛科技有限公司",
+   "role": "游戏策划（IAA/关卡方向）",
+   "roleIds": [
+    7,
+    29
+   ],
+   "tier": "普通社招",
+   "years": "页面摘要经验不限，正文至少2年IAA策划；两处不一致",
+   "level": "普通社招",
+   "city": "广州",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://m.58.com/gz/tech/68426901191441x.shtml",
+   "officialUrl": "",
+   "description": "设计IAA游戏玩法及关卡，推进方案实现；结合产品数据、市场和竞品反馈迭代，协调技术与运营。",
+   "requirements": "正文要求IAA策划与关卡经验，完整从0到1经历、数据及商业化分析能力优先。",
+   "tools": "原文未指定",
+   "portfolio": "项目经历优先",
+   "confidence": "B｜第三方详细岗位",
+   "evidence": "B",
+   "status": "58同城公开索引含公司名、职责和任职条件；未独立确认企业身份与当前开放状态；标题条件与正文年限冲突，应向招聘方核实。",
+   "levelBasis": "招聘正文和列表经验条件矛盾，保留普通社招，不强行定级",
+   "sourceChannel": "58同城",
+   "portalId": "58",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "广州四三九九游戏",
+   "role": "游戏运营总监/高级经理（对接研发、调优）",
+   "roleIds": [
+    496,
+    498,
+    534
+   ],
+   "tier": "管理出口",
+   "years": "详细经验未取得",
+   "level": "管理出口",
+   "city": "广州",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.liepin.com/job/1981114033.shtml",
+   "officialUrl": "",
+   "description": "猎聘公开摘要显示：理解游戏玩法、核心循环和数值，与研发协同调优，依据用户行为提出改进。",
+   "requirements": "详细要求需进入原平台；仅收录可见职责和标题。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜第三方岗位线索",
+   "evidence": "C",
+   "status": "第三方公开索引的部分职责；未取完整任职要求，不计入详细JD。",
+   "levelBasis": "原标题明确Lead、Director、Manager或负责人；管理与专业资深分开",
+   "sourceChannel": "猎聘",
+   "portalId": "liepin",
+   "management": true,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "Riot Games 拳头游戏",
+   "role": "Principal Concept Artist - VALORANT Mobile（首席概念设计师）",
+   "roleIds": [
+    196,
+    200,
+    403,
+    194,
+    448
+   ],
+   "tier": "资深",
+   "years": "8年以上游戏研发及带领/指导美术团队",
+   "level": "资深",
+   "city": "上海",
+   "publishedAt": "未标明",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.riotgames.com/en/j/8376279",
+   "officialUrl": "https://www.riotgames.com/en/work-with-us/jobs",
+   "description": "制定重要内容视觉目标、质量标准及外部团队brief，审核概念到落地的作品；保持跨PC/移动端IP风格一致，组织创作反馈和合作方指导。",
+   "requirements": "有跨团队视觉指导、风格指南、评审和创作管理经历，深刻理解产品IP、玩家与全球用户；已发行游戏及外包指导经验优先。",
+   "tools": "视觉参考、风格指南、评审",
+   "portfolio": "原文未明确",
+   "confidence": "A｜企业官网详细JD",
+   "evidence": "A",
+   "status": "官方详情可核查；当前开放状态以原页为准",
+   "levelBasis": "原标题Principal，正文要求艺术方向领导；未明确直接人员管理，保留资深专业参考",
+   "sourceChannel": "企业招聘官网",
+   "portalId": "riot",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "诗悦网络",
+   "role": "系统策划（2027校招）",
+   "roleIds": [
+    51
+   ],
+   "tier": "校招",
+   "years": "2027届",
+   "level": "校招",
+   "city": "广州",
+   "publishedAt": "2026-09-07",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=5AA6D8F20ADDD31CE0653A68DD0E9B18",
+   "officialUrl": "https://www.shiyue.com/m/join.html",
+   "description": "高校就业平台的企业2027校招公告列出该具体专业方向；未取得该单岗完整职责与条件。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜第三方岗位线索",
+   "evidence": "C",
+   "status": "高校公开的校招岗位集合；公司招聘入口另列。不可当成官网详细JD，是否开放应在企业正式渠道核对。",
+   "levelBasis": "高校发布企业校招信息明确2027届",
+   "sourceChannel": "高校就业平台",
+   "portalId": "shiyue",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "诗悦网络",
+   "role": "数值策划（2027校招）",
+   "roleIds": [
+    95
+   ],
+   "tier": "校招",
+   "years": "2027届",
+   "level": "校招",
+   "city": "广州",
+   "publishedAt": "2026-09-07",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=5AA6D8F20ADDD31CE0653A68DD0E9B18",
+   "officialUrl": "https://www.shiyue.com/m/join.html",
+   "description": "高校就业平台的企业2027校招公告列出该具体专业方向；未取得该单岗完整职责与条件。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜第三方岗位线索",
+   "evidence": "C",
+   "status": "高校公开的校招岗位集合；公司招聘入口另列。不可当成官网详细JD，是否开放应在企业正式渠道核对。",
+   "levelBasis": "高校发布企业校招信息明确2027届",
+   "sourceChannel": "高校就业平台",
+   "portalId": "shiyue",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "诗悦网络",
+   "role": "战斗策划-3C（2027校招）",
+   "roleIds": [
+    7,
+    457,
+    461
+   ],
+   "tier": "校招",
+   "years": "2027届",
+   "level": "校招",
+   "city": "广州",
+   "publishedAt": "2026-09-07",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=5AA6D8F20ADDD31CE0653A68DD0E9B18",
+   "officialUrl": "https://www.shiyue.com/m/join.html",
+   "description": "高校就业平台的企业2027校招公告列出该具体专业方向；未取得该单岗完整职责与条件。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜第三方岗位线索",
+   "evidence": "C",
+   "status": "高校公开的校招岗位集合；公司招聘入口另列。不可当成官网详细JD，是否开放应在企业正式渠道核对。",
+   "levelBasis": "高校发布企业校招信息明确2027届",
+   "sourceChannel": "高校就业平台",
+   "portalId": "shiyue",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "诗悦网络",
+   "role": "载具策划-3C（2027校招）",
+   "roleIds": [
+    7,
+    457
+   ],
+   "tier": "校招",
+   "years": "2027届",
+   "level": "校招",
+   "city": "广州",
+   "publishedAt": "2026-09-07",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=5AA6D8F20ADDD31CE0653A68DD0E9B18",
+   "officialUrl": "https://www.shiyue.com/m/join.html",
+   "description": "高校就业平台的企业2027校招公告列出该具体专业方向；未取得该单岗完整职责与条件。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜第三方岗位线索",
+   "evidence": "C",
+   "status": "高校公开的校招岗位集合；公司招聘入口另列。不可当成官网详细JD，是否开放应在企业正式渠道核对。",
+   "levelBasis": "高校发布企业校招信息明确2027届",
+   "sourceChannel": "高校就业平台",
+   "portalId": "shiyue",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "诗悦网络",
+   "role": "技术策划（2027校招）",
+   "roleIds": [
+    161
+   ],
+   "tier": "校招",
+   "years": "2027届",
+   "level": "校招",
+   "city": "广州",
+   "publishedAt": "2026-09-07",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=5AA6D8F20ADDD31CE0653A68DD0E9B18",
+   "officialUrl": "https://www.shiyue.com/m/join.html",
+   "description": "高校就业平台的企业2027校招公告列出该具体专业方向；未取得该单岗完整职责与条件。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜第三方岗位线索",
+   "evidence": "C",
+   "status": "高校公开的校招岗位集合；公司招聘入口另列。不可当成官网详细JD，是否开放应在企业正式渠道核对。",
+   "levelBasis": "高校发布企业校招信息明确2027届",
+   "sourceChannel": "高校就业平台",
+   "portalId": "shiyue",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "诗悦网络",
+   "role": "灯光设计师（2027校招）",
+   "roleIds": [
+    380
+   ],
+   "tier": "校招",
+   "years": "2027届",
+   "level": "校招",
+   "city": "广州",
+   "publishedAt": "2026-09-07",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=5AA6D8F20ADDD31CE0653A68DD0E9B18",
+   "officialUrl": "https://www.shiyue.com/m/join.html",
+   "description": "高校就业平台的企业2027校招公告列出该具体专业方向；未取得该单岗完整职责与条件。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜第三方岗位线索",
+   "evidence": "C",
+   "status": "高校公开的校招岗位集合；公司招聘入口另列。不可当成官网详细JD，是否开放应在企业正式渠道核对。",
+   "levelBasis": "高校发布企业校招信息明确2027届",
+   "sourceChannel": "高校就业平台",
+   "portalId": "shiyue",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "诗悦网络",
+   "role": "场景地编（2027校招）",
+   "roleIds": [
+    290
+   ],
+   "tier": "校招",
+   "years": "2027届",
+   "level": "校招",
+   "city": "广州",
+   "publishedAt": "2026-09-07",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=5AA6D8F20ADDD31CE0653A68DD0E9B18",
+   "officialUrl": "https://www.shiyue.com/m/join.html",
+   "description": "高校就业平台的企业2027校招公告列出该具体专业方向；未取得该单岗完整职责与条件。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜第三方岗位线索",
+   "evidence": "C",
+   "status": "高校公开的校招岗位集合；公司招聘入口另列。不可当成官网详细JD，是否开放应在企业正式渠道核对。",
+   "levelBasis": "高校发布企业校招信息明确2027届",
+   "sourceChannel": "高校就业平台",
+   "portalId": "shiyue",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "诗悦网络",
+   "role": "3D角色（2027校招）",
+   "roleIds": [
+    267
+   ],
+   "tier": "校招",
+   "years": "2027届",
+   "level": "校招",
+   "city": "广州",
+   "publishedAt": "2026-09-07",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=5AA6D8F20ADDD31CE0653A68DD0E9B18",
+   "officialUrl": "https://www.shiyue.com/m/join.html",
+   "description": "高校就业平台的企业2027校招公告列出该具体专业方向；未取得该单岗完整职责与条件。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜第三方岗位线索",
+   "evidence": "C",
+   "status": "高校公开的校招岗位集合；公司招聘入口另列。不可当成官网详细JD，是否开放应在企业正式渠道核对。",
+   "levelBasis": "高校发布企业校招信息明确2027届",
+   "sourceChannel": "高校就业平台",
+   "portalId": "shiyue",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "诗悦网络",
+   "role": "游戏客户端开发（2027校招）",
+   "roleIds": [
+    455
+   ],
+   "tier": "校招",
+   "years": "2027届",
+   "level": "校招",
+   "city": "广州",
+   "publishedAt": "2026-09-07",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=5AA6D8F20ADDD31CE0653A68DD0E9B18",
+   "officialUrl": "https://www.shiyue.com/m/join.html",
+   "description": "高校就业平台的企业2027校招公告列出该具体专业方向；未取得该单岗完整职责与条件。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜第三方岗位线索",
+   "evidence": "C",
+   "status": "高校公开的校招岗位集合；公司招聘入口另列。不可当成官网详细JD，是否开放应在企业正式渠道核对。",
+   "levelBasis": "高校发布企业校招信息明确2027届",
+   "sourceChannel": "高校就业平台",
+   "portalId": "shiyue",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "诗悦网络",
+   "role": "游戏测试开发（2027校招）",
+   "roleIds": [
+    482
+   ],
+   "tier": "校招",
+   "years": "2027届",
+   "level": "校招",
+   "city": "广州",
+   "publishedAt": "2026-09-07",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=5AA6D8F20ADDD31CE0653A68DD0E9B18",
+   "officialUrl": "https://www.shiyue.com/m/join.html",
+   "description": "高校就业平台的企业2027校招公告列出该具体专业方向；未取得该单岗完整职责与条件。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜第三方岗位线索",
+   "evidence": "C",
+   "status": "高校公开的校招岗位集合；公司招聘入口另列。不可当成官网详细JD，是否开放应在企业正式渠道核对。",
+   "levelBasis": "高校发布企业校招信息明确2027届",
+   "sourceChannel": "高校就业平台",
+   "portalId": "shiyue",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "诗悦网络",
+   "role": "项目管理PM（2027校招）",
+   "roleIds": [
+    535
+   ],
+   "tier": "校招",
+   "years": "2027届",
+   "level": "校招",
+   "city": "广州",
+   "publishedAt": "2026-09-07",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=5AA6D8F20ADDD31CE0653A68DD0E9B18",
+   "officialUrl": "https://www.shiyue.com/m/join.html",
+   "description": "高校就业平台的企业2027校招公告列出该具体专业方向；未取得该单岗完整职责与条件。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜第三方岗位线索",
+   "evidence": "C",
+   "status": "高校公开的校招岗位集合；公司招聘入口另列。不可当成官网详细JD，是否开放应在企业正式渠道核对。",
+   "levelBasis": "高校发布企业校招信息明确2027届",
+   "sourceChannel": "高校就业平台",
+   "portalId": "shiyue",
+   "management": false,
+   "researchVersion": "V15"
+  },
+  {
+   "company": "诗悦网络",
+   "role": "广告投放（2027校招）",
+   "roleIds": [
+    516
+   ],
+   "tier": "校招",
+   "years": "2027届",
+   "level": "校招",
+   "city": "广州",
+   "publishedAt": "2026-09-07",
+   "checkedAt": "2026-12-04",
+   "url": "https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=5AA6D8F20ADDD31CE0653A68DD0E9B18",
+   "officialUrl": "https://www.shiyue.com/m/join.html",
+   "description": "高校就业平台的企业2027校招公告列出该具体专业方向；未取得该单岗完整职责与条件。",
+   "requirements": "详细要求需进入招聘原页复核；本条不计入详细JD或职级覆盖。",
+   "tools": "原文未指定",
+   "portfolio": "原文未明确",
+   "confidence": "C｜第三方岗位线索",
+   "evidence": "C",
+   "status": "高校公开的校招岗位集合；公司招聘入口另列。不可当成官网详细JD，是否开放应在企业正式渠道核对。",
+   "levelBasis": "高校发布企业校招信息明确2027届",
+   "sourceChannel": "高校就业平台",
+   "portalId": "shiyue",
+   "management": false,
+   "researchVersion": "V15"
+  }
+ ],
+ "nodes": [
+  {
+   "id": 5,
+   "name": "Lead Designer 主策划",
+   "note": {
+    "kind": "管理出口",
+    "points": [
+     "制定产品设计愿景与核心体验目标，确定主要玩法、用户定位及内容路线，主持关键设计取舍与原型评审。",
+     "把各策划模块整合为统一规则体系与可执行优先级；推动战斗、系统、关卡、数值、叙事和研发资源相互匹配。",
+     "与制作人/项目经理、程序、美术、QA共同确定版本范围、里程碑和验收标准；管理风险而非只催进度。",
+     "培养策划成员，建立设计规范、评审方法和反馈机制；对产品整体体验及方案落地负责。"
+    ]
+   },
+   "originalNumberedItems": 0,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 7,
+   "name": "Gameplay/Combat Designer 核心玩法/战斗策划",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "核心玩法：拆解玩家动词、核心循环、胜败、风险收益与决策空间；用原型和试玩验证设计。",
+     "战斗方向：角色/敌人机制、3C操作、技能状态、攻击判定、AI、反馈及战斗数值；协调动画、特效、音频与程序实现。",
+     "配置与验证：输出帧表、技能/敌人配置和异常用例，结合战斗表现、TTK、操作反馈及玩家数据调优。"
+    ]
+   },
+   "originalNumberedItems": 7,
+   "historicalLevelCount": 3
+  },
+  {
+   "id": 29,
+   "name": "Level Designer 关卡策划",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "关卡结构：依据品类、目标、机制和节奏设计地图拓扑、空间动线、目标点与主支路。",
+     "引擎落地：灰盒、角色尺度、碰撞、导航、触发和遭遇脚本；与地编、美术、任务、战斗及程序协同制作。",
+     "验证：通过真实视角试玩检查路径、可读性、软锁、难度与性能，保留设计稿和版本前后证据。"
+    ]
+   },
+   "originalNumberedItems": 11,
+   "historicalLevelCount": 3
+  },
+  {
+   "id": 51,
+   "name": "System Designer 系统策划",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "从产品体验和用户需求出发规划系统目标、功能关系、资源循环和操作流程；处理与现有系统的边界。",
+     "以GDD、状态迁移、交互原型、字段和配置表达规则、异常、数据埋点及验收口径。",
+     "跟进策划方案的程序、美术、测试落地与上线反馈，持续调整体验、功能效率与风险。"
+    ]
+   },
+   "originalNumberedItems": 1,
+   "historicalLevelCount": 3
+  },
+  {
+   "id": 73,
+   "name": "Mission Designer任务策划",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "将任务目标、角色动机和玩法条件转为任务节点、节奏、分支及合流；设置奖励、失败和重置。",
+     "通过引擎编辑器或任务系统配置NPC、交互、事件、演出及任务状态，衔接关卡与叙事资源。",
+     "负责双路径和异常串测：前置未满足、重复事件、退出重入、存档恢复、奖励防重。"
+    ]
+   },
+   "originalNumberedItems": 12,
+   "historicalLevelCount": 3
+  },
+  {
+   "id": 95,
+   "name": "Numeral Design数值策划",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "基础成长及能力量化：从体验时间反推等级、属性、强化成本与技能收益；建立统一参数源。",
+     "战斗数值：设计结算顺序、伤害模型、概率、TTK、敌人强度及平衡矩阵；使用仿真和边界检查。",
+     "经济数值：建立产出/消耗/存量/转移、活动与兑换配置，验证资源盈缺、通胀、套利以及不同玩家策略。"
+    ]
+   },
+   "originalNumberedItems": 6,
+   "historicalLevelCount": 3
+  },
+  {
+   "id": 117,
+   "name": "Narrative Design文案策划",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "世界观与人物：构建世界规则、派系、动机、人物关系和叙事主题，保证一致性。",
+     "文本与互动：写对白、任务提示、物品和技能文本；设计分支、变量、合流、潜在翻译长度及触发关系。",
+     "协作：与任务、关卡、演出、美术及配音沟通，把故事信息转为可玩和可制作的交付。"
+    ]
+   },
+   "originalNumberedItems": 8,
+   "historicalLevelCount": 3
+  },
+  {
+   "id": 139,
+   "name": "User Experience 交互设计",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "用户研究和任务建模：分析玩家场景、操作设备、信息层级、痛点及可访问性。",
+     "交互设计：梳理入口、导航、状态、错误、空态、返回和手柄焦点，制作低保真及可点击原型。",
+     "跟进程序和视觉实现，以盲测、路径、误操作与完成率作为迭代证据，而非仅交静态界面。"
+    ]
+   },
+   "originalNumberedItems": 7,
+   "historicalLevelCount": 3
+  },
+  {
+   "id": 161,
+   "name": "Technical Designer 技术策划",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "将策划规则和参数转为可实现的接口、数据表、脚本、事件及状态机；校验字段和边界。",
+     "使用游戏引擎与脚本搭建原型、任务或活动模块，编写编辑器辅助工具、资源校验和调试功能。",
+     "与开发、美术和策划共同定义资源接口、使用规范、测试及回退；衡量工具复用、错误率和制作效率。"
+    ]
+   },
+   "originalNumberedItems": 9,
+   "historicalLevelCount": 4
+  },
+  {
+   "id": 194,
+   "name": "Art Director 美术总监/主美",
+   "note": {
+    "kind": "管理出口",
+    "points": [
+     "制定项目视觉定位、风格体系和美术质量标准；对角色、场景、UI、特效等关键资产进行评审。",
+     "统筹概念、模型、材质、动画、灯光、引擎集成与性能预算；与制作人/技术负责人平衡品质、成本、排期。",
+     "指导各美术组长和成员、安排任务、制定培养与反馈办法，审核外包验收；主美岗位可能仍需实际制作。"
+    ]
+   },
+   "originalNumberedItems": 0,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 196,
+   "name": "2D Concept Artist 概念美术",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "根据产品风格、角色身份和玩法空间确定概念设计方向，提供草图、色稿、形状、材质和视觉参考。",
+     "概念设计分角色、场景、道具、载具、特效等；与下游模型、绑定、特效及地编合作，补充尺度和分件。",
+     "交付原创方案探索、最终设计及制作说明，体现风格一致、实际用途和可生产性。"
+    ]
+   },
+   "originalNumberedItems": 4,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 200,
+   "name": "Character 角色原画",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "角色职责和世界观驱动身份、体型、剪影、服饰、道具与材质设计，优先保证辨识度。",
+     "从参考研究到多方向草图、立绘、三视、局部结构和表情；考虑关节活动、装备连接和模型制作。",
+     "提供适合下游建模和动画的规格，并根据关节穿插、结构歧义和项目风格反馈修订。"
+    ]
+   },
+   "originalNumberedItems": 1,
+   "historicalLevelCount": 3
+  },
+  {
+   "id": 221,
+   "name": "Environment 场景原画",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "按地图功能、叙事目标和玩家视角设计场景主题、建筑、自然环境、空间布局及视觉氛围。",
+     "结合透视、灰模、构图、明暗、色彩、材质和地标，验证实际可玩空间而非单一漂亮画面。",
+     "交付平面、主视、局部详图、模块拆分及美术需求标注，与地编和场景模型复核尺度、通行及成本。"
+    ]
+   },
+   "originalNumberedItems": 1,
+   "historicalLevelCount": 3
+  },
+  {
+   "id": 244,
+   "name": "3D",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "把概念设计转为游戏可用三维几何，明确单位、比例、拓扑、UV、材质及引擎资源规范。",
+     "按角色和环境分别组织高低模、烘焙、材质与LOD；角色侧关注变形，场景侧关注模块复用和碰撞。",
+     "在引擎中验证实际显示、性能、贴图内存和依赖关系，准备可编辑源资产与导入说明。"
+    ]
+   },
+   "originalNumberedItems": 0,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 246,
+   "name": "3D Environmental Model 场景模型",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "场景、建筑、道具、载具等硬表面或自然资产制作，关注真实/风格化结构和可复用模块。",
+     "建立高低模、拓扑/倒角、UV、Texel密度、法线/AO烘焙和PBR材质；按项目预算配置LOD及碰撞。",
+     "在引擎组装检查网格吸附、Pivot、接缝、Draw Call、材质实例和资源依赖。"
+    ]
+   },
+   "originalNumberedItems": 6,
+   "historicalLevelCount": 3
+  },
+  {
+   "id": 267,
+   "name": "3D Character Artist 3D角色建模",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "整体比例、体块、高模雕刻、衣褶、头发或发片、装备和面部细节；保证原画设计要点。",
+     "可变形低模拓扑、关节布线、UV、烘焙、PBR贴图及材质、骨架测试与引擎导入。",
+     "通过多光照和极限姿势、LOD、线框及实际预算证明资产质量，不以单张渲染图替代引擎验收。"
+    ]
+   },
+   "originalNumberedItems": 13,
+   "historicalLevelCount": 3
+  },
+  {
+   "id": 290,
+   "name": "Environment Artist 地编",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "依据关卡白盒及空间目标搭地形、模块、建筑、自然植被、景观和兴趣点；保持玩法动线。",
+     "在引擎设置网格、地形材质、植被实例、碰撞及导航，联动灯光、场景模型和关卡策划。",
+     "按目标平台进行漫游回归、帧时测量及资源优化，对目标可见、走通和场景效果负责。"
+    ]
+   },
+   "originalNumberedItems": 2,
+   "historicalLevelCount": 3
+  },
+  {
+   "id": 312,
+   "name": "Rigging Artist 绑定师",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "设计骨架层级、关节轴与控制器，设置FK/IK、约束、蒙皮及变形辅助；满足动作需求。",
+     "测试肩肘膝、极限扭转、表情、挂件及重定向；定位拓扑、权重和求解问题。",
+     "提供可维护Rig、控制器说明、关键姿态和FBX导出验证；用脚本减少重复操作。"
+    ]
+   },
+   "originalNumberedItems": 4,
+   "historicalLevelCount": 3
+  },
+  {
+   "id": 334,
+   "name": "Animation 动画师",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "依据角色设定、动作参考和游戏机制制作待机、移动、攻击、受击与表演；关注重心、力学、节拍及轮廓。",
+     "使用DCC关键帧、曲线、动作捕捉清理等方式，配合绑定及战斗帧表定义动作事件和根运动。",
+     "在引擎配置状态机、Blend Space、Montage或相应功能；检查脚滑、过渡、打断、同步和性能。"
+    ]
+   },
+   "originalNumberedItems": 13,
+   "historicalLevelCount": 3
+  },
+  {
+   "id": 358,
+   "name": "Visual Effects 特效",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "先定义特效传递的技能范围、阵营、威胁、时序及反馈；以形状、颜色、运动和层次表现。",
+     "制作粒子纹理、模型、材质、Shader和实时粒子发射器；挂接角色骨骼及技能事件。",
+     "在实际镜头确认预警、命中、消散、中断和过绘成本，提供可调参数及优化前后证据。"
+    ]
+   },
+   "originalNumberedItems": 16,
+   "historicalLevelCount": 3
+  },
+  {
+   "id": 380,
+   "name": "Lighting Artist 灯光",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "结合场景功能、镜头与叙事建立光照方向、明暗分组、曝光、色温、主辅光及空间层级。",
+     "处理动态/静态光照、反射、阴影、体积雾、后期及材质反应；兼顾实际游戏路径的阅读和焦点。",
+     "使用固定机位及目标设备比较画质和CPU/GPU帧耗，优化昂贵光源并保留灯位参数。"
+    ]
+   },
+   "originalNumberedItems": 9,
+   "historicalLevelCount": 3
+  },
+  {
+   "id": 403,
+   "name": "User Interface 交互界面",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "根据交互流程设计HUD、菜单、界面布局、信息层级、图标、字体、视觉动效和状态。",
+     "建设组件规范，处理文字长度、分辨率、安全区、焦点导航和错误/空/加载状态。",
+     "与UX、策划和开发对接资源、布局和数据绑定，确保实际引擎效果、交互及性能符合规范。"
+    ]
+   },
+   "originalNumberedItems": 11,
+   "historicalLevelCount": 3
+  },
+  {
+   "id": 425,
+   "name": "Technical Artist/Graphic 技术美术",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "在美术与程序之间桥接，研究引擎材质、Shader、灯光、渲染与资产管线，解决视觉和制作技术问题。",
+     "用Python、C#、C++或引擎编辑器工具进行批量处理、导入校验、参数化和自动化；沉淀规范和文档。",
+     "使用Profiler、帧捕获、Draw Call、过绘、LOD和纹理预算定位瓶颈，为美术和研发提供量化改善。"
+    ]
+   },
+   "originalNumberedItems": 13,
+   "historicalLevelCount": 3
+  },
+  {
+   "id": 448,
+   "name": "Outsourcing 外包对接",
+   "note": {
+    "kind": "管理/协作出口",
+    "points": [
+     "依据项目风格、标准、预算及排期拆解外包任务，形成brief、参考、规格、交付命名及验收清单。",
+     "评估外部团队样件、技术能力和周期；跟进阶段反馈、版本、资产权限和需求变更。",
+     "与主美、制作人、采购及法务协作，验收视觉和技术质量，记录成本、返工及交付风险。"
+    ]
+   },
+   "originalNumberedItems": 10,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 453,
+   "name": "Technical Lead技术总监/主程",
+   "note": {
+    "kind": "管理出口",
+    "points": [
+     "负责游戏项目技术方向、模块架构、关键工具与技术标准，评估平台、性能、稳定性、数据和安全风险。",
+     "分解工程任务、主持技术设计与代码评审、联动策划美术QA及制作计划，解决核心技术障碍。",
+     "培养技术骨干、管理团队资源与交付，平衡短期版本和长期维护；必要时亲自攻关而非只做行政管理。"
+    ]
+   },
+   "originalNumberedItems": 0,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 455,
+   "name": "Gameplay/System Programming 玩法系统编程",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "实现玩家输入、移动、状态、技能、AI、UI和数据配置等客户端玩法模块；把规则转为可执行代码。",
+     "使用C++/C#、UE/Unity或适用引擎组织组件、生命周期及资源引用，与策划和美术调试每个状态。",
+     "编写测试与日志、测帧时和内存，输出可复现工程、接口说明及版本回归。"
+    ]
+   },
+   "originalNumberedItems": 0,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 457,
+   "name": "Movement Component 移动组件",
+   "note": {
+    "kind": "专业组件",
+    "points": [
+     "实现角色速度、加速度、朝向、跳跃、重力、落地和碰撞；协调物理、坡度、台阶等场景约束。",
+     "管理移动状态与输入、镜头、动画根运动的接口，兼顾响应、可控性和帧率独立。",
+     "在多种地形与设备测试急停、转向、卡边、跳跃失败及网络预测偏差。"
+    ]
+   },
+   "originalNumberedItems": 0,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 458,
+   "name": "AI / Behavior Tree 敌人行为树",
+   "note": {
+    "kind": "专业组件",
+    "points": [
+     "设计并实现感知、导航、目标选择、攻击、追击、返回和退战等敌人行为。",
+     "使用行为树/黑板、状态机、导航网格和AI调试工具；为战斗策划提供可配置参数。",
+     "验证不可达目标、重复切换、目标销毁、超范围和高并发AI负载，避免无穷循环及卡死。"
+    ]
+   },
+   "originalNumberedItems": 0,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 459,
+   "name": "Animation / State Machine 动画/状态机",
+   "note": {
+    "kind": "专业组件",
+    "points": [
+     "组织角色待机、移动、攻击、受击、死亡等状态与过渡条件，处理动画图、混合和事件。",
+     "与动画师、战斗策划约定帧段、取消、根运动和Notify，使表现与游戏判定一致。",
+     "验证速度变化、打断、连续切换、同步、脚滑和回归；分析状态逻辑和动画性能。"
+    ]
+   },
+   "originalNumberedItems": 0,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 460,
+   "name": "Skill System 技能系统",
+   "note": {
+    "kind": "专业组件",
+    "points": [
+     "建立技能配置、实例状态、目标检测、效果、资源、冷却和Buff/Debuff规则，避免重复执行。",
+     "实现技能生命周期、前摇/生效/后摇、取消、优先级和失败返回；支持表现和数据驱动。",
+     "测试非法目标、资源不足、打断、死亡及网络不同步，提供配置和可复现对局。"
+    ]
+   },
+   "originalNumberedItems": 0,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 461,
+   "name": "Input System 输入系统",
+   "note": {
+    "kind": "专业组件",
+    "points": [
+     "抽象输入Action与设备键位，支持键鼠、手柄、触屏等设备，处理按下、持续、释放和重映射。",
+     "协调输入缓冲、操作优先级、UI焦点、角色控制与相机坐标，防止重复触发或输入锁死。",
+     "检验多设备、同时按键、焦点切换、暂停及恢复，通过实际响应和手感测试验证。"
+    ]
+   },
+   "originalNumberedItems": 0,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 462,
+   "name": "Engine Programming引擎编程",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "开发或扩展引擎底层实体、组件、资源、渲染、物理、平台及编辑器系统，明确生命周期和模块边界。",
+     "使用C++、引擎源码和构建工具进行功能开发、插件扩展、性能调试及兼容性维护。",
+     "建立可复现样例、测试、构建流程、文档及版本迁移策略。"
+    ]
+   },
+   "originalNumberedItems": 0,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 464,
+   "name": "Graphics Programming 图形程序",
+   "note": {
+    "kind": "专业组件",
+    "points": [
+     "研究实时渲染数据流、几何处理、光照、材质、采样、相机及后处理，开发视觉功能。",
+     "实现跨平台渲染特性、渲染资源和管线；用RenderDoc/GPU Profiler或对应工具定位GPU与CPU成本。",
+     "与TA、美术及引擎团队设画质/帧时预算，校验跨设备正确性和回归。"
+    ]
+   },
+   "originalNumberedItems": 0,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 465,
+   "name": "Shader/HLSL/Vulkan/DirectX/Metal 渲染优化",
+   "note": {
+    "kind": "专业组件",
+    "points": [
+     "使用HLSL等着色语言处理材质、光照和效果；依据项目平台选择Vulkan、DirectX或Metal等图形接口。",
+     "针对着色器编译、采样、带宽、过绘、几何与渲染状态优化，理解不同API资源、同步及绘制差异。",
+     "通过统一场景、设备及画质设置对比性能和渲染结果；记录兼容性、精度与质量取舍。"
+    ]
+   },
+   "originalNumberedItems": 0,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 466,
+   "name": "Engine Pipeline / Modificaiton 引擎管线定制",
+   "note": {
+    "kind": "专业组件",
+    "points": [
+     "根据项目需求扩展引擎功能、资产导入、渲染或编辑器管线；避免不必要深度改造。",
+     "管理模块依赖、接口与序列化、引擎版本升级及多平台兼容，提供升级与回滚办法。",
+     "通过自动构建、配置验证和实际资源样例证明定制可维护，与TA和研发共同确定生产标准。"
+    ]
+   },
+   "originalNumberedItems": 0,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 467,
+   "name": "Performance Optimization 性能优化",
+   "note": {
+    "kind": "专业组件",
+    "points": [
+     "以目标设备上真实帧时间、内存、加载、网络或资源指标建立基线，区别CPU、GPU及IO瓶颈。",
+     "使用Profiler、Insights、帧捕获及日志定位高开销调用；优化数据、对象分配、绘制和加载路径。",
+     "同条件复测正确性与画质，报告尖峰及长尾；以真实效果而非单次峰值证明优化。"
+    ]
+   },
+   "originalNumberedItems": 0,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 468,
+   "name": "Console Shipping 打包平台适配",
+   "note": {
+    "kind": "专业组件",
+    "points": [
+     "维护目标平台工程配置、资产裁剪、依赖和构建，生成可追溯版本的客户端或内容包。",
+     "适配PC、手机或主机平台的输入、画质、存储、性能、认证和发行技术要求；具体以平台实际SDK为准。",
+     "运行构建、安装、启动、更新和回退验证；记录构建日志、测试环境及未支持范围。"
+    ]
+   },
+   "originalNumberedItems": 0,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 469,
+   "name": "Tools Programming 工具编程",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "识别研发中频繁、易错的手工操作，设计编辑器、资源校验、批量导入、调试或自动化工具。",
+     "构建明确输入输出、UI、预览、错误处理、Undo/恢复机制；与策划、TA及美术共同验证可用性。",
+     "以同任务、同资源集比较人工和工具耗时，提供代码、安装说明、测试及版本支持范围。"
+    ]
+   },
+   "originalNumberedItems": 0,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 470,
+   "name": "Datatable Workflow 数据表格工作流",
+   "note": {
+    "kind": "专业组件",
+    "points": [
+     "建立CSV、JSON、DataTable或对应配置规范，包括唯一ID、类型、单位、引用和版本。",
+     "开发表格导入、校验、导出、差异预览与引擎加载流程，非法输入应阻断危险更新。",
+     "保证策划改配置无需重复写代码，维护可追溯变更、回滚和自动测试。"
+    ]
+   },
+   "originalNumberedItems": 0,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 471,
+   "name": "Procedural Generation Content 程序化生产",
+   "note": {
+    "kind": "专业组件",
+    "points": [
+     "定义程序化生成的参数空间、模块规则、随机种子及数据接口，生成地形、布局、资产或内容变化。",
+     "先保证可达性、连接、边界和用途，再加入风格/随机变体；支持设计师可控调参。",
+     "通过固定种子复现、多种输入、碰撞及性能测试定位失败布局或重复模式。"
+    ]
+   },
+   "originalNumberedItems": 0,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 472,
+   "name": "Development/Playtesting Tool 效率提升的开发工具",
+   "note": {
+    "kind": "专业组件",
+    "points": [
+     "为策划、美术、程序和QA提供预览、调试、小游戏原型、自动构建、试玩记录或测试数据工具。",
+     "梳理核心工作流、权限和错误代价，先做低成本验证样例，支持安全回退。",
+     "记录使用者任务完成时间、错误率、测试覆盖和维护成本，避免只按工具功能数量衡量。"
+    ]
+   },
+   "originalNumberedItems": 0,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 473,
+   "name": "User Generated Content 玩家创作内容",
+   "note": {
+    "kind": "专业组件",
+    "points": [
+     "构建玩家内容创作编辑器、模板、可配置游戏逻辑及资源生成能力，明确权限和可用资源边界。",
+     "设计保存、分享、版本兼容、审核、运行限制和失败恢复，防止恶意或过重内容影响其他玩家。",
+     "与运营、平台、QA、法律/安全及内容审核团队配合，验证可用性、性能和创作生态质量。"
+    ]
+   },
+   "originalNumberedItems": 0,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 474,
+   "name": "Server Programming 服务器端程序",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "设计并实现游戏服务端会话、房间、战斗/任务结算、玩家数据和运营工具等逻辑，保持权威状态。",
+     "关注语言/网络/数据库、并发队列、事务、幂等、监控和安全；与客户端定义协议及错误反馈。",
+     "通过双端联调、异常输入、断线恢复、重启、负载和数据一致性测试证明稳定性。"
+    ]
+   },
+   "originalNumberedItems": 0,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 476,
+   "name": "Backend 后端数据处理",
+   "note": {
+    "kind": "专业组件",
+    "points": [
+     "维护账号、玩家数据、日志、业务数据库、活动配置和后台服务；按业务需求设计存储及查询。",
+     "确保权限、事务、数据一致性、监控、可扩展和备份恢复；为运营和分析提供可靠数据。",
+     "测请求延迟、吞吐、错误、队列和数据库负载；记录故障恢复、数据校验和版本变更。"
+    ]
+   },
+   "originalNumberedItems": 0,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 477,
+   "name": "Network 网络联机",
+   "note": {
+    "kind": "专业组件",
+    "points": [
+     "实现连接、协议、心跳、序号、快照同步、延迟隐藏、断线重连和状态一致性。",
+     "区分客户端表现与服务端权威；根据品类选择同步模型并处理重复、乱序、丢包及作弊风险。",
+     "使用双端日志、网络模拟、压力测试和异常回归，验证真实状态、延迟、恢复和公平性。"
+    ]
+   },
+   "originalNumberedItems": 16,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 481,
+   "name": "QA Leader QA组长",
+   "note": {
+    "kind": "管理/协作出口",
+    "points": [
+     "承担模块或功能测试计划、用例与风险分析，安排测试执行、版本回归与缺陷优先级。",
+     "复核组内报告质量和复现证据，协助定位阻塞，向研发与QA管理者同步质量风险。",
+     "指导测试成员的专业成长与工作标准；组长/feature lead未必属于正式人事经理。"
+    ]
+   },
+   "originalNumberedItems": 0,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 482,
+   "name": "QA Analysis 质保分析",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "从策划需求拆场景、边界、状态和风险，建立可复现用例并覆盖功能、兼容、性能及稳定性。",
+     "执行冒烟、探索、自动化样例和回归；采集录像、日志及版本证据，协调开发定位缺陷。",
+     "形成质量指标、剩余风险与发布建议；区分严重度和优先级、未测及阻塞。"
+    ]
+   },
+   "originalNumberedItems": 0,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 483,
+   "name": "QA Manager QA管理经理",
+   "note": {
+    "kind": "管理出口",
+    "points": [
+     "制定项目QA战略、覆盖目标、质量门槛和发版风险判断，协调多团队与外部测试资源。",
+     "组织计划、测试工具及持续改进，监测缺陷趋势、风险、回归和验收；不只追求测试数量。",
+     "管理测试团队人员、培养与绩效，推动跨团队质量责任、缺陷闭环及发布决策。"
+    ]
+   },
+   "originalNumberedItems": 0,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 485,
+   "name": "Music Producer 音乐制作人",
+   "note": {
+    "kind": "专业/协作方向",
+    "points": [
+     "依据玩法、叙事和项目定位确定原创音乐风格、主题动机、乐器和制作需求，组织录音或数字制作。",
+     "设计探索、战斗和过场等动态音乐段落，考虑循环、过渡、触发及授权，跟进音频中间件落地。",
+     "协调作曲、编曲、音效、音乐编辑及项目需求，管理素材版本、成本及听测质量；制作人未必为人事经理。"
+    ]
+   },
+   "originalNumberedItems": 0,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 486,
+   "name": "Sound Design 音效设计",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "设计和制作动作、交互、技能、环境及提示音，围绕信息优先级、材料质感、时序和空间。",
+     "录音、剪辑、EQ、动态处理和层叠；使用Wwise/FMOD或引擎音频事件、参数、随机及3D衰减。",
+     "核查距离、遮挡、循环、停止、状态切换和峰值；整理可追溯源素材、授权及听感证据。"
+    ]
+   },
+   "originalNumberedItems": 0,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 487,
+   "name": "Dialogue Performance 对白配音",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "依据角色动机、场景与对白文本确定配音语气、情绪、节拍、角色一致性和录制方向。",
+     "与导演、文案、本地化及录音工程协作管理台本、选角、录制、剪辑、命名与多语言交付。",
+     "跟进对白事件、字幕同步、插话/打断及失败回退；核验许可、语种和音频规格。"
+    ]
+   },
+   "originalNumberedItems": 0,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 488,
+   "name": "Music Editing 音乐编辑",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "把音乐原始素材剪辑为适合关卡、战斗、菜单和过场的片段，保持节拍、调性与主题连续。",
+     "制作无缝循环、动态段落、交叉淡化及不同状态过渡，适配中间件音轨和游戏事件。",
+     "调整音量、动态、音画同步、平台格式及资源规格；管理版本和版权来源。"
+    ]
+   },
+   "originalNumberedItems": 0,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 490,
+   "name": "Cinematic Director 影像导演",
+   "note": {
+    "kind": "管理/创作出口",
+    "points": [
+     "根据剧情、角色动机与玩家行动确定影像叙事方向、镜头语言、情绪节奏和过场交互边界。",
+     "组织剧本、分镜、布局预演、表演、灯光、VFX、声音及实时/离线渲染的评审与制作。",
+     "管理镜头质量、范围、时间及跨团队依赖，与制作人确认交付规格和版本；导演不必承担全部人才管理。"
+    ]
+   },
+   "originalNumberedItems": 0,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 491,
+   "name": "Storyboard 分镜导演",
+   "note": {
+    "kind": "专业/创作方向",
+    "points": [
+     "把剧本和叙事节点转为镜头清单、景别、构图、轴线、表演动作和时长，明确观众信息。",
+     "绘制分镜及Animatic，验证转场、连续性、音画节点、可交互控制与制作成本。",
+     "协同导演、场景、动画、灯光、剪辑与音频，迭代到可执行镜头计划。"
+    ]
+   },
+   "originalNumberedItems": 0,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 492,
+   "name": "Outsourcing 外包对接",
+   "note": {
+    "kind": "管理/协作出口",
+    "points": [
+     "拆分CG镜头、角色动画或资产任务，提供统一分镜、技术规格、时序表和阶段验收。",
+     "跟进外部制作团队对画面、动作、音画同步和源文件的反馈，协调内部依赖及资源。",
+     "维护版权、版本、成本、排期和验收记录；对返工、延期和素材不匹配设恢复方案。"
+    ]
+   },
+   "originalNumberedItems": 0,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 493,
+   "name": "Real Time Artist 实时过场",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "在UE等实时引擎搭建过场灰模、机位、Sequencer/时间线、角色动画、灯光和FX，支持快速预演。",
+     "连接游戏触发、镜头切换、输入控制及结束恢复；处理资源、碰撞、遮挡与实时性能。",
+     "输出镜头预览或实时成片，检查帧序、音画同步、曝光、画质及可复现工程。"
+    ]
+   },
+   "originalNumberedItems": 0,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 494,
+   "name": "Cinematic Artist 影像/渲染过场动画",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "负责离线或实时CG影像的场景、构图、表演、镜头、灯光、材质、渲染与后期等专业制作。",
+     "依据分镜、角色、环境资产和制作规范，完成镜头内的叙事表达，处理采样、穿模与合成。",
+     "与导演、动画、音频和剪辑协同，输出成片、源工程及技术质量对照。"
+    ]
+   },
+   "originalNumberedItems": 0,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 496,
+   "name": "发行运营制作人",
+   "note": {
+    "kind": "管理出口",
+    "points": [
+     "从发行目标、市场与产品定位制定整体运营计划、版本节奏、商业化、活动、用户和渠道策略。",
+     "统筹研发、投放、社区、本地化、客服、品牌及渠道团队的目标和预算；协调版本、风险与验收。",
+     "依据留存、收入、成本及用户反馈复盘，管理资源和团队能力；发行制作人职责取决于组织结构。"
+    ]
+   },
+   "originalNumberedItems": 1,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 498,
+   "name": "产品运营",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "面向具体游戏和版本设计活动、公告、奖励、产品优化及生命周期目标，与研发确认功能、边界和风险。",
+     "跟踪产品数据、参与转化和反馈，提出迭代方案并推动策划、程序、QA、客服上线。",
+     "维护运营配置、版本日历和效果复盘，区分活动效果与样本或版本变化。"
+    ]
+   },
+   "originalNumberedItems": 6,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 501,
+   "name": "本地化运营",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "面向区域和语种制定本地化内容、活动、节日和用户沟通方案，适配文化差异、文本及渠道要求。",
+     "与翻译、LQA、音频、研发、海外市场协作维护语言版本、术语、审核和上线时间。",
+     "跟踪区域反馈、异常、指标和运营资源成本，保证内容一致、可访问和合法授权。"
+    ]
+   },
+   "originalNumberedItems": 4,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 504,
+   "name": "用户运营",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "依据用户生命周期及行为分群设计新手、活跃玩家、回流、社区参与与反馈机制。",
+     "组织调查、活动沟通、社区内容、用户问题闭环，与产品研发和客服推动可验证改进。",
+     "用匿名、合规数据分析参与、留存、反馈与风险，不把骚扰式拉新或诱导消费当作目标。"
+    ]
+   },
+   "originalNumberedItems": 3,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 507,
+   "name": "客服",
+   "note": {
+    "kind": "专业/支持方向",
+    "points": [
+     "受理玩家反馈、故障、账号、充值及游戏规则问题，根据权限、SOP和事实帮助用户处理。",
+     "归类并记录问题、复现条件、版本与进度，向运营、研发、支付和安全团队升级处理。",
+     "管理响应时效、解决率、满意度、知识库及隐私安全；发现批量异常及时告警。"
+    ]
+   },
+   "originalNumberedItems": 10,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 510,
+   "name": "市场品牌",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "提炼游戏核心卖点和目标受众，制定品牌定位、传播主题、内容节奏、渠道和营销活动。",
+     "协同美术、短视频、投放、社区、PR和商务，确保创意与实际产品、授权和地域符合。",
+     "用覆盖、参与、品牌认知、转化及成本等指标复盘传播，避免夸大未实现玩法。"
+    ]
+   },
+   "originalNumberedItems": 19,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 513,
+   "name": "广告创意",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "分析目标受众、品类、素材趋势及产品卖点，设计短视频、静态素材、Playable广告和多版本脚本。",
+     "与引擎/动画、剪辑、特效、美术及投放协作制作和迭代，控制规格、授权和内容真实性。",
+     "依据曝光、点击、转化、留存等可核查数据验证创意效果，不单靠点击率判断长期价值。"
+    ]
+   },
+   "originalNumberedItems": 9,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 516,
+   "name": "广告投放",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "制定渠道、受众、归因窗口、预算和创意测试，监测曝光、CTR、转化、CPI、留存和回收。",
+     "根据数据进行分阶段素材与出价优化，协调发行、创意、数据及平台规则，识别异常归因。",
+     "形成预算、实验、回收和风险复盘；成本与收入窗口须一致，避免虚构收益承诺。"
+    ]
+   },
+   "originalNumberedItems": 12,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 519,
+   "name": "直播运营",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "策划游戏直播节目、主播合作、社区活动及版本传播节点；明确受众和内容目标。",
+     "协调主播、场控、视频/技术、市场和社区，管理日程、素材、平台合规与异常应对。",
+     "跟踪观看、互动、内容转化及反馈，记录每场活动的效果和改进，不以游戏代练冒充研发。"
+    ]
+   },
+   "originalNumberedItems": 15,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 522,
+   "name": "渠道商务",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "对接游戏渠道、平台、发行商及合作伙伴，评估产品适配、活动资源、投递节点及商务合作方案。",
+     "与研发、运营、市场、财务、法务和数据团队协调合同、结算、素材、渠道包与上线验收。",
+     "跟踪渠道效果、合作质量、成本和收益，记录归因限制及风险，避免用未授权资源。"
+    ]
+   },
+   "originalNumberedItems": 18,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 525,
+   "name": "数据分析",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "根据产品、运营和研发问题定义事件及指标，完成埋点校验、SQL取数、清洗、留存、漏斗、分群和付费分析。",
+     "建设可复现数据查询、指标字典、可视化报表及实验分析，识别错误口径和相关非因果。",
+     "向设计和运营解释可观察现象、假设、局限与验证方案，推动行动和实验复测。"
+    ]
+   },
+   "originalNumberedItems": 7,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 528,
+   "name": "用户研究/测评",
+   "note": {
+    "kind": "专业方向",
+    "points": [
+     "从产品决策提出用户研究问题，设计访谈、问卷、可用性测试、行为观察及竞品研究。",
+     "制定样本和招募标准、研究伦理和记录方式；分析游戏体验、理解、偏好与问题而非只问好不好玩。",
+     "与设计、运营和数据团队结合定性/定量证据，给出优先级、建议、局限以及复测方案。"
+    ]
+   },
+   "originalNumberedItems": 4,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 532,
+   "name": "Head of Studio 工作室总监",
+   "note": {
+    "kind": "管理出口",
+    "points": [
+     "负责工作室产品组合、人才和资源配置、研发组织与长短期项目战略，参与重大投资与方向判断。",
+     "落实项目的范围、预算、制作质量、商业/发行目标及风险，协调多个项目、技术与支持团队。",
+     "建立负责人培养、团队治理、评审和决策机制；工作室总监不是单个专业组长的必然晋升。"
+    ]
+   },
+   "originalNumberedItems": 0,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 533,
+   "name": "Creative Director 创意总监",
+   "note": {
+    "kind": "管理/创作出口",
+    "points": [
+     "制定创意愿景、目标体验及作品核心差异，统筹游戏设计、叙事、视觉与交互方向。",
+     "主持原型与阶段评审，推动设计、技术、美术、音频之间的关键取舍，保护体验目标。",
+     "与制作人及工作室管理层平衡创作目标、用户、成本、时间及风险，带教关键创作者；并非所有公司独立设此职。"
+    ]
+   },
+   "originalNumberedItems": 0,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 534,
+   "name": "Director of Project 项目总监",
+   "note": {
+    "kind": "管理出口",
+    "points": [
+     "统筹项目整体目标、排期、范围、资源、预算及质量门槛；明确制作人/各负责人职责。",
+     "组织里程碑决策、关键风险升级、版本变更、跨部门依赖和发行准备，并跟进问题闭环。",
+     "维护可持续交付体系、管理核心团队及外部资源，与工作室/管理层沟通项目状态和商业风险。"
+    ]
+   },
+   "originalNumberedItems": 0,
+   "historicalLevelCount": 0
+  },
+  {
+   "id": 535,
+   "name": "Project Manager （各部门）项目管理",
+   "note": {
+    "kind": "专业/管理方向",
+    "points": [
+     "将产品目标转化为WBS、版本计划、里程碑、依赖、职责、风险和验收标准。",
+     "组织跨部门同步与评审、管理变更和阻塞、跟踪资源与质量、推动实际交付。",
+     "以真实任务数据、关键路径和复盘改进计划，支持制作人和职能负责人；PM也可能为独立贡献者。"
+    ]
+   },
+   "originalNumberedItems": 4,
+   "historicalLevelCount": 0
+  }
+ ],
+ "total": 386,
+ "liveAdded": 139,
+ "previousCompanyNames": [
+  "腾讯",
+  "网易",
+  "米哈游",
+  "鹰角网络",
+  "莉莉丝",
+  "叠纸游戏",
+  "库洛游戏",
+  "完美世界",
+  "三七互娱",
+  "吉比特/雷霆游戏",
+  "盛趣游戏",
+  "巨人网络",
+  "游族网络",
+  "4399游戏",
+  "西山居",
+  "搜狐畅游",
+  "点点互动",
+  "Insomniac Games",
+  "KRAFTON Montréal",
+  "网易游戏（海外）",
+  "Rockstar Games",
+  "Scopely",
+  "Bungie",
+  "育碧 Ubisoft（国际）",
+  "SNK中国",
+  "沐瞳科技",
+  "上海蛮啾",
+  "微派网络",
+  "BoomingTech",
+  "波克游戏",
+  "网易游戏"
+ ],
+ "courseTotal": 1688
+}
