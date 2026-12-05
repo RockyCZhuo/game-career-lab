@@ -1,0 +1,32 @@
+/* GDD V23: Chinese-first writing workshop, source examples and operational checks. */
+.gd-course-entry{border:1px solid #836046;border-left:4px solid #ffad65;border-radius:10px;background:#2b251e;padding:14px 17px;margin:14px 0;color:#f4e8dc}
+.gd-course-entry p{color:#e3d9ce}
+.gd-overview{border-top:4px solid #ffad65}.gd-flow,.gd-four{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:17px 0}
+.gd-flow a{padding:17px;border:1px solid #50667d;border-radius:10px;background:#242f3e;color:#e3f2ff;display:flex;flex-direction:column;gap:6px}.gd-flow a:hover{border-color:#ffad65;text-decoration:none}.gd-flow small{color:#c3d2e0}
+.gd-writing-example{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:15px}.gd-writing-example>div{background:#382c2a;border-left:4px solid #dd8b83;border-radius:7px;padding:13px}.gd-writing-example>div:last-child{background:#243830;border-color:#82c9aa}.gd-writing-example p{margin:6px 0;color:#f0e7df}
+.gd-tabs,.gd-steps{display:flex;flex-wrap:wrap;gap:8px;margin:13px 0}
+.gd-tabs a,.gd-steps a{display:inline-block;border:1px solid #4c4c55;background:#292b33;color:#e4ddd7;border-radius:8px;padding:8px 13px;line-height:1.5;text-decoration:none}
+.gd-tabs .gd-active,.gd-steps .gd-active{border-color:#ffad65;background:#4d3425;color:#ffd09d}
+.gd-steps a{font-size:13px}.gd-mode-head{border-top:3px solid #84c5f5}
+.gd-editor-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(300px,1fr);gap:15px;align-items:start;margin-top:16px}.gd-editor-grid>section{min-width:0}.gd-field{margin:10px 0 17px;padding:14px;background:#25272e;border:1px solid #4a4b54;border-left:3px solid #84c5f5;border-radius:9px}
+.gd-field label{display:block;line-height:1.5;color:#f1e5db}.gd-field label b{font-size:17px}.gd-field label small{font-size:13px;color:#a7c8e5}.gd-field label .tag{font-size:11px}
+.gd-how{font-size:14px;color:#e5dfd8;line-height:1.65;margin:7px 0 10px}
+.gd-example{margin:7px 0 10px;background:#30291f;border-color:#6c543f;padding:9px 12px}.gd-example summary{color:#ffc18a}.gd-example p{color:#ede0d2;font-size:14px;line-height:1.65}
+.gd-example button{font-size:12px;padding:7px 10px}
+.gd-field textarea{display:block;width:100%;resize:vertical;min-height:90px;line-height:1.7;padding:10px 12px;border:1px solid #5b626b;background:#1d2027;color:#f4efea;border-radius:7px;font:inherit;font-size:14px}
+.gd-preview{margin:0;max-height:calc(100vh - 110px);overflow:auto;position:sticky;top:100px;background:#1d222b;border-color:#4f5c6b}
+.gd-preview>section{border-bottom:1px solid #3f4956;margin:10px 0;padding:10px 0}.gd-preview h4{color:#ffc18a;margin:3px 0 7px}
+.gd-preview strong{font-size:13px;color:#aad5f5}.gd-preview section>div p{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px;color:#e0d9d2;margin:4px 0 9px}.gd-preview section>div p.career-source{color:#a4abb7}
+.gd-sources article{border-top:1px solid #4b4d57;padding:12px 0}.gd-sources article p{margin:5px 0;color:#c8c5c9;font-size:14px}
+.gd-checklist{display:grid;gap:9px;margin:14px 0}.gd-checklist label{padding:12px;background:#262d36;border:1px solid #4d5967;border-radius:8px;display:flex;gap:10px;align-items:flex-start}.gd-checklist input{accent-color:#ffad65;margin-top:5px;flex-shrink:0}
+.gd-rule-box{border-top:4px solid #ffad65;margin:18px 0}
+.gd-rule-params{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(160px,100%),1fr));gap:10px;margin:12px 0}
+.gd-rule-params label{display:flex;flex-direction:column;gap:6px;font-size:14px}
+.gd-rule-params input,.gd-rule-params select{width:100%;min-width:0}
+.gd-game{display:flex;gap:17px;align-items:center;background:#202c38;border:1px solid #4d687e;border-radius:11px;padding:16px;margin:12px 0}
+.gd-game>div{flex:1}.gd-game small{display:block;color:#c8d5e0}.gd-game-icon{font-size:36px;color:#ffb776}.gd-game-icon:last-child{color:#74889d}.gd-game-on{color:#8ee2ad!important}
+.gd-test-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px 0}.gd-test-list .card{padding:12px 14px}.gd-test-list .card p{font-size:14px;line-height:1.65}
+.gd-test-label{display:inline-block;padding:2px 6px;border-radius:4px;border:1px solid #9696a2;color:#e4dcd5;font-size:12px;font-weight:bold}
+.gd-test-label.pass{border-color:#72cba4;color:#aff3ce;background:#294139}.gd-test-label.fail{border-color:#ed9892;color:#ffd1c8;background:#4b302d}.gd-test-label.na{color:#b6bbca;background:#363741}
+@media(max-width:925px){.gd-editor-grid{grid-template-columns:1fr}.gd-preview{position:static;max-height:none}.gd-flow,.gd-test-list{grid-template-columns:1fr 1fr}}
+@media(max-width:650px){.gd-flow,.gd-four,.gd-writing-example,.gd-test-list{grid-template-columns:1fr}.gd-field{padding:12px}.gd-game{padding:10px;gap:9px}.gd-game-icon{font-size:28px}.gd-tabs a,.gd-steps a{font-size:12px;padding:7px 9px}.gd-field label small{display:block}.gd-rule-params{grid-template-columns:repeat(2,minmax(0,1fr))}}
