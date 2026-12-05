@@ -1,0 +1,34 @@
+/* V22: instructor-friendly studio apparatus, shared with charcoal/orange course palette. */
+.sl-course-shortcut{display:flex;align-items:center;justify-content:space-between;gap:20px;background:linear-gradient(120deg,#35281e,#202832);border:1px solid #7b563c;border-radius:12px;padding:18px 20px;margin:18px 0;flex-wrap:wrap}
+.sl-course-shortcut p{margin:4px 0}.sl-course-shortcut h3{margin:6px 0}
+.sl-inline{border:1px solid #4f657b;border-left:4px solid #84c5f5;background:#222c36;border-radius:9px;padding:14px 17px;margin:14px 0}
+.sl-inline p{margin:6px 0;line-height:1.7}
+.sl-library{border-top:3px solid var(--orange)}.sl-library-filters{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr) minmax(0,1.5fr);gap:12px;margin:15px 0}.sl-library-filters label{display:flex;flex-direction:column;gap:6px}
+.sl-library-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.sl-library-card{display:flex;flex-direction:column;align-items:flex-start;gap:7px;border-top:3px solid #659ec8}.sl-library-card:nth-child(3n){border-top-color:#d8955d}
+.sl-library-card h3{line-height:1.35}.sl-library-card b{color:#ffd09d}.sl-library-card p{margin:4px 0}.sl-library-card .btn{margin-top:auto}
+.sl-context{border-top:3px solid #84c5f5}.sl-context-lessons{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.sl-context-lessons a{white-space:normal;line-height:1.5;padding:6px 10px}.sl-context-lessons a.sl-active{background:#543522;border-color:#ffad65;color:#ffd0a2}
+.sl-lab{border-top:4px solid var(--orange);margin:18px 0;scroll-margin-top:100px}
+.sl-work{display:grid;grid-template-columns:minmax(260px,.85fr) minmax(0,1.6fr);gap:15px;align-items:start}
+.sl-controls{background:#222630;border:1px solid #4b525e;border-radius:12px;padding:16px}
+.sl-param{display:flex;flex-direction:column;gap:6px;padding:10px 0;border-bottom:1px solid #3c4350}
+.sl-param>span{display:flex;justify-content:space-between;gap:8px;align-items:baseline;font-size:14px;color:#e4ded9;line-height:1.4}
+.sl-param output{color:#ffbc85;font-size:15px;white-space:nowrap;font-weight:750}
+.sl-param input{width:100%;accent-color:#ffad65}
+.sl-metrics{grid-template-columns:repeat(auto-fit,minmax(min(130px,100%),1fr));margin:0 0 12px}
+.sl-metrics strong{font-size:clamp(18px,2vw,25px)}
+.sl-metrics p{margin:4px 0 0;font-size:12px}
+.sl-visual{background:#18202b;border:1px solid #455568;border-radius:12px;padding:8px;margin:10px 0}
+.sl-visual svg,.sl-chart-grid svg{display:block;width:100%;height:auto;max-width:100%;overflow:hidden}
+.sl-chart-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px;margin:12px 0}
+.sl-chart-grid article{border:1px solid #4c5260;background:#1e2732;border-radius:9px;padding:12px}
+.sl-chart-grid article>b{color:#ffd09d}.sl-chart-grid small{display:block;color:#b3c0ce;font-size:12px;line-height:1.5}
+.sl-data{margin:10px 0}.sl-data table{min-width:0}.sl-data td,.sl-data th{padding:7px 10px;white-space:nowrap}
+.sl-record{border-top:1px solid var(--line);padding-top:15px;margin-top:18px}
+.sl-record label,.sl-review-list label{display:flex;flex-direction:column;gap:6px}.sl-record textarea,.sl-review-list input:not([type=checkbox]){width:100%;background:#22242b;color:var(--ink);border:1px solid #504c55;border-radius:8px;padding:12px;font:inherit}
+.sl-review-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.sl-review-list .card>label:first-child{display:flex;flex-direction:row;align-items:flex-start;gap:8px}.sl-review-list input[type=checkbox]{flex-shrink:0;accent-color:var(--orange)}
+.sl-review-list p{font-size:14px}
+@media(max-width:950px){.sl-work{grid-template-columns:1fr}.sl-library-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.sl-library-filters{grid-template-columns:1fr 1fr}}
+@media(max-width:680px){.sl-library-grid,.sl-library-filters,.sl-review-list{grid-template-columns:1fr}.sl-course-shortcut{padding:14px}.sl-inline{padding:11px 13px}.sl-controls,.sl-lab{padding:12px}.sl-chart-grid{grid-template-columns:1fr}.sl-param>span{font-size:13px}.sl-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.course-select[hidden],[aria-label="课程模块"][hidden]{display:none!important}
