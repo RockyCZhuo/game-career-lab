@@ -1,0 +1,2771 @@
+{
+  "version": "V24",
+  "date": "2026-12-05",
+  "title": "岗位专项 Studio 可操作互动教材",
+  "status": "本地验收完成；公开部署状态以 GitHub Pages 实际访问为准",
+  "scope": "已评审256阶段大纲在现有28条岗位课程路径中的交互实现；32类复用机制，场景与阶段分别索引。不是256套独立商业游戏或专业软件。",
+  "implementation": {
+    "originalArt": "原创SVG、CSS及教学合成音；无第三方游戏资产",
+    "learning": "先试运行、暴露问题、操作改变、实时反馈、复测、保存/导出本地证据、迁移至岗位指定软件",
+    "retained": "24公共基础小游戏、16专业基础模块、GDD教室、原岗位参数实验/交付核验保留",
+    "privacy": "不收集身份信息；草稿、日志与记录保存在本机浏览器；可手动导出JSON。",
+    "limitations": "网页仿真聚焦每个阶段核心概念；已确认大纲的完整真实项目操作、跨岗真实验收和真实作品需在引擎/DCC/表格软件中完成。虚拟数据不是商业结果、真实设备性能或企业评价。"
+  },
+  "counts": {
+    "roles": 28,
+    "stages": 256,
+    "mechanics": 32,
+    "lessons": 1024,
+    "quickEntries": 297,
+    "engineCounts": {
+      "ab": 7,
+      "audio": 7,
+      "balance": 3,
+      "camera": 4,
+      "combat": 5,
+      "damage": 3,
+      "data": 9,
+      "flow": 5,
+      "fsm": 10,
+      "graph": 25,
+      "grid": 25,
+      "growth": 1,
+      "inspect": 15,
+      "lottery": 1,
+      "marketing": 2,
+      "match": 1,
+      "mesh": 5,
+      "motion": 4,
+      "network": 4,
+      "particle": 3,
+      "performance": 13,
+      "plan": 9,
+      "review": 26,
+      "rig": 7,
+      "risk": 4,
+      "schedule": 5,
+      "test": 4,
+      "timeline": 9,
+      "transaction": 2,
+      "ui": 10,
+      "uv": 2,
+      "visual": 26
+    }
+  },
+  "verification": {
+    "automatedStages": 256,
+    "browserDrivenStages": 256,
+    "browserMechanics": 32,
+    "exported": true,
+    "legacyRetained": true,
+    "mobile": [
+      "grid",
+      "ui",
+      "fsm",
+      "uv"
+    ],
+    "method": "真实DOM按钮/字段事件逐步操作，验证初始未通过、可达通过、无横向溢出；自动回归检查每个场景及课时链接。"
+  },
+  "roles": [
+    {
+      "role": "系统策划",
+      "stages": [
+        {
+          "id": "lab-017",
+          "module": "整体体验与系统边界",
+          "game": "北港立项审查",
+          "mechanics": "plan",
+          "variant": "sysbrief",
+          "link": "#labs/lab-017",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-018",
+          "module": "循环结构与系统架构",
+          "game": "灯塔循环接线员",
+          "mechanics": "flow",
+          "variant": "coreloop",
+          "link": "#labs/lab-018",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-019",
+          "module": "对象、资源与规则状态",
+          "game": "信标仓库状态机",
+          "mechanics": "fsm",
+          "variant": "warehouse",
+          "link": "#labs/lab-019",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-020",
+          "module": "资源经济、成长与动态平衡",
+          "game": "港口经济调度局",
+          "mechanics": "flow",
+          "variant": "economy",
+          "link": "#labs/lab-020",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-021",
+          "module": "玩家交互、心智模型与功能原型",
+          "game": "新手面板救援任务",
+          "mechanics": "ui",
+          "variant": "repair",
+          "link": "#labs/lab-021",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-022",
+          "module": "配置数据、事件接口与研发落地",
+          "game": "配置契约联调站",
+          "mechanics": "graph",
+          "variant": "contract",
+          "link": "#labs/lab-022",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-023",
+          "module": "观察数据、测试与系统迭代",
+          "game": "线上反馈侦探",
+          "mechanics": "ab",
+          "variant": "system",
+          "link": "#labs/lab-023",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-024",
+          "module": "系统详细设计文档与评审交付",
+          "game": "系统策划评审闸门",
+          "mechanics": "review",
+          "variant": "system",
+          "link": "#labs/lab-024",
+          "lessonLinks": 4,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "role": "数值策划",
+      "stages": [
+        {
+          "id": "lab-025",
+          "module": "产品定位、需求反推与数值工作簿",
+          "game": "产品目标预算局",
+          "mechanics": "balance",
+          "variant": "product",
+          "link": "#labs/lab-025",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-026",
+          "module": "基础成长、属性分类与曲线预算",
+          "game": "十二级成长工厂",
+          "mechanics": "growth",
+          "variant": "levels",
+          "link": "#labs/lab-026",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-027",
+          "module": "战斗流程、伤害框架与概率结算",
+          "game": "战斗结算试炼台",
+          "mechanics": "damage",
+          "variant": "settlement",
+          "link": "#labs/lab-027",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-028",
+          "module": "能力量化、养成子模型与战斗平衡",
+          "game": "异职业平衡竞技场",
+          "mechanics": "damage",
+          "variant": "classes",
+          "link": "#labs/lab-028",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-029",
+          "module": "经济模式、I/O资源闭环与价值体系",
+          "game": "两货币港口交易局",
+          "mechanics": "flow",
+          "variant": "currency",
+          "link": "#labs/lab-029",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-030",
+          "module": "产耗投放、等级节奏和运营公平性",
+          "game": "版本活动投放指挥台",
+          "mechanics": "flow",
+          "variant": "event",
+          "link": "#labs/lab-030",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-031",
+          "module": "概率配置、掉落保底与可复现仿真",
+          "game": "掉落仿真挑战",
+          "mechanics": "lottery",
+          "variant": "drop",
+          "link": "#labs/lab-031",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-032",
+          "module": "经济/成长/战斗复盘、数据监控与模块交付",
+          "game": "版本数值事故追踪",
+          "mechanics": "data",
+          "variant": "incident",
+          "link": "#labs/lab-032",
+          "lessonLinks": 4,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "role": "战斗策划",
+      "stages": [
+        {
+          "id": "lab-033",
+          "module": "战斗体验拆解",
+          "game": "战斗体验拆解官",
+          "mechanics": "combat",
+          "variant": "styles",
+          "link": "#labs/lab-033",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-034",
+          "module": "3C设计",
+          "game": "救援员操控试车场",
+          "mechanics": "motion",
+          "variant": "driving",
+          "link": "#labs/lab-034",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-035",
+          "module": "动作与状态",
+          "game": "三帧取消擂台",
+          "mechanics": "combat",
+          "variant": "cancel",
+          "link": "#labs/lab-035",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-036",
+          "module": "技能设计",
+          "game": "三技能组合试炼",
+          "mechanics": "combat",
+          "variant": "skills",
+          "link": "#labs/lab-036",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-037",
+          "module": "战斗数值",
+          "game": "伤害预算格斗房",
+          "mechanics": "damage",
+          "variant": "combat",
+          "link": "#labs/lab-037",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-038",
+          "module": "打击反馈",
+          "game": "命中反馈调音台",
+          "mechanics": "timeline",
+          "variant": "hit",
+          "link": "#labs/lab-038",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-039",
+          "module": "敌人AI",
+          "game": "守卫行为布置器",
+          "mechanics": "grid",
+          "variant": "guard",
+          "link": "#labs/lab-039",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-040",
+          "module": "战斗遭遇",
+          "game": "遭遇关卡编排战",
+          "mechanics": "grid",
+          "variant": "encounter",
+          "link": "#labs/lab-040",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-041",
+          "module": "测试与调优",
+          "game": "战斗测试裁判",
+          "mechanics": "ab",
+          "variant": "combat",
+          "link": "#labs/lab-041",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-042",
+          "module": "专业交付",
+          "game": "战斗版本验收杯",
+          "mechanics": "review",
+          "variant": "combat",
+          "link": "#labs/lab-042",
+          "lessonLinks": 4,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "role": "关卡策划",
+      "stages": [
+        {
+          "id": "lab-043",
+          "module": "关卡预制作",
+          "game": "勘测员的白盒立项",
+          "mechanics": "plan",
+          "variant": "levelbrief",
+          "link": "#labs/lab-043",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-044",
+          "module": "纸面布局和流程",
+          "game": "港区纸面拼图",
+          "mechanics": "grid",
+          "variant": "layout",
+          "link": "#labs/lab-044",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-045",
+          "module": "空间尺度与白盒",
+          "game": "尺度白盒试车",
+          "mechanics": "grid",
+          "variant": "scale",
+          "link": "#labs/lab-045",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-046",
+          "module": "空间阅读与引导",
+          "game": "看见灯塔了吗",
+          "mechanics": "grid",
+          "variant": "wayfinding",
+          "link": "#labs/lab-046",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-047",
+          "module": "遭遇设计",
+          "game": "巡逻仓库遭遇工坊",
+          "mechanics": "grid",
+          "variant": "encounter",
+          "link": "#labs/lab-047",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-048",
+          "module": "谜题与任务",
+          "game": "门锁谜题岛",
+          "mechanics": "grid",
+          "variant": "puzzle",
+          "link": "#labs/lab-048",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-049",
+          "module": "脚本与演出",
+          "game": "升桥脚本排演",
+          "mechanics": "fsm",
+          "variant": "bridge",
+          "link": "#labs/lab-049",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-050",
+          "module": "用户试玩迭代",
+          "game": "匿名走图研究室",
+          "mechanics": "ab",
+          "variant": "level",
+          "link": "#labs/lab-050",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-051",
+          "module": "美术协同和性能",
+          "game": "灰盒转美术交接战",
+          "mechanics": "grid",
+          "variant": "artpass",
+          "link": "#labs/lab-051",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-052",
+          "module": "白盒交付和作品集",
+          "game": "垂直切片验收日",
+          "mechanics": "review",
+          "variant": "level",
+          "link": "#labs/lab-052",
+          "lessonLinks": 4,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "role": "玩法策划",
+      "stages": [
+        {
+          "id": "lab-053",
+          "module": "体验假设",
+          "game": "体验假设捕手",
+          "mechanics": "ab",
+          "variant": "experience",
+          "link": "#labs/lab-053",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-054",
+          "module": "核心循环",
+          "game": "回收站循环游戏",
+          "mechanics": "flow",
+          "variant": "coreloop",
+          "link": "#labs/lab-054",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-055",
+          "module": "规则与策略",
+          "game": "同规则不同策略",
+          "mechanics": "balance",
+          "variant": "strategy",
+          "link": "#labs/lab-055",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-056",
+          "module": "纸面原型",
+          "game": "纸片原型设计赛",
+          "mechanics": "grid",
+          "variant": "paper",
+          "link": "#labs/lab-056",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-057",
+          "module": "数字原型",
+          "game": "十分钟机制数字化",
+          "mechanics": "graph",
+          "variant": "digital",
+          "link": "#labs/lab-057",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-058",
+          "module": "玩法变体",
+          "game": "玩法变体生存局",
+          "mechanics": "balance",
+          "variant": "variant",
+          "link": "#labs/lab-058",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-059",
+          "module": "可玩性验证",
+          "game": "真实新手试玩挑战",
+          "mechanics": "ab",
+          "variant": "playtest",
+          "link": "#labs/lab-059",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-060",
+          "module": "交付与复盘",
+          "game": "设计案发布评审",
+          "mechanics": "review",
+          "variant": "gameplay",
+          "link": "#labs/lab-060",
+          "lessonLinks": 4,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "role": "任务策划",
+      "stages": [
+        {
+          "id": "lab-061",
+          "module": "需求与任务结构",
+          "game": "救援任务派发中心",
+          "mechanics": "graph",
+          "variant": "questtree",
+          "link": "#labs/lab-061",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-062",
+          "module": "任务状态",
+          "game": "任务状态漏洞猎手",
+          "mechanics": "fsm",
+          "variant": "quest",
+          "link": "#labs/lab-062",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-063",
+          "module": "剧情和交互",
+          "game": "对话交互排练场",
+          "mechanics": "fsm",
+          "variant": "dialogue",
+          "link": "#labs/lab-063",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-064",
+          "module": "脚本实现",
+          "game": "脚本联调闸门",
+          "mechanics": "graph",
+          "variant": "questscript",
+          "link": "#labs/lab-064",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-065",
+          "module": "多分支任务",
+          "game": "分支救援命运图",
+          "mechanics": "fsm",
+          "variant": "branch",
+          "link": "#labs/lab-065",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-066",
+          "module": "验收与交付",
+          "game": "任务版本验收台",
+          "mechanics": "review",
+          "variant": "quest",
+          "link": "#labs/lab-066",
+          "lessonLinks": 4,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "role": "剧情/文案策划",
+      "stages": [
+        {
+          "id": "lab-067",
+          "module": "世界与角色",
+          "game": "雾港角色档案馆",
+          "mechanics": "plan",
+          "variant": "character",
+          "link": "#labs/lab-067",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-068",
+          "module": "叙事结构与节拍",
+          "game": "叙事节拍编排器",
+          "mechanics": "timeline",
+          "variant": "beats",
+          "link": "#labs/lab-068",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-069",
+          "module": "游戏文本与对白",
+          "game": "对白长度与情绪演练",
+          "mechanics": "ui",
+          "variant": "dialogue",
+          "link": "#labs/lab-069",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-070",
+          "module": "分支互动",
+          "game": "选择后果剧场",
+          "mechanics": "fsm",
+          "variant": "narrative",
+          "link": "#labs/lab-070",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-071",
+          "module": "任务和制作协同",
+          "game": "叙事生产协作桌",
+          "mechanics": "schedule",
+          "variant": "narrative",
+          "link": "#labs/lab-071",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-072",
+          "module": "作品与复盘",
+          "game": "可玩故事评审",
+          "mechanics": "review",
+          "variant": "narrative",
+          "link": "#labs/lab-072",
+          "lessonLinks": 4,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "role": "技术策划",
+      "stages": [
+        {
+          "id": "lab-073",
+          "module": "策划技术接口",
+          "game": "策划接口契约挑战",
+          "mechanics": "graph",
+          "variant": "contract",
+          "link": "#labs/lab-073",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-074",
+          "module": "脚本基础",
+          "game": "脚本积木救援",
+          "mechanics": "graph",
+          "variant": "script",
+          "link": "#labs/lab-074",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-075",
+          "module": "引擎逻辑",
+          "game": "组件事件连线房",
+          "mechanics": "graph",
+          "variant": "components",
+          "link": "#labs/lab-075",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-076",
+          "module": "数据驱动",
+          "game": "配置表破坏试验",
+          "mechanics": "inspect",
+          "variant": "config",
+          "link": "#labs/lab-076",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-077",
+          "module": "任务脚本与关卡",
+          "game": "可扩展任务脚本",
+          "mechanics": "fsm",
+          "variant": "questscript",
+          "link": "#labs/lab-077",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-078",
+          "module": "编辑器工具",
+          "game": "批量工具小工厂",
+          "mechanics": "inspect",
+          "variant": "batch",
+          "link": "#labs/lab-078",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-079",
+          "module": "可扩展性",
+          "game": "模块兼容性竞赛",
+          "mechanics": "graph",
+          "variant": "extension",
+          "link": "#labs/lab-079",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-080",
+          "module": "工具链协同",
+          "game": "多岗位工具链交接",
+          "mechanics": "schedule",
+          "variant": "tools",
+          "link": "#labs/lab-080",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-081",
+          "module": "异常与性能",
+          "game": "性能与异常诊断所",
+          "mechanics": "performance",
+          "variant": "tech",
+          "link": "#labs/lab-081",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-082",
+          "module": "交付与演示",
+          "game": "技术策划作品集验收",
+          "mechanics": "review",
+          "variant": "tech",
+          "link": "#labs/lab-082",
+          "lessonLinks": 4,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "role": "角色原画",
+      "stages": [
+        {
+          "id": "lab-083",
+          "module": "视觉定位",
+          "game": "角色委托单",
+          "mechanics": "visual",
+          "variant": "reference",
+          "link": "#labs/lab-083",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-084",
+          "module": "剪影设计",
+          "game": "远距剪影识别赛",
+          "mechanics": "visual",
+          "variant": "silhouette",
+          "link": "#labs/lab-084",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-085",
+          "module": "人体与结构",
+          "game": "结构拼装检验",
+          "mechanics": "rig",
+          "variant": "proportion",
+          "link": "#labs/lab-085",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-086",
+          "module": "服饰与职业",
+          "game": "职业装备设计师",
+          "mechanics": "visual",
+          "variant": "outfit",
+          "link": "#labs/lab-086",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-087",
+          "module": "风格一致性",
+          "game": "阵营风格守门人",
+          "mechanics": "visual",
+          "variant": "faction",
+          "link": "#labs/lab-087",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-088",
+          "module": "制作可行性",
+          "game": "下游可制作评审",
+          "mechanics": "inspect",
+          "variant": "artbrief",
+          "link": "#labs/lab-088",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-089",
+          "module": "色彩与材质",
+          "game": "角色配色材料赛",
+          "mechanics": "visual",
+          "variant": "palette",
+          "link": "#labs/lab-089",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-090",
+          "module": "面部与细节",
+          "game": "表情与细节传达",
+          "mechanics": "visual",
+          "variant": "expression",
+          "link": "#labs/lab-090",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-091",
+          "module": "三视图",
+          "game": "三视对齐闯关",
+          "mechanics": "visual",
+          "variant": "orthographic",
+          "link": "#labs/lab-091",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-092",
+          "module": "作品集",
+          "game": "概念美术作品集评审",
+          "mechanics": "review",
+          "variant": "concept",
+          "link": "#labs/lab-092",
+          "lessonLinks": 4,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "role": "场景原画",
+      "stages": [
+        {
+          "id": "lab-093",
+          "module": "主题与情绪",
+          "game": "港区氛围建构",
+          "mechanics": "visual",
+          "variant": "mood",
+          "link": "#labs/lab-093",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-094",
+          "module": "空间规划",
+          "game": "功能空间铺排",
+          "mechanics": "grid",
+          "variant": "spaces",
+          "link": "#labs/lab-094",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-095",
+          "module": "透视与构图",
+          "game": "画框构图挑战",
+          "mechanics": "camera",
+          "variant": "composition",
+          "link": "#labs/lab-095",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-096",
+          "module": "灰模辅助",
+          "game": "灰模到概念接力",
+          "mechanics": "camera",
+          "variant": "blockout",
+          "link": "#labs/lab-096",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-097",
+          "module": "视觉叙事",
+          "game": "环境故事侦探",
+          "mechanics": "grid",
+          "variant": "story",
+          "link": "#labs/lab-097",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-098",
+          "module": "明暗分组",
+          "game": "黑白明暗关卡",
+          "mechanics": "visual",
+          "variant": "value",
+          "link": "#labs/lab-098",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-099",
+          "module": "色彩和光影",
+          "game": "时间天气配色局",
+          "mechanics": "visual",
+          "variant": "weather",
+          "link": "#labs/lab-099",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-100",
+          "module": "建筑与环境细节",
+          "game": "模块建筑拼砌员",
+          "mechanics": "grid",
+          "variant": "architecture",
+          "link": "#labs/lab-100",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-101",
+          "module": "引擎可行性",
+          "game": "从画稿到引擎验收",
+          "mechanics": "inspect",
+          "variant": "artpass",
+          "link": "#labs/lab-101",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-102",
+          "module": "作品集",
+          "game": "环境概念展厅评审",
+          "mechanics": "review",
+          "variant": "environment",
+          "link": "#labs/lab-102",
+          "lessonLinks": 4,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "role": "3D角色",
+      "stages": [
+        {
+          "id": "lab-103",
+          "module": "资产定位",
+          "game": "角色资产规格竞拍",
+          "mechanics": "plan",
+          "variant": "characterbudget",
+          "link": "#labs/lab-103",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-104",
+          "module": "基础体块",
+          "game": "体块建模拼搭",
+          "mechanics": "visual",
+          "variant": "blockshape",
+          "link": "#labs/lab-104",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-105",
+          "module": "高模雕刻",
+          "game": "雕刻主次形修炼",
+          "mechanics": "mesh",
+          "variant": "sculpt",
+          "link": "#labs/lab-105",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-106",
+          "module": "头发与配件",
+          "game": "发片与配件排布",
+          "mechanics": "visual",
+          "variant": "hair",
+          "link": "#labs/lab-106",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-107",
+          "module": "低模拓扑",
+          "game": "拓扑线路医生",
+          "mechanics": "mesh",
+          "variant": "topology",
+          "link": "#labs/lab-107",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-108",
+          "module": "骨骼变形检查",
+          "game": "关节变形闯关",
+          "mechanics": "mesh",
+          "variant": "deform",
+          "link": "#labs/lab-108",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-109",
+          "module": "UV展开",
+          "game": "UV贴图拼图",
+          "mechanics": "uv",
+          "variant": "character",
+          "link": "#labs/lab-109",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-110",
+          "module": "烘焙",
+          "game": "烘焙缺陷侦探",
+          "mechanics": "inspect",
+          "variant": "bake",
+          "link": "#labs/lab-110",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-111",
+          "module": "PBR材质",
+          "game": "PBR材质工坊",
+          "mechanics": "visual",
+          "variant": "pbr",
+          "link": "#labs/lab-111",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-112",
+          "module": "引擎导入",
+          "game": "引擎导入闸门",
+          "mechanics": "inspect",
+          "variant": "import",
+          "link": "#labs/lab-112",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-113",
+          "module": "资产质量与性能",
+          "game": "角色LOD预算赛",
+          "mechanics": "performance",
+          "variant": "character",
+          "link": "#labs/lab-113",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-114",
+          "module": "呈现与交付",
+          "game": "角色交付审核官",
+          "mechanics": "review",
+          "variant": "character",
+          "link": "#labs/lab-114",
+          "lessonLinks": 4,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "role": "3D场景/道具",
+      "stages": [
+        {
+          "id": "lab-115",
+          "module": "场景规格",
+          "game": "道具尺寸检验站",
+          "mechanics": "grid",
+          "variant": "metric",
+          "link": "#labs/lab-115",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-116",
+          "module": "模块拆分",
+          "game": "模块建筑拼装赛",
+          "mechanics": "grid",
+          "variant": "module",
+          "link": "#labs/lab-116",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-117",
+          "module": "高低模",
+          "game": "高低模预算擂台",
+          "mechanics": "mesh",
+          "variant": "lowpoly",
+          "link": "#labs/lab-117",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-118",
+          "module": "UV与贴图",
+          "game": "UV图集装箱",
+          "mechanics": "uv",
+          "variant": "props",
+          "link": "#labs/lab-118",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-119",
+          "module": "材质设计",
+          "game": "港区材质套装",
+          "mechanics": "visual",
+          "variant": "material",
+          "link": "#labs/lab-119",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-120",
+          "module": "组装场景",
+          "game": "场景模块组装与验收",
+          "mechanics": "grid",
+          "variant": "assembly",
+          "link": "#labs/lab-120",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-121",
+          "module": "场景细节",
+          "game": "有限细节布置",
+          "mechanics": "visual",
+          "variant": "detail",
+          "link": "#labs/lab-121",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-122",
+          "module": "LOD与碰撞",
+          "game": "LOD与碰撞过闸",
+          "mechanics": "performance",
+          "variant": "collision",
+          "link": "#labs/lab-122",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-123",
+          "module": "优化与规范",
+          "game": "实例复用性能诊所",
+          "mechanics": "performance",
+          "variant": "instancing",
+          "link": "#labs/lab-123",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-124",
+          "module": "交付与作品",
+          "game": "环境资源交付站",
+          "mechanics": "review",
+          "variant": "props",
+          "link": "#labs/lab-124",
+          "lessonLinks": 4,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "role": "地编",
+      "stages": [
+        {
+          "id": "lab-125",
+          "module": "场景目标与动线",
+          "game": "港区路线总图",
+          "mechanics": "grid",
+          "variant": "route",
+          "link": "#labs/lab-125",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-126",
+          "module": "地形搭建",
+          "game": "地形雕塑与通行",
+          "mechanics": "grid",
+          "variant": "terrain",
+          "link": "#labs/lab-126",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-127",
+          "module": "模块化场景",
+          "game": "模块化港街拼图",
+          "mechanics": "grid",
+          "variant": "modular",
+          "link": "#labs/lab-127",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-128",
+          "module": "兴趣点与叙事",
+          "game": "POI故事寻宝",
+          "mechanics": "grid",
+          "variant": "poi",
+          "link": "#labs/lab-128",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-129",
+          "module": "碰撞导航",
+          "game": "NavMesh修补员",
+          "mechanics": "grid",
+          "variant": "nav",
+          "link": "#labs/lab-129",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-130",
+          "module": "植被与自然",
+          "game": "生态分布经营台",
+          "mechanics": "grid",
+          "variant": "vegetation",
+          "link": "#labs/lab-130",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-131",
+          "module": "材质与色彩",
+          "game": "地表材料调度",
+          "mechanics": "visual",
+          "variant": "ground",
+          "link": "#labs/lab-131",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-132",
+          "module": "光照配合",
+          "game": "环境光照协同赛",
+          "mechanics": "grid",
+          "variant": "lighting",
+          "link": "#labs/lab-132",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-133",
+          "module": "性能",
+          "game": "开放区性能调度",
+          "mechanics": "performance",
+          "variant": "world",
+          "link": "#labs/lab-133",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-134",
+          "module": "作品交付",
+          "game": "可玩场景交付评审",
+          "mechanics": "review",
+          "variant": "landscape",
+          "link": "#labs/lab-134",
+          "lessonLinks": 4,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "role": "灯光",
+      "stages": [
+        {
+          "id": "lab-135",
+          "module": "光照参考",
+          "game": "镜头照明brief",
+          "mechanics": "visual",
+          "variant": "lightbrief",
+          "link": "#labs/lab-135",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-136",
+          "module": "曝光与色温",
+          "game": "固定曝光实验室",
+          "mechanics": "visual",
+          "variant": "exposure",
+          "link": "#labs/lab-136",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-137",
+          "module": "灯位和轮廓",
+          "game": "轮廓光三点挑战",
+          "mechanics": "visual",
+          "variant": "threepoint",
+          "link": "#labs/lab-137",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-138",
+          "module": "空间场景",
+          "game": "仓库空间布光",
+          "mechanics": "grid",
+          "variant": "lightwalk",
+          "link": "#labs/lab-138",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-139",
+          "module": "实时渲染",
+          "game": "渲染与材质诊断",
+          "mechanics": "visual",
+          "variant": "render",
+          "link": "#labs/lab-139",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-140",
+          "module": "氛围与后期",
+          "game": "时段气氛调色",
+          "mechanics": "visual",
+          "variant": "grade",
+          "link": "#labs/lab-140",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-141",
+          "module": "性能优化",
+          "game": "实时灯光帧预算",
+          "mechanics": "performance",
+          "variant": "lighting",
+          "link": "#labs/lab-141",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-142",
+          "module": "交付",
+          "game": "灯光交付评审",
+          "mechanics": "review",
+          "variant": "light",
+          "link": "#labs/lab-142",
+          "lessonLinks": 4,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "role": "绑定",
+      "stages": [
+        {
+          "id": "lab-143",
+          "module": "骨骼规划",
+          "game": "骨架架构搭建",
+          "mechanics": "rig",
+          "variant": "skeleton",
+          "link": "#labs/lab-143",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-144",
+          "module": "FK与IK",
+          "game": "FK与IK救援机械臂",
+          "mechanics": "rig",
+          "variant": "ik",
+          "link": "#labs/lab-144",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-145",
+          "module": "控制器与约束",
+          "game": "控制器约束挑战",
+          "mechanics": "rig",
+          "variant": "constraint",
+          "link": "#labs/lab-145",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-146",
+          "module": "蒙皮权重",
+          "game": "权重涂绘修复赛",
+          "mechanics": "mesh",
+          "variant": "weight",
+          "link": "#labs/lab-146",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-147",
+          "module": "变形测试",
+          "game": "极限姿态压力测试",
+          "mechanics": "rig",
+          "variant": "pose",
+          "link": "#labs/lab-147",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-148",
+          "module": "面部与辅助",
+          "game": "表情控制混合挑战",
+          "mechanics": "visual",
+          "variant": "face",
+          "link": "#labs/lab-148",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-149",
+          "module": "自动化入门",
+          "game": "骨骼命名自动化",
+          "mechanics": "inspect",
+          "variant": "rename",
+          "link": "#labs/lab-149",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-150",
+          "module": "引擎导出",
+          "game": "导出轴向与重定向",
+          "mechanics": "rig",
+          "variant": "retarget",
+          "link": "#labs/lab-150",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-151",
+          "module": "验收和维护",
+          "game": "绑定回归评审",
+          "mechanics": "test",
+          "variant": "rig",
+          "link": "#labs/lab-151",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-152",
+          "module": "交付",
+          "game": "可用Rig接力",
+          "mechanics": "review",
+          "variant": "rig",
+          "link": "#labs/lab-152",
+          "lessonLinks": 4,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "role": "动画",
+      "stages": [
+        {
+          "id": "lab-153",
+          "module": "动作参考",
+          "game": "动作参考节拍捕捉",
+          "mechanics": "timeline",
+          "variant": "reference",
+          "link": "#labs/lab-153",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-154",
+          "module": "身体力学",
+          "game": "重心与支撑训练",
+          "mechanics": "rig",
+          "variant": "balance",
+          "link": "#labs/lab-154",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-155",
+          "module": "时序曲线",
+          "game": "运动曲线作曲",
+          "mechanics": "timeline",
+          "variant": "curve",
+          "link": "#labs/lab-155",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-156",
+          "module": "角色表演",
+          "game": "角色表演导演",
+          "mechanics": "timeline",
+          "variant": "acting",
+          "link": "#labs/lab-156",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-157",
+          "module": "移动循环",
+          "game": "步态循环赛",
+          "mechanics": "motion",
+          "variant": "gait",
+          "link": "#labs/lab-157",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-158",
+          "module": "战斗动作",
+          "game": "攻击动作同步关卡",
+          "mechanics": "combat",
+          "variant": "animation",
+          "link": "#labs/lab-158",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-159",
+          "module": "过渡与混合",
+          "game": "状态混合实验室",
+          "mechanics": "fsm",
+          "variant": "blend",
+          "link": "#labs/lab-159",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-160",
+          "module": "动画实现",
+          "game": "引擎动画联调",
+          "mechanics": "graph",
+          "variant": "anim",
+          "link": "#labs/lab-160",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-161",
+          "module": "优化与质量",
+          "game": "动画资源优化站",
+          "mechanics": "performance",
+          "variant": "anim",
+          "link": "#labs/lab-161",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-162",
+          "module": "作品集",
+          "game": "动作作品评审",
+          "mechanics": "review",
+          "variant": "anim",
+          "link": "#labs/lab-162",
+          "lessonLinks": 4,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "role": "特效",
+      "stages": [
+        {
+          "id": "lab-163",
+          "module": "战斗信息",
+          "game": "技能预警识别赛",
+          "mechanics": "combat",
+          "variant": "warning",
+          "link": "#labs/lab-163",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-164",
+          "module": "形状与剪影",
+          "game": "形状语言粒子拼搭",
+          "mechanics": "visual",
+          "variant": "vfxshape",
+          "link": "#labs/lab-164",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-165",
+          "module": "材质和贴图",
+          "game": "材质贴图特效板",
+          "mechanics": "particle",
+          "variant": "material",
+          "link": "#labs/lab-165",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-166",
+          "module": "粒子系统",
+          "game": "粒子发射工坊",
+          "mechanics": "particle",
+          "variant": "emit",
+          "link": "#labs/lab-166",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-167",
+          "module": "时序与层次",
+          "game": "多层特效时间轴",
+          "mechanics": "timeline",
+          "variant": "vfx",
+          "link": "#labs/lab-167",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-168",
+          "module": "引擎触发",
+          "game": "引擎触发与回收",
+          "mechanics": "graph",
+          "variant": "vfx",
+          "link": "#labs/lab-168",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-169",
+          "module": "风格与变体",
+          "game": "元素变体工厂",
+          "mechanics": "particle",
+          "variant": "variants",
+          "link": "#labs/lab-169",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-170",
+          "module": "性能",
+          "game": "粒子爆发压力赛",
+          "mechanics": "performance",
+          "variant": "vfx",
+          "link": "#labs/lab-170",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-171",
+          "module": "协作和规范",
+          "game": "特效协作预检",
+          "mechanics": "inspect",
+          "variant": "vfx",
+          "link": "#labs/lab-171",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-172",
+          "module": "作品集",
+          "game": "技能视效交付评审",
+          "mechanics": "review",
+          "variant": "vfx",
+          "link": "#labs/lab-172",
+          "lessonLinks": 4,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "role": "游戏UI/UX",
+      "stages": [
+        {
+          "id": "lab-173",
+          "module": "用户任务",
+          "game": "玩家任务抢救站",
+          "mechanics": "plan",
+          "variant": "usertasks",
+          "link": "#labs/lab-173",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-174",
+          "module": "信息架构",
+          "game": "信息架构导航迷宫",
+          "mechanics": "ui",
+          "variant": "nav",
+          "link": "#labs/lab-174",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-175",
+          "module": "线框和流程",
+          "game": "灰线框交互工坊",
+          "mechanics": "ui",
+          "variant": "wireframe",
+          "link": "#labs/lab-175",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-176",
+          "module": "原型测试",
+          "game": "无提示A/B测试",
+          "mechanics": "ab",
+          "variant": "ui",
+          "link": "#labs/lab-176",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-177",
+          "module": "视觉规范",
+          "game": "组件风格与无障碍检查",
+          "mechanics": "ui",
+          "variant": "access",
+          "link": "#labs/lab-177",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-178",
+          "module": "组件和状态",
+          "game": "UI状态组件闯关",
+          "mechanics": "ui",
+          "variant": "states",
+          "link": "#labs/lab-178",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-179",
+          "module": "引擎适配",
+          "game": "多端适配挑战",
+          "mechanics": "ui",
+          "variant": "responsive",
+          "link": "#labs/lab-179",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-180",
+          "module": "作品集",
+          "game": "UI/UX作品集验收",
+          "mechanics": "review",
+          "variant": "ui",
+          "link": "#labs/lab-180",
+          "lessonLinks": 4,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "role": "技术美术",
+      "stages": [
+        {
+          "id": "lab-181",
+          "module": "实时渲染流程",
+          "game": "实时渲染传送带",
+          "mechanics": "graph",
+          "variant": "render",
+          "link": "#labs/lab-181",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-182",
+          "module": "图形数学",
+          "game": "图形坐标与矩阵谜题",
+          "mechanics": "graph",
+          "variant": "matrix",
+          "link": "#labs/lab-182",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-183",
+          "module": "PBR和材质",
+          "game": "PBR光照科学实验",
+          "mechanics": "visual",
+          "variant": "pbr",
+          "link": "#labs/lab-183",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-184",
+          "module": "Shader基础",
+          "game": "Shader节点电路",
+          "mechanics": "graph",
+          "variant": "shader",
+          "link": "#labs/lab-184",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-185",
+          "module": "风格化表现",
+          "game": "风格化表现挑战",
+          "mechanics": "visual",
+          "variant": "stylized",
+          "link": "#labs/lab-185",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-186",
+          "module": "引擎导入管线",
+          "game": "资源导入流水线",
+          "mechanics": "inspect",
+          "variant": "assetpipeline",
+          "link": "#labs/lab-186",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-187",
+          "module": "资源预算",
+          "game": "资源预算调优赛",
+          "mechanics": "performance",
+          "variant": "budget",
+          "link": "#labs/lab-187",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-188",
+          "module": "脚本工具",
+          "game": "脚本批处理工具赛",
+          "mechanics": "inspect",
+          "variant": "batch",
+          "link": "#labs/lab-188",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-189",
+          "module": "渲染诊断",
+          "game": "帧时间侦探",
+          "mechanics": "performance",
+          "variant": "profile",
+          "link": "#labs/lab-189",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-190",
+          "module": "特效与动画协同",
+          "game": "动画与特效契约联调",
+          "mechanics": "graph",
+          "variant": "animvfx",
+          "link": "#labs/lab-190",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-191",
+          "module": "工具可用性",
+          "game": "工具用户体验试用",
+          "mechanics": "ui",
+          "variant": "tool",
+          "link": "#labs/lab-191",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-192",
+          "module": "交付与复盘",
+          "game": "TA技术小样交付评审",
+          "mechanics": "review",
+          "variant": "ta",
+          "link": "#labs/lab-192",
+          "lessonLinks": 4,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "role": "客户端开发",
+      "stages": [
+        {
+          "id": "lab-193",
+          "module": "项目与C++/C#基础",
+          "game": "最小工程修复赛",
+          "mechanics": "graph",
+          "variant": "code",
+          "link": "#labs/lab-193",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-194",
+          "module": "面向对象与数据结构",
+          "game": "对象生命周期追踪局",
+          "mechanics": "graph",
+          "variant": "objects",
+          "link": "#labs/lab-194",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-195",
+          "module": "游戏循环与时间",
+          "game": "掉帧运动修复挑战",
+          "mechanics": "motion",
+          "variant": "delta",
+          "link": "#labs/lab-195",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-196",
+          "module": "输入和移动",
+          "game": "输入设备3C联调",
+          "mechanics": "motion",
+          "variant": "input",
+          "link": "#labs/lab-196",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-197",
+          "module": "状态和技能",
+          "game": "技能状态机修复",
+          "mechanics": "fsm",
+          "variant": "skill",
+          "link": "#labs/lab-197",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-198",
+          "module": "AI和逻辑",
+          "game": "AI感知与路径调试",
+          "mechanics": "grid",
+          "variant": "ai",
+          "link": "#labs/lab-198",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-199",
+          "module": "UI和数据",
+          "game": "数据驱动UI连线员",
+          "mechanics": "ui",
+          "variant": "binding",
+          "link": "#labs/lab-199",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-200",
+          "module": "资源加载",
+          "game": "资源加载救急局",
+          "mechanics": "inspect",
+          "variant": "loading",
+          "link": "#labs/lab-200",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-201",
+          "module": "网络基础",
+          "game": "双端同步跑动赛",
+          "mechanics": "network",
+          "variant": "client",
+          "link": "#labs/lab-201",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-202",
+          "module": "内存与性能",
+          "game": "内存与帧耗诊断屋",
+          "mechanics": "performance",
+          "variant": "memory",
+          "link": "#labs/lab-202",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-203",
+          "module": "工程化与回归",
+          "game": "构建回归闸门",
+          "mechanics": "graph",
+          "variant": "ci",
+          "link": "#labs/lab-203",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-204",
+          "module": "技术答辩",
+          "game": "技术答辩接管挑战",
+          "mechanics": "review",
+          "variant": "client",
+          "link": "#labs/lab-204",
+          "lessonLinks": 4,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "role": "服务端开发",
+      "stages": [
+        {
+          "id": "lab-205",
+          "module": "语言与服务基础",
+          "game": "请求契约服务大厅",
+          "mechanics": "inspect",
+          "variant": "request",
+          "link": "#labs/lab-205",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-206",
+          "module": "网络通信",
+          "game": "协议传输调度赛",
+          "mechanics": "network",
+          "variant": "protocol",
+          "link": "#labs/lab-206",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-207",
+          "module": "并发控制",
+          "game": "并发库存争抢局",
+          "mechanics": "transaction",
+          "variant": "inventory",
+          "link": "#labs/lab-207",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-208",
+          "module": "数据库",
+          "game": "虚拟玩家数据库任务",
+          "mechanics": "data",
+          "variant": "database",
+          "link": "#labs/lab-208",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-209",
+          "module": "游戏会话",
+          "game": "房间生命周期联机局",
+          "mechanics": "fsm",
+          "variant": "room",
+          "link": "#labs/lab-209",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-210",
+          "module": "权威状态与同步",
+          "game": "权威状态防作弊对照",
+          "mechanics": "network",
+          "variant": "authority",
+          "link": "#labs/lab-210",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-211",
+          "module": "匹配与排行",
+          "game": "匹配与排行策略局",
+          "mechanics": "match",
+          "variant": "rank",
+          "link": "#labs/lab-211",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-212",
+          "module": "安全与输入验证",
+          "game": "服务输入防护闸门",
+          "mechanics": "inspect",
+          "variant": "security",
+          "link": "#labs/lab-212",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-213",
+          "module": "部署与监控",
+          "game": "部署监控轮值",
+          "mechanics": "risk",
+          "variant": "deploy",
+          "link": "#labs/lab-213",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-214",
+          "module": "负载和性能",
+          "game": "并发负载压力调度",
+          "mechanics": "network",
+          "variant": "load",
+          "link": "#labs/lab-214",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-215",
+          "module": "端到端联调",
+          "game": "端到端容错接力",
+          "mechanics": "transaction",
+          "variant": "e2e",
+          "link": "#labs/lab-215",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-216",
+          "module": "交付与答辩",
+          "game": "服务架构验收答辩",
+          "mechanics": "review",
+          "variant": "server",
+          "link": "#labs/lab-216",
+          "lessonLinks": 4,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "role": "引擎/工具开发",
+      "stages": [
+        {
+          "id": "lab-217",
+          "module": "C++工程基础",
+          "game": "工程诊断维修台",
+          "mechanics": "graph",
+          "variant": "cpp",
+          "link": "#labs/lab-217",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-218",
+          "module": "构建与CI",
+          "game": "持续集成管道闯关",
+          "mechanics": "graph",
+          "variant": "ci",
+          "link": "#labs/lab-218",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-219",
+          "module": "游戏引擎架构",
+          "game": "引擎子系统架构拼图",
+          "mechanics": "graph",
+          "variant": "engine",
+          "link": "#labs/lab-219",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-220",
+          "module": "图形数学",
+          "game": "坐标管线解谜",
+          "mechanics": "graph",
+          "variant": "matrix",
+          "link": "#labs/lab-220",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-221",
+          "module": "渲染基础",
+          "game": "渲染流水线排序战",
+          "mechanics": "graph",
+          "variant": "raster",
+          "link": "#labs/lab-221",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-222",
+          "module": "引擎扩展",
+          "game": "插件契约挑战",
+          "mechanics": "graph",
+          "variant": "plugin",
+          "link": "#labs/lab-222",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-223",
+          "module": "数据与资产管线",
+          "game": "资产转换与校验机",
+          "mechanics": "inspect",
+          "variant": "assetpipeline",
+          "link": "#labs/lab-223",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-224",
+          "module": "编辑器工具",
+          "game": "编辑器效率挑战",
+          "mechanics": "ui",
+          "variant": "editor",
+          "link": "#labs/lab-224",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-225",
+          "module": "程序化生产",
+          "game": "程序化内容约束赛",
+          "mechanics": "grid",
+          "variant": "pcg",
+          "link": "#labs/lab-225",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-226",
+          "module": "性能诊断",
+          "game": "帧标记定位竞赛",
+          "mechanics": "performance",
+          "variant": "profile",
+          "link": "#labs/lab-226",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-227",
+          "module": "兼容性和维护",
+          "game": "兼容版本矩阵",
+          "mechanics": "inspect",
+          "variant": "compat",
+          "link": "#labs/lab-227",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-228",
+          "module": "项目交付",
+          "game": "工具产物复现评审",
+          "mechanics": "review",
+          "variant": "engine",
+          "link": "#labs/lab-228",
+          "lessonLinks": 4,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "role": "QA测试",
+      "stages": [
+        {
+          "id": "lab-229",
+          "module": "需求与风险",
+          "game": "风险矩阵值班室",
+          "mechanics": "risk",
+          "variant": "qa",
+          "link": "#labs/lab-229",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-230",
+          "module": "用例设计",
+          "game": "边界用例挑战",
+          "mechanics": "test",
+          "variant": "cases",
+          "link": "#labs/lab-230",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-231",
+          "module": "缺陷复现",
+          "game": "复现Bug侦探局",
+          "mechanics": "test",
+          "variant": "bug",
+          "link": "#labs/lab-231",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-232",
+          "module": "回归与版本",
+          "game": "回归版本闸门",
+          "mechanics": "test",
+          "variant": "regression",
+          "link": "#labs/lab-232",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-233",
+          "module": "自动化入门",
+          "game": "自动化任务积木",
+          "mechanics": "graph",
+          "variant": "automation",
+          "link": "#labs/lab-233",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-234",
+          "module": "质量评审",
+          "game": "候选发布质量审查",
+          "mechanics": "review",
+          "variant": "qa",
+          "link": "#labs/lab-234",
+          "lessonLinks": 4,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "role": "游戏音频",
+      "stages": [
+        {
+          "id": "lab-235",
+          "module": "声音定位",
+          "game": "声音体验导演",
+          "mechanics": "audio",
+          "variant": "brief",
+          "link": "#labs/lab-235",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-236",
+          "module": "采集与剪辑",
+          "game": "采样剪辑手术室",
+          "mechanics": "audio",
+          "variant": "edit",
+          "link": "#labs/lab-236",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-237",
+          "module": "反馈音效",
+          "game": "互动反馈音色赛",
+          "mechanics": "audio",
+          "variant": "feedback",
+          "link": "#labs/lab-237",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-238",
+          "module": "混音与空间",
+          "game": "空间混音迷宫",
+          "mechanics": "audio",
+          "variant": "spatial",
+          "link": "#labs/lab-238",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-239",
+          "module": "音乐与循环",
+          "game": "互动音乐层切换",
+          "mechanics": "audio",
+          "variant": "music",
+          "link": "#labs/lab-239",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-240",
+          "module": "中间件事件",
+          "game": "中间件事件构建",
+          "mechanics": "graph",
+          "variant": "audioevent",
+          "link": "#labs/lab-240",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-241",
+          "module": "引擎集成",
+          "game": "引擎音频联调",
+          "mechanics": "audio",
+          "variant": "integration",
+          "link": "#labs/lab-241",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-242",
+          "module": "听感与交付",
+          "game": "听感与资产交付",
+          "mechanics": "review",
+          "variant": "audio",
+          "link": "#labs/lab-242",
+          "lessonLinks": 4,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "role": "CG/过场动画",
+      "stages": [
+        {
+          "id": "lab-243",
+          "module": "剧本与目标",
+          "game": "过场叙事取舍局",
+          "mechanics": "plan",
+          "variant": "cinematic",
+          "link": "#labs/lab-243",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-244",
+          "module": "分镜",
+          "game": "分镜接力拼图",
+          "mechanics": "camera",
+          "variant": "storyboard",
+          "link": "#labs/lab-244",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-245",
+          "module": "Animatic",
+          "game": "Animatic时长竞赛",
+          "mechanics": "timeline",
+          "variant": "animatic",
+          "link": "#labs/lab-245",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-246",
+          "module": "场景与机位",
+          "game": "灰盒机位布置器",
+          "mechanics": "camera",
+          "variant": "shots",
+          "link": "#labs/lab-246",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-247",
+          "module": "角色表演",
+          "game": "角色演出导演",
+          "mechanics": "timeline",
+          "variant": "performance",
+          "link": "#labs/lab-247",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-248",
+          "module": "镜头动画",
+          "game": "镜头关键帧赛",
+          "mechanics": "timeline",
+          "variant": "camera",
+          "link": "#labs/lab-248",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-249",
+          "module": "灯光和材质",
+          "game": "镜头灯光连续性",
+          "mechanics": "visual",
+          "variant": "continuity",
+          "link": "#labs/lab-249",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-250",
+          "module": "剪辑与音频",
+          "game": "剪辑与音画同步",
+          "mechanics": "audio",
+          "variant": "sync",
+          "link": "#labs/lab-250",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-251",
+          "module": "实时渲染与性能",
+          "game": "实时过场预算台",
+          "mechanics": "performance",
+          "variant": "cinematic",
+          "link": "#labs/lab-251",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-252",
+          "module": "交付",
+          "game": "过场可复现交付",
+          "mechanics": "review",
+          "variant": "cg",
+          "link": "#labs/lab-252",
+          "lessonLinks": 4,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "role": "游戏数据分析",
+      "stages": [
+        {
+          "id": "lab-253",
+          "module": "指标与口径",
+          "game": "事件口径审查局",
+          "mechanics": "data",
+          "variant": "events",
+          "link": "#labs/lab-253",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-254",
+          "module": "SQL基础",
+          "game": "SQL港口查询任务",
+          "mechanics": "data",
+          "variant": "sql",
+          "link": "#labs/lab-254",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-255",
+          "module": "数据清洗",
+          "game": "日志清洗工厂",
+          "mechanics": "data",
+          "variant": "clean",
+          "link": "#labs/lab-255",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-256",
+          "module": "留存与漏斗",
+          "game": "漏斗留存关卡",
+          "mechanics": "data",
+          "variant": "funnel",
+          "link": "#labs/lab-256",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-257",
+          "module": "付费与渠道",
+          "game": "渠道贡献模拟经营",
+          "mechanics": "data",
+          "variant": "channel",
+          "link": "#labs/lab-257",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-258",
+          "module": "实验设计",
+          "game": "A/B实验设计局",
+          "mechanics": "ab",
+          "variant": "experiment",
+          "link": "#labs/lab-258",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-259",
+          "module": "可视化与报告",
+          "game": "图表误导侦探",
+          "mechanics": "data",
+          "variant": "chart",
+          "link": "#labs/lab-259",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-260",
+          "module": "教研实战",
+          "game": "模拟研发实战复盘",
+          "mechanics": "data",
+          "variant": "analysis",
+          "link": "#labs/lab-260",
+          "lessonLinks": 4,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "role": "运营/发行",
+      "stages": [
+        {
+          "id": "lab-261",
+          "module": "产品与用户",
+          "game": "产品生命周期决策局",
+          "mechanics": "plan",
+          "variant": "lifecycle",
+          "link": "#labs/lab-261",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-262",
+          "module": "用户与社区",
+          "game": "匿名社区事件调度",
+          "mechanics": "plan",
+          "variant": "community",
+          "link": "#labs/lab-262",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-263",
+          "module": "版本与活动",
+          "game": "版本活动排期战",
+          "mechanics": "schedule",
+          "variant": "event",
+          "link": "#labs/lab-263",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-264",
+          "module": "市场与内容",
+          "game": "商店素材与内容实验",
+          "mechanics": "marketing",
+          "variant": "store",
+          "link": "#labs/lab-264",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-265",
+          "module": "投放与数据",
+          "game": "投放漏斗预算实验",
+          "mechanics": "marketing",
+          "variant": "budget",
+          "link": "#labs/lab-265",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-266",
+          "module": "交付与复盘",
+          "game": "版本复盘评审",
+          "mechanics": "review",
+          "variant": "ops",
+          "link": "#labs/lab-266",
+          "lessonLinks": 4,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "role": "项目管理",
+      "stages": [
+        {
+          "id": "lab-267",
+          "module": "项目目标和约束",
+          "game": "立项约束选择局",
+          "mechanics": "plan",
+          "variant": "constraints",
+          "link": "#labs/lab-267",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-268",
+          "module": "工作分解和排期",
+          "game": "关键路径排期挑战",
+          "mechanics": "schedule",
+          "variant": "critical",
+          "link": "#labs/lab-268",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-269",
+          "module": "沟通和协作",
+          "game": "跨岗交接接力",
+          "mechanics": "schedule",
+          "variant": "handoff",
+          "link": "#labs/lab-269",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-270",
+          "module": "风险与进度",
+          "game": "项目风险救火局",
+          "mechanics": "risk",
+          "variant": "project",
+          "link": "#labs/lab-270",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-271",
+          "module": "变更与质量",
+          "game": "变更评审与质量闸门",
+          "mechanics": "risk",
+          "variant": "change",
+          "link": "#labs/lab-271",
+          "lessonLinks": 4,
+          "verified": true
+        },
+        {
+          "id": "lab-272",
+          "module": "复盘与交付",
+          "game": "项目复盘交付演习",
+          "mechanics": "review",
+          "variant": "project",
+          "link": "#labs/lab-272",
+          "lessonLinks": 4,
+          "verified": true
+        }
+      ]
+    }
+  ]
+}
