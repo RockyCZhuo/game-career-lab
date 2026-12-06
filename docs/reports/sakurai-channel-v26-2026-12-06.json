@@ -1,0 +1,3128 @@
+{
+  "channel": "桜井政博のゲーム作るには",
+  "channelId": "UC5CTV3JSdrlo5Pa42QkK8SA",
+  "source": "https://www.youtube.com/@sora_sakurai_jp/videos",
+  "checkedAt": "2026-12-05",
+  "pages": [
+    {
+      "page": 1,
+      "items": 31,
+      "videoCount": 30,
+      "newCount": 30,
+      "continuations": 1
+    },
+    {
+      "page": 2,
+      "items": 31,
+      "videoCount": 30,
+      "newCount": 30,
+      "continuations": 1
+    },
+    {
+      "page": 3,
+      "items": 31,
+      "videoCount": 30,
+      "newCount": 30,
+      "continuations": 1
+    },
+    {
+      "page": 4,
+      "items": 31,
+      "videoCount": 30,
+      "newCount": 30,
+      "continuations": 1
+    },
+    {
+      "page": 5,
+      "items": 31,
+      "videoCount": 30,
+      "newCount": 30,
+      "continuations": 1
+    },
+    {
+      "page": 6,
+      "items": 31,
+      "videoCount": 30,
+      "newCount": 30,
+      "continuations": 1
+    },
+    {
+      "page": 7,
+      "items": 31,
+      "videoCount": 30,
+      "newCount": 30,
+      "continuations": 1
+    },
+    {
+      "page": 8,
+      "items": 31,
+      "videoCount": 30,
+      "newCount": 30,
+      "continuations": 1
+    },
+    {
+      "page": 9,
+      "items": 31,
+      "videoCount": 30,
+      "newCount": 30,
+      "continuations": 1
+    },
+    {
+      "page": 10,
+      "items": 30,
+      "videoCount": 30,
+      "newCount": 30,
+      "continuations": 0
+    }
+  ],
+  "complete": true,
+  "total": 300,
+  "uniqueIds": 300,
+  "compiled": 39,
+  "individual": 254,
+  "specials": 7,
+  "descriptionVerified": 21,
+  "sourceNotes": "Videos 页逐页获取至末尾，无 continuation；Shorts / Streams 请求实际回到频道首页，频道显示标签为首页、视频、播放列表、帖子，未发现单独短片/直播标签。Uploads Playlist 页面未提供可解析列表，故仅声明官方 Videos 可枚举范围完整。合集与独立课时可能内容重叠，保留实际不同ID并明确标注。中文标题为教研工作译名，不冒充官方字幕。重点视频介绍由官方 watch 元数据核对；其余按原标题/官方分类导读，不宣称逐期完整观看。",
+  "categoryCounts": {
+    "A": 26,
+    "B": 33,
+    "C": 34,
+    "D": 20,
+    "E": 17,
+    "F": 23,
+    "G": 20,
+    "H": 13,
+    "I": 16,
+    "J": 17,
+    "K": 11,
+    "L": 11,
+    "M": 37,
+    "N": 15,
+    "S": 7
+  },
+  "descriptionIds": [
+    "hNedML9682s",
+    "CPIHsghcOxY",
+    "VkTgBbBfc_E",
+    "FWHGYvXW2cQ",
+    "71c8hx1Fy3A",
+    "9DBr7AtVh0c",
+    "ObrPanZs-qM",
+    "8_muiV-JGuc",
+    "wHc_8DoWa-8",
+    "EDs5n39sRFc",
+    "2PiaksTjLHM",
+    "R80GEUbK2Fo",
+    "L1Su0aajYFA",
+    "DDcEGLyaVMU",
+    "567g7PFkJfs",
+    "xAskfl77a-A",
+    "CiQzmwz_Olg",
+    "flVa8nHN_y0",
+    "zxOBCjqP8-Y",
+    "ZC8znF3t718",
+    "APOD1fmwPaM"
+  ],
+  "index": [
+    {
+      "id": "b4iOB2qiB4k",
+      "title": "M: 雑談6 (まとめ動画) #29～#31",
+      "cn": "行业观察与开发史 · 合集 6 #29～#31",
+      "category": "M",
+      "kind": "合集（官方合并版）",
+      "duration": "17:13",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=b4iOB2qiB4k"
+    },
+    {
+      "id": "wkUvN0cxDrA",
+      "title": "M: 雑談5 (まとめ動画) #25～#28",
+      "cn": "行业观察与开发史 · 合集 5 #25～#28",
+      "category": "M",
+      "kind": "合集（官方合并版）",
+      "duration": "24:34",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=wkUvN0cxDrA"
+    },
+    {
+      "id": "oxhCfTUkkOQ",
+      "title": "M: 雑談4 (まとめ動画) #18～#24",
+      "cn": "行业观察与开发史 · 合集 4 #18～#24",
+      "category": "M",
+      "kind": "合集（官方合并版）",
+      "duration": "27:32",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=oxhCfTUkkOQ"
+    },
+    {
+      "id": "A1ILmDMKG08",
+      "title": "C: 企画・ゲーム設計4 (まとめ動画) #27～#30",
+      "cn": "企划与游戏设计 · 合集 4 #27～#30",
+      "category": "C",
+      "kind": "合集（官方合并版）",
+      "duration": "11:49",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=A1ILmDMKG08"
+    },
+    {
+      "id": "K7Padiiam0o",
+      "title": "B: ゲーム性4 (まとめ動画) #24～#29",
+      "cn": "游戏性与规则体验 · 合集 4 #24～#29",
+      "category": "B",
+      "kind": "合集（官方合并版）",
+      "duration": "15:58",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=K7Padiiam0o"
+    },
+    {
+      "id": "ouH6tvozsy0",
+      "title": "N: 企画コンセプト 3 (まとめ動画) #10～#12",
+      "cn": "企划概念与产品案例 · 合集 3 #10～#12",
+      "category": "N",
+      "kind": "合集（官方合并版）",
+      "duration": "36:28",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=ouH6tvozsy0"
+    },
+    {
+      "id": "-4eixzKiphI",
+      "title": "M: 雑談3 (まとめ動画) #15～#17",
+      "cn": "行业观察与开发史 · 合集 3 #15～#17",
+      "category": "M",
+      "kind": "合集（官方合并版）",
+      "duration": "27:40",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=-4eixzKiphI"
+    },
+    {
+      "id": "du3kXjhbL_4",
+      "title": "L: 広報 2 (まとめ動画) #08～#09",
+      "cn": "宣传、运营与市场 · 合集 2 #08～#09",
+      "category": "L",
+      "kind": "合集（官方合并版）",
+      "duration": "10:36",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=du3kXjhbL_4"
+    },
+    {
+      "id": "xH1InUOcYSU",
+      "title": "F: グラフィック3 (まとめ動画) #14～#20",
+      "cn": "图形与视觉美术 · 合集 3 #14～#20",
+      "category": "F",
+      "kind": "合集（官方合并版）",
+      "duration": "27:31",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=xH1InUOcYSU"
+    },
+    {
+      "id": "0zQKLayV2tY",
+      "title": "C: 企画・ゲーム設計3 (まとめ動画) #19～#26",
+      "cn": "企划与游戏设计 · 合集 3 #19～#26",
+      "category": "C",
+      "kind": "合集（官方合并版）",
+      "duration": "28:29",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=0zQKLayV2tY"
+    },
+    {
+      "id": "sbrON900-0s",
+      "title": "A: 仕事の姿勢3 (まとめ動画) #21~#23",
+      "cn": "工作态度与职业方法 · 合集 3 #21~#23",
+      "category": "A",
+      "kind": "合集（官方合并版）",
+      "duration": "8:46",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=sbrON900-0s"
+    },
+    {
+      "id": "upBaBUDj_Jc",
+      "title": "B: ゲーム性3 (まとめ動画) #16～#23",
+      "cn": "游戏性与规则体验 · 合集 3 #16～#23",
+      "category": "B",
+      "kind": "合集（官方合并版）",
+      "duration": "29:03",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=upBaBUDj_Jc"
+    },
+    {
+      "id": "OC3bQC1lkQ4",
+      "title": "N: 企画コンセプト 2 (まとめ動画) #06～#09",
+      "cn": "企划概念与产品案例 · 合集 2 #06～#09",
+      "category": "N",
+      "kind": "合集（官方合并版）",
+      "duration": "32:07",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=OC3bQC1lkQ4"
+    },
+    {
+      "id": "BAfCMAA5LeE",
+      "title": "M: 雑談2 (まとめ動画) #10～#14",
+      "cn": "行业观察与开发史 · 合集 2 #10～#14",
+      "category": "M",
+      "kind": "合集（官方合并版）",
+      "duration": "31:34",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=BAfCMAA5LeE"
+    },
+    {
+      "id": "WIu1HIqnCBM",
+      "title": "K: プログラム・テクニカル2 (まとめ動画) #06～#09",
+      "cn": "程序与技术 · 合集 2 #06～#09",
+      "category": "K",
+      "kind": "合集（官方合并版）",
+      "duration": "11:08",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=WIu1HIqnCBM"
+    },
+    {
+      "id": "T8AlCmksaGA",
+      "title": "J: UI2 (まとめ動画) #09～#15",
+      "cn": "界面与可用性 · 合集 2 #09～#15",
+      "category": "J",
+      "kind": "合集（官方合并版）",
+      "duration": "20:15",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=T8AlCmksaGA"
+    },
+    {
+      "id": "93lE-ELzQu4",
+      "title": "I: サウンド2 (まとめ動画) #08～#14",
+      "cn": "游戏声音与音乐 · 合集 2 #08～#14",
+      "category": "I",
+      "kind": "合集（官方合并版）",
+      "duration": "26:29",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=93lE-ELzQu4"
+    },
+    {
+      "id": "tnwib5xUptc",
+      "title": "H: エフェクト2 (まとめ動画) #07～#11",
+      "cn": "视觉特效与反馈 · 合集 2 #07～#11",
+      "category": "H",
+      "kind": "合集（官方合并版）",
+      "duration": "17:03",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=tnwib5xUptc"
+    },
+    {
+      "id": "XraQdYJCxiQ",
+      "title": "G: モーション2 (まとめ動画) #10～#18",
+      "cn": "动作与动画 · 合集 2 #10～#18",
+      "category": "G",
+      "kind": "合集（官方合并版）",
+      "duration": "28:24",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=XraQdYJCxiQ"
+    },
+    {
+      "id": "Xt7ELzq7-4w",
+      "title": "F: グラフィック2 (まとめ動画) #07～#13",
+      "cn": "图形与视觉美术 · 合集 2 #07～#13",
+      "category": "F",
+      "kind": "合集（官方合并版）",
+      "duration": "29:48",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=Xt7ELzq7-4w"
+    },
+    {
+      "id": "0RHPEr6VcD0",
+      "title": "E: チーム運営2 (まとめ動画) #08～#15",
+      "cn": "团队协作与制作管理 · 合集 2 #08～#15",
+      "category": "E",
+      "kind": "合集（官方合并版）",
+      "duration": "25:39",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=0RHPEr6VcD0"
+    },
+    {
+      "id": "tqF53jjKdq0",
+      "title": "D: 仕様2 (まとめ動画) #09～#18",
+      "cn": "规格与交互实现 · 合集 2 #09～#18",
+      "category": "D",
+      "kind": "合集（官方合并版）",
+      "duration": "31:42",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=tqF53jjKdq0"
+    },
+    {
+      "id": "N1xnNI6KHDg",
+      "title": "C: 企画・ゲーム設計2 (まとめ動画) #10～#18",
+      "cn": "企划与游戏设计 · 合集 2 #10～#18",
+      "category": "C",
+      "kind": "合集（官方合并版）",
+      "duration": "28:16",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=N1xnNI6KHDg"
+    },
+    {
+      "id": "bFS5BHu1n5A",
+      "title": "B: ゲーム性2 (まとめ動画) #07～#15",
+      "cn": "游戏性与规则体验 · 合集 2 #07～#15",
+      "category": "B",
+      "kind": "合集（官方合并版）",
+      "duration": "27:41",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=bFS5BHu1n5A"
+    },
+    {
+      "id": "ubYmCCEWkAk",
+      "title": "A: 仕事の姿勢2 (まとめ動画) #11~#20",
+      "cn": "工作态度与职业方法 · 合集 2 #11~#20",
+      "category": "A",
+      "kind": "合集（官方合并版）",
+      "duration": "28:33",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=ubYmCCEWkAk"
+    },
+    {
+      "id": "QGT6xcnB0x8",
+      "title": "L: 広報 1 (まとめ動画) #01～#07",
+      "cn": "宣传、运营与市场 · 合集 1 #01～#07",
+      "category": "L",
+      "kind": "合集（官方合并版）",
+      "duration": "27:14",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=QGT6xcnB0x8"
+    },
+    {
+      "id": "_gbJw7orSI8",
+      "title": "N: 企画コンセプト 1 (まとめ動画) #01～#05",
+      "cn": "企划概念与产品案例 · 合集 1 #01～#05",
+      "category": "N",
+      "kind": "合集（官方合并版）",
+      "duration": "31:50",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=_gbJw7orSI8"
+    },
+    {
+      "id": "drV0RYUbYUA",
+      "title": "桜井政博のゲーム作るには 最終回スペシャル",
+      "cn": "最终回特别篇",
+      "category": "S",
+      "kind": "特别篇/频道介绍",
+      "duration": "46:14",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=drV0RYUbYUA"
+    },
+    {
+      "id": "SI5A_WYEmjk",
+      "title": "M: 雑談 1 (まとめ動画) #01～#09",
+      "cn": "行业观察与开发史 · 合集 1 #01～#09",
+      "category": "M",
+      "kind": "合集（官方合并版）",
+      "duration": "30:44",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=SI5A_WYEmjk"
+    },
+    {
+      "id": "lLM8N3xxkio",
+      "title": "K: プログラム・テクニカル 1 (まとめ動画) #01～#05",
+      "cn": "程序与技术 · 合集 1 #01～#05",
+      "category": "K",
+      "kind": "合集（官方合并版）",
+      "duration": "29:29",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=lLM8N3xxkio"
+    },
+    {
+      "id": "33njSckMINk",
+      "title": "J: UI1 (まとめ動画) #01～#08",
+      "cn": "界面与可用性 · 合集 1 #01～#08",
+      "category": "J",
+      "kind": "合集（官方合并版）",
+      "duration": "29:30",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=33njSckMINk"
+    },
+    {
+      "id": "5VtKIWJ8VY0",
+      "title": "上は下なり､下は上なり 【仕事の姿勢】",
+      "cn": "上以为下，下以为上",
+      "category": "A",
+      "kind": "独立课时",
+      "duration": "3:10",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=5VtKIWJ8VY0"
+    },
+    {
+      "id": "qTJSwQd0rCw",
+      "title": "岩田さんのこと 【雑談】",
+      "cn": "关于岩田聪",
+      "category": "M",
+      "kind": "独立课时",
+      "duration": "9:39",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=qTJSwQd0rCw"
+    },
+    {
+      "id": "sT9KfBOlZXQ",
+      "title": "ディレクターは切る仕事 【チーム運営】",
+      "cn": "导演的工作是做减法",
+      "category": "E",
+      "kind": "独立课时",
+      "duration": "2:23",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=sT9KfBOlZXQ"
+    },
+    {
+      "id": "DM0bgYFGCIk",
+      "title": "名作に音が悪いものなし 【サウンド】",
+      "cn": "杰作没有糟糕的声音",
+      "category": "I",
+      "kind": "独立课时",
+      "duration": "2:26",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=DM0bgYFGCIk"
+    },
+    {
+      "id": "h0Za9aeQRtc",
+      "title": "ハンデをつけてバランス調整 【ゲーム性】",
+      "cn": "利用让步条件调节平衡",
+      "category": "B",
+      "kind": "独立课时",
+      "duration": "2:34",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=h0Za9aeQRtc"
+    },
+    {
+      "id": "_mJSty1IXSs",
+      "title": "重心をズラすとどうなる? 【仕様】",
+      "cn": "改变重心会怎样？",
+      "category": "D",
+      "kind": "独立课时",
+      "duration": "2:42",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=_mJSty1IXSs"
+    },
+    {
+      "id": "pW_m_Nc5css",
+      "title": "I: サウンド1 (まとめ動画) #01～#07",
+      "cn": "游戏声音与音乐 · 合集 1 #01～#07",
+      "category": "I",
+      "kind": "合集（官方合并版）",
+      "duration": "25:10",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=pW_m_Nc5css"
+    },
+    {
+      "id": "dVVSH6lVqpI",
+      "title": "HUD 【UI】",
+      "cn": "HUD 抬头显示",
+      "category": "J",
+      "kind": "独立课时",
+      "duration": "3:24",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=dVVSH6lVqpI"
+    },
+    {
+      "id": "9lG5bRpNGhk",
+      "title": "監修あれこれ : ソラ編 【グラフィック】",
+      "cn": "美术监修：Sora篇",
+      "category": "F",
+      "kind": "独立课时",
+      "duration": "9:55",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=9lG5bRpNGhk"
+    },
+    {
+      "id": "sZ0lgsHs0Qc",
+      "title": "ブラウン管 【雑談】",
+      "cn": "阴极射线管显示器",
+      "category": "M",
+      "kind": "独立课时",
+      "duration": "5:01",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=sZ0lgsHs0Qc"
+    },
+    {
+      "id": "4D-Lw7lFuD0",
+      "title": "H: エフェクト1 (まとめ動画) #01～#06",
+      "cn": "视觉特效与反馈 · 合集 1 #01～#06",
+      "category": "H",
+      "kind": "合集（官方合并版）",
+      "duration": "28:14",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=4D-Lw7lFuD0"
+    },
+    {
+      "id": "iv1numpSx_o",
+      "title": "二軸で回転 【モーション】",
+      "cn": "双轴旋转",
+      "category": "G",
+      "kind": "独立课时",
+      "duration": "3:27",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=iv1numpSx_o"
+    },
+    {
+      "id": "SpvuPyUnr2E",
+      "title": "いただく時間を意識する 【企画・ゲーム設計】",
+      "cn": "意识到占用玩家的时间",
+      "category": "C",
+      "kind": "独立课时",
+      "duration": "2:49",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=SpvuPyUnr2E"
+    },
+    {
+      "id": "_U1HqJUlHLc",
+      "title": "絶対にケンカするな 【仕事の姿勢】",
+      "cn": "绝不吵架",
+      "category": "A",
+      "kind": "独立课时",
+      "duration": "2:47",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=_U1HqJUlHLc"
+    },
+    {
+      "id": "bjH9OPdlcmI",
+      "title": "小学生モニター 【チーム運営】",
+      "cn": "小学生试玩监测",
+      "category": "E",
+      "kind": "独立课时",
+      "duration": "2:10",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=bjH9OPdlcmI"
+    },
+    {
+      "id": "W1Qfqa2G1Cc",
+      "title": "G: モーション1 (まとめ動画) #01～#09",
+      "cn": "动作与动画 · 合集 1 #01～#09",
+      "category": "G",
+      "kind": "合集（官方合并版）",
+      "duration": "29:17",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=W1Qfqa2G1Cc"
+    },
+    {
+      "id": "IUy0aSubhjg",
+      "title": "長所を伸ばし､短所も伸ばす 【ゲーム性】",
+      "cn": "发挥长处，也改善短处",
+      "category": "B",
+      "kind": "独立课时",
+      "duration": "2:52",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=IUy0aSubhjg"
+    },
+    {
+      "id": "yHZaki7FxjU",
+      "title": "画面遷移は素早く 【仕様】",
+      "cn": "快速切换画面",
+      "category": "D",
+      "kind": "独立课时",
+      "duration": "2:41",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=yHZaki7FxjU"
+    },
+    {
+      "id": "3AxlvPwgzlI",
+      "title": "スマブラ拳 【広報】",
+      "cn": "Smash Bros. 拳官方网站",
+      "category": "L",
+      "kind": "独立课时",
+      "duration": "5:58",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=3AxlvPwgzlI"
+    },
+    {
+      "id": "hNedML9682s",
+      "title": "パーティクルの限界 【エフェクト】",
+      "cn": "粒子的局限",
+      "category": "H",
+      "kind": "独立课时",
+      "duration": "4:40",
+      "verifiedDescription": true,
+      "url": "https://www.youtube.com/watch?v=hNedML9682s"
+    },
+    {
+      "id": "AfaUAO5lEs0",
+      "title": "キャラを立てるデザイン 【グラフィック】",
+      "cn": "突出角色个性的设计",
+      "category": "F",
+      "kind": "独立课时",
+      "duration": "2:41",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=AfaUAO5lEs0"
+    },
+    {
+      "id": "tiBGyNuTZkY",
+      "title": "初心者にはやさしく､気持ちよく 【企画・ゲーム設計】",
+      "cn": "对新手友好且令人愉快",
+      "category": "C",
+      "kind": "独立课时",
+      "duration": "2:59",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=tiBGyNuTZkY"
+    },
+    {
+      "id": "0fTFVjIRRI4",
+      "title": "なんでも対戦ゲーム 【雑談】",
+      "cn": "任何游戏都可成为对战游戏",
+      "category": "M",
+      "kind": "独立课时",
+      "duration": "2:28",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=0fTFVjIRRI4"
+    },
+    {
+      "id": "6NpEbaU0S3s",
+      "title": "言語がなくてもわかるように 【UI】",
+      "cn": "无需语言也能理解",
+      "category": "J",
+      "kind": "独立课时",
+      "duration": "2:34",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=6NpEbaU0S3s"
+    },
+    {
+      "id": "1S2Yt8gIbH0",
+      "title": "ファミコンの音源 【サウンド】",
+      "cn": "红白机音源",
+      "category": "I",
+      "kind": "独立课时",
+      "duration": "6:14",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=1S2Yt8gIbH0"
+    },
+    {
+      "id": "yJwuU2qTvbA",
+      "title": "どれぐらい良いことをした? 【ゲーム性】",
+      "cn": "你做了多少好事？",
+      "category": "B",
+      "kind": "独立课时",
+      "duration": "2:41",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=yJwuU2qTvbA"
+    },
+    {
+      "id": "8g4EZwJq3kU",
+      "title": "アイデアが出ないとき 【仕事の姿勢】",
+      "cn": "没有点子的时候",
+      "category": "A",
+      "kind": "独立课时",
+      "duration": "2:45",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=8g4EZwJq3kU"
+    },
+    {
+      "id": "5wGGoDLKEWk",
+      "title": "スケルトンの限界 【モーション】",
+      "cn": "骨架的局限",
+      "category": "G",
+      "kind": "独立课时",
+      "duration": "3:12",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=5wGGoDLKEWk"
+    },
+    {
+      "id": "7wbsGgawZVk",
+      "title": "最初にクライマックスを 【企画・ゲーム設計】",
+      "cn": "让高潮率先出现",
+      "category": "C",
+      "kind": "独立课时",
+      "duration": "2:49",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=7wbsGgawZVk"
+    },
+    {
+      "id": "YCLf9qRxWiA",
+      "title": "ディレクターとプロデューサー 【チーム運営】",
+      "cn": "导演与制作人",
+      "category": "E",
+      "kind": "独立课时",
+      "duration": "4:04",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=YCLf9qRxWiA"
+    },
+    {
+      "id": "tcTGUopJduE",
+      "title": "F: グラフィック1 (まとめ動画) #01～#06",
+      "cn": "图形与视觉美术 · 合集 1 #01～#06",
+      "category": "F",
+      "kind": "合集（官方合并版）",
+      "duration": "33:36",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=tcTGUopJduE"
+    },
+    {
+      "id": "j-xJhkx7qrU",
+      "title": "ゲーム内ムービー 【企画・ゲーム設計】",
+      "cn": "游戏内过场影片",
+      "category": "C",
+      "kind": "独立课时",
+      "duration": "3:01",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=j-xJhkx7qrU"
+    },
+    {
+      "id": "9pNhyG_5d08",
+      "title": "マンガ的表現 【グラフィック】",
+      "cn": "漫画式表现",
+      "category": "F",
+      "kind": "独立课时",
+      "duration": "3:04",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=9pNhyG_5d08"
+    },
+    {
+      "id": "QZVwuLDs-Uc",
+      "title": "オンラインアップデート 【仕様】",
+      "cn": "在线更新",
+      "category": "D",
+      "kind": "独立课时",
+      "duration": "3:58",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=QZVwuLDs-Uc"
+    },
+    {
+      "id": "fpPcIje0ctQ",
+      "title": "戦略シミュレーションのゲーム性 【ゲーム性】",
+      "cn": "战略模拟游戏的游戏性",
+      "category": "B",
+      "kind": "独立课时",
+      "duration": "2:55",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=fpPcIje0ctQ"
+    },
+    {
+      "id": "hICO4_Fp718",
+      "title": "メニューにヘルプを 【UI】",
+      "cn": "在菜单中提供帮助",
+      "category": "J",
+      "kind": "独立课时",
+      "duration": "2:51",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=hICO4_Fp718"
+    },
+    {
+      "id": "n4RtNc7WsAA",
+      "title": "エコーチェンバー 【仕事の姿勢】",
+      "cn": "回音室效应",
+      "category": "A",
+      "kind": "独立课时",
+      "duration": "3:09",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=n4RtNc7WsAA"
+    },
+    {
+      "id": "sPUK53Yi62o",
+      "title": "生演奏でゲームプレイ 【雑談】",
+      "cn": "伴随现场演奏游玩",
+      "category": "M",
+      "kind": "独立课时",
+      "duration": "7:14",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=sPUK53Yi62o"
+    },
+    {
+      "id": "if08uflU4-Q",
+      "title": "ターゲティングとマーケティング 【広報】",
+      "cn": "目标人群定位与营销",
+      "category": "L",
+      "kind": "独立课时",
+      "duration": "4:23",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=if08uflU4-Q"
+    },
+    {
+      "id": "8-NjP4Kn8GY",
+      "title": "攻撃判定を常に意識 【モーション】",
+      "cn": "时刻意识到攻击判定",
+      "category": "G",
+      "kind": "独立课时",
+      "duration": "2:42",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=8-NjP4Kn8GY"
+    },
+    {
+      "id": "MsRpBZi2kXo",
+      "title": "カベ破壊ひとつに 【グラフィック】",
+      "cn": "仅一面墙的破坏效果",
+      "category": "F",
+      "kind": "独立课时",
+      "duration": "4:25",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=MsRpBZi2kXo"
+    },
+    {
+      "id": "P8UTXlr76Ag",
+      "title": "フラッシング 【エフェクト】",
+      "cn": "闪光处理",
+      "category": "H",
+      "kind": "独立课时",
+      "duration": "4:12",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=P8UTXlr76Ag"
+    },
+    {
+      "id": "CPIHsghcOxY",
+      "title": "他の曲を例に挙げる場合 【サウンド】",
+      "cn": "引用其他乐曲作为参考时",
+      "category": "I",
+      "kind": "独立课时",
+      "duration": "2:58",
+      "verifiedDescription": true,
+      "url": "https://www.youtube.com/watch?v=CPIHsghcOxY"
+    },
+    {
+      "id": "VkTgBbBfc_E",
+      "title": "コンピュータープレイヤー 【企画・ゲーム設計】",
+      "cn": "电脑控制的玩家（AI）",
+      "category": "C",
+      "kind": "独立课时",
+      "duration": "5:06",
+      "verifiedDescription": true,
+      "url": "https://www.youtube.com/watch?v=VkTgBbBfc_E"
+    },
+    {
+      "id": "ZzpZsEYNm2o",
+      "title": "モニタリングは果てなく続く 【チーム運営】",
+      "cn": "持续进行试玩监测",
+      "category": "E",
+      "kind": "独立课时",
+      "duration": "3:32",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=ZzpZsEYNm2o"
+    },
+    {
+      "id": "QIt_r5tNKaA",
+      "title": "E: チーム運営1 (まとめ動画) #01～#07",
+      "cn": "团队协作与制作管理 · 合集 1 #01～#07",
+      "category": "E",
+      "kind": "合集（官方合并版）",
+      "duration": "29:16",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=QIt_r5tNKaA"
+    },
+    {
+      "id": "LNh-ERDf6iU",
+      "title": "強制感と攻略バランス 【ゲーム性】",
+      "cn": "强制感与攻略平衡",
+      "category": "B",
+      "kind": "独立课时",
+      "duration": "2:08",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=LNh-ERDf6iU"
+    },
+    {
+      "id": "TrRLz8F5fdc",
+      "title": "平均と平凡は同じ 【仕様】",
+      "cn": "平均与平庸是一回事",
+      "category": "D",
+      "kind": "独立课时",
+      "duration": "3:36",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=TrRLz8F5fdc"
+    },
+    {
+      "id": "nfk28poQzSA",
+      "title": "透過機能 【プログラム・テクニカル】",
+      "cn": "透明功能",
+      "category": "K",
+      "kind": "独立课时",
+      "duration": "2:19",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=nfk28poQzSA"
+    },
+    {
+      "id": "ga2u-RKYa1U",
+      "title": "収納のしかた 【雑談】",
+      "cn": "收纳方法",
+      "category": "M",
+      "kind": "独立课时",
+      "duration": "9:36",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=ga2u-RKYa1U"
+    },
+    {
+      "id": "WHk3HzU8_LI",
+      "title": "最終出力 【グラフィック】",
+      "cn": "最终输出",
+      "category": "F",
+      "kind": "独立课时",
+      "duration": "2:30",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=WHk3HzU8_LI"
+    },
+    {
+      "id": "4Tfnskapqjg",
+      "title": "色が薄れた世界 【企画・ゲーム設計】",
+      "cn": "色彩褪去的世界",
+      "category": "C",
+      "kind": "独立课时",
+      "duration": "2:55",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=4Tfnskapqjg"
+    },
+    {
+      "id": "Edmd2xs9rZ4",
+      "title": "D: 仕様1 (まとめ動画) #01～#08",
+      "cn": "规格与交互实现 · 合集 1 #01～#08",
+      "category": "D",
+      "kind": "合集（官方合并版）",
+      "duration": "28:37",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=Edmd2xs9rZ4"
+    },
+    {
+      "id": "f3xrpItJhdU",
+      "title": "クリアできないよりマシ 【ゲーム性】",
+      "cn": "比无法通关更好",
+      "category": "B",
+      "kind": "独立课时",
+      "duration": "2:47",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=f3xrpItJhdU"
+    },
+    {
+      "id": "qsIS9muBRdg",
+      "title": "言ったことはそうなっていく 【仕事の姿勢】",
+      "cn": "说出来的话会逐渐成真",
+      "category": "A",
+      "kind": "独立课时",
+      "duration": "2:47",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=qsIS9muBRdg"
+    },
+    {
+      "id": "evu4I64e5pU",
+      "title": "テキストの読み進め 【UI】",
+      "cn": "文本阅读进度",
+      "category": "J",
+      "kind": "独立课时",
+      "duration": "2:59",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=evu4I64e5pU"
+    },
+    {
+      "id": "17A36aDJZx8",
+      "title": "指の表現 【モーション】",
+      "cn": "手指的表现",
+      "category": "G",
+      "kind": "独立课时",
+      "duration": "2:10",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=17A36aDJZx8"
+    },
+    {
+      "id": "RuGkoYOTrFQ",
+      "title": "伝説の1986年 【雑談】",
+      "cn": "传奇的1986年",
+      "category": "M",
+      "kind": "独立课时",
+      "duration": "4:56",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=RuGkoYOTrFQ"
+    },
+    {
+      "id": "3xGxTe6DF0I",
+      "title": "デバッグの体制 【チーム運営】",
+      "cn": "调试与测试体制",
+      "category": "E",
+      "kind": "独立课时",
+      "duration": "4:20",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=3xGxTe6DF0I"
+    },
+    {
+      "id": "hsdOGaOHuiY",
+      "title": "人の目の前でゲームすること 【広報】",
+      "cn": "在人们面前玩游戏",
+      "category": "L",
+      "kind": "独立课时",
+      "duration": "2:39",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=hsdOGaOHuiY"
+    },
+    {
+      "id": "4RSMUmraGt4",
+      "title": "パラメーターでキャラ立ちを 【企画・ゲーム設計】",
+      "cn": "通过参数突出角色个性",
+      "category": "C",
+      "kind": "独立课时",
+      "duration": "3:37",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=4RSMUmraGt4"
+    },
+    {
+      "id": "nPq81W4-sZM",
+      "title": "無いものをあると感じさせる　【グラフィック】",
+      "cn": "让不存在的事物仿佛存在",
+      "category": "F",
+      "kind": "独立课时",
+      "duration": "2:31",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=nPq81W4-sZM"
+    },
+    {
+      "id": "BW9Ldswsxuo",
+      "title": "環境音のバランス 【サウンド】",
+      "cn": "环境音的平衡",
+      "category": "I",
+      "kind": "独立课时",
+      "duration": "2:01",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=BW9Ldswsxuo"
+    },
+    {
+      "id": "mHYeg-w0H3s",
+      "title": "作業ゲームを面白くするには 【ゲーム性】",
+      "cn": "如何让重复劳动型游戏有趣",
+      "category": "B",
+      "kind": "独立课时",
+      "duration": "3:36",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=mHYeg-w0H3s"
+    },
+    {
+      "id": "Kk-uxDfhung",
+      "title": "ハンデブースト 【仕様】",
+      "cn": "让步增益",
+      "category": "D",
+      "kind": "独立课时",
+      "duration": "3:39",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=Kk-uxDfhung"
+    },
+    {
+      "id": "i7WJTzwEuFI",
+      "title": "B: ゲーム性1 (まとめ動画) #01～#06",
+      "cn": "游戏性与规则体验 · 合集 1 #01～#06",
+      "category": "B",
+      "kind": "合集（官方合并版）",
+      "duration": "29:49",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=i7WJTzwEuFI"
+    },
+    {
+      "id": "0DUaYab58jI",
+      "title": "効果は正しい大きさ感で 【エフェクト】",
+      "cn": "效果要有正确的尺度感",
+      "category": "H",
+      "kind": "独立课时",
+      "duration": "2:04",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=0DUaYab58jI"
+    },
+    {
+      "id": "UL3In5k_H_M",
+      "title": "スコアの見せかた 【企画・ゲーム設計】",
+      "cn": "分数的展示方式",
+      "category": "C",
+      "kind": "独立课时",
+      "duration": "4:03",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=UL3In5k_H_M"
+    },
+    {
+      "id": "1Wy_b2_vN4w",
+      "title": "誰の足跡も無い世界 【雑談】",
+      "cn": "没有任何人足迹的世界",
+      "category": "M",
+      "kind": "独立课时",
+      "duration": "2:44",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=1Wy_b2_vN4w"
+    },
+    {
+      "id": "Vww0zlTsLFs",
+      "title": "競争と豊穣 【仕事の姿勢】",
+      "cn": "竞争与繁荣",
+      "category": "A",
+      "kind": "独立课时",
+      "duration": "3:23",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=Vww0zlTsLFs"
+    },
+    {
+      "id": "Z5zdNEmNoxo",
+      "title": "ボタン設定 【UI】",
+      "cn": "按钮设置",
+      "category": "J",
+      "kind": "独立课时",
+      "duration": "3:20",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=Z5zdNEmNoxo"
+    },
+    {
+      "id": "A3d-FDql_3Y",
+      "title": "同じような作品 【企画・ゲーム設計】",
+      "cn": "类似的作品",
+      "category": "C",
+      "kind": "独立课时",
+      "duration": "2:09",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=A3d-FDql_3Y"
+    },
+    {
+      "id": "hTNA84vJNEc",
+      "title": "C: 企画・ゲーム設計1 (まとめ動画) #01～#09",
+      "cn": "企划与游戏设计 · 合集 1 #01～#09",
+      "category": "C",
+      "kind": "合集（官方合并版）",
+      "duration": "29:17",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=hTNA84vJNEc"
+    },
+    {
+      "id": "FWHGYvXW2cQ",
+      "title": "デバッグモード 【プログラム・テクニカル】",
+      "cn": "调试模式",
+      "category": "K",
+      "kind": "独立课时",
+      "duration": "2:43",
+      "verifiedDescription": true,
+      "url": "https://www.youtube.com/watch?v=FWHGYvXW2cQ"
+    },
+    {
+      "id": "c8vV3j8IPYs",
+      "title": "モーションブレンド 【モーション】",
+      "cn": "动画混合",
+      "category": "G",
+      "kind": "独立课时",
+      "duration": "3:04",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=c8vV3j8IPYs"
+    },
+    {
+      "id": "DilMfcXduL8",
+      "title": "A: 仕事の姿勢1 (まとめ動画) #01~#10",
+      "cn": "工作态度与职业方法 · 合集 1 #01~#10",
+      "category": "A",
+      "kind": "合集（官方合并版）",
+      "duration": "29:28",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=DilMfcXduL8"
+    },
+    {
+      "id": "0yiekfFTIUo",
+      "title": "アクションゲームのゲーム性 【ゲーム性】",
+      "cn": "动作游戏的游戏性",
+      "category": "B",
+      "kind": "独立课时",
+      "duration": "2:58",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=0yiekfFTIUo"
+    },
+    {
+      "id": "D_R0uDem-Yw",
+      "title": "モーションブラー 【グラフィック】",
+      "cn": "运动模糊",
+      "category": "F",
+      "kind": "独立课时",
+      "duration": "2:30",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=D_R0uDem-Yw"
+    },
+    {
+      "id": "BsTvHZnEnj0",
+      "title": "決断を先送りにするな 【チーム運営】",
+      "cn": "不要推迟决定",
+      "category": "E",
+      "kind": "独立课时",
+      "duration": "2:31",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=BsTvHZnEnj0"
+    },
+    {
+      "id": "KQ6lMs_CqSA",
+      "title": "プレゼントを遊びに 【雑談】",
+      "cn": "将礼物变成游戏",
+      "category": "M",
+      "kind": "独立课时",
+      "duration": "2:12",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=KQ6lMs_CqSA"
+    },
+    {
+      "id": "yThFT7OnGDc",
+      "title": "ランダム性は彩りを添える 【仕様】",
+      "cn": "随机性增添变化",
+      "category": "D",
+      "kind": "独立课时",
+      "duration": "3:54",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=yThFT7OnGDc"
+    },
+    {
+      "id": "5aY1yeJucwk",
+      "title": "キャラゲームはらしさが第一 【ゲーム性】",
+      "cn": "角色游戏首先要有角色特色",
+      "category": "B",
+      "kind": "独立课时",
+      "duration": "3:49",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=5aY1yeJucwk"
+    },
+    {
+      "id": "ykrpUAoEJ9U",
+      "title": "コンセプトは貫くもの 【仕事の姿勢】",
+      "cn": "贯彻概念",
+      "category": "A",
+      "kind": "独立课时",
+      "duration": "2:58",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=ykrpUAoEJ9U"
+    },
+    {
+      "id": "eo0OCw3lgJo",
+      "title": "ゲーム画面を見せてくれ! 【広報】",
+      "cn": "请展示游戏实机画面！",
+      "category": "L",
+      "kind": "独立课时",
+      "duration": "2:30",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=eo0OCw3lgJo"
+    },
+    {
+      "id": "A7o3I__r9jo",
+      "title": "効果音の指示 【サウンド】",
+      "cn": "音效需求的指示",
+      "category": "I",
+      "kind": "独立课时",
+      "duration": "3:02",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=A7o3I__r9jo"
+    },
+    {
+      "id": "E6TDW62WOGU",
+      "title": "アナログな色合い統一 【グラフィック】",
+      "cn": "统一模拟时代的色调",
+      "category": "F",
+      "kind": "独立课时",
+      "duration": "2:28",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=E6TDW62WOGU"
+    },
+    {
+      "id": "eCSZNINKOKk",
+      "title": "大昔、数字でドット絵を描いていた 【雑談】",
+      "cn": "很久以前用数字绘制像素画",
+      "category": "M",
+      "kind": "独立课时",
+      "duration": "4:10",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=eCSZNINKOKk"
+    },
+    {
+      "id": "PGk_iblB4AI",
+      "title": "カスタマイズは想像で遊ぶ 【企画・ゲーム設計】",
+      "cn": "用自定义激发想象",
+      "category": "C",
+      "kind": "独立课时",
+      "duration": "3:31",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=PGk_iblB4AI"
+    },
+    {
+      "id": "L95WiYKx8y0",
+      "title": "フリップモーション 【モーション】",
+      "cn": "翻转动作",
+      "category": "G",
+      "kind": "独立课时",
+      "duration": "3:01",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=L95WiYKx8y0"
+    },
+    {
+      "id": "asLjhZEvkF4",
+      "title": "必ず飛ばせるように､止められるように 【UI】",
+      "cn": "务必能跳过、能暂停",
+      "category": "J",
+      "kind": "独立课时",
+      "duration": "2:22",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=asLjhZEvkF4"
+    },
+    {
+      "id": "SHWhrn5V2b8",
+      "title": "風切り 【エフェクト】",
+      "cn": "切风效果",
+      "category": "H",
+      "kind": "独立课时",
+      "duration": "3:59",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=SHWhrn5V2b8"
+    },
+    {
+      "id": "pQbnRtFhw_U",
+      "title": "遊びって､何？ 【ゲーム性】",
+      "cn": "什么是游玩？",
+      "category": "B",
+      "kind": "独立课时",
+      "duration": "3:50",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=pQbnRtFhw_U"
+    },
+    {
+      "id": "WBA5aS7pHUE",
+      "title": "その日のうちに全てこなす 【チーム運営】",
+      "cn": "当天处理完全部事项",
+      "category": "E",
+      "kind": "独立课时",
+      "duration": "3:03",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=WBA5aS7pHUE"
+    },
+    {
+      "id": "eO4nVRcZfUo",
+      "title": "制作者も変わっていく 【雑談】",
+      "cn": "创作者也在变化",
+      "category": "M",
+      "kind": "独立课时",
+      "duration": "2:28",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=eO4nVRcZfUo"
+    },
+    {
+      "id": "kkDzEszu89g",
+      "title": "知っていることは話が早い 【企画・ゲーム設計】",
+      "cn": "讲自己熟悉的事更快",
+      "category": "C",
+      "kind": "独立课时",
+      "duration": "3:12",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=kkDzEszu89g"
+    },
+    {
+      "id": "X5uh0uoKhME",
+      "title": "ミニチュア効果 【グラフィック】",
+      "cn": "微缩模型效果",
+      "category": "F",
+      "kind": "独立课时",
+      "duration": "2:28",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=X5uh0uoKhME"
+    },
+    {
+      "id": "9A-VNioGa9w",
+      "title": "How to Play 【仕様】",
+      "cn": "How to Play 游玩说明",
+      "category": "D",
+      "kind": "独立课时",
+      "duration": "2:19",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=9A-VNioGa9w"
+    },
+    {
+      "id": "6z5I2tYjyAo",
+      "title": "多くの人がファイルをいじる方法 【プログラム・テクニカル】",
+      "cn": "多人编辑文件的方法",
+      "category": "K",
+      "kind": "独立课时",
+      "duration": "2:40",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=6z5I2tYjyAo"
+    },
+    {
+      "id": "w9Tb0hmwqz8",
+      "title": "暗示の力 【仕事の姿勢】",
+      "cn": "暗示的力量",
+      "category": "A",
+      "kind": "独立课时",
+      "duration": "2:33",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=w9Tb0hmwqz8"
+    },
+    {
+      "id": "PublZJzicvM",
+      "title": "ランキングの功罪 【ゲーム性】",
+      "cn": "排行榜的利弊",
+      "category": "B",
+      "kind": "独立课时",
+      "duration": "3:15",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=PublZJzicvM"
+    },
+    {
+      "id": "i74FMmw4Kgk",
+      "title": "高速に選びたい 【UI】",
+      "cn": "快速选择",
+      "category": "J",
+      "kind": "独立课时",
+      "duration": "2:49",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=i74FMmw4Kgk"
+    },
+    {
+      "id": "4vfHn4Kwq6Y",
+      "title": "ゲーム&ウオッチのスクリーン 【雑談】",
+      "cn": "Game & Watch 的屏幕",
+      "category": "M",
+      "kind": "独立课时",
+      "duration": "4:23",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=4vfHn4Kwq6Y"
+    },
+    {
+      "id": "71c8hx1Fy3A",
+      "title": "アタック強め､残響ほどほど 【サウンド】",
+      "cn": "强起音、适度混响",
+      "category": "I",
+      "kind": "独立课时",
+      "duration": "3:00",
+      "verifiedDescription": true,
+      "url": "https://www.youtube.com/watch?v=71c8hx1Fy3A"
+    },
+    {
+      "id": "OTWiFteLyyk",
+      "title": "フェイシャル 【モーション】",
+      "cn": "面部表情动画",
+      "category": "G",
+      "kind": "独立课时",
+      "duration": "2:22",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=OTWiFteLyyk"
+    },
+    {
+      "id": "aFRaHxHkoUk",
+      "title": "監修あれこれ 【グラフィック】",
+      "cn": "美术监修种种",
+      "category": "F",
+      "kind": "独立课时",
+      "duration": "11:53",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=aFRaHxHkoUk"
+    },
+    {
+      "id": "WsN4ebgr9lU",
+      "title": "続編のありかた 【企画・ゲーム設計】",
+      "cn": "如何制作续作",
+      "category": "C",
+      "kind": "独立课时",
+      "duration": "4:01",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=WsN4ebgr9lU"
+    },
+    {
+      "id": "5phDJqJdPkw",
+      "title": "参戦ムービー 【広報】",
+      "cn": "参战宣传影片",
+      "category": "L",
+      "kind": "独立课时",
+      "duration": "6:38",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=5phDJqJdPkw"
+    },
+    {
+      "id": "jH2m6rBdkso",
+      "title": "会社でゲームを作ること 【チーム運営】",
+      "cn": "在公司里开发游戏",
+      "category": "E",
+      "kind": "独立课时",
+      "duration": "3:40",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=jH2m6rBdkso"
+    },
+    {
+      "id": "qs2uLxQDdb0",
+      "title": "あるものでしかわからない 【企画・ゲーム設計】",
+      "cn": "只有具体事物才能被理解",
+      "category": "C",
+      "kind": "独立课时",
+      "duration": "3:05",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=qs2uLxQDdb0"
+    },
+    {
+      "id": "sbhFsiL_bjY",
+      "title": "大乱闘スマッシュブラザーズSPECIAL 【企画コンセプト】",
+      "cn": "任天堂明星大乱斗 特别版：企划概念",
+      "category": "N",
+      "kind": "独立课时",
+      "duration": "12:24",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=sbhFsiL_bjY"
+    },
+    {
+      "id": "J9Qwznswns4",
+      "title": "昇龍拳コマンド 【ゲーム性】",
+      "cn": "升龙拳指令",
+      "category": "B",
+      "kind": "独立课时",
+      "duration": "4:56",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=J9Qwznswns4"
+    },
+    {
+      "id": "86YmdIvM-og",
+      "title": "無意味な多数決 【仕事の姿勢】",
+      "cn": "无意义的多数表决",
+      "category": "A",
+      "kind": "独立课时",
+      "duration": "2:41",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=86YmdIvM-og"
+    },
+    {
+      "id": "y8E7OA7iH0o",
+      "title": "ゲームセンターCXコラボ #3【スペシャル】",
+      "cn": "Game Center CX 联动特别篇 #3",
+      "category": "S",
+      "kind": "特别篇/频道介绍",
+      "duration": "26:58",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=y8E7OA7iH0o"
+    },
+    {
+      "id": "IQtN5f77Sxs",
+      "title": "ゲームセンターCXコラボ #2【スペシャル】",
+      "cn": "Game Center CX 联动特别篇 #2",
+      "category": "S",
+      "kind": "特别篇/频道介绍",
+      "duration": "27:16",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=IQtN5f77Sxs"
+    },
+    {
+      "id": "KhDiIX5rP5c",
+      "title": "ゲームセンターCXコラボ #1 【スペシャル】",
+      "cn": "Game Center CX 联动特别篇 #1",
+      "category": "S",
+      "kind": "特别篇/频道介绍",
+      "duration": "26:45",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=KhDiIX5rP5c"
+    },
+    {
+      "id": "guWg_czjZZg",
+      "title": "はじき入力 【仕様】",
+      "cn": "快速拨动式输入",
+      "category": "D",
+      "kind": "独立课时",
+      "duration": "2:28",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=guWg_czjZZg"
+    },
+    {
+      "id": "YzSh4H8EKRI",
+      "title": "ビルボード 【エフェクト】",
+      "cn": "公告板式面片 Billboard",
+      "category": "H",
+      "kind": "独立课时",
+      "duration": "2:08",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=YzSh4H8EKRI"
+    },
+    {
+      "id": "muSHAhFH7PM",
+      "title": "絵はゲームの楽しさに関係ある? 【グラフィック】",
+      "cn": "画面与游戏乐趣有关吗？",
+      "category": "F",
+      "kind": "独立课时",
+      "duration": "2:50",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=muSHAhFH7PM"
+    },
+    {
+      "id": "7qV5ROgfsyk",
+      "title": "見返りを想定する 【企画・ゲーム設計】",
+      "cn": "设想玩家的回报",
+      "category": "C",
+      "kind": "独立课时",
+      "duration": "5:10",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=7qV5ROgfsyk"
+    },
+    {
+      "id": "AqjCfNbUOlM",
+      "title": "モーション補間のワナ 【モーション】",
+      "cn": "动画插值的陷阱",
+      "category": "G",
+      "kind": "独立课时",
+      "duration": "4:20",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=AqjCfNbUOlM"
+    },
+    {
+      "id": "pjvAzZ0ncN0",
+      "title": "レアものご紹介 【雑談】",
+      "cn": "稀有物品介绍",
+      "category": "M",
+      "kind": "独立课时",
+      "duration": "4:44",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=pjvAzZ0ncN0"
+    },
+    {
+      "id": "YRkJGr4oRgY",
+      "title": "ゲーム性を上げると､一般性が下がる 【ゲーム性】",
+      "cn": "提高游戏性会降低大众性",
+      "category": "B",
+      "kind": "独立课时",
+      "duration": "4:02",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=YRkJGr4oRgY"
+    },
+    {
+      "id": "An29jZOqyGY",
+      "title": "大事なものをより大きく 【UI】",
+      "cn": "让重要事物更大",
+      "category": "J",
+      "kind": "独立课时",
+      "duration": "2:18",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=An29jZOqyGY"
+    },
+    {
+      "id": "UyVzIEe0OWg",
+      "title": "原曲がすべて正しい 【サウンド】",
+      "cn": "原曲是否总是正确",
+      "category": "I",
+      "kind": "独立课时",
+      "duration": "6:45",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=UyVzIEe0OWg"
+    },
+    {
+      "id": "X-oz8wVoiEg",
+      "title": "『スマブラ』のふっとばし 【プログラム・テクニカル】",
+      "cn": "Smash Bros. 的击飞",
+      "category": "K",
+      "kind": "独立课时",
+      "duration": "3:19",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=X-oz8wVoiEg"
+    },
+    {
+      "id": "X6FcraeKrSM",
+      "title": "内圧をカンカンに高める 【仕事の姿勢】",
+      "cn": "提高内在张力",
+      "category": "A",
+      "kind": "独立课时",
+      "duration": "2:44",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=X6FcraeKrSM"
+    },
+    {
+      "id": "_1l_fO7EN64",
+      "title": "ウェブサイト 【広報】",
+      "cn": "官方网站",
+      "category": "L",
+      "kind": "独立课时",
+      "duration": "4:55",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=_1l_fO7EN64"
+    },
+    {
+      "id": "9DBr7AtVh0c",
+      "title": "ダメージモーション 【モーション】",
+      "cn": "受伤动作",
+      "category": "G",
+      "kind": "独立课时",
+      "duration": "4:11",
+      "verifiedDescription": true,
+      "url": "https://www.youtube.com/watch?v=9DBr7AtVh0c"
+    },
+    {
+      "id": "saCWkHCh9Mw",
+      "title": "想定外の完成形 【仕様】",
+      "cn": "出乎意料的完成形态",
+      "category": "D",
+      "kind": "独立课时",
+      "duration": "4:04",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=saCWkHCh9Mw"
+    },
+    {
+      "id": "3U5AUkWU5Qw",
+      "title": "桜井政博の ゲーム作るには  紹介映像",
+      "cn": "频道介绍影像",
+      "category": "S",
+      "kind": "特别篇/频道介绍",
+      "duration": "0:35",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=3U5AUkWU5Qw"
+    },
+    {
+      "id": "T9X-HA91tAU",
+      "title": "ガイドライン  【雑談】",
+      "cn": "指南与规范",
+      "category": "M",
+      "kind": "独立课时",
+      "duration": "3:01",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=T9X-HA91tAU"
+    },
+    {
+      "id": "d940Zfuvy-g",
+      "title": "アニメと実写が戦うような 【グラフィック】",
+      "cn": "仿佛动画与真人影像交战",
+      "category": "F",
+      "kind": "独立课时",
+      "duration": "4:31",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=d940Zfuvy-g"
+    },
+    {
+      "id": "ObrPanZs-qM",
+      "title": "階層アウトラインでまとめる 【企画・ゲーム設計】",
+      "cn": "用层级大纲整理设计",
+      "category": "C",
+      "kind": "独立课时",
+      "duration": "2:25",
+      "verifiedDescription": true,
+      "url": "https://www.youtube.com/watch?v=ObrPanZs-qM"
+    },
+    {
+      "id": "uxhKXyp5tnM",
+      "title": "デバッグは終わらない 【チーム運営】",
+      "cn": "调试永远不会结束",
+      "category": "E",
+      "kind": "独立课时",
+      "duration": "4:27",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=uxhKXyp5tnM"
+    },
+    {
+      "id": "yK5QA2Wcg64",
+      "title": "大乱闘スマッシュブラザーズ for 3DS / Wii U 【企画コンセプト】",
+      "cn": "任天堂明星大乱斗 for 3DS/Wii U：企划概念",
+      "category": "N",
+      "kind": "独立课时",
+      "duration": "11:00",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=yK5QA2Wcg64"
+    },
+    {
+      "id": "NgiB9ysjQFw",
+      "title": "シューティングゲームのゲーム性 【ゲーム性】",
+      "cn": "射击游戏的游戏性",
+      "category": "B",
+      "kind": "独立课时",
+      "duration": "2:42",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=NgiB9ysjQFw"
+    },
+    {
+      "id": "LCVRzehsoxs",
+      "title": "色による区分 【UI】",
+      "cn": "用颜色区分信息",
+      "category": "J",
+      "kind": "独立课时",
+      "duration": "2:27",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=LCVRzehsoxs"
+    },
+    {
+      "id": "x9ivFcDfZRc",
+      "title": "『スマブラX』の組閣 【雑談】",
+      "cn": "Smash Bros. X 的组建团队",
+      "category": "M",
+      "kind": "独立课时",
+      "duration": "6:36",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=x9ivFcDfZRc"
+    },
+    {
+      "id": "8_muiV-JGuc",
+      "title": "ヒットマーク 【エフェクト】",
+      "cn": "命中特效 Hit Mark",
+      "category": "H",
+      "kind": "独立课时",
+      "duration": "4:50",
+      "verifiedDescription": true,
+      "url": "https://www.youtube.com/watch?v=8_muiV-JGuc"
+    },
+    {
+      "id": "BwrIgm5ty1M",
+      "title": "タッチを合わせる【グラフィック】",
+      "cn": "统一笔触与画风",
+      "category": "F",
+      "kind": "独立课时",
+      "duration": "2:45",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=BwrIgm5ty1M"
+    },
+    {
+      "id": "vIIA023p3to",
+      "title": "3Dゲームで酔う場合 【企画・ゲーム設計】",
+      "cn": "3D游戏引起晕动时",
+      "category": "C",
+      "kind": "独立课时",
+      "duration": "3:28",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=vIIA023p3to"
+    },
+    {
+      "id": "4FZuw1euwSU",
+      "title": "やり直しに見合う魅力はあるか？ 【ゲーム性】",
+      "cn": "是否有值得重来的魅力？",
+      "category": "B",
+      "kind": "独立课时",
+      "duration": "4:21",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=4FZuw1euwSU"
+    },
+    {
+      "id": "gAOlGrbxxJ4",
+      "title": "アレンジの手法 【サウンド】",
+      "cn": "编曲的方法",
+      "category": "I",
+      "kind": "独立课时",
+      "duration": "4:24",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=gAOlGrbxxJ4"
+    },
+    {
+      "id": "ckXWpIC0Xzg",
+      "title": "インプットを太く､アウトプットも太く 【仕事の姿勢】",
+      "cn": "拓宽输入，也拓宽输出",
+      "category": "A",
+      "kind": "独立课时",
+      "duration": "2:22",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=ckXWpIC0Xzg"
+    },
+    {
+      "id": "nSyNE-dXY3I",
+      "title": "新･光神話パルテナの鏡 【企画コンセプト】",
+      "cn": "新光神话：帕尔提娜之镜 企划概念",
+      "category": "N",
+      "kind": "独立课时",
+      "duration": "12:59",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=nSyNE-dXY3I"
+    },
+    {
+      "id": "EUsPmZQWIOU",
+      "title": "こどものころのゲームの話 【雑談】",
+      "cn": "童年游戏的故事",
+      "category": "M",
+      "kind": "独立课时",
+      "duration": "5:35",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=EUsPmZQWIOU"
+    },
+    {
+      "id": "cvIauz7IK0E",
+      "title": "日報のすすめ  【チーム運営】",
+      "cn": "推荐写日报",
+      "category": "E",
+      "kind": "独立课时",
+      "duration": "4:23",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=cvIauz7IK0E"
+    },
+    {
+      "id": "KG_mC2q9Mmc",
+      "title": "体験版 【広報】",
+      "cn": "试玩版",
+      "category": "L",
+      "kind": "独立课时",
+      "duration": "3:44",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=KG_mC2q9Mmc"
+    },
+    {
+      "id": "r1znw_NtBOg",
+      "title": "扁平スケーリング 【モーション】",
+      "cn": "扁平缩放",
+      "category": "G",
+      "kind": "独立课时",
+      "duration": "2:50",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=r1znw_NtBOg"
+    },
+    {
+      "id": "WfEvFxRagF8",
+      "title": "応援する楽しみ 【企画・ゲーム設計】",
+      "cn": "支持他人的快乐",
+      "category": "C",
+      "kind": "独立课时",
+      "duration": "2:31",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=WfEvFxRagF8"
+    },
+    {
+      "id": "wHc_8DoWa-8",
+      "title": "マップもゲーム画面 【仕様】",
+      "cn": "地图也是游戏画面",
+      "category": "D",
+      "kind": "独立课时",
+      "duration": "2:27",
+      "verifiedDescription": true,
+      "url": "https://www.youtube.com/watch?v=wHc_8DoWa-8"
+    },
+    {
+      "id": "PHqwMrAduKY",
+      "title": "ファミリーベーシック 【プログラム・テクニカル】",
+      "cn": "Family BASIC",
+      "category": "K",
+      "kind": "独立课时",
+      "duration": "12:10",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=PHqwMrAduKY"
+    },
+    {
+      "id": "xmQeUoKpTqg",
+      "title": "リトライは迅速に 【ゲーム性】",
+      "cn": "快速重试",
+      "category": "B",
+      "kind": "独立课时",
+      "duration": "2:56",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=xmQeUoKpTqg"
+    },
+    {
+      "id": "T-6XFmrXxLE",
+      "title": "♪ PRESS START [雑談]",
+      "cn": "PRESS START",
+      "category": "M",
+      "kind": "独立课时",
+      "duration": "18:42",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=T-6XFmrXxLE"
+    },
+    {
+      "id": "-t2Y09ns0IY",
+      "title": "ドット絵の初歩的な話 【グラフィック】",
+      "cn": "像素画基础",
+      "category": "F",
+      "kind": "独立课时",
+      "duration": "2:58",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=-t2Y09ns0IY"
+    },
+    {
+      "id": "bz4nLAKxVNQ",
+      "title": "全員まとめて意図を知る 【チーム運営】",
+      "cn": "让全体成员一起理解意图",
+      "category": "E",
+      "kind": "独立课时",
+      "duration": "3:37",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=bz4nLAKxVNQ"
+    },
+    {
+      "id": "mlOUQUOfVu8",
+      "title": "ゲームのシナリオは特異　【企画・ゲーム設計】",
+      "cn": "游戏剧本的特殊性",
+      "category": "C",
+      "kind": "独立课时",
+      "duration": "3:40",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=mlOUQUOfVu8"
+    },
+    {
+      "id": "MkNQt7sDMz4",
+      "title": "価値観の幹と枝先 【仕事の姿勢】",
+      "cn": "价值观的树干与枝叶",
+      "category": "A",
+      "kind": "独立课时",
+      "duration": "4:07",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=MkNQt7sDMz4"
+    },
+    {
+      "id": "hjIGxUHEokY",
+      "title": "メニューは世界を語る 【UI】",
+      "cn": "菜单讲述世界观",
+      "category": "J",
+      "kind": "独立课时",
+      "duration": "2:01",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=hjIGxUHEokY"
+    },
+    {
+      "id": "X6NW9_LyPcg",
+      "title": "開発中止 【雑談】",
+      "cn": "开发中止",
+      "category": "M",
+      "kind": "独立课时",
+      "duration": "3:15",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=X6NW9_LyPcg"
+    },
+    {
+      "id": "IL51v6W5wws",
+      "title": "プランBに頼るな 【仕事の姿勢】",
+      "cn": "不要依赖B计划",
+      "category": "A",
+      "kind": "独立课时",
+      "duration": "2:04",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=IL51v6W5wws"
+    },
+    {
+      "id": "6hbK_MWplJg",
+      "title": "大乱闘スマッシュブラザーズX 【企画コンセプト】",
+      "cn": "任天堂明星大乱斗 X：企划概念",
+      "category": "N",
+      "kind": "独立课时",
+      "duration": "7:33",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=6hbK_MWplJg"
+    },
+    {
+      "id": "LsEmc6IQuK8",
+      "title": "音声収録 【サウンド】",
+      "cn": "声音录制",
+      "category": "I",
+      "kind": "独立课时",
+      "duration": "4:50",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=LsEmc6IQuK8"
+    },
+    {
+      "id": "rUm_-UTcpHE",
+      "title": "ポージングのススメ 【モーション】",
+      "cn": "推荐使用关键姿势",
+      "category": "G",
+      "kind": "独立课时",
+      "duration": "3:09",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=rUm_-UTcpHE"
+    },
+    {
+      "id": "vfOgcm3o594",
+      "title": "単調な坂は山登りにならない  【ゲーム性】",
+      "cn": "单调斜坡不等于登山体验",
+      "category": "B",
+      "kind": "独立课时",
+      "duration": "2:39",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=vfOgcm3o594"
+    },
+    {
+      "id": "EDs5n39sRFc",
+      "title": "ノーリアクションを排除せよ 【企画・ゲーム設計】",
+      "cn": "消除毫无反应的操作",
+      "category": "C",
+      "kind": "独立课时",
+      "duration": "2:37",
+      "verifiedDescription": true,
+      "url": "https://www.youtube.com/watch?v=EDs5n39sRFc"
+    },
+    {
+      "id": "2PiaksTjLHM",
+      "title": "画面振動 【エフェクト】",
+      "cn": "屏幕震动",
+      "category": "H",
+      "kind": "独立课时",
+      "duration": "3:40",
+      "verifiedDescription": true,
+      "url": "https://www.youtube.com/watch?v=2PiaksTjLHM"
+    },
+    {
+      "id": "R80GEUbK2Fo",
+      "title": "ガケぎわのふるまい 【仕様】",
+      "cn": "悬崖边缘的行为",
+      "category": "D",
+      "kind": "独立课时",
+      "duration": "2:30",
+      "verifiedDescription": true,
+      "url": "https://www.youtube.com/watch?v=R80GEUbK2Fo"
+    },
+    {
+      "id": "UzGqEot9QJU",
+      "title": "製品像は正しく伝える 【広報】",
+      "cn": "正确传达产品形象",
+      "category": "L",
+      "kind": "独立课时",
+      "duration": "3:20",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=UzGqEot9QJU"
+    },
+    {
+      "id": "PfOqBTV32_0",
+      "title": "初代『星のカービィ』開発秘話 【雑談】",
+      "cn": "初代星之卡比开发秘话",
+      "category": "M",
+      "kind": "独立课时",
+      "duration": "17:23",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=PfOqBTV32_0"
+    },
+    {
+      "id": "97S45-HQLwM",
+      "title": "ステージをじっくり見てみよう 【グラフィック】",
+      "cn": "仔细观察关卡场景",
+      "category": "F",
+      "kind": "独立课时",
+      "duration": "17:36",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=97S45-HQLwM"
+    },
+    {
+      "id": "GzBdISmhqmc",
+      "title": "なぜコラムを続けられたのか 【仕事の姿勢】",
+      "cn": "为何能持续写专栏",
+      "category": "A",
+      "kind": "独立课时",
+      "duration": "4:22",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=GzBdISmhqmc"
+    },
+    {
+      "id": "dUoj4a-5tUE",
+      "title": "やられるとスッキリする? 【ゲーム性】",
+      "cn": "被打败后反而痛快？",
+      "category": "B",
+      "kind": "独立课时",
+      "duration": "2:28",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=dUoj4a-5tUE"
+    },
+    {
+      "id": "-9B5tjDRFrg",
+      "title": "ファミリーコンピュータ 【雑談】",
+      "cn": "Family Computer 红白机",
+      "category": "M",
+      "kind": "独立课时",
+      "duration": "5:49",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=-9B5tjDRFrg"
+    },
+    {
+      "id": "1xRDwQqSn6I",
+      "title": "ほめてやれ！ 【企画・ゲーム設計】",
+      "cn": "给予玩家表扬",
+      "category": "C",
+      "kind": "独立课时",
+      "duration": "2:35",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=1xRDwQqSn6I"
+    },
+    {
+      "id": "3OFTUM5uotM",
+      "title": "チケットでタスク管理　【プログラム・テクニカル】",
+      "cn": "用工单管理任务",
+      "category": "K",
+      "kind": "独立课时",
+      "duration": "3:18",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=3OFTUM5uotM"
+    },
+    {
+      "id": "TX3TRGfceKA",
+      "title": "文字強調 【UI】",
+      "cn": "文字强调",
+      "category": "J",
+      "kind": "独立课时",
+      "duration": "2:39",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=TX3TRGfceKA"
+    },
+    {
+      "id": "qflzss--xME",
+      "title": "そだてて！甲虫王者ムシキング 【企画コンセプト】",
+      "cn": "培育！甲虫王者：企划概念",
+      "category": "N",
+      "kind": "独立课时",
+      "duration": "9:18",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=qflzss--xME"
+    },
+    {
+      "id": "lUVKOvRDPUY",
+      "title": "情報が減るからおおげさにふるまう 【モーション】",
+      "cn": "信息减少时用夸张动作表达",
+      "category": "G",
+      "kind": "独立课时",
+      "duration": "2:28",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=lUVKOvRDPUY"
+    },
+    {
+      "id": "ZJN_9BB9wNA",
+      "title": "レタッチ監修 【グラフィック】",
+      "cn": "修图与监修",
+      "category": "F",
+      "kind": "独立课时",
+      "duration": "3:17",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=ZJN_9BB9wNA"
+    },
+    {
+      "id": "3FAjUJaqmaY",
+      "title": "音はフィクション､ノンフィクション 【サウンド】",
+      "cn": "声音中的虚构与非虚构",
+      "category": "I",
+      "kind": "独立课时",
+      "duration": "2:47",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=3FAjUJaqmaY"
+    },
+    {
+      "id": "smOaD_uEWrc",
+      "title": "10人チームは7人分 【チーム運営】",
+      "cn": "十人团队只有七人的产出？",
+      "category": "E",
+      "kind": "独立课时",
+      "duration": "2:47",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=smOaD_uEWrc"
+    },
+    {
+      "id": "L7NFVqjMhw0",
+      "title": "マスターアップ 【雑談】",
+      "cn": "制作完成 Master Up",
+      "category": "M",
+      "kind": "独立课时",
+      "duration": "2:34",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=L7NFVqjMhw0"
+    },
+    {
+      "id": "nbz8inVwhDk",
+      "title": "落ちものパズルのゲーム性 【ゲーム性】",
+      "cn": "下落式益智游戏的游戏性",
+      "category": "B",
+      "kind": "独立课时",
+      "duration": "2:48",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=nbz8inVwhDk"
+    },
+    {
+      "id": "L1Su0aajYFA",
+      "title": "自然なチュートリアル 【企画・ゲーム設計】",
+      "cn": "自然的教程",
+      "category": "C",
+      "kind": "独立课时",
+      "duration": "2:58",
+      "verifiedDescription": true,
+      "url": "https://www.youtube.com/watch?v=L1Su0aajYFA"
+    },
+    {
+      "id": "DDcEGLyaVMU",
+      "title": "速度の単位 【仕様】",
+      "cn": "速度的单位",
+      "category": "D",
+      "kind": "独立课时",
+      "duration": "3:04",
+      "verifiedDescription": true,
+      "url": "https://www.youtube.com/watch?v=DDcEGLyaVMU"
+    },
+    {
+      "id": "JV3KOJ_Z4Vs",
+      "title": "とにかくやれ!! 【仕事の姿勢】",
+      "cn": "总之先去做！",
+      "category": "A",
+      "kind": "独立课时",
+      "duration": "2:01",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=JV3KOJ_Z4Vs"
+    },
+    {
+      "id": "xeJYeZhynTU",
+      "title": "対戦は複雑になるもの? 【ゲーム性】",
+      "cn": "对战会变得复杂吗？",
+      "category": "B",
+      "kind": "独立课时",
+      "duration": "4:02",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=xeJYeZhynTU"
+    },
+    {
+      "id": "_w4J3xZbs9o",
+      "title": "ゲームと目の疲れ 【雑談】",
+      "cn": "游戏与眼疲劳",
+      "category": "M",
+      "kind": "独立课时",
+      "duration": "2:47",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=_w4J3xZbs9o"
+    },
+    {
+      "id": "AKpG9twRJRs",
+      "title": "広報はかけ算 【広報】",
+      "cn": "宣传是乘法",
+      "category": "L",
+      "kind": "独立课时",
+      "duration": "3:28",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=AKpG9twRJRs"
+    },
+    {
+      "id": "784soS08Q6M",
+      "title": "エフェクトをスローで見てみよう 【エフェクト】",
+      "cn": "慢放观察特效",
+      "category": "H",
+      "kind": "独立课时",
+      "duration": "11:34",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=784soS08Q6M"
+    },
+    {
+      "id": "PbK_j-Ot4qc",
+      "title": "ローディング画面 【UI】",
+      "cn": "加载画面",
+      "category": "J",
+      "kind": "独立课时",
+      "duration": "2:27",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=PbK_j-Ot4qc"
+    },
+    {
+      "id": "rqdDz8e9u8g",
+      "title": "フォロースルーで印象が決まる  【モーション】",
+      "cn": "跟随动作决定印象",
+      "category": "G",
+      "kind": "独立课时",
+      "duration": "4:18",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=rqdDz8e9u8g"
+    },
+    {
+      "id": "567g7PFkJfs",
+      "title": "フレームを計れるようになれ！ 【企画・ゲーム設計】",
+      "cn": "学会测量帧数",
+      "category": "C",
+      "kind": "独立课时",
+      "duration": "3:49",
+      "verifiedDescription": true,
+      "url": "https://www.youtube.com/watch?v=567g7PFkJfs"
+    },
+    {
+      "id": "dnhI_Hm-iYE",
+      "title": "ごほうび要素はまっ先に 【ゲーム性】",
+      "cn": "优先呈现奖励要素",
+      "category": "B",
+      "kind": "独立课时",
+      "duration": "2:43",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=dnhI_Hm-iYE"
+    },
+    {
+      "id": "oYd9YpvocHk",
+      "title": "メテオス 【企画コンセプト】",
+      "cn": "Meteos：企划概念",
+      "category": "N",
+      "kind": "独立课时",
+      "duration": "8:33",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=oYd9YpvocHk"
+    },
+    {
+      "id": "yu7BDkENnNM",
+      "title": "遅さは罪 【仕様】",
+      "cn": "迟缓是问题",
+      "category": "D",
+      "kind": "独立课时",
+      "duration": "3:07",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=yu7BDkENnNM"
+    },
+    {
+      "id": "40a9YQcFm3c",
+      "title": "過去との競争 【雑談】",
+      "cn": "与过去竞争",
+      "category": "M",
+      "kind": "独立课时",
+      "duration": "2:59",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=40a9YQcFm3c"
+    },
+    {
+      "id": "xAskfl77a-A",
+      "title": "はたして敵は必要なのか 【ゲーム性】",
+      "cn": "敌人真的是必需的吗？",
+      "category": "B",
+      "kind": "独立课时",
+      "duration": "3:18",
+      "verifiedDescription": true,
+      "url": "https://www.youtube.com/watch?v=xAskfl77a-A"
+    },
+    {
+      "id": "8vRmimXtrnE",
+      "title": "ディレクターは”個”  【仕事の姿勢】",
+      "cn": "导演是个体",
+      "category": "A",
+      "kind": "独立课时",
+      "duration": "2:30",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=8vRmimXtrnE"
+    },
+    {
+      "id": "79d7wKwVzEI",
+      "title": "環境音楽としてのゲーム音楽 【サウンド】",
+      "cn": "作为环境音乐的游戏音乐",
+      "category": "I",
+      "kind": "独立课时",
+      "duration": "3:04",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=79d7wKwVzEI"
+    },
+    {
+      "id": "pdSLu4XkibA",
+      "title": "パラメーターを【】でくくる 【プログラム・テクニカル】",
+      "cn": "用方括号标注参数",
+      "category": "K",
+      "kind": "独立课时",
+      "duration": "5:03",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=pdSLu4XkibA"
+    },
+    {
+      "id": "3G0xYxc0WD0",
+      "title": "苦労は忘れる､作品は残る 【仕事の姿勢】",
+      "cn": "辛苦会忘记，作品会留下",
+      "category": "A",
+      "kind": "独立课时",
+      "duration": "3:28",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=3G0xYxc0WD0"
+    },
+    {
+      "id": "BL05AAkCN4s",
+      "title": "ソラの在宅支援策 【雑談】",
+      "cn": "Sora居家办公支持",
+      "category": "M",
+      "kind": "独立课时",
+      "duration": "4:20",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=BL05AAkCN4s"
+    },
+    {
+      "id": "Ytkw1TqFgtQ",
+      "title": "浮遊感は落ちてこそ生まれる 【ゲーム性】",
+      "cn": "下落才产生浮游感",
+      "category": "B",
+      "kind": "独立课时",
+      "duration": "2:33",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=Ytkw1TqFgtQ"
+    },
+    {
+      "id": "7oxEVzF_hT4",
+      "title": "良いおつかい、悪いおつかい【企画・ゲーム設計】",
+      "cn": "好的跑腿任务与坏的跑腿任务",
+      "category": "C",
+      "kind": "独立课时",
+      "duration": "3:34",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=7oxEVzF_hT4"
+    },
+    {
+      "id": "4BACs62-CxU",
+      "title": "スケール感は正しく合わせる 【グラフィック】",
+      "cn": "正确匹配尺度感",
+      "category": "F",
+      "kind": "独立课时",
+      "duration": "3:52",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=4BACs62-CxU"
+    },
+    {
+      "id": "CPHDs10giQI",
+      "title": "攻撃ポーズ 【モーション】",
+      "cn": "攻击姿势",
+      "category": "G",
+      "kind": "独立课时",
+      "duration": "3:01",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=CPHDs10giQI"
+    },
+    {
+      "id": "Rd7-uJ10lfo",
+      "title": "注視点をくっつけない【仕様】",
+      "cn": "不要把注视点挤在一起",
+      "category": "D",
+      "kind": "独立课时",
+      "duration": "2:51",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=Rd7-uJ10lfo"
+    },
+    {
+      "id": "FqoTTECrAS0",
+      "title": "思ったことはすぐに言え 【チーム運営】",
+      "cn": "想到的事及时表达",
+      "category": "E",
+      "kind": "独立课时",
+      "duration": "3:40",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=FqoTTECrAS0"
+    },
+    {
+      "id": "1h3aFnmv2m0",
+      "title": "カービィのエアライド 【企画コンセプト】",
+      "cn": "卡比的 Air Ride：企划概念",
+      "category": "N",
+      "kind": "独立课时",
+      "duration": "6:33",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=1h3aFnmv2m0"
+    },
+    {
+      "id": "AmuxiZxxlkM",
+      "title": "ダウンロード派？ パッケージ派？ 【雑談】",
+      "cn": "数字下载版还是实体版？",
+      "category": "M",
+      "kind": "独立课时",
+      "duration": "2:41",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=AmuxiZxxlkM"
+    },
+    {
+      "id": "pxhQ1dtikJ0",
+      "title": "分解､考察､再構築【企画・ゲーム設計】",
+      "cn": "拆解、思考、重构",
+      "category": "C",
+      "kind": "独立课时",
+      "duration": "3:29",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=pxhQ1dtikJ0"
+    },
+    {
+      "id": "IoSFAezVeE8",
+      "title": "閃光､爆発､残煙【エフェクト】",
+      "cn": "闪光、爆炸、残烟",
+      "category": "H",
+      "kind": "独立课时",
+      "duration": "3:26",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=IoSFAezVeE8"
+    },
+    {
+      "id": "7iLDVKItxjk",
+      "title": "いまどきの親切設計 【UI】",
+      "cn": "现代友好设计",
+      "category": "J",
+      "kind": "独立课时",
+      "duration": "11:21",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=7iLDVKItxjk"
+    },
+    {
+      "id": "839jf29PN-A",
+      "title": "いろんな環境で聞き比べ 【サウンド】",
+      "cn": "在不同环境中试听",
+      "category": "I",
+      "kind": "独立课时",
+      "duration": "2:43",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=839jf29PN-A"
+    },
+    {
+      "id": "S2nmLVRcWKA",
+      "title": "有限会社ソラ 【雑談】",
+      "cn": "Sora 有限公司",
+      "category": "M",
+      "kind": "独立课时",
+      "duration": "3:23",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=S2nmLVRcWKA"
+    },
+    {
+      "id": "uSR1k8sT07k",
+      "title": "企画は強火でザッと仕上げる 【仕事の姿勢】",
+      "cn": "用猛火快速完成企划",
+      "category": "A",
+      "kind": "独立课时",
+      "duration": "2:37",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=uSR1k8sT07k"
+    },
+    {
+      "id": "rq4MIBvQIeE",
+      "title": "ワンボタンでできること【企画・ゲーム設計】",
+      "cn": "一个按钮能做的事",
+      "category": "C",
+      "kind": "独立课时",
+      "duration": "2:24",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=rq4MIBvQIeE"
+    },
+    {
+      "id": "uLOYKbpW5PM",
+      "title": "ゲームを作る職種 【チーム運営】",
+      "cn": "游戏开发职种",
+      "category": "E",
+      "kind": "独立课时",
+      "duration": "7:05",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=uLOYKbpW5PM"
+    },
+    {
+      "id": "NT4J4aPW6nE",
+      "title": "かまえは瞬時に極端に 【モーション】",
+      "cn": "起势迅速而夸张",
+      "category": "G",
+      "kind": "独立课时",
+      "duration": "2:27",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=NT4J4aPW6nE"
+    },
+    {
+      "id": "ODmMrl_STi0",
+      "title": "ズルを許す 【ゲーム性】",
+      "cn": "允许玩家取巧",
+      "category": "B",
+      "kind": "独立课时",
+      "duration": "2:49",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=ODmMrl_STi0"
+    },
+    {
+      "id": "CiQzmwz_Olg",
+      "title": "8つのヒットストップ仕様 【仕様】",
+      "cn": "八种命中停顿规格",
+      "category": "D",
+      "kind": "独立课时",
+      "duration": "5:32",
+      "verifiedDescription": true,
+      "url": "https://www.youtube.com/watch?v=CiQzmwz_Olg"
+    },
+    {
+      "id": "flVa8nHN_y0",
+      "title": "調整をしやすくする仕組み 【プログラム・テクニカル】",
+      "cn": "让调参更容易的机制",
+      "category": "K",
+      "kind": "独立课时",
+      "duration": "4:00",
+      "verifiedDescription": true,
+      "url": "https://www.youtube.com/watch?v=flVa8nHN_y0"
+    },
+    {
+      "id": "9U3QkIZyjWo",
+      "title": "昔は昔 いまはいま 【雑談】",
+      "cn": "过去是过去，现在是现在",
+      "category": "M",
+      "kind": "独立课时",
+      "duration": "3:29",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=9U3QkIZyjWo"
+    },
+    {
+      "id": "u3phczQfi90",
+      "title": "大事と小事を見分ける【グラフィック】",
+      "cn": "分辨重要与次要事项",
+      "category": "F",
+      "kind": "独立课时",
+      "duration": "2:46",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=u3phczQfi90"
+    },
+    {
+      "id": "WIoczFVOxHI",
+      "title": "チームの情報共有 【チーム運営】",
+      "cn": "团队信息共享",
+      "category": "E",
+      "kind": "独立课时",
+      "duration": "3:20",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=WIoczFVOxHI"
+    },
+    {
+      "id": "jHuwZIHdKSs",
+      "title": "世界の窓はとっても狭い【企画・ゲーム設計】",
+      "cn": "通往世界的窗口很狭小",
+      "category": "C",
+      "kind": "独立课时",
+      "duration": "3:10",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=jHuwZIHdKSs"
+    },
+    {
+      "id": "fECe1QuH3yY",
+      "title": "悪魔の釜 【ゲーム性】",
+      "cn": "恶魔之釜",
+      "category": "B",
+      "kind": "独立课时",
+      "duration": "4:51",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=fECe1QuH3yY"
+    },
+    {
+      "id": "5NrJhrCvRvE",
+      "title": "大乱闘スマッシュブラザーズDX 【企画コンセプト】",
+      "cn": "任天堂明星大乱斗 DX：企划概念",
+      "category": "N",
+      "kind": "独立课时",
+      "duration": "4:18",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=5NrJhrCvRvE"
+    },
+    {
+      "id": "STRgDZU-iR4",
+      "title": "愛猫ふくらし 【雑談】",
+      "cn": "爱猫福藏",
+      "category": "M",
+      "kind": "独立课时",
+      "duration": "2:28",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=STRgDZU-iR4"
+    },
+    {
+      "id": "E_lTgIBgRCc",
+      "title": "企画書の書き方 【仕事の姿勢】",
+      "cn": "如何写企划书",
+      "category": "A",
+      "kind": "独立课时",
+      "duration": "2:43",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=E_lTgIBgRCc"
+    },
+    {
+      "id": "zxOBCjqP8-Y",
+      "title": "ジャンプのしくみ 【仕様】",
+      "cn": "跳跃的机制",
+      "category": "D",
+      "kind": "独立课时",
+      "duration": "4:53",
+      "verifiedDescription": true,
+      "url": "https://www.youtube.com/watch?v=zxOBCjqP8-Y"
+    },
+    {
+      "id": "ZC8znF3t718",
+      "title": "攻撃モーションの内訳 【モーション】",
+      "cn": "攻击动作的构成",
+      "category": "G",
+      "kind": "独立课时",
+      "duration": "3:35",
+      "verifiedDescription": true,
+      "url": "https://www.youtube.com/watch?v=ZC8znF3t718"
+    },
+    {
+      "id": "xkeM-NgfxMU",
+      "title": "キャラクターを際立たせる 【エフェクト】",
+      "cn": "突出角色的特效",
+      "category": "H",
+      "kind": "独立课时",
+      "duration": "2:11",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=xkeM-NgfxMU"
+    },
+    {
+      "id": "rsh4p55hGNE",
+      "title": "ゲーム作りで食っていくには【企画・ゲーム設計】",
+      "cn": "如何以制作游戏为生",
+      "category": "C",
+      "kind": "独立课时",
+      "duration": "3:54",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=rsh4p55hGNE"
+    },
+    {
+      "id": "5JRzM5vaRI0",
+      "title": "文字の大きさ 【UI】",
+      "cn": "文字大小",
+      "category": "J",
+      "kind": "独立课时",
+      "duration": "3:00",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=5JRzM5vaRI0"
+    },
+    {
+      "id": "Zf8o_0J3p-o",
+      "title": "重要度で効果音バランスを取る 【サウンド】",
+      "cn": "按重要性平衡音效",
+      "category": "I",
+      "kind": "独立课时",
+      "duration": "4:47",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=Zf8o_0J3p-o"
+    },
+    {
+      "id": "9QBYT9Rdmuw",
+      "title": "ゲームソフトの価値 【雑談】",
+      "cn": "游戏软件的价值",
+      "category": "M",
+      "kind": "独立课时",
+      "duration": "2:48",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=9QBYT9Rdmuw"
+    },
+    {
+      "id": "Lw8VPeQQGEY",
+      "title": "判定のあるものを強調する 【グラフィック】",
+      "cn": "突出具有判定的物体",
+      "category": "F",
+      "kind": "独立课时",
+      "duration": "2:30",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=Lw8VPeQQGEY"
+    },
+    {
+      "id": "e9zu3-L6Elc",
+      "title": "仕様を変えること 【仕事の姿勢】",
+      "cn": "修改规格",
+      "category": "A",
+      "kind": "独立课时",
+      "duration": "4:15",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=e9zu3-L6Elc"
+    },
+    {
+      "id": "IUK8_lZrb-I",
+      "title": "やり過ぎてちょうどよい 【モーション】",
+      "cn": "稍微夸张才恰到好处",
+      "category": "G",
+      "kind": "独立课时",
+      "duration": "2:57",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=IUK8_lZrb-I"
+    },
+    {
+      "id": "uHJpaYpPTHg",
+      "title": "大乱闘スマッシュブラザーズ 【企画コンセプト】",
+      "cn": "任天堂明星大乱斗：企划概念",
+      "category": "N",
+      "kind": "独立课时",
+      "duration": "8:31",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=uHJpaYpPTHg"
+    },
+    {
+      "id": "OALp2UAe6V4",
+      "title": "ゲーム性以外の面白さ 【ゲーム性】",
+      "cn": "游戏性之外的乐趣",
+      "category": "B",
+      "kind": "独立课时",
+      "duration": "6:49",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=OALp2UAe6V4"
+    },
+    {
+      "id": "fyJfldsCAyE",
+      "title": "ゲームに合ったテンポ感 【サウンド】",
+      "cn": "与游戏匹配的节奏",
+      "category": "I",
+      "kind": "独立课时",
+      "duration": "2:36",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=fyJfldsCAyE"
+    },
+    {
+      "id": "GvTHozPNZac",
+      "title": "ゲームしながら運動のすすめ 【雑談】",
+      "cn": "边玩游戏边运动的建议",
+      "category": "M",
+      "kind": "独立课时",
+      "duration": "2:57",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=GvTHozPNZac"
+    },
+    {
+      "id": "rA_FN6BTGms",
+      "title": "目の前に吊られたごほうび 【企画・ゲーム設計】",
+      "cn": "吊在眼前的奖励",
+      "category": "C",
+      "kind": "独立课时",
+      "duration": "2:18",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=rA_FN6BTGms"
+    },
+    {
+      "id": "V40sMUAE5ek",
+      "title": "ファイル名は合理的に 【プログラム・テクニカル】",
+      "cn": "合理的文件命名",
+      "category": "K",
+      "kind": "独立课时",
+      "duration": "4:52",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=V40sMUAE5ek"
+    },
+    {
+      "id": "otyLLbYDF1g",
+      "title": "お客さんに説明できるの？ 【仕事の姿勢】",
+      "cn": "能向顾客解释清楚吗？",
+      "category": "A",
+      "kind": "独立课时",
+      "duration": "2:24",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=otyLLbYDF1g"
+    },
+    {
+      "id": "MsexzQq-kaU",
+      "title": "星のカービィ スーパーデラックス 【企画コンセプト】",
+      "cn": "星之卡比 超级豪华版：企划概念",
+      "category": "N",
+      "kind": "独立课时",
+      "duration": "7:39",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=MsexzQq-kaU"
+    },
+    {
+      "id": "ldz5yKW9Gaw",
+      "title": "物理ボタンに重たさを感じさせる 【仕様】",
+      "cn": "让实体按键感到重量",
+      "category": "D",
+      "kind": "独立课时",
+      "duration": "2:24",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=ldz5yKW9Gaw"
+    },
+    {
+      "id": "0Va3ue6Qk-0",
+      "title": "わかりやすさとスタイル性 【UI】",
+      "cn": "易懂性与风格性",
+      "category": "J",
+      "kind": "独立课时",
+      "duration": "3:20",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=0Va3ue6Qk-0"
+    },
+    {
+      "id": "1toox93mCzs",
+      "title": "とにかくゲームさせてみて 【企画・ゲーム設計】",
+      "cn": "总之先让人实际玩起来",
+      "category": "C",
+      "kind": "独立课时",
+      "duration": "2:45",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=1toox93mCzs"
+    },
+    {
+      "id": "7vGEEUjCJdY",
+      "title": "モヤっとさせるな 【エフェクト】",
+      "cn": "不要让效果模糊不清",
+      "category": "H",
+      "kind": "独立课时",
+      "duration": "2:32",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=7vGEEUjCJdY"
+    },
+    {
+      "id": "42x9G5pe8lg",
+      "title": "RPGのゲーム性 【ゲーム性】",
+      "cn": "RPG 的游戏性",
+      "category": "B",
+      "kind": "独立课时",
+      "duration": "2:37",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=42x9G5pe8lg"
+    },
+    {
+      "id": "GB00mkau1Kw",
+      "title": "モーション指定の仕方 【モーション】",
+      "cn": "动画动作需求如何指定",
+      "category": "G",
+      "kind": "独立课时",
+      "duration": "4:39",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=GB00mkau1Kw"
+    },
+    {
+      "id": "YbYdyyWgr6Y",
+      "title": "ゲームに与える賞 【雑談】",
+      "cn": "颁给游戏的奖项",
+      "category": "M",
+      "kind": "独立课时",
+      "duration": "3:27",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=YbYdyyWgr6Y"
+    },
+    {
+      "id": "jVnBk3p7T-Q",
+      "title": "プレゼンはスピード 【仕事の姿勢】",
+      "cn": "演示汇报要快速",
+      "category": "A",
+      "kind": "独立课时",
+      "duration": "1:09",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=jVnBk3p7T-Q"
+    },
+    {
+      "id": "h2EpwYFfrfY",
+      "title": "星のカービィ 夢の泉の物語 【企画コンセプト】",
+      "cn": "星之卡比 梦之泉物语：企划概念",
+      "category": "N",
+      "kind": "独立课时",
+      "duration": "5:56",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=h2EpwYFfrfY"
+    },
+    {
+      "id": "WqwtzP-TCnw",
+      "title": "素材を描かず、光を描く 【グラフィック】",
+      "cn": "不是画材质，而是画光",
+      "category": "F",
+      "kind": "独立课时",
+      "duration": "3:33",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=WqwtzP-TCnw"
+    },
+    {
+      "id": "ItuZ_AZG49M",
+      "title": "ギュッとしてパッと解消 【ゲーム性】",
+      "cn": "先紧张压缩，再迅速释放",
+      "category": "B",
+      "kind": "独立课时",
+      "duration": "2:41",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=ItuZ_AZG49M"
+    },
+    {
+      "id": "upVxCXWDlZk",
+      "title": "遅延を撲滅してほしい 【雑談】",
+      "cn": "希望消除延迟",
+      "category": "M",
+      "kind": "独立课时",
+      "duration": "5:17",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=upVxCXWDlZk"
+    },
+    {
+      "id": "5DS_aGjo9zY",
+      "title": "遊びの仕事は遊びじゃない 【仕事の姿勢】",
+      "cn": "有关游玩的工作不是玩乐",
+      "category": "A",
+      "kind": "独立课时",
+      "duration": "4:06",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=5DS_aGjo9zY"
+    },
+    {
+      "id": "cTSMohV3TgQ",
+      "title": "リスクとリターン 【ゲーム性】",
+      "cn": "风险与回报",
+      "category": "B",
+      "kind": "独立课时",
+      "duration": "10:00",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=cTSMohV3TgQ"
+    },
+    {
+      "id": "SxAFLXSeMjI",
+      "title": "フレームはコマ数 【企画・ゲーム設計】",
+      "cn": "帧就是画面数",
+      "category": "C",
+      "kind": "独立课时",
+      "duration": "4:00",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=SxAFLXSeMjI"
+    },
+    {
+      "id": "dPajPmu_t9Y",
+      "title": "星のカービィ 【企画コンセプト】",
+      "cn": "星之卡比：企划概念",
+      "category": "N",
+      "kind": "独立课时",
+      "duration": "5:17",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=dPajPmu_t9Y"
+    },
+    {
+      "id": "APOD1fmwPaM",
+      "title": "大事なところはストップ! 【仕様】",
+      "cn": "重要位置要停顿！",
+      "category": "D",
+      "kind": "独立课时",
+      "duration": "4:19",
+      "verifiedDescription": true,
+      "url": "https://www.youtube.com/watch?v=APOD1fmwPaM"
+    },
+    {
+      "id": "07NTGrGkOBc",
+      "title": "桜井政博 ディレクター作品",
+      "cn": "樱井政博导演作品",
+      "category": "S",
+      "kind": "特别篇/频道介绍",
+      "duration": "2:35",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=07NTGrGkOBc"
+    },
+    {
+      "id": "i4v8X-lfX5o",
+      "title": "このチャンネルについて",
+      "cn": "关于本频道",
+      "category": "S",
+      "kind": "特别篇/频道介绍",
+      "duration": "7:10",
+      "verifiedDescription": false,
+      "url": "https://www.youtube.com/watch?v=i4v8X-lfX5o"
+    }
+  ]
+}
