@@ -39,9 +39,9 @@ v7ResourceInit=function(pref=""){
  const filters=['gdc-role','gdc-topic','gdc-kind','gdc-query','gdc-curated','gdc-unlearned'];
  function redraw(){let q=($('#gdc-query').value||'').toLowerCase().trim(),r=role.value||'',topic=$('#gdc-topic').value||'',kind=$('#gdc-kind').value||'';
  const list=v17FullVideoIndex.filter(v=>(!r||v.roles.includes(r))&&(!topic||v.topics.includes(topic))&&(!kind||v.kind===kind)&&(!q||q.split(/\s+/).every(w=>v.search.includes(w)))&&(!$('#gdc-curated').checked||v.curated)&&(!$('#gdc-unlearned').checked||!learned.has(v.id)));
- const pages=Math.max(1,Math.ceil(list.length/24));p=Math.max(1,Math.min(p,pages));$('#gdc-results').innerHTML='<p class="career-source">第 '+p+' 页 · 学习标记保存在当前浏览器</p><div class="resource-grid gdc-all-grid">'+list.slice((p-1)*24,p*24).map(v=>v17CatalogCard(v,learned)).join('')+'</div>'+(list.length?'':'<div class="note">没有匹配的目录条目，试试更宽泛的关键词或清除筛选。</div>');$('#gdc-pages').innerHTML='<button class="secondary" id="gdc-prev" '+(p===1?'disabled':'')+'>上一页</button><label>页码 <input type="number" id="gdc-page-num" min="1" max="'+pages+'" value="'+p+'"></label><button class="secondary" id="gdc-jump">跳转</button><button class="secondary" id="gdc-next" '+(p===pages?'disabled':'')+'>下一页</button>';
+ const pages=Math.max(1,Math.ceil(list.length/dbPageSize27));p=Math.max(1,Math.min(p,pages));$('#gdc-results').innerHTML='<p class="career-source">第 '+p+' 页 · 学习标记保存在当前浏览器</p><div class="resource-grid gdc-all-grid">'+list.slice((p-1)*dbPageSize27,p*dbPageSize27).map(v=>v17CatalogCard(v,learned)).join('')+'</div>'+(list.length?'':'<div class="note">没有匹配的目录条目，试试更宽泛的关键词或清除筛选。</div>');dbPager27('#gdc-pages',p,pages,move,{top:'#gdc-results',prefix:'gdc',inputId:'gdc-page-num',jumpId:'gdc-jump'});
  function move(n){p=n;redraw();$('#gdc-results').scrollIntoView({block:'start',behavior:'smooth'})}
- $('#gdc-prev').onclick=()=>move(p-1);$('#gdc-next').onclick=()=>move(p+1);$('#gdc-jump').onclick=()=>move(Number($('#gdc-page-num').value)||1);
+
  document.querySelectorAll('[data-gdc-learned]').forEach(b=>b.onclick=()=>{const id=b.dataset.gdcLearned;learned.has(id)?learned.delete(id):learned.add(id);try{localStorage.setItem('gcl-gdc-catalog-v17',JSON.stringify([...learned]))}catch{}redraw()});
  }
  filters.forEach(id=>{const f=$('#'+id);f[id==='gdc-query'?'oninput':'onchange']=()=>{p=1;redraw()}});

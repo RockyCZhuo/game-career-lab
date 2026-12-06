@@ -1,0 +1,14 @@
+/* Pagination complements existing dark orange/blue surfaces. */
+.db-pagination{display:flex!important;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px;padding:16px 10px;margin:16px 0 8px;background:#1a1d25;border:1px solid #474d5c;border-radius:10px;box-sizing:border-box;max-width:100%;scroll-margin-top:100px}
+.db-page-status{flex:0 0 100%;text-align:center;color:#d4d8e1;font-size:.9rem;line-height:1.5}
+.db-page-status strong{color:#ffd2a0;font-weight:800}.db-page-status span{color:#a6afbd}
+.db-page-nav,.db-page-numbers,.db-page-jump{display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap;margin:0;min-width:0}
+.db-page-nav button,.db-page-jump button{min-height:42px;margin:0;border:1px solid #596273!important;border-radius:8px;text-align:center;padding:8px 12px}
+.db-page-numbers .db-page-num{min-width:42px;padding:8px 9px;font-variant-numeric:tabular-nums}
+.db-page-num.current,.db-page-num.current:disabled{background:#ff9e49!important;border-color:#ffc592!important;color:#16100a!important;opacity:1;font-weight:800;box-shadow:0 0 0 2px #ff9e4938}
+.db-page-nav button:disabled:not(.current){opacity:.48;cursor:default}
+.db-page-ellipsis{color:#b6bfce;padding:0 5px}.db-page-jump label{color:#d9e3ed;font-size:.86rem}
+.db-page-jump input{width:70px!important;min-width:0;box-sizing:border-box;text-align:center;margin:0;border:1px solid #596273;background:#232a35;color:#f2f5fa;border-radius:7px;min-height:42px}
+.db-page-jump input:focus-visible,.db-pagination button:focus-visible{outline:2px solid #ffbd83;outline-offset:2px}
+#resource-results,#book-results,#study-game-results,#gdc-results,#gmtk-results,#sk-results,#sl-list,#rt-results,#v4-jd-list,#q-results,#engine-results,#genre-games{scroll-margin-top:100px}
+@media(max-width:650px){.db-pagination{gap:9px;padding:13px 6px}.db-page-nav{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:6px}.db-page-numbers{grid-column:1/-1;grid-row:2;gap:5px;max-width:100%}.db-page-numbers .db-page-num{min-width:34px;padding:7px 6px}.db-page-nav>.db-page-arrow{font-size:.82rem;padding:7px 9px;width:100%;grid-row:1}.db-page-nav>.db-page-arrow:last-child{grid-column:2}.db-page-jump{width:100%}.db-page-status{font-size:.8rem}}

@@ -29,11 +29,11 @@ v7ResourceInit=function(pref=""){
  function redraw(){
   const learned=getLearned(),q=($('#gmtk-query').value||'').trim().toLowerCase(),r=role.value||'',topic=$('#gmtk-topic').value||'',series=$('#gmtk-series').value||'';
   const list=v20GMTKFullIndex.filter(v=>(!r||v.roles.includes(r))&&(!topic||v.topics.includes(topic))&&(!series||v.series===series)&&(!q||q.split(/\s+/).every(w=>v.search.includes(w)))&&(!$('#gmtk-curated').checked||v.curated)&&(!$('#gmtk-unlearned').checked||!learned.has(v.resourceId)));
-  const pages=Math.max(1,Math.ceil(list.length/24));p=Math.max(1,Math.min(p,pages));
-  $('#gmtk-results').innerHTML='<p class="career-source">第 '+p+' 页 · 学习标记保存在当前浏览器</p><div class="resource-grid gdc-all-grid">'+list.slice((p-1)*24,p*24).map(v=>v20GMTKCard(v,learned)).join('')+'</div>'+(list.length?'':'<div class="note">没有匹配的目录条目，请修改关键词或清除筛选。</div>');
-  $('#gmtk-pages').innerHTML='<button class="secondary" id="gmtk-prev" '+(p===1?'disabled':'')+'>上一页</button><label>页码 <input type="number" id="gmtk-page-num" min="1" max="'+pages+'" value="'+p+'"></label><button class="secondary" id="gmtk-jump">跳转</button><button class="secondary" id="gmtk-next" '+(p===pages?'disabled':'')+'>下一页</button>';
+  const pages=Math.max(1,Math.ceil(list.length/dbPageSize27));p=Math.max(1,Math.min(p,pages));
+  $('#gmtk-results').innerHTML='<p class="career-source">第 '+p+' 页 · 学习标记保存在当前浏览器</p><div class="resource-grid gdc-all-grid">'+list.slice((p-1)*dbPageSize27,p*dbPageSize27).map(v=>v20GMTKCard(v,learned)).join('')+'</div>'+(list.length?'':'<div class="note">没有匹配的目录条目，请修改关键词或清除筛选。</div>');
+  dbPager27('#gmtk-pages',p,pages,move,{top:'#gmtk-results',prefix:'gmtk',inputId:'gmtk-page-num',jumpId:'gmtk-jump'});
   function move(n){p=n;redraw();$('#gmtk-results').scrollIntoView({block:'start',behavior:'smooth'})}
-  $('#gmtk-prev').onclick=()=>move(p-1);$('#gmtk-next').onclick=()=>move(p+1);$('#gmtk-jump').onclick=()=>move(Number($('#gmtk-page-num').value)||1);
+
   document.querySelectorAll('[data-gmtk-learned]').forEach(b=>b.onclick=()=>{const current=getLearned(),id=b.dataset.gmtkLearned;current.has(id)?current.delete(id):current.add(id);try{localStorage.setItem(storageKey,JSON.stringify([...current]))}catch{}redraw()})
  }
  ['gmtk-role','gmtk-topic','gmtk-series','gmtk-query','gmtk-curated','gmtk-unlearned'].forEach(id=>{$('#'+id)[id==='gmtk-query'?'oninput':'onchange']=()=>{p=1;redraw()}});
