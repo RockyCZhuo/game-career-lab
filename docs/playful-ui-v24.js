@@ -8,7 +8,7 @@ for(const x of pgScenarios){
 if(pgRecordMap.size!==256)throw Error('V24 stage count incorrect');
 for(const q of slQuickAll){const g=pgRecordMap.get(q.id);if(g){q.title=g.game;q.task=g.play}}
 const pgOldLibrary=slLibraryHtml;
-slLibraryHtml=function(){return pgOldLibrary().replace('这里集中全部公共基础活动、专业基础和岗位专项实验入口。互动教材以教学问题和真实岗位操作为依据；重复使用同一模型的模块具有不同实验任务及证据要求。所有内容可直接在浏览器交互，不替代指定软件的真实工程制作。','公共基础及专业基础活动保持原入口；岗位专项按已确认的阶段大纲升级为 256 个任务场景，涵盖规则、战斗、空间、视听、数据、工程和生产共 32 类交互机制。每个场景独立记录进度，并保留原参数实验。浏览器为教学简化原型，不替代真实工程。')};
+slLibraryHtml=function(){return pgOldLibrary().replace('这里集中全部公共基础活动、专业基础和岗位专项实验入口。互动教材以教学问题和真实岗位操作为依据；重复使用同一模型的模块具有不同实验任务及证据要求。所有内容可直接在浏览器交互，不替代指定软件的真实工程制作。','请选择课程层级或岗位。')};
 const pgOldLesson=v8LessonHtml;
 v8LessonHtml=function(it,m,t,stage){
  const html=pgOldLesson(it,m,t,stage);if(stage!=='岗位专项'||!t)return html;
@@ -28,7 +28,7 @@ slLabInit=function(pref){
  const [id,index='1',mode='']=pref.split('/'),g=pgRecordMap.get(id);
  if(!g||mode==='model'){
   pgPreviousLabInit(pref);
-  if(g){let el=document.querySelector('#sl-lab-content .sl-context');if(el)el.insertAdjacentHTML('afterend','<section class="pg-return"><b>辅助参数/核验实验</b><p>此为保留的原版模块。<a href="#labs/'+id+'/'+index+'">返回《'+esc(g.game)+'》阶段训练 ↗</a></p></section>')}
+  if(g){let el=document.querySelector('#sl-lab-content .sl-context');if(el)el.insertAdjacentHTML('afterend','<section class="pg-return"><b>辅助参数/核验实验</b><p><a href="#labs/'+id+'/'+index+'">返回《'+esc(g.game)+'》阶段训练 ↗</a></p></section>')}
   return;
  }
  const ix=pgClamp(Number(index)||1,1,g.lessons.length),ctx=slContext(g.r,ix),engine=pgEngines[g.engine],out=$('#sl-lab-content');let s=pgLoad(g);

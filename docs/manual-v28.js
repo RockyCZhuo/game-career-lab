@@ -1,0 +1,76 @@
+/* Student-facing guide. The old reports route remains a stable link. */
+const manualLegacyReport28=v7Report;
+const manualTopics28=[
+ {id:'start',title:'第一次使用：先选岗位',intro:'如果你只是对游戏制作感兴趣，还没确定方向，不必先学所有软件。先弄清楚自己可能做什么工作。',steps:[
+  ['打开职业路径','先选两三个感兴趣的岗位，分别看看校招、实习和初级要求。把岗位日常负责的事、常用软件和需要交付的东西写下来。','#roles','职业路径'],
+  ['看真实招聘','到招聘JD，按公司、岗位或职级筛选。遇到不熟悉的术语先记下。优先找有具体职责和任职要求的记录，最后去企业招聘页确认。','#jd','招聘JD'],
+  ['确定目标','同一岗位在不同游戏项目里的工作也有区别。比如关卡策划在开放世界和多人对抗项目中，关注的内容不一样。对照游戏类型研究后，先选一个主要方向。','#genres','游戏类型与岗位研究'],
+  ['做一次自评','选择目标岗位做CRA。以目前能展示的作品和实际操作为依据填分，不要按想象给自己打分。把软件、专业能力和作品集建议中最需要补的几项列出来。','#cra','CRA就业准备度评估']
+ ]},
+ {id:'courses',title:'按课程学习',intro:'选定岗位后，就按照该岗位的课程顺序学习。中途换方向也可以，不需要把所有岗位的课程都学完。',steps:[
+  ['选择岗位','进入课程中心，在目标岗位下拉菜单里选自己的方向。页面会列出该岗位的公共基础、专业基础、岗位专项和就业实战。','#courses','课程中心'],
+  ['先修基础','公共基础24课时，专业方向基础8课时。打开每个课时，先看学习目标和准备要求，再按课堂安排完成任务。已掌握的内容通过练习确认即可。','#classroom','公共基础互动教室'],
+  ['做岗位专项','专项课程才是你主要投入时间的部分。每节课完成自己的过程文件和产出；实战课程用一个较完整的项目把前面学到的内容连起来。','#courses','岗位专项及就业实战'],
+  ['合理安排时间','网站的完整单岗位路径按方向约72–104小时。每课按60分钟设计，实际项目、模型、代码和文档通常还需要课后制作与修改。岗位体验8小时是专项前8课时，不重复计入总时长。','#courses','查看学习路径']
+ ]},
+ {id:'practice',title:'做互动练习与项目',intro:'在课时里遇到互动教材，先做一轮原始方案，再换一个参数或设计条件试一遍。观察实际差别，写清楚为什么改。',steps:[
+  ['从对应课时进入','课程中的蓝色操作区和「互动教材」按钮可以直接打开本课活动。不确定练习在哪里时，到互动教材总览按岗位和关键词查找。','#courses/activities','互动教材总览'],
+  ['即时操控练习','实时教材有角色移动、关卡编辑、敌人AI、系统分层、动作、时间轴、粒子、音频、网络、镜头和骨骼等练习。先读具体控制方式，再开始操作。','#realtime','实时互动教材'],
+  ['体验手感和打击感','在游戏感实验里比较移动与反馈；在战斗实验里使用轻击、重击、闪避等操作，逐项开关效果。为了看清单一因素的影响，两轮实验尽量使用相同场景和动作。','#feel/move','游戏感实验场'],
+  ['写设计文档','GDD教室适合从一页设计意图开始写，随后补充机械规则、状态、数值、交互与测试条件。把它用作课堂草稿，正式项目文档仍应在合适的协作工具内维护。','#gdd','GDD写作教室'],
+  ['留好项目文件','网页互动是概念练习，不是完整游戏引擎或专业软件。正式作品需要在课程指定工具内制作，保留源文件、操作记录、截图或录像及修改前后的结果。','#feel/impact','打击感实验场']
+ ]},
+ {id:'tools',title:'查软件与引擎手册',intro:'遇到一个具体功能不会操作时，不用按整本教程从头翻。先确定项目在用哪个引擎和版本。',steps:[
+  ['查对应功能','例如要做寻路、碰撞、材质或动画，在三引擎手册输入关键词，也可按研发功能分组选择。UE、Unity、Godot的链接并列，选你项目实际在用的那一个。','#engines','三引擎官方手册'],
+  ['从课时找到原文','课时里的官方手册和工具截图是按任务整理的。按照课程要求完成一个小样，再用官方文档核对接口、版本和设置；不要把不同引擎的专有系统当作同一个API。','#courses','课程中心']
+ ]},
+ {id:'resources',title:'视频、书籍与游戏案例怎么找',intro:'课外资料不是必刷清单。遇到一个具体问题，再选与本课或作品相关的文章、视频和书籍。',steps:[
+  ['先筛选资料','课外自学可以按目标岗位、来源、难度和关键词检索。精选资料给出了学习重点和练习建议。看完后尝试做一个自己的小样，不只记笔记。','#resources','精选资料'],
+  ['看设计与制作讲座','GDC、GMTK和樱井政博有单独的官方视频目录。使用对应分类、岗位和中外文关键词缩小范围。精选导读是学习建议，部分目录只核对了原标题和公开简介，观看时以原视频为准。','#resources/gdc-all','GDC官方目录'],
+  ['找书和文章','推荐书籍按岗位整理阅读位置；也可搜索书名、作者或方法。借阅、购买正版或访问作者及出版者原站。研发文章可以用来拆解流程，但要分清作者的项目条件和自己的条件。','#resources/books-all','推荐书籍'],
+  ['用游戏当案例','从参考游戏案例筛选平台、名称或能力。记录你亲自观察到的机制、交互与反馈，区分公开开发资料和个人推测，不要从画面反推企业内部代码或数据。','#resources/games-all','参考游戏案例'],
+  ['翻页与学习标记','数据库每页最多40条，列表上下都能翻页。输入页码可直接跳转；换关键词或筛选条件会回到第一页。视频的「标记已学习」仅记在当前浏览器，换设备不一定同步。','#resources/sakurai-all','樱井政博官方课程']
+ ],extras:[['GMTK官方视频','#resources/gmtk-all'],['GDC官方视频','#resources/gdc-all'],['樱井政博官方视频','#resources/sakurai-all']]},
+ {id:'career',title:'准备作品集、笔试面试与投递',intro:'快毕业或准备找实习时，把课程产出整理成能让招聘方看明白的作品，不只是展示最终效果。',steps:[
+  ['对照目标岗位的JD','把招聘中反复出现的职责、技能和作品要求，与你已有的项目逐项对照。缺少实际经验的部分，用有明确目标的小项目补上。','#jd','招聘JD'],
+  ['整理作品集','每个作品尽量说明做了什么、自己负责什么、如何制作、发现了什么问题以及怎样修改。展示必要源文件和可核验结果，遵守团队、版权与保密要求。','#cra','CRA及作品集建议'],
+  ['做笔试面试和Demo','求职真题里的公开笔面试回忆是题意转述，并非企业官方试卷。原创模拟题和Demo另列。先限时独立解题，再看答题思路，用自己的作品解释设计选择或技术方案。','#interview','求职真题与模拟考核'],
+  ['重新评估','学完一个阶段后回CRA重新评分。对比自己之前的作品和现在能独立完成的任务，调整下一阶段的学习安排。网站不提供录用概率或企业定级。','#cra','就业准备度评估']
+ ]},
+ {id:'records',title:'保存学习记录与作品',intro:'网站无需创建账号。你做的自评、互动教材笔记、部分参数和学习标记主要保存在当前浏览器；不是云端学习档案。',steps:[
+  ['及时导出','互动教材中有保存实验或下载课堂证据的按钮。做完重要实验后下载JSON，并把截图、录屏、文档和源工程一起整理到自己的项目文件夹。','#courses/activities','课堂互动练习'],
+  ['保管数据','清除浏览器网站数据、换设备或使用隐私窗口，原记录可能就不在了。重要资料请自己备份。不要在课堂模拟页面填写真实姓名、联系方式或公司的内部数据。','#realtime','实时课堂练习'],
+  ['核对外部链接','外部招聘、视频、书籍和文档可能需要账号、订阅或因地区无法访问。网站链接到公开来源，不代替原平台，也不提供未获授权的书籍、课程或视频下载。','#resources','课外自学']
+ ]}
+];
+function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['classroom','公共基础互动教室'],['courses/activities','互动教材'],['realtime','实时互动教材']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="manual-home-actions"><a class="btn" href="#manual/start">第一次使用：查看手册 ↗</a><a class="btn btn-secondary" href="#courses">进入课程中心</a></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
+function manualVersions28(){
+ let extra=[
+  ['V28','2026-12-06','首页与导航整理；网站使用手册集中收录学生学习方法、操作说明、版本记录和旧研究归档。',[]],
+  ['V27','2026-12-06','数据库列表每页最多40条；新增页码、翻页、直接跳页及筛选重置。',[['数据库',' #resources'.trim()]]],
+  ['V26','2026-12-06','普查299个互动入口，109个增加即时操控训练；收录樱井政博日文官方频道300个视频目录条目，对应课程增加导读。',[['实时教材调研','reports/realtime-audit-v26-2026-12-06.json'],['樱井视频归档','reports/sakurai-channel-v26-2026-12-06.json']]],
+  ['V25.1','2026-12-06','修复命中停顿结束后无法继续攻击的问题，恢复连续攻击及闪避。',[['打击感实验','#feel/impact']]],
+  ['V25','2026-12-05','增加游戏感和战斗打击感实时实验，独立控制反馈要素；交互区域与普通课堂采用不同色系。',[['教研及验收','reports/game-feel-v25-2026-12-05.json']]],
+  ['V24','2026-12-05','256个岗位专项阶段增加可操作教学任务，保留参数实验与核验入口。',[['互动教材归档','reports/playful-studio-v24-2026-12-05.json']]],
+  ['V23','2026-12-05','策划基础设计文档课程增加一页GDD、完整GDD、规则设计、原型与评审。',[['GDD教研归档','reports/gdd-workshop-v23-2026-12-05.json']]],
+  ['V22','2026-12-04','专业基础及28条岗位专项路径增加课程实验室与互动教材总览。',[['实验室归档','reports/studio-labs-v22-2026-12-04.json']]],
+  ['V21','2026-12-04','编排公共基础24小时课堂活动及作业；补充BOSS直聘、猎聘与智联招聘的公开岗位。',[['公共基础','reports/public-foundation-v21-2026-12-04.json'],['招聘调研','reports/jd-platforms-v21-2026-12-04.json']]],
+  ['V20','2026-12-04','收录GMTK官方频道视频目录，按岗位、主题和系列分类。',[['视频档案','reports/gmtk-channel-2026-12-04.json']]],
+  ...v19CourseVersions.filter(([v])=>!['V26','V25','V24','V23','V22','V21'].includes(v)).map(([v,d,u])=>[v,'',d,u?[['调研归档',u]]:[]])
+ ];
+ let index=extra.findIndex(x=>x[0]==='V14');extra.splice(index,0,['V15','2026-12-04','补充官网招聘样本与猎聘、58同城线索；职业路径的专业分支、管理出口按原文及独立教研归纳呈现。',[['公司招聘调研','https://github.com/RockyCZhuo/game-career-lab/blob/main/reports/company-surveys/2026-12-04-v15.json']]]);
+ return extra.concat([['V1–4','2026-12-03','搭建网站，建立职业路径、初始招聘和考题资料、课程与研究归档。',[]]]);
+}
+function manualArchive28(){return (window.reports||[]).map(r=>'<details class="manual-archive-row"><summary>'+esc(r.title)+'</summary><p>调研范围：'+esc(r.range||r.date)+'</p>'+Object.entries(r.sections||{}).map(([k,v])=>'<h4>'+esc(k)+'</h4><p>'+esc(v)+'</p>').join('')+'<h4>原始来源</h4><ul>'+((r.sources||[]).map(s=>'<li><a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.url)+' ↗</a> · '+esc(s.confidence||'')+'</li>').join(''))+'</ul></details>').join('')||'<p>暂无已归档研究报告。</p>'}
+function manualLegacyDetails28(){let old=manualLegacyReport28(),head=v3Report();return old.startsWith(head)?old.slice(head.length):''}
+function manualLessonGuides28(){return '<details class="manual-lessons" id="manual-lesson-guides"><summary>公共基础各课时的站内学习指引</summary><p>按课时选择，查看课堂活动与需要使用的网站模块。</p><div class="manual-lesson-grid">'+ccLessons.map(l=>'<article id="manual-lesson-'+l.id+'"><small>第 '+l.number+' 课时</small><h4>'+esc(l.theme)+'</h4><p>'+esc(l.site.how)+'</p><a href="'+esc(l.site.href)+'">打开'+esc(l.site.title)+' ↗</a> · <a href="#classroom/'+l.id+'">返回本课 ↗</a></article>').join('')+'</div></details>'}
+function manualPage28(){
+ return '<section class="page-heading manual-heading"><div class="eyebrow">GAME CAREER LAB</div><h1>网站使用手册</h1><p>如果你是第一次来，建议先从第一部分开始。已经选定求职方向的同学，可以直接找课程或练习。</p></section><div class="manual-layout"><aside class="manual-toc block"><h2>目录</h2>'+manualTopics28.map((x,i)=>'<a href="#manual/'+x.id+'"><small>'+String(i+1).padStart(2,'0')+'</small>'+esc(x.title)+'</a>').join('')+'<a href="#manual/lesson-guides">公共基础课指引</a><a href="#manual/versions">版本更新记录</a><a href="#manual/archives">调研资料归档</a></aside><div class="manual-main">'+manualTopics28.map((x,i)=>'<section class="block manual-section" id="manual-'+x.id+'"><div class="manual-section-label">'+String(i+1).padStart(2,'0')+'</div><h2>'+esc(x.title)+'</h2><p class="manual-intro">'+esc(x.intro)+'</p><ol class="manual-steps">'+x.steps.map(([h,t,url,label])=>'<li><div><h3>'+esc(h)+'</h3><p>'+esc(t)+'</p><a class="manual-link" href="'+esc(url)+'">'+esc(label)+' ↗</a></div></li>').join('')+'</ol>'+(x.extras?'<div class="manual-extra">'+x.extras.map(([name,url])=>'<a href="'+url+'">'+esc(name)+' ↗</a>').join('')+'</div>':'')+'</section>').join('')+manualLessonGuides28()+'<details class="block manual-versions" id="manual-versions"><summary>版本更新记录</summary><p>这里按版本记录网站调整。各页面直接显示当前可用内容，不再分别列出修改历史。</p><ol class="manual-version-list">'+manualVersions28().map(([v,d,t,links])=>'<li><div class="manual-version-head"><b>'+esc(v)+'</b>'+(d?'<time>'+esc(d)+'</time>':'')+'</div><p>'+esc(t)+'</p>'+links.map(([n,u])=>'<a class="manual-link" href="'+esc(u)+'" '+(u.startsWith('#')?'':'target="_blank" rel="noopener noreferrer"')+'>'+esc(n)+' ↗</a>').join(' ')+'</li>').join('')+'</ol><details class="manual-archive-row manual-history-details"><summary>早期调研详情及原始更新附件</summary>'+manualLegacyDetails28()+'</details></details><details class="block manual-research" id="manual-archives"><summary>招聘及行业调研归档</summary><p>原有周报与来源记录保留于此。招聘含历史和公开索引，不等于当前有开放职位；投递请到企业官网核实。</p>'+manualArchive28()+'</details></div></div>'
+}
+function manualInit28(pref){if(!pref)return;let target=document.getElementById('manual-'+pref);if(target){if(target.tagName==='DETAILS')target.open=true;let parent=target.closest('details');if(parent)parent.open=true;requestAnimationFrame(()=>target.scrollIntoView({block:'start',behavior:'auto'}))}}
+v7Report=manualPage28;
+/* All lesson-specific web-navigation explanations are now in the manual.
+   The link remains on each lesson so students can find the exact instruction. */
+ccSiteGuide=function(l){return '<p class="career-source"><a href="#manual/lesson-'+esc(l.id)+'">本课站内学习指引 ↗</a></p>'};
+/* Display titles describe the activity, not its release number. */
+for(let q of slQuickAll){q.title=q.title.replace(' · 实时新版',' · 实时互动');q.task=q.task.replace('；原有模块实验仍保留。','。')}
