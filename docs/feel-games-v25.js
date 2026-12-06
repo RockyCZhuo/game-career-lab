@@ -45,11 +45,11 @@ function gfMoveStep(s,cfg,dt=gfDt){
 // feedback off/on. Knockback changes positions, and stop changes elapsed wall time.
 const gfAttacks={light:{label:'轻击',wind:.13,active:.11,recover:.25,dmg:14,range:126,arc:Math.cos(Math.PI*.43),impulse:140},heavy:{label:'重击',wind:.31,active:.15,recover:.44,dmg:30,range:153,arc:Math.cos(Math.PI*.49),impulse:290}};
 function gfEnemy(id,x,y,hp){return {id,x,y,baseX:x,baseY:y,hp,max:hp,vx:0,vy:0,react:0,flash:0,direction:0,dead:false,death:0,cd:1.1+id*.35,warn:0,attackDir:0}}
-function gfImpactInit(mission='training'){return {mode:'impact',mission,x:220,y:260,angle:0,hp:5,keys:{left:false,right:false,up:false,down:false},attack:null,pending:null,dodge:0,dodgeAngle:0,dodgeCd:0,pause:0,sim:0,real:0,combo:0,comboTimer:0,enemies:[gfEnemy(1,326,260,84),gfEnemy(2,535,175,98),gfEnemy(3,690,345,112)],particles:[],cues:[],log:[],seed:27551,hitRing:[],numbers:[],hitFx:0,shake:0,kick:0,zoom:0,hitAngle:0,done:false,lost:false,stats:{attacks:0,hits:0,misses:0,damage:0,light:0,heavy:0,defeats:0,dodges:0,hurt:0,blocked:0,pausedFrames:0,last:null}}}
+function gfImpactInit(mission='training'){return {mode:'impact',mission,x:220,y:260,angle:0,hp:5,keys:{left:false,right:false,up:false,down:false},attack:null,pending:null,dodge:0,dodgeAngle:0,dodgeCd:0,pause:0,pauseFramesLeft:0,sim:0,real:0,combo:0,comboTimer:0,enemies:[gfEnemy(1,326,260,84),gfEnemy(2,535,175,98),gfEnemy(3,690,345,112)],particles:[],cues:[],log:[],seed:27551,hitRing:[],numbers:[],hitFx:0,shake:0,kick:0,zoom:0,hitAngle:0,done:false,lost:false,stats:{attacks:0,hits:0,misses:0,damage:0,light:0,heavy:0,defeats:0,dodges:0,hurt:0,blocked:0,pausedFrames:0,last:null}}}
 function gfBattleInput(s,key,down,cfg){if(['left','right','up','down'].includes(key)){s.keys[key]=down;return}if(!down||!['light','heavy','dodge'].includes(key)||s.done||s.lost)return;s.pending={key,until:s.real+.28};gfBattleTry(s,cfg)}
 function gfBattleAim(s,x,y){if(!s.attack&&!s.dodge&&Math.hypot(x-s.x,y-s.y)>5)s.angle=Math.atan2(y-s.y,x-s.x)}
 function gfBattleTry(s,cfg){
- if(!s.pending||s.pause>0||s.attack||s.dodge>0)return;
+ if(!s.pending||s.pauseFramesLeft>0||s.attack||s.dodge>0)return;
  let k=s.pending.key;s.pending=null;if(k==='dodge'){if(s.dodgeCd>0)return;s.dodge=.23;s.dodgeCd=.62;s.dodgeAngle=s.angle;s.stats.dodges++;gfEvent(s,'dodge');if(cfg.sound)gfTone(s,'dash');return}
  let a=gfAttacks[k];if(!a)return;s.attack={key:k,age:0,angle:s.angle,resolved:false};s.stats.attacks++;gfEvent(s,'attack',{attack:k,windupMs:Math.round(a.wind*1000),activeMs:Math.round(a.active*1000),recoveryMs:Math.round(a.recover*1000)})
 }
@@ -58,7 +58,7 @@ function gfBattleResolve(s,cfg){
  let candidates=s.enemies.filter(e=>!e.dead).map(e=>({e,dist:Math.hypot(e.x-s.x,e.y-s.y),angle:Math.atan2(e.y-s.y,e.x-s.x)})).filter(v=>v.dist<=d.range&&Math.cos(v.angle-angle)>=d.arc).sort((x,y)=>x.dist-y.dist).slice(0,heavy?2:1);
  if(cfg.sound)gfTone(s,'swing',heavy?2:1);if(!candidates.length){s.stats.misses++;s.combo=0;gfEvent(s,'whiff',{attack:a.key});s.stats.last={result:'空挥',attack:a.key,damage:0,stopMs:0,effects:cfg.trail?['挥砍轨迹']:[]};return}
  s.stats.hits++;s.stats[a.key]++;s.combo++;s.comboTimer=1.7;let total=0,fx=gfImpactFields.filter(x=>cfg[x[0]]).map(x=>x[1]);
- let stop=cfg.stop?gfClamp(cfg.stopMs*(heavy?2:1),0,180):0;let pauseFrames=Math.round(stop/1000/gfDt);s.pause=Math.max(s.pause,pauseFrames*gfDt);s.hitAngle=angle;s.hitFx=.27;if(cfg.shake)s.shake=.18;if(cfg.kick)s.kick=.18;if(cfg.zoom&&heavy)s.zoom=.25;
+ let stop=cfg.stop?gfClamp(cfg.stopMs*(heavy?2:1),0,180):0;let pauseFrames=Math.round(stop/1000/gfDt);s.pauseFramesLeft=Math.max(s.pauseFramesLeft,pauseFrames);s.pause=s.pauseFramesLeft*gfDt;s.hitAngle=angle;s.hitFx=.27;if(cfg.shake)s.shake=.18;if(cfg.kick)s.kick=.18;if(cfg.zoom&&heavy)s.zoom=.25;
  for(let {e,angle:dir} of candidates){let dmg=Math.min(d.dmg,e.hp);e.hp-=dmg;total+=dmg;e.direction=dir;if(cfg.react)e.react=.25;if(cfg.flash)e.flash=.095;if(cfg.knock){e.vx=Math.cos(dir)*d.impulse;e.vy=Math.sin(dir)*d.impulse}
   let cx=e.x-Math.cos(dir)*20,cy=e.y-Math.sin(dir)*20;
   if(cfg.sparks){gfBurst(s,cx,cy,'spark',heavy?24:12,dir);s.hitRing.push({x:cx,y:cy,t:.28,heavy,kind:"spark"})}if(cfg.numbers)s.numbers.push({x:e.x,y:e.y-32,value:dmg,t:.73,heavy});
@@ -68,9 +68,9 @@ function gfBattleResolve(s,cfg){
  if(s.enemies.every(e=>e.dead)){s.done=true;gfEvent(s,'complete',{seconds:gfNum(s.real,2)});if(cfg.sound)gfTone(s,'win')}
 }
 function gfBattleStep(s,cfg,dt=gfDt){
- if(!s.done&&!s.lost||s.pause>1e-6)s.real+=dt;for(let k of ['hitFx','shake','kick','zoom'])s[k]=Math.max(0,s[k]-dt);s.hitRing=s.hitRing.filter(o=>(o.t-=dt)>0);s.numbers=s.numbers.filter(o=>(o.t-=dt)>0);for(let e of s.enemies){e.react=Math.max(0,e.react-dt);e.flash=Math.max(0,e.flash-dt);e.death=Math.max(0,e.death-dt)}gfParticles(s,dt);
+ if(!s.done&&!s.lost||s.pauseFramesLeft>0)s.real+=dt;for(let k of ['hitFx','shake','kick','zoom'])s[k]=Math.max(0,s[k]-dt);s.hitRing=s.hitRing.filter(o=>(o.t-=dt)>0);s.numbers=s.numbers.filter(o=>(o.t-=dt)>0);for(let e of s.enemies){e.react=Math.max(0,e.react-dt);e.flash=Math.max(0,e.flash-dt);e.death=Math.max(0,e.death-dt)}gfParticles(s,dt);
  if(s.pending&&s.real>s.pending.until)s.pending=null;
- if(s.pause>1e-6){s.pause=Math.max(0,s.pause-dt);s.stats.pausedFrames++;return}
+ if(s.pauseFramesLeft>0){s.pauseFramesLeft--;s.pause=s.pauseFramesLeft*gfDt;s.stats.pausedFrames++;return} s.pause=0;
  if(s.done||s.lost)return;s.sim+=dt;s.comboTimer=Math.max(0,s.comboTimer-dt);if(!s.comboTimer)s.combo=0;s.dodgeCd=Math.max(0,s.dodgeCd-dt);
  let dx=(s.keys.right?1:0)-(s.keys.left?1:0),dy=(s.keys.down?1:0)-(s.keys.up?1:0),len=Math.hypot(dx,dy)||1;
  if(s.dodge>0){s.x+=Math.cos(s.dodgeAngle)*530*dt;s.y+=Math.sin(s.dodgeAngle)*530*dt;s.dodge=Math.max(0,s.dodge-dt)}
