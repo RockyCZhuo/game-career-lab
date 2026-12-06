@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-06",
+  "version": "V30",
+  "scope": "游戏案例、互动教室、求职真题、全站研发术语词典、手册图例归档",
+  "audit": {
+    "games": 2665,
+    "gameRows": 2665,
+    "old": 88,
+    "bookCount": 45,
+    "allSource": true,
+    "allVideoRefs": true,
+    "dupeGames": 0,
+    "terms": 594,
+    "termKeys": 594,
+    "termFields": true,
+    "titles": 1688,
+    "missingTitleTerms": 0,
+    "search": [
+      [
+        "NavMesh",
+        2
+      ],
+      [
+        "脚本",
+        15
+      ],
+      [
+        "Blueprint",
+        3
+      ],
+      [
+        "PBR",
+        4
+      ],
+      [
+        "核心循环",
+        1
+      ]
+    ],
+    "allRoles": true,
+    "archive": true,
+    "archiveNoGlossary": true,
+    "coursesNoArchive": true,
+    "interviewRecords": 47,
+    "interviewQa": 176,
+    "candidateAnswers": 29,
+    "allQuestions": true,
+    "roleCoverage": [
+      {
+        "role": "系统策划",
+        "related": 15
+      },
+      {
+        "role": "数值策划",
+        "related": 11
+      },
+      {
+        "role": "战斗策划",
+        "related": 9
+      },
+      {
+        "role": "关卡策划",
+        "related": 11
+      },
+      {
+        "role": "玩法策划",
+        "related": 17
+      },
+      {
+        "role": "任务策划",
+        "related": 6
+      },
+      {
+        "role": "剧情/文案策划",
+        "related": 6
+      },
+      {
+        "role": "技术策划",
+        "related": 11
+      },
+      {
+        "role": "角色原画",
+        "related": 9
+      },
+      {
+        "role": "场景原画",
+        "related": 8
+      },
+      {
+        "role": "3D角色",
+        "related": 1
+      },
+      {
+        "role": "3D场景/道具",
+        "related": 4
+      },
+      {
+        "role": "地编",
+        "related": 2
+      },
+      {
+        "role": "灯光",
+        "related": 4
+      },
+      {
+        "role": "绑定",
+        "related": 1
+      },
+      {
+        "role": "动画",
+        "related": 1
+      },
+      {
+        "role": "特效",
+        "related": 3
+      },
+      {
+        "role": "游戏UI/UX",
+        "related": 3
+      },
+      {
+        "role": "技术美术",
+        "related": 7
+      },
+      {
+        "role": "客户端开发",
+        "related": 12
+      },
+      {
+        "role": "服务端开发",
+        "related": 8
+      },
+      {
+        "role": "引擎/工具开发",
+        "related": 13
+      },
+      {
+        "role": "QA测试",
+        "related": 4
+      },
+      {
+        "role": "游戏音频",
+        "related": 1
+      },
+      {
+        "role": "CG/过场动画",
+        "related": 3
+      },
+      {
+        "role": "游戏数据分析",
+        "related": 4
+      },
+      {
+        "role": "运营/发行",
+        "related": 6
+      },
+      {
+        "role": "项目管理",
+        "related": 3
+      }
+    ],
+    "manualV30": true,
+    "home": true
+  },
+  "evidenceNotes": [
+    "游戏案例来源类型及书籍、视频核验范围另见 game-case-v30-2026-12-06.json。",
+    "面试记录均是公开个人回忆或明确标出的二次整理摘要；不是企业核发原题，不保存分享者身份。",
+    "细分岗位关联记录仅证明邻近考点可作准备，不证明该岗位曾实际考过；事件时间、批次、回答未明确的不做推断。",
+    "术语覆盖核验以1688个课时标题、课程内已有术语和全站统一词条为范围。",
+    "图片及图例保留原来源引用，未托管用户书籍原文件。"
+  ]
+}

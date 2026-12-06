@@ -1,0 +1,297 @@
+{
+  "date": "2026-12-06",
+  "oldGames": 88,
+  "caseRows": 2665,
+  "newCases": 2577,
+  "updatedExisting": 88,
+  "totalGames": 2665,
+  "videoTitlesScanned": {
+    "G": 2028,
+    "M": 238,
+    "K": 300
+  },
+  "descriptionStatus": {
+    "GDC request-failed": 1893,
+    "Sakurai request-failed": 300,
+    "GMTK ok": 208,
+    "GDC ok": 135,
+    "GMTK request-failed": 30,
+    "Sakurai previously verified": 21
+  },
+  "matchedVideos": {
+    "G": 861,
+    "M": 206,
+    "K": 16
+  },
+  "sourceKinds": {
+    "title": 1054,
+    "footage": 2171,
+    "description": 563,
+    "chapter": 221
+  },
+  "viaVideo": 1563,
+  "viaBook": 1440,
+  "bookTextAudit": [
+    {
+      "key": "Balance",
+      "title": "《平衡掌控者：游戏数值经济设计》",
+      "pages": 292,
+      "readable": 263,
+      "matched": 6,
+      "errors": 0
+    },
+    {
+      "key": "Beardwood",
+      "title": "Fundamental Level Design and Analysis: A to B",
+      "pages": 189,
+      "readable": 186,
+      "matched": 27,
+      "errors": 0
+    },
+    {
+      "key": "Chandler",
+      "title": "《游戏制作的本质》第3版",
+      "pages": 391,
+      "readable": 0,
+      "matched": 0,
+      "errors": 0
+    },
+    {
+      "key": "character",
+      "title": "《原画梦》",
+      "pages": 241,
+      "readable": 0,
+      "matched": 0,
+      "errors": 0
+    },
+    {
+      "key": "competitive",
+      "title": "《竞技游戏设计实战指南》",
+      "pages": 263,
+      "readable": 1,
+      "matched": 0,
+      "errors": 0
+    },
+    {
+      "key": "concept",
+      "title": "《灵感创作原点：3A游戏角色概念设计技巧》",
+      "pages": 225,
+      "readable": 161,
+      "matched": 4,
+      "errors": 0
+    },
+    {
+      "key": "Daniels",
+      "title": "Make Your Own Board Game · Jesse Terrance Daniels",
+      "pages": 313,
+      "readable": 280,
+      "matched": 1,
+      "errors": 0
+    },
+    {
+      "key": "DataArt",
+      "title": "《游戏数据分析的艺术》",
+      "pages": 424,
+      "readable": 422,
+      "matched": 9,
+      "errors": 0
+    },
+    {
+      "key": "DataPractice",
+      "title": "《游戏数据分析实战》",
+      "pages": 293,
+      "readable": 292,
+      "matched": 29,
+      "errors": 0
+    },
+    {
+      "key": "Dawson",
+      "title": "Beginning C++ Through Game Programming",
+      "pages": 413,
+      "readable": 403,
+      "matched": 1,
+      "errors": 0
+    },
+    {
+      "key": "Engelstein/Shalev",
+      "title": "Building Blocks of Tabletop Game Design（第2版）",
+      "pages": 625,
+      "readable": 610,
+      "matched": 8,
+      "errors": 0
+    },
+    {
+      "key": "environment",
+      "title": "《游戏造梦师：游戏场景开发与设计》",
+      "pages": 1,
+      "readable": 1,
+      "matched": 50,
+      "errors": 0
+    },
+    {
+      "key": "experience",
+      "title": "《体验引擎：游戏设计全景探秘》",
+      "pages": 430,
+      "readable": 425,
+      "matched": 90,
+      "errors": 0
+    },
+    {
+      "key": "Fernandez",
+      "title": "Introduction to Game Analysis · Clara Fernández-Vara",
+      "pages": 362,
+      "readable": 359,
+      "matched": 133,
+      "errors": 0
+    },
+    {
+      "key": "fps",
+      "title": "《FPS关卡设计》",
+      "pages": 156,
+      "readable": 1,
+      "matched": 0,
+      "errors": 0
+    },
+    {
+      "key": "Fullerton",
+      "title": "Game Design Workshop（第5版）",
+      "pages": 587,
+      "readable": 580,
+      "matched": 179,
+      "errors": 0
+    },
+    {
+      "key": "Irish",
+      "title": "The Game Producer's Handbook",
+      "pages": 353,
+      "readable": 335,
+      "matched": 13,
+      "errors": 0
+    },
+    {
+      "key": "Lemarchand",
+      "title": "《妙趣横生的游戏制作之旅》",
+      "pages": 39,
+      "readable": 39,
+      "matched": 43,
+      "errors": 0
+    },
+    {
+      "key": "level-art",
+      "title": "《玩转关卡：游戏场景设计》",
+      "pages": 246,
+      "readable": 0,
+      "matched": 0,
+      "errors": 0
+    },
+    {
+      "key": "logic",
+      "title": "《游戏设计的底层逻辑》",
+      "pages": 24,
+      "readable": 19,
+      "matched": 74,
+      "errors": 0
+    },
+    {
+      "key": "Madhav",
+      "title": "Game Programming Algorithms and Techniques",
+      "pages": 350,
+      "readable": 337,
+      "matched": 34,
+      "errors": 0
+    },
+    {
+      "key": "narrative",
+      "title": "《游戏编剧与设计指南》",
+      "pages": 259,
+      "readable": 258,
+      "matched": 26,
+      "errors": 0
+    },
+    {
+      "key": "NarrativeCraft",
+      "title": "Narrative Design: The Craft of Writing for Games",
+      "pages": 225,
+      "readable": 222,
+      "matched": 27,
+      "errors": 0
+    },
+    {
+      "key": "Numerical",
+      "title": "《游戏数值百宝书：成为优秀的数值策划》",
+      "pages": 396,
+      "readable": 324,
+      "matched": 75,
+      "errors": 0
+    },
+    {
+      "key": "Penninck",
+      "title": "Mastering Technical Art in Unreal Engine · Greg Penninck / Stuart Butler",
+      "pages": 251,
+      "readable": 247,
+      "matched": 3,
+      "errors": 0
+    },
+    {
+      "key": "planner",
+      "title": "《游戏造梦师：游戏策划职业入门教程》",
+      "pages": 402,
+      "readable": 374,
+      "matched": 2,
+      "errors": 0
+    },
+    {
+      "key": "salmond",
+      "title": "Video Game Level Design: How to Create Video Games with Emotion, Interaction, and Engagement",
+      "pages": 187,
+      "readable": 186,
+      "matched": 93,
+      "errors": 0
+    },
+    {
+      "key": "Schell",
+      "title": "《游戏设计艺术》第3版",
+      "pages": 645,
+      "readable": 0,
+      "matched": 0,
+      "errors": 0
+    },
+    {
+      "key": "Sellers",
+      "title": "《游戏设计进阶：一种系统方法》",
+      "pages": 429,
+      "readable": 0,
+      "matched": 0,
+      "errors": 0
+    },
+    {
+      "key": "techniques",
+      "title": "《游戏设计的236个技巧：游戏机制、关卡设计和镜头窍门》",
+      "pages": 58,
+      "readable": 57,
+      "matched": 79,
+      "errors": 0
+    },
+    {
+      "key": "ui-art",
+      "title": "《游戏UI设计之道（第二版）（全彩）》",
+      "pages": 2,
+      "readable": 1,
+      "matched": 0,
+      "errors": 0
+    },
+    {
+      "key": "ui-principles",
+      "title": "《游戏UI设计原则与实例指导手册（第2版）》",
+      "pages": 26,
+      "readable": 20,
+      "matched": 100,
+      "errors": 0
+    }
+  ],
+  "boardIndex": 832,
+  "boardRelated": 838,
+  "bookLibrary": 41,
+  "localTextBooks": 32,
+  "notes": "视频证据分为原题名、发布者简介、章节/获选名单、Games Shown 展示清单。后者不等于深入分析。所有频道目录逐条遍历，公开简介可得性见统计；不声称看完视频或完整字幕。书籍扫描正文中的确切题名及桌游机制索引；仅有公开书目信息/扫描文字不足者沿用已有证据，未虚构页码。平台为既有记录或发布者列表/历史平台线索，现行可购可玩状态须核查。"
+}

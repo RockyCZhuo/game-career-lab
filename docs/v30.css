@@ -1,0 +1,39 @@
+/* Unified classroom and global, independent dictionary panel. */
+.v30-class-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 20px;padding:10px;background:#1a1d23;border:1px solid #353d47;border-radius:12px}
+.v30-class-tabs a{color:#d9e6f5;border-radius:7px;padding:10px 14px;text-decoration:none;font-weight:650;border:1px solid transparent}
+.v30-class-tabs a:hover,.v30-class-tabs a.current{background:#3a2a1d;border-color:#e3a268;color:#ffd4b1}
+.v30-class-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:16px 0}
+.v30-class-card{border:1px solid #3e4f60;background:#1b2530;border-radius:14px;padding:22px;display:flex;flex-direction:column;align-items:flex-start}
+.v30-class-card:nth-child(2){background:#2b261f;border-color:#796042}
+.v30-class-card:nth-child(3){background:#172b2c;border-color:#4d726e}
+.v30-class-card:nth-child(4){background:#292238;border-color:#6a567b}
+.v30-class-card h2{font-size:1.38rem;margin:10px 0;color:#fff}
+.v30-class-card p,.v30-class-card li{color:#e0e8f0;line-height:1.7}
+.v30-class-card ul{padding-left:1.2em;flex:1;margin:8px 0 16px}
+.v30-class-card .btn{margin-top:auto}
+.v30-class-hero h2{font-size:1.5rem;margin:8px 0}
+#v30-term-toggle{position:fixed;right:0;top:43%;z-index:85;border-radius:11px 0 0 11px;padding:11px 8px 11px 10px;display:flex;flex-direction:column;gap:7px;color:#1b1410;background:#ffb56e;border:1px solid #ffcf9d;box-shadow:0 4px 22px #0008;writing-mode:vertical-rl;letter-spacing:.06em;font-weight:750}
+#v30-term-toggle span{font-size:1.1rem}
+#v30-term-drawer{position:fixed;right:12px;top:85px;bottom:12px;z-index:93;width:min(455px,calc(100vw - 24px));background:#141b25;border:1px solid #728398;border-radius:14px;box-shadow:-16px 13px 48px #0009;color:#edf4fb;padding:15px;display:flex;flex-direction:column;overflow:hidden}
+#v30-term-drawer[hidden]{display:none!important}
+.v30-dictionary-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:2px 0 12px;border-bottom:1px solid #465569}
+.v30-dictionary-head h2{margin:0;color:#fff;font-size:1.35rem}.v30-dictionary-head small{font-size:.7rem;color:#9ec5eb}
+#v30-term-close{color:#fff!important;font-size:1.25rem}
+.v30-dictionary-filter{display:grid;gap:8px;padding:10px 0;grid-template-columns:1.6fr 1fr}
+.v30-dictionary-filter label{font-size:.82rem;color:#c6d2df;display:block}
+.v30-dictionary-filter input,.v30-dictionary-filter select{margin-top:4px;min-width:0;width:100%;font-size:.9rem}
+#v30-term-results{min-height:0;flex:1;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;padding-right:5px}
+.v30-dictionary-term{border:1px solid #3a4c65;background:#1d2939;padding:12px;border-radius:9px;margin:0 0 10px;overflow-wrap:anywhere}
+.v30-dictionary-term h3{color:#c9e4ff;font-size:1rem;margin:4px 0;line-height:1.45}
+.v30-dictionary-term h3 small{color:#aec5da;font-weight:500}
+.v30-dictionary-category{color:#ffbd85;font-size:.75rem;font-weight:700}
+.v30-dictionary-term p{margin:8px 0;font-size:.9rem;line-height:1.65;color:#eef3fb}
+#v30-term-pager{padding:8px 0 0;border-top:1px solid #40516a;margin:0;flex-shrink:0}
+#v30-term-pager .db-page-status,#v30-term-pager .db-page-jump{font-size:.7rem}
+#v30-term-pager .db-page-numbers{gap:3px}
+#v30-term-pager button{font-size:.7rem;padding:5px 7px;min-width:0}
+#manual-figures{scroll-margin-top:100px}
+#manual-figures .block{box-shadow:none;margin:15px 0;padding:16px}
+@media(max-width:780px){.v30-class-grid{grid-template-columns:1fr}.v30-class-tabs a{font-size:.78rem;padding:7px 9px}.v30-class-card{padding:15px}#v30-term-toggle{top:auto;bottom:96px;font-size:.76rem;padding:8px 5px}#v30-term-drawer{top:78px;right:5px;bottom:6px;width:calc(100vw - 10px);padding:10px}.v30-dictionary-filter{grid-template-columns:1fr 0.8fr}.v30-dictionary-head h2{font-size:1.22rem}}
+.v30-q-filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px;margin:14px 0 25px}.v30-q-filters label{display:grid;gap:7px;color:var(--muted,#adb9c5);font-size:.86rem;min-width:0}.v30-q-filters label:first-child{grid-column:span 2}.v30-q-filters input,.v30-q-filters select{width:100%;min-width:0}.v30-q-record{border:1px solid #3c4c62;border-left:3px solid #e7833b;border-radius:10px;padding:12px 15px;margin:12px 0;background:#1a2230}.v30-q-record summary strong{color:#f6f1eb}.v30-q-record summary small{display:block;margin-left:4px;margin-top:7px;color:#c1cbd5}.v30-q-body{padding:8px 4px}.v30-q-metadata{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px;background:#111927;padding:15px;border-radius:8px;margin:16px 0}.v30-q-metadata div{padding:5px}.v30-q-metadata dt{font-size:.78rem;color:#a7b6c6}.v30-q-metadata dd{margin:3px 0;color:#f5d8ad;font-size:.92rem}.v30-q-qa{padding-left:23px}.v30-q-qa li{padding:8px 0;border-bottom:1px solid #415064}.v30-q-qa h4{margin:3px 0;color:#ffb778}.v30-q-qa p{margin:7px 0}.v30-q-section{margin:22px 0 10px;color:#fab26b}.v30-case-evidence{border-top:1px solid #445568;margin-top:12px;padding-top:9px}.v30-source-list{font-size:.91rem;margin:8px 0;background:#151e2a;border:1px solid #3c4d63;border-radius:7px;padding:9px 11px}.v30-source-list summary{cursor:pointer;color:#ffbe82}.v30-source-list ul{padding-left:20px;overflow-wrap:anywhere}.v30-source-list li{margin:10px 0}.v30-source-list a{color:#b9d7ff}.v30-q-record .tag,.v30-source-list .tag{display:inline-flex;white-space:normal}@media(max-width:620px){.v30-q-filters{grid-template-columns:repeat(2,minmax(0,1fr))}.v30-q-filters label:first-child{grid-column:1/-1}.v30-q-metadata{grid-template-columns:1fr}.v30-q-record{padding:10px}}
+@media(min-width:900px){.v30-q-filters{grid-template-columns:repeat(4,minmax(0,1fr))}.v30-q-filters label:first-child{grid-column:auto}}#manual-figures .btn{color:#20160d!important}#v30-term-drawer:not([hidden])~#v30-term-toggle{visibility:hidden}
