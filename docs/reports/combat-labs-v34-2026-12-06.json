@@ -1,0 +1,1854 @@
+{
+  "date": "2026-12-06",
+  "bookSource": "大野功二《游戏设计的236个技巧：游戏机制、关卡设计和镜头窍门》，用户提供EPUB（原归档路径后迁移至相关书籍目录）；本轮读取以原书电子内容及此前的完整本地抽取校对。",
+  "testDate": "2026-12-06",
+  "cases": [
+    {
+      "name": "全部反馈开启 · 连续轻重攻击不锁死",
+      "pass": true,
+      "details": {
+        "attacks": 12,
+        "hits": 12,
+        "pausedFrames": 48
+      }
+    },
+    {
+      "name": "纯表现不改变碰撞、伤害、位置",
+      "pass": true,
+      "details": {
+        "pure": {
+          "attacks": 1,
+          "hits": 1,
+          "totalContacts": 1,
+          "misses": 0,
+          "damage": 14,
+          "defeats": 0,
+          "hurt": 0,
+          "damageTaken": 0,
+          "dodges": 0,
+          "evades": 0,
+          "guards": 0,
+          "parries": 0,
+          "breaks": 0,
+          "rejects": 0,
+          "buffered": 0,
+          "expired": 0,
+          "cancels": 0,
+          "stuns": 0,
+          "pausedFrames": 0,
+          "slowFrames": 0,
+          "shots": 0,
+          "blockedInvuln": 0,
+          "zone": 0,
+          "last": {
+            "result": "命中",
+            "attack": "light",
+            "damage": 14,
+            "stopMs": 0,
+            "frames": 0,
+            "targets": [
+              1
+            ],
+            "mode": "sector"
+          },
+          "seconds": 1.5,
+          "simSeconds": 1.5,
+          "hitRate": 100,
+          "pausedMs": 0,
+          "hp": 100,
+          "stamina": 100,
+          "mission": "training",
+          "complete": false,
+          "lost": false
+        },
+        "visual": {
+          "attacks": 1,
+          "hits": 1,
+          "totalContacts": 1,
+          "misses": 0,
+          "damage": 14,
+          "defeats": 0,
+          "hurt": 0,
+          "damageTaken": 0,
+          "dodges": 0,
+          "evades": 0,
+          "guards": 0,
+          "parries": 0,
+          "breaks": 0,
+          "rejects": 0,
+          "buffered": 0,
+          "expired": 0,
+          "cancels": 0,
+          "stuns": 0,
+          "pausedFrames": 0,
+          "slowFrames": 0,
+          "shots": 0,
+          "blockedInvuln": 0,
+          "zone": 0,
+          "last": {
+            "result": "命中",
+            "attack": "light",
+            "damage": 14,
+            "stopMs": 0,
+            "frames": 0,
+            "targets": [
+              1
+            ],
+            "mode": "sector"
+          },
+          "seconds": 1.5,
+          "simSeconds": 1.5,
+          "hitRate": 100,
+          "pausedMs": 0,
+          "hp": 100,
+          "stamina": 100,
+          "mission": "training",
+          "complete": false,
+          "lost": false
+        }
+      }
+    },
+    {
+      "name": "100ms停顿量化为6帧",
+      "pass": true,
+      "details": {
+        "frames": 6,
+        "damage": 14
+      }
+    },
+    {
+      "name": "空挥不触发命中停顿与扣血",
+      "pass": true,
+      "details": {
+        "misses": 1,
+        "paused": 0
+      }
+    },
+    {
+      "name": "缓存和后摇取消真实生效",
+      "pass": true,
+      "details": {
+        "attacks": 2,
+        "buffered": 1,
+        "cancels": 1
+      }
+    },
+    {
+      "name": "0ms缓存拒绝忙碌输入",
+      "pass": true,
+      "details": {
+        "attacks": 1,
+        "rejects": 1
+      }
+    },
+    {
+      "name": "体力不足拒绝攻击",
+      "pass": true,
+      "details": {
+        "rejects": 1
+      }
+    },
+    {
+      "name": "精准格挡及反制硬直",
+      "pass": true,
+      "details": {
+        "parries": 1,
+        "hp": 100
+      }
+    },
+    {
+      "name": "普通格挡消耗体力",
+      "pass": true,
+      "details": {}
+    },
+    {
+      "name": "破防不能普通格挡",
+      "pass": true,
+      "details": {
+        "breaks": 1,
+        "hp": 78
+      }
+    },
+    {
+      "name": "闪避无敌窗内不受伤",
+      "pass": true,
+      "details": {}
+    },
+    {
+      "name": "无敌窗外真实受伤",
+      "pass": true,
+      "details": {}
+    },
+    {
+      "name": "远程投射物到达目标才扣血",
+      "pass": true,
+      "details": {
+        "shots": 1,
+        "damage": 14
+      }
+    },
+    {
+      "name": "连续扫掠能补足部分离散漏判",
+      "pass": true,
+      "details": {
+        "x": 315,
+        "y": 190,
+        "sample": 0,
+        "swept": 1
+      }
+    },
+    {
+      "name": "局部停顿允许其他敌人推进，全场停顿不推进",
+      "pass": true,
+      "details": {
+        "actors": 0.08333333333333359,
+        "world": 0
+      }
+    },
+    {
+      "name": "训练靶归零自动恢复",
+      "pass": true,
+      "details": {
+        "defeats": 1,
+        "hp": 120
+      }
+    },
+    {
+      "name": "敌人同时预警上限生效",
+      "pass": true,
+      "details": {}
+    },
+    {
+      "name": "跟随镜头距离及中心变化",
+      "pass": true,
+      "details": {
+        "cam": {
+          "x": 266.6695046828772,
+          "y": 270,
+          "z": 1.799998704322566
+        }
+      }
+    }
+  ],
+  "parameterCount": 102,
+  "feedbackSwitches": 17,
+  "groups": [
+    {
+      "name": "操作与目标",
+      "count": 10
+    },
+    {
+      "name": "攻击数据与判定",
+      "count": 18
+    },
+    {
+      "name": "防御、体力与时间窗",
+      "count": 18
+    },
+    {
+      "name": "敌人节奏与遭遇",
+      "count": 10
+    },
+    {
+      "name": "命中反馈开关",
+      "count": 17
+    },
+    {
+      "name": "停顿、受击与冲量",
+      "count": 10
+    },
+    {
+      "name": "动作、粒子与声效",
+      "count": 12
+    },
+    {
+      "name": "镜头与信息",
+      "count": 7
+    }
+  ],
+  "types": {
+    "range": 75,
+    "toggle": 23,
+    "select": 4
+  },
+  "presets": {
+    "combat": [
+      "A · 距离与反击",
+      "B · 追踪与连段",
+      "C · 远程压制",
+      "D · 守点与围攻"
+    ],
+    "impact": [
+      "A · 纯逻辑判定",
+      "B · 清晰反馈",
+      "C · 重击重量",
+      "D · 低动态舒适"
+    ]
+  },
+  "modes": [
+    [
+      "training",
+      "固定训练靶"
+    ],
+    [
+      "moving",
+      "移动靶 / 命中检测"
+    ],
+    [
+      "duel",
+      "单敌 · 躲闪反击"
+    ],
+    [
+      "pressure",
+      "远程压制 · 混合敌人"
+    ],
+    [
+      "hold",
+      "守点 · 多敌协同"
+    ]
+  ],
+  "book": [
+    {
+      "chapter": "1.3",
+      "theme": "攻击追踪和连击",
+      "summary": "作者以连击动作游戏说明：自动锁定、追踪角度/距离/速度及连续招式的命中辅助可以降低操作压力；过强的辅助会削弱距离判断。",
+      "experiment": "对比纯手动、自动锁定和追踪；改变攻击追踪但保持基础伤害。"
+    },
+    {
+      "chapter": "1.5 / 1.10",
+      "theme": "攻击终点、体力和距离博弈",
+      "summary": "书中把攻击的结束条件、耐力与防御/闪避成本关联到攻守节奏，并讨论近距离动作对距离和出手时机的要求。",
+      "experiment": "比较无限体力与有限耐力，分析攻击承诺与反击机会。"
+    },
+    {
+      "chapter": "1.9",
+      "theme": "预输入与连击容错",
+      "summary": "章节比较是否允许提前输入及其时间长度，指出较长的输入保留会提升连击可用性，也可能让角色难以收招。",
+      "experiment": "在同一后摇比较0/100/250ms缓冲，记录被接受和被拒绝的按键。"
+    },
+    {
+      "chapter": "1.14",
+      "theme": "攻防牵制与帧差",
+      "summary": "把攻击、防御、破防与闪避放在互相限制的关系中，并通过双方能再次行动的时序解释有利、不利。",
+      "experiment": "比较短预警与长预警、格挡消耗、精确反击窗口、取消时机。"
+    },
+    {
+      "chapter": "1.15",
+      "theme": "转身、旋转和手感",
+      "summary": "角色转向可以立即发生，也可以设定转向过程；移动与旋转策略影响动作响应、真实感和位置控制。",
+      "experiment": "调节速度、加减速和转向上限，用同一目标比较转身与落点。"
+    },
+    {
+      "chapter": "1.16",
+      "theme": "受伤反应和无敌",
+      "summary": "受伤硬直及无敌时段直接改变连续受击后的可控制性和难度，不能仅当作动画表现。",
+      "experiment": "设置受伤保护、闪避无敌窗和硬直，观察连击是否过强或防御是否无代价。"
+    },
+    {
+      "chapter": "2.3 / 2.6 / 2.9",
+      "theme": "多敌人与攻击机会",
+      "summary": "敌人围攻不只是数量；敌人攻击时机、可见预警、势力范围、敌人职责与攻击间隔会改变玩家负担。",
+      "experiment": "调敌人同时出手上限、追击距离、预警和伤害，比较单敌人与多人。"
+    },
+    {
+      "chapter": "2.10",
+      "theme": "敌人反应与命中停顿",
+      "summary": "章节将敌人踉跄、受伤表现、命中停止与击破表现分为不同手段；停止时长和敌人反应程度会改变重量感。",
+      "experiment": "分别改逻辑硬直、姿态强度、轻/重命中停顿、击退和击破，不给命中停顿之外的视觉项偷偷加伤害。"
+    },
+    {
+      "chapter": "4.1 / 4.2",
+      "theme": "角色碰撞、攻击范围与漏检",
+      "summary": "区分移动碰撞和攻击检测；高速攻击可能在离散采样中穿过目标，沿连续运动轨迹检测可以降低漏判。",
+      "experiment": "显示受击圆、攻击扇区、刀尖采样或连续扫掠，验证边缘与快速攻击。"
+    },
+    {
+      "chapter": "5.3 / 5.4 / 5.6 / 5.8",
+      "theme": "战斗镜头和信息可读性",
+      "summary": "镜头应帮助玩家获得必要信息，同时控制方向、距离、追随、遮挡与突然运动。",
+      "experiment": "以二维相机简化学习：全景、跟随玩家、双人构图、距离和跟随速度；不声称实现3D穿墙或商业游戏镜头。"
+    }
+  ],
+  "parameterIndex": [
+    {
+      "k": "speed",
+      "title": "移动速度",
+      "en": "Move speed",
+      "group": "操作与目标",
+      "type": "range",
+      "value": 235,
+      "min": 100,
+      "max": 390,
+      "step": 5,
+      "unit": "px/s",
+      "help": "最大移动速度。",
+      "ref": "1.15"
+    },
+    {
+      "k": "accel",
+      "title": "加速度",
+      "en": "Acceleration",
+      "group": "操作与目标",
+      "type": "range",
+      "value": 1500,
+      "min": 300,
+      "max": 3000,
+      "step": 100,
+      "unit": "px/s²",
+      "help": "低值有明显启动延迟；只改变运动。",
+      "ref": "1.15"
+    },
+    {
+      "k": "brake",
+      "title": "制动",
+      "en": "Deceleration",
+      "group": "操作与目标",
+      "type": "range",
+      "value": 2300,
+      "min": 300,
+      "max": 3500,
+      "step": 100,
+      "unit": "px/s²",
+      "help": "放开方向键后的制动速度。",
+      "ref": "1.15"
+    },
+    {
+      "k": "turn",
+      "title": "转向速度",
+      "en": "Turn rate",
+      "group": "操作与目标",
+      "type": "range",
+      "value": 900,
+      "min": 90,
+      "max": 1800,
+      "step": 30,
+      "unit": "°/s",
+      "help": "转向每秒最大角度；自动追踪另有速度。",
+      "ref": "1.15"
+    },
+    {
+      "k": "autoLock",
+      "title": "自动锁定",
+      "en": "Soft target lock",
+      "group": "操作与目标",
+      "type": "toggle",
+      "value": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "unit": "",
+      "help": "出招时在面对方向寻找合适目标，不改变攻击半径。",
+      "ref": "1.3"
+    },
+    {
+      "k": "lockDist",
+      "title": "目标搜索半径",
+      "en": "Target distance",
+      "group": "操作与目标",
+      "type": "range",
+      "value": 260,
+      "min": 70,
+      "max": 380,
+      "step": 10,
+      "unit": "px",
+      "help": "超出时不自动锁定或解除手动锁定。",
+      "ref": "1.3"
+    },
+    {
+      "k": "lockAngle",
+      "title": "目标搜索半角",
+      "en": "Target cone",
+      "group": "操作与目标",
+      "type": "range",
+      "value": 60,
+      "min": 10,
+      "max": 180,
+      "step": 5,
+      "unit": "°",
+      "help": "以角色朝向为中心的半角；越大越容易选中侧方目标。",
+      "ref": "1.3"
+    },
+    {
+      "k": "track",
+      "title": "前摇追踪",
+      "en": "Attack tracking",
+      "group": "操作与目标",
+      "type": "toggle",
+      "value": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "unit": "",
+      "help": "攻击前摇阶段跟随锁定目标；进入生效帧后朝向固定。",
+      "ref": "1.3"
+    },
+    {
+      "k": "trackRate",
+      "title": "前摇追踪速度",
+      "en": "Tracking rate",
+      "group": "操作与目标",
+      "type": "range",
+      "value": 720,
+      "min": 0,
+      "max": 1800,
+      "step": 30,
+      "unit": "°/s",
+      "help": "零表示不修正朝向；仅追踪开启时改变。",
+      "ref": "1.3"
+    },
+    {
+      "k": "lunge",
+      "title": "攻击接近距离",
+      "en": "Lunge distance",
+      "group": "操作与目标",
+      "type": "range",
+      "value": 20,
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "px",
+      "help": "追踪阶段最多向目标移动的距离（不能跨越目标中心）。",
+      "ref": "1.3"
+    },
+    {
+      "k": "shape",
+      "title": "攻击判定模式",
+      "en": "Hit detection",
+      "group": "攻击数据与判定",
+      "type": "select",
+      "value": "sector",
+      "min": [
+        [
+          "sector",
+          "扇区判定"
+        ],
+        [
+          "sample",
+          "离散刀尖"
+        ],
+        [
+          "swept",
+          "连续刀尖扫掠"
+        ],
+        [
+          "projectile",
+          "远程投射物"
+        ]
+      ],
+      "max": null,
+      "step": null,
+      "unit": "",
+      "help": "不同检测方式，展示离散采样可能漏掉目标。",
+      "ref": "4.1 / 4.2"
+    },
+    {
+      "k": "lightWind",
+      "title": "轻击前摇",
+      "en": "Light startup",
+      "group": "攻击数据与判定",
+      "type": "range",
+      "value": 130,
+      "min": 30,
+      "max": 550,
+      "step": 10,
+      "unit": "ms",
+      "help": "从接受输入到开始判定，新出招读取。",
+      "ref": "1.3"
+    },
+    {
+      "k": "lightActive",
+      "title": "轻击生效",
+      "en": "Light active",
+      "group": "攻击数据与判定",
+      "type": "range",
+      "value": 110,
+      "min": 20,
+      "max": 300,
+      "step": 10,
+      "unit": "ms",
+      "help": "生效帧中的受击检测，同一目标每招至多一次。",
+      "ref": "4.1 / 4.2"
+    },
+    {
+      "k": "lightRecover",
+      "title": "轻击后摇",
+      "en": "Light recovery",
+      "group": "攻击数据与判定",
+      "type": "range",
+      "value": 250,
+      "min": 30,
+      "max": 700,
+      "step": 10,
+      "unit": "ms",
+      "help": "出招后不能立即自由行动的时长。",
+      "ref": "1.14"
+    },
+    {
+      "k": "heavyWind",
+      "title": "重击前摇",
+      "en": "Heavy startup",
+      "group": "攻击数据与判定",
+      "type": "range",
+      "value": 310,
+      "min": 50,
+      "max": 900,
+      "step": 10,
+      "unit": "ms",
+      "help": "重击前摇对攻击承诺的影响。",
+      "ref": "1.5 / 1.10"
+    },
+    {
+      "k": "heavyActive",
+      "title": "重击生效",
+      "en": "Heavy active",
+      "group": "攻击数据与判定",
+      "type": "range",
+      "value": 150,
+      "min": 20,
+      "max": 400,
+      "step": 10,
+      "unit": "ms",
+      "help": "判定持续时间，比较距离与命中。",
+      "ref": "4.1 / 4.2"
+    },
+    {
+      "k": "heavyRecover",
+      "title": "重击后摇",
+      "en": "Heavy recovery",
+      "group": "攻击数据与判定",
+      "type": "range",
+      "value": 440,
+      "min": 70,
+      "max": 1100,
+      "step": 10,
+      "unit": "ms",
+      "help": "重击后的反击窗口。",
+      "ref": "1.14"
+    },
+    {
+      "k": "lightDamage",
+      "title": "轻击伤害",
+      "en": "Light damage",
+      "group": "攻击数据与判定",
+      "type": "range",
+      "value": 14,
+      "min": 1,
+      "max": 50,
+      "step": 1,
+      "unit": "HP",
+      "help": "只影响轻击真实结算。",
+      "ref": "1.5 / 1.10"
+    },
+    {
+      "k": "heavyDamage",
+      "title": "重击伤害",
+      "en": "Heavy damage",
+      "group": "攻击数据与判定",
+      "type": "range",
+      "value": 30,
+      "min": 1,
+      "max": 80,
+      "step": 1,
+      "unit": "HP",
+      "help": "只影响重击真实结算。",
+      "ref": "1.5 / 1.10"
+    },
+    {
+      "k": "range",
+      "title": "攻击距离",
+      "en": "Attack reach",
+      "group": "攻击数据与判定",
+      "type": "range",
+      "value": 126,
+      "min": 55,
+      "max": 260,
+      "step": 5,
+      "unit": "px",
+      "help": "重击距离为该值1.18倍；投射物射程另设。",
+      "ref": "4.1 / 4.2"
+    },
+    {
+      "k": "arc",
+      "title": "攻击扇区半角",
+      "en": "Attack half angle",
+      "group": "攻击数据与判定",
+      "type": "range",
+      "value": 55,
+      "min": 15,
+      "max": 120,
+      "step": 5,
+      "unit": "°",
+      "help": "用于扇区及刀尖扫掠；重击稍窄。",
+      "ref": "4.1 / 4.2"
+    },
+    {
+      "k": "hurtRadius",
+      "title": "受击半径",
+      "en": "Hurtbox radius",
+      "group": "攻击数据与判定",
+      "type": "range",
+      "value": 22,
+      "min": 8,
+      "max": 38,
+      "step": 1,
+      "unit": "px",
+      "help": "改变真实检测圆，不改变绘制角色大小。",
+      "ref": "4.1 / 4.2"
+    },
+    {
+      "k": "swordRadius",
+      "title": "刀尖检测半径",
+      "en": "Weapon radius",
+      "group": "攻击数据与判定",
+      "type": "range",
+      "value": 10,
+      "min": 3,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "help": "离散与连续刀尖的检测粗细。",
+      "ref": "4.1 / 4.2"
+    },
+    {
+      "k": "sampleFrames",
+      "title": "离散采样间隔",
+      "en": "Sampling interval",
+      "group": "攻击数据与判定",
+      "type": "range",
+      "value": 3,
+      "min": 1,
+      "max": 8,
+      "step": 1,
+      "unit": "帧",
+      "help": "刀尖模式采样间隔越大越易漏检；连续扫掠每步查轨迹。",
+      "ref": "4.1 / 4.2"
+    },
+    {
+      "k": "maxTargets",
+      "title": "重击最多目标",
+      "en": "Max heavy targets",
+      "group": "攻击数据与判定",
+      "type": "range",
+      "value": 2,
+      "min": 1,
+      "max": 3,
+      "step": 1,
+      "unit": "个",
+      "help": "轻击限1名；不同帧仍按唯一ID去重。",
+      "ref": "2.3 / 2.6 / 2.9"
+    },
+    {
+      "k": "bulletSpeed",
+      "title": "投射物速度",
+      "en": "Projectile speed",
+      "group": "攻击数据与判定",
+      "type": "range",
+      "value": 680,
+      "min": 180,
+      "max": 1000,
+      "step": 20,
+      "unit": "px/s",
+      "help": "远程判定的实际飞行速度；近战模式不生效。",
+      "ref": "4.1 / 4.2"
+    },
+    {
+      "k": "bulletRange",
+      "title": "投射物射程",
+      "en": "Projectile range",
+      "group": "攻击数据与判定",
+      "type": "range",
+      "value": 520,
+      "min": 150,
+      "max": 780,
+      "step": 10,
+      "unit": "px",
+      "help": "远程射程；超出后消失并记录空挥。",
+      "ref": "4.1 / 4.2"
+    },
+    {
+      "k": "debug",
+      "title": "显示实际判定盒",
+      "en": "Hitbox overlay",
+      "group": "攻击数据与判定",
+      "type": "toggle",
+      "value": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "unit": "",
+      "help": "显示锁定、攻击范围、受击圆与刀尖采样点；只影响可视化。",
+      "ref": "4.1 / 4.2"
+    },
+    {
+      "k": "buffer",
+      "title": "输入缓存",
+      "en": "Input buffer",
+      "group": "防御、体力与时间窗",
+      "type": "range",
+      "value": 150,
+      "min": 0,
+      "max": 400,
+      "step": 10,
+      "unit": "ms",
+      "help": "忙碌期间保留最后一个攻击/闪避指令。0为不缓存。",
+      "ref": "1.9"
+    },
+    {
+      "k": "cancel",
+      "title": "允许后摇取消",
+      "en": "Recovery cancel",
+      "group": "防御、体力与时间窗",
+      "type": "toggle",
+      "value": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "unit": "",
+      "help": "在指定后摇时间点后，闪避或下一击可打断当前动作。",
+      "ref": "1.14"
+    },
+    {
+      "k": "cancelAt",
+      "title": "取消开始点",
+      "en": "Cancel window",
+      "group": "防御、体力与时间窗",
+      "type": "range",
+      "value": 65,
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "%",
+      "help": "以当前招式后摇百分比计。",
+      "ref": "1.14"
+    },
+    {
+      "k": "stamina",
+      "title": "使用体力资源",
+      "en": "Stamina",
+      "group": "防御、体力与时间窗",
+      "type": "toggle",
+      "value": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "unit": "",
+      "help": "攻击、格挡、闪避消耗体力，资源不足的动作被拒绝。",
+      "ref": "1.5 / 1.10"
+    },
+    {
+      "k": "regen",
+      "title": "体力恢复速度",
+      "en": "Stamina regeneration",
+      "group": "防御、体力与时间窗",
+      "type": "range",
+      "value": 22,
+      "min": 5,
+      "max": 65,
+      "step": 1,
+      "unit": "/s",
+      "help": "空闲且不格挡时恢复。",
+      "ref": "1.5 / 1.10"
+    },
+    {
+      "k": "lightCost",
+      "title": "轻击体力消耗",
+      "en": "Light cost",
+      "group": "防御、体力与时间窗",
+      "type": "range",
+      "value": 8,
+      "min": 0,
+      "max": 35,
+      "step": 1,
+      "unit": "",
+      "help": "开启体力时结算。",
+      "ref": "1.5 / 1.10"
+    },
+    {
+      "k": "heavyCost",
+      "title": "重击体力消耗",
+      "en": "Heavy cost",
+      "group": "防御、体力与时间窗",
+      "type": "range",
+      "value": 22,
+      "min": 0,
+      "max": 60,
+      "step": 1,
+      "unit": "",
+      "help": "开启体力时结算。",
+      "ref": "1.5 / 1.10"
+    },
+    {
+      "k": "dodgeCost",
+      "title": "闪避体力消耗",
+      "en": "Dodge cost",
+      "group": "防御、体力与时间窗",
+      "type": "range",
+      "value": 16,
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "unit": "",
+      "help": "开启体力时结算。",
+      "ref": "1.5 / 1.10"
+    },
+    {
+      "k": "guardCost",
+      "title": "格挡体力消耗",
+      "en": "Guard cost",
+      "group": "防御、体力与时间窗",
+      "type": "range",
+      "value": 19,
+      "min": 0,
+      "max": 70,
+      "step": 1,
+      "unit": "",
+      "help": "每次成功格挡时消耗；重击提高成本。",
+      "ref": "1.14"
+    },
+    {
+      "k": "guardAngle",
+      "title": "格挡有效半角",
+      "en": "Guard cone",
+      "group": "防御、体力与时间窗",
+      "type": "range",
+      "value": 65,
+      "min": 20,
+      "max": 150,
+      "step": 5,
+      "unit": "°",
+      "help": "背后攻击或破防不可格挡。",
+      "ref": "1.14"
+    },
+    {
+      "k": "parry",
+      "title": "精准格挡窗",
+      "en": "Parry window",
+      "group": "防御、体力与时间窗",
+      "type": "range",
+      "value": 120,
+      "min": 0,
+      "max": 280,
+      "step": 10,
+      "unit": "ms",
+      "help": "按下防御后该时长内受到可格挡攻击，触发反制硬直。0关闭。",
+      "ref": "1.14"
+    },
+    {
+      "k": "dodgeDuration",
+      "title": "闪避时长",
+      "en": "Dodge duration",
+      "group": "防御、体力与时间窗",
+      "type": "range",
+      "value": 230,
+      "min": 120,
+      "max": 600,
+      "step": 10,
+      "unit": "ms",
+      "help": "完整动作时长，不等于无敌时长。",
+      "ref": "1.16"
+    },
+    {
+      "k": "dodgeSpeed",
+      "title": "闪避速度",
+      "en": "Dodge speed",
+      "group": "防御、体力与时间窗",
+      "type": "range",
+      "value": 520,
+      "min": 180,
+      "max": 800,
+      "step": 20,
+      "unit": "px/s",
+      "help": "闪避按当前移动方向或朝向位移。",
+      "ref": "1.16"
+    },
+    {
+      "k": "iStart",
+      "title": "闪避无敌起点",
+      "en": "Invulnerability start",
+      "group": "防御、体力与时间窗",
+      "type": "range",
+      "value": 40,
+      "min": 0,
+      "max": 250,
+      "step": 10,
+      "unit": "ms",
+      "help": "自闪避开始计算，超过动作结束不会生效。",
+      "ref": "1.16"
+    },
+    {
+      "k": "iDuration",
+      "title": "无敌持续",
+      "en": "Invulnerability duration",
+      "group": "防御、体力与时间窗",
+      "type": "range",
+      "value": 140,
+      "min": 0,
+      "max": 350,
+      "step": 10,
+      "unit": "ms",
+      "help": "与闪避总时长取交集，0无无敌。",
+      "ref": "1.16"
+    },
+    {
+      "k": "dodgeCD",
+      "title": "闪避冷却",
+      "en": "Dodge cooldown",
+      "group": "防御、体力与时间窗",
+      "type": "range",
+      "value": 460,
+      "min": 0,
+      "max": 1300,
+      "step": 20,
+      "unit": "ms",
+      "help": "从闪避开始计时。",
+      "ref": "1.5 / 1.10"
+    },
+    {
+      "k": "hurtGuard",
+      "title": "受伤保护",
+      "en": "Hurt invulnerability",
+      "group": "防御、体力与时间窗",
+      "type": "range",
+      "value": 350,
+      "min": 0,
+      "max": 900,
+      "step": 10,
+      "unit": "ms",
+      "help": "受到真实伤害后避免重复受击。",
+      "ref": "1.16"
+    },
+    {
+      "k": "hurtStun",
+      "title": "玩家受击硬直",
+      "en": "Player hitstun",
+      "group": "防御、体力与时间窗",
+      "type": "range",
+      "value": 200,
+      "min": 0,
+      "max": 650,
+      "step": 10,
+      "unit": "ms",
+      "help": "真实受击后失去行动权；伤害不由视觉强度决定。",
+      "ref": "1.16"
+    },
+    {
+      "k": "enemySpeed",
+      "title": "敌人追击速度",
+      "en": "Enemy speed",
+      "group": "敌人节奏与遭遇",
+      "type": "range",
+      "value": 100,
+      "min": 35,
+      "max": 220,
+      "step": 5,
+      "unit": "px/s",
+      "help": "改变敌人接近及绕行速度。",
+      "ref": "2.3 / 2.6 / 2.9"
+    },
+    {
+      "k": "enemyWind",
+      "title": "敌人预警",
+      "en": "Enemy windup",
+      "group": "敌人节奏与遭遇",
+      "type": "range",
+      "value": 600,
+      "min": 200,
+      "max": 1500,
+      "step": 25,
+      "unit": "ms",
+      "help": "蓝色攻击可格挡，红色为破防；远程也有预警。",
+      "ref": "2.3 / 2.6 / 2.9"
+    },
+    {
+      "k": "enemyRecover",
+      "title": "敌人恢复",
+      "en": "Enemy recovery",
+      "group": "敌人节奏与遭遇",
+      "type": "range",
+      "value": 650,
+      "min": 100,
+      "max": 1600,
+      "step": 25,
+      "unit": "ms",
+      "help": "敌人出手后的可反击窗口。",
+      "ref": "2.3 / 2.6 / 2.9"
+    },
+    {
+      "k": "enemyGap",
+      "title": "敌人攻击间隔",
+      "en": "Enemy interval",
+      "group": "敌人节奏与遭遇",
+      "type": "range",
+      "value": 1200,
+      "min": 300,
+      "max": 3200,
+      "step": 50,
+      "unit": "ms",
+      "help": "恢复结束后下一攻击冷却。",
+      "ref": "2.3 / 2.6 / 2.9"
+    },
+    {
+      "k": "enemyReach",
+      "title": "敌人近战范围",
+      "en": "Enemy reach",
+      "group": "敌人节奏与遭遇",
+      "type": "range",
+      "value": 105,
+      "min": 55,
+      "max": 180,
+      "step": 5,
+      "unit": "px",
+      "help": "超出范围时可通过走位躲开。",
+      "ref": "2.3 / 2.6 / 2.9"
+    },
+    {
+      "k": "enemyDamage",
+      "title": "敌人攻击伤害",
+      "en": "Enemy damage",
+      "group": "敌人节奏与遭遇",
+      "type": "range",
+      "value": 18,
+      "min": 5,
+      "max": 40,
+      "step": 1,
+      "unit": "HP",
+      "help": "破防型伤害为1.2倍。",
+      "ref": "2.3 / 2.6 / 2.9"
+    },
+    {
+      "k": "enemySlots",
+      "title": "同时预警敌人数",
+      "en": "Attack slots",
+      "group": "敌人节奏与遭遇",
+      "type": "range",
+      "value": 1,
+      "min": 1,
+      "max": 3,
+      "step": 1,
+      "unit": "个",
+      "help": "多敌人场景控制同一时刻可以出招的数量。",
+      "ref": "2.3 / 2.6 / 2.9"
+    },
+    {
+      "k": "leash",
+      "title": "敌人追击上限",
+      "en": "Leash radius",
+      "group": "敌人节奏与遭遇",
+      "type": "range",
+      "value": 520,
+      "min": 120,
+      "max": 850,
+      "step": 10,
+      "unit": "px",
+      "help": "离开出生点过远时敌人返回。",
+      "ref": "2.3 / 2.6 / 2.9"
+    },
+    {
+      "k": "movingSpeed",
+      "title": "移动训练靶速度",
+      "en": "Moving target speed",
+      "group": "敌人节奏与遭遇",
+      "type": "range",
+      "value": 65,
+      "min": 15,
+      "max": 220,
+      "step": 5,
+      "unit": "px/s",
+      "help": "移动靶模式的横向位移速度。",
+      "ref": "4.1 / 4.2"
+    },
+    {
+      "k": "infinite",
+      "title": "训练靶自动复位",
+      "en": "Infinite target",
+      "group": "敌人节奏与遭遇",
+      "type": "toggle",
+      "value": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "unit": "",
+      "help": "固定/移动靶归零后短时间复位；实战敌人不复活。",
+      "ref": "2.10"
+    },
+    {
+      "k": "anticipation",
+      "title": "蓄势姿势",
+      "en": "Anticipation",
+      "group": "命中反馈开关",
+      "type": "toggle",
+      "value": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "unit": "",
+      "help": "动作前摇可视化；关闭不改变时序。",
+      "ref": "1.3"
+    },
+    {
+      "k": "trail",
+      "title": "挥砍轨迹",
+      "en": "Attack trail",
+      "group": "命中反馈开关",
+      "type": "toggle",
+      "value": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "unit": "",
+      "help": "空挥也出现的挥动轨迹，与命中粒子独立。",
+      "ref": "2.10"
+    },
+    {
+      "k": "stop",
+      "title": "命中停顿",
+      "en": "Hit stop",
+      "group": "命中反馈开关",
+      "type": "toggle",
+      "value": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "unit": "",
+      "help": "命中后按独立参数冻结，不冻结视觉播放与墙钟。",
+      "ref": "2.10"
+    },
+    {
+      "k": "react",
+      "title": "受击姿态",
+      "en": "Hit reaction",
+      "group": "命中反馈开关",
+      "type": "toggle",
+      "value": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "unit": "",
+      "help": "目标的局部形变，不改变逻辑硬直。",
+      "ref": "2.10"
+    },
+    {
+      "k": "hitstun",
+      "title": "敌人逻辑硬直",
+      "en": "Hitstun",
+      "group": "命中反馈开关",
+      "type": "toggle",
+      "value": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "unit": "",
+      "help": "满足韧性阈值时暂停敌人的攻击与移动。",
+      "ref": "1.16"
+    },
+    {
+      "k": "knock",
+      "title": "击退",
+      "en": "Knockback",
+      "group": "命中反馈开关",
+      "type": "toggle",
+      "value": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "unit": "",
+      "help": "位移改变下一次站位；与硬直独立。",
+      "ref": "2.10"
+    },
+    {
+      "k": "flash",
+      "title": "局部命中高亮",
+      "en": "Hit flash",
+      "group": "命中反馈开关",
+      "type": "toggle",
+      "value": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "unit": "",
+      "help": "局部明暗反馈，不产生全屏闪烁。",
+      "ref": "2.10"
+    },
+    {
+      "k": "sparks",
+      "title": "命中特效",
+      "en": "Hit particles",
+      "group": "命中反馈开关",
+      "type": "toggle",
+      "value": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "unit": "",
+      "help": "接触点粒子及冲击环。",
+      "ref": "2.10"
+    },
+    {
+      "k": "shake",
+      "title": "镜头震动",
+      "en": "Camera shake",
+      "group": "命中反馈开关",
+      "type": "toggle",
+      "value": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "unit": "",
+      "help": "命中后短时衰减，不改变世界坐标。",
+      "ref": "5.3 / 5.4 / 5.6 / 5.8"
+    },
+    {
+      "k": "kick",
+      "title": "方向镜头冲量",
+      "en": "Directional kick",
+      "group": "命中反馈开关",
+      "type": "toggle",
+      "value": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "unit": "",
+      "help": "沿真实攻击方向短推、归位。",
+      "ref": "5.3 / 5.4 / 5.6 / 5.8"
+    },
+    {
+      "k": "zoom",
+      "title": "重击推镜",
+      "en": "Camera punch-in",
+      "group": "命中反馈开关",
+      "type": "toggle",
+      "value": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "unit": "",
+      "help": "重击命中短时拉近。",
+      "ref": "5.3 / 5.4 / 5.6 / 5.8"
+    },
+    {
+      "k": "slow",
+      "title": "重击慢动作",
+      "en": "Slow motion",
+      "group": "命中反馈开关",
+      "type": "toggle",
+      "value": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "unit": "",
+      "help": "与停顿分离，重击命中后短时降低世界步速。",
+      "ref": "1.9"
+    },
+    {
+      "k": "sound",
+      "title": "声音反馈",
+      "en": "SFX",
+      "group": "命中反馈开关",
+      "type": "toggle",
+      "value": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "unit": "",
+      "help": "空挥、命中、格挡、闪避有独立合成声。",
+      "ref": "2.10"
+    },
+    {
+      "k": "numbers",
+      "title": "伤害数字",
+      "en": "Damage numbers",
+      "group": "命中反馈开关",
+      "type": "toggle",
+      "value": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "unit": "",
+      "help": "显示真实损失而非添加伤害。",
+      "ref": "2.10"
+    },
+    {
+      "k": "death",
+      "title": "击破反馈",
+      "en": "Defeat FX",
+      "group": "命中反馈开关",
+      "type": "toggle",
+      "value": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "unit": "",
+      "help": "归零时粒子及完成环。",
+      "ref": "2.10"
+    },
+    {
+      "k": "guardFx",
+      "title": "防御反馈",
+      "en": "Guard feedback",
+      "group": "命中反馈开关",
+      "type": "toggle",
+      "value": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "unit": "",
+      "help": "格挡和精准格挡的蓝色/金色环。",
+      "ref": "1.14"
+    },
+    {
+      "k": "afterimage",
+      "title": "闪避残影",
+      "en": "Afterimage",
+      "group": "命中反馈开关",
+      "type": "toggle",
+      "value": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "unit": "",
+      "help": "闪避路径的短暂轮廓，非无敌证明。",
+      "ref": "1.16"
+    },
+    {
+      "k": "lightStop",
+      "title": "轻击停顿",
+      "en": "Light hit stop",
+      "group": "停顿、受击与冲量",
+      "type": "range",
+      "value": 42,
+      "min": 0,
+      "max": 150,
+      "step": 1,
+      "unit": "ms",
+      "help": "按60Hz量化，实际帧数显示在日志。",
+      "ref": "2.10"
+    },
+    {
+      "k": "heavyStop",
+      "title": "重击停顿",
+      "en": "Heavy hit stop",
+      "group": "停顿、受击与冲量",
+      "type": "range",
+      "value": 90,
+      "min": 0,
+      "max": 220,
+      "step": 1,
+      "unit": "ms",
+      "help": "独立于轻击，不自动使用倍数。",
+      "ref": "2.10"
+    },
+    {
+      "k": "stopScope",
+      "title": "停顿范围",
+      "en": "Freeze scope",
+      "group": "停顿、受击与冲量",
+      "type": "select",
+      "value": "actors",
+      "min": [
+        [
+          "actors",
+          "攻击者＋受击者"
+        ],
+        [
+          "world",
+          "整个战场"
+        ]
+      ],
+      "max": null,
+      "step": null,
+      "unit": "",
+      "help": "局部停顿时其他敌人仍可推进；两者均保留墙钟与输入记录。",
+      "ref": "2.10"
+    },
+    {
+      "k": "enemyStun",
+      "title": "轻击基础硬直",
+      "en": "Enemy hitstun",
+      "group": "停顿、受击与冲量",
+      "type": "range",
+      "value": 180,
+      "min": 0,
+      "max": 650,
+      "step": 10,
+      "unit": "ms",
+      "help": "轻击/重击硬直随力量增长；需触发韧性阈值。",
+      "ref": "1.16"
+    },
+    {
+      "k": "poise",
+      "title": "敌方韧性阈值",
+      "en": "Poise",
+      "group": "停顿、受击与冲量",
+      "type": "range",
+      "value": 1,
+      "min": 1,
+      "max": 6,
+      "step": 1,
+      "unit": "",
+      "help": "轻击累积1、重击累积2；达到阈值才硬直并清零累计。",
+      "ref": "2.10"
+    },
+    {
+      "k": "impulse",
+      "title": "轻击击退冲量",
+      "en": "Knockback impulse",
+      "group": "停顿、受击与冲量",
+      "type": "range",
+      "value": 140,
+      "min": 0,
+      "max": 450,
+      "step": 10,
+      "unit": "px/s",
+      "help": "重击按倍率乘；目标质量决定速度变化。",
+      "ref": "2.10"
+    },
+    {
+      "k": "mass",
+      "title": "目标相对质量",
+      "en": "Target mass",
+      "group": "停顿、受击与冲量",
+      "type": "range",
+      "value": 1,
+      "min": 0.5,
+      "max": 3,
+      "step": 0.1,
+      "unit": "×",
+      "help": "相同冲量作用于更重目标，位移越小。",
+      "ref": "2.10"
+    },
+    {
+      "k": "damping",
+      "title": "击退阻尼",
+      "en": "Knockback damping",
+      "group": "停顿、受击与冲量",
+      "type": "range",
+      "value": 7,
+      "min": 2,
+      "max": 16,
+      "step": 0.5,
+      "unit": "/s",
+      "help": "控制击退位移衰减。",
+      "ref": "2.10"
+    },
+    {
+      "k": "slowScale",
+      "title": "慢动作速率",
+      "en": "Time scale",
+      "group": "停顿、受击与冲量",
+      "type": "range",
+      "value": 0.5,
+      "min": 0.2,
+      "max": 0.9,
+      "step": 0.05,
+      "unit": "×",
+      "help": "重击命中时改变短时仿真速度；停止优先。",
+      "ref": "1.9"
+    },
+    {
+      "k": "slowDuration",
+      "title": "慢动作持续",
+      "en": "Slow motion duration",
+      "group": "停顿、受击与冲量",
+      "type": "range",
+      "value": 200,
+      "min": 0,
+      "max": 650,
+      "step": 10,
+      "unit": "ms",
+      "help": "按墙钟计时。",
+      "ref": "1.9"
+    },
+    {
+      "k": "reactPower",
+      "title": "受击形变幅度",
+      "en": "Reaction strength",
+      "group": "动作、粒子与声效",
+      "type": "range",
+      "value": 0.25,
+      "min": 0,
+      "max": 0.6,
+      "step": 0.025,
+      "unit": "",
+      "help": "仅绘制目标姿态。",
+      "ref": "2.10"
+    },
+    {
+      "k": "reactDuration",
+      "title": "受击姿态时长",
+      "en": "Reaction duration",
+      "group": "动作、粒子与声效",
+      "type": "range",
+      "value": 250,
+      "min": 40,
+      "max": 650,
+      "step": 10,
+      "unit": "ms",
+      "help": "视觉反馈持续，与硬直可以不同。",
+      "ref": "2.10"
+    },
+    {
+      "k": "flashDuration",
+      "title": "局部高亮时长",
+      "en": "Flash duration",
+      "group": "动作、粒子与声效",
+      "type": "range",
+      "value": 95,
+      "min": 20,
+      "max": 250,
+      "step": 5,
+      "unit": "ms",
+      "help": "单次局部高亮，避免全屏闪烁。",
+      "ref": "2.10"
+    },
+    {
+      "k": "trailDuration",
+      "title": "轨迹留存",
+      "en": "Trail duration",
+      "group": "动作、粒子与声效",
+      "type": "range",
+      "value": 160,
+      "min": 30,
+      "max": 450,
+      "step": 10,
+      "unit": "ms",
+      "help": "挥刀轨迹消散时间。",
+      "ref": "2.10"
+    },
+    {
+      "k": "trailOpacity",
+      "title": "轨迹透明度",
+      "en": "Trail opacity",
+      "group": "动作、粒子与声效",
+      "type": "range",
+      "value": 0.65,
+      "min": 0.1,
+      "max": 1,
+      "step": 0.05,
+      "unit": "",
+      "help": "仅绘制，伤害不变。",
+      "ref": "2.10"
+    },
+    {
+      "k": "particleCount",
+      "title": "轻击粒子数",
+      "en": "Particles per light hit",
+      "group": "动作、粒子与声效",
+      "type": "range",
+      "value": 12,
+      "min": 0,
+      "max": 40,
+      "step": 1,
+      "unit": "",
+      "help": "重击按倍率；总量上限避免卡顿。",
+      "ref": "2.10"
+    },
+    {
+      "k": "particleLife",
+      "title": "粒子寿命",
+      "en": "Particle lifetime",
+      "group": "动作、粒子与声效",
+      "type": "range",
+      "value": 320,
+      "min": 70,
+      "max": 700,
+      "step": 10,
+      "unit": "ms",
+      "help": "控制粒子的可见时间。",
+      "ref": "2.10"
+    },
+    {
+      "k": "particleSpeed",
+      "title": "粒子初速",
+      "en": "Particle speed",
+      "group": "动作、粒子与声效",
+      "type": "range",
+      "value": 180,
+      "min": 40,
+      "max": 400,
+      "step": 10,
+      "unit": "px/s",
+      "help": "接触点沿攻击方向飞散。",
+      "ref": "2.10"
+    },
+    {
+      "k": "heavyFactor",
+      "title": "重击反馈倍率",
+      "en": "Heavy multiplier",
+      "group": "动作、粒子与声效",
+      "type": "range",
+      "value": 1.8,
+      "min": 1,
+      "max": 2.5,
+      "step": 0.1,
+      "unit": "×",
+      "help": "影响粒子数、击退、视觉冲击；不改伤害或独立停顿。",
+      "ref": "2.10"
+    },
+    {
+      "k": "volume",
+      "title": "声音响度",
+      "en": "SFX level",
+      "group": "动作、粒子与声效",
+      "type": "range",
+      "value": 0.45,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "unit": "",
+      "help": "低电平原创合成音，不控制系统音量。",
+      "ref": "2.10"
+    },
+    {
+      "k": "pitch",
+      "title": "命中音高",
+      "en": "Impact pitch",
+      "group": "动作、粒子与声效",
+      "type": "range",
+      "value": 1,
+      "min": 0.65,
+      "max": 1.6,
+      "step": 0.05,
+      "unit": "×",
+      "help": "改变接触声频率，非声学响度。",
+      "ref": "2.10"
+    },
+    {
+      "k": "material",
+      "title": "目标材质音",
+      "en": "Impact material",
+      "group": "动作、粒子与声效",
+      "type": "select",
+      "value": "metal",
+      "min": [
+        [
+          "metal",
+          "金属"
+        ],
+        [
+          "wood",
+          "木质"
+        ],
+        [
+          "soft",
+          "软质"
+        ]
+      ],
+      "max": null,
+      "step": null,
+      "unit": "",
+      "help": "不同波形与衰减，音效不影响伤害。",
+      "ref": "2.10"
+    },
+    {
+      "k": "camera",
+      "title": "镜头构图",
+      "en": "Camera framing",
+      "group": "镜头与信息",
+      "type": "select",
+      "value": "full",
+      "min": [
+        [
+          "full",
+          "全场固定"
+        ],
+        [
+          "player",
+          "玩家跟随"
+        ],
+        [
+          "duel",
+          "双目标构图"
+        ]
+      ],
+      "max": null,
+      "step": null,
+      "unit": "",
+      "help": "二维镜头学习：全景信息与聚焦的取舍。",
+      "ref": "5.3 / 5.4 / 5.6 / 5.8"
+    },
+    {
+      "k": "cameraZoom",
+      "title": "基础镜头距离",
+      "en": "Camera zoom",
+      "group": "镜头与信息",
+      "type": "range",
+      "value": 1.25,
+      "min": 1,
+      "max": 1.9,
+      "step": 0.05,
+      "unit": "×",
+      "help": "跟随/双目标模式的缩放；固定全景保持1倍。",
+      "ref": "5.3 / 5.4 / 5.6 / 5.8"
+    },
+    {
+      "k": "cameraFollow",
+      "title": "镜头响应",
+      "en": "Camera damping",
+      "group": "镜头与信息",
+      "type": "range",
+      "value": 7,
+      "min": 1,
+      "max": 20,
+      "step": 0.5,
+      "unit": "/s",
+      "help": "值越高跟随越快。",
+      "ref": "5.3 / 5.4 / 5.6 / 5.8"
+    },
+    {
+      "k": "shakePx",
+      "title": "震动幅度",
+      "en": "Shake amplitude",
+      "group": "镜头与信息",
+      "type": "range",
+      "value": 5,
+      "min": 0,
+      "max": 12,
+      "step": 0.5,
+      "unit": "px",
+      "help": "仅镜头偏移，可设置0。",
+      "ref": "2.10"
+    },
+    {
+      "k": "shakeMs",
+      "title": "震动时长",
+      "en": "Shake duration",
+      "group": "镜头与信息",
+      "type": "range",
+      "value": 180,
+      "min": 40,
+      "max": 400,
+      "step": 10,
+      "unit": "ms",
+      "help": "命中时间起算，逐渐衰减。",
+      "ref": "2.10"
+    },
+    {
+      "k": "kickPx",
+      "title": "方向冲量",
+      "en": "Camera kick",
+      "group": "镜头与信息",
+      "type": "range",
+      "value": 7,
+      "min": 0,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "help": "按攻击方向偏移，逐渐归位。",
+      "ref": "2.10"
+    },
+    {
+      "k": "zoomAmount",
+      "title": "重击推进量",
+      "en": "Punch-in zoom",
+      "group": "镜头与信息",
+      "type": "range",
+      "value": 0.035,
+      "min": 0,
+      "max": 0.12,
+      "step": 0.005,
+      "unit": "×",
+      "help": "短时推进，独立于基础镜头距离。",
+      "ref": "2.10"
+    }
+  ]
+}
