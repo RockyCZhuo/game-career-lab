@@ -1,0 +1,5276 @@
+{
+  "date": "2026-12-06",
+  "sourcePolicy": "来源为公开公司署名文件、招聘公告、候选人公开复盘及公开转载。只做题意摘要，未公开的企业答案、日期、资产、评分等不推断。记录同一复盘的不同企业时保持企业与轮次的边界；不同类型可共享源链接。",
+  "before": {
+    "interviews": 46,
+    "demos": 20
+  },
+  "after": {
+    "interviews": 70,
+    "demos": 32,
+    "questionTopics": 265
+  },
+  "add": {
+    "interviews": 26,
+    "topics": 92,
+    "demos": 12,
+    "demoTypes": {
+      "官方公开命题": 3,
+      "候选人公开作品说明": 3,
+      "行业公开二次整理": 1,
+      "候选人公开回忆": 3,
+      "企业招聘公告": 2
+    },
+    "flowClues": 2,
+    "consolidatedLegacy": 2
+  },
+  "duplicate": [],
+  "newSourceDuplicates": [],
+  "mock": {
+    "total": 140,
+    "types": {
+      "模拟笔试": 56,
+      "模拟面试": 56,
+      "模拟Demo": 28
+    },
+    "uniqueIDs": 140,
+    "uniqueTitles": 140,
+    "invalid": []
+  },
+  "sourceRoleCoverage": [
+    {
+      "role": "系统策划",
+      "allPatterns": [
+        "模拟笔试",
+        "模拟笔试",
+        "模拟面试",
+        "模拟面试",
+        "模拟Demo"
+      ],
+      "realRecords": 17,
+      "directInterview": 4,
+      "associatedDemo": 3,
+      "sourceLinks": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "types": {
+        "模拟笔试": 2,
+        "模拟面试": 2,
+        "模拟Demo": 1
+      }
+    },
+    {
+      "role": "数值策划",
+      "allPatterns": [
+        "模拟笔试",
+        "模拟笔试",
+        "模拟面试",
+        "模拟面试",
+        "模拟Demo"
+      ],
+      "realRecords": 16,
+      "directInterview": 4,
+      "associatedDemo": 1,
+      "sourceLinks": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "types": {
+        "模拟笔试": 2,
+        "模拟面试": 2,
+        "模拟Demo": 1
+      }
+    },
+    {
+      "role": "战斗策划",
+      "allPatterns": [
+        "模拟笔试",
+        "模拟笔试",
+        "模拟面试",
+        "模拟面试",
+        "模拟Demo"
+      ],
+      "realRecords": 9,
+      "directInterview": 1,
+      "associatedDemo": 1,
+      "sourceLinks": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "types": {
+        "模拟笔试": 2,
+        "模拟面试": 2,
+        "模拟Demo": 1
+      }
+    },
+    {
+      "role": "关卡策划",
+      "allPatterns": [
+        "模拟笔试",
+        "模拟笔试",
+        "模拟面试",
+        "模拟面试",
+        "模拟Demo"
+      ],
+      "realRecords": 10,
+      "directInterview": 3,
+      "associatedDemo": 3,
+      "sourceLinks": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "types": {
+        "模拟笔试": 2,
+        "模拟面试": 2,
+        "模拟Demo": 1
+      }
+    },
+    {
+      "role": "玩法策划",
+      "allPatterns": [
+        "模拟笔试",
+        "模拟笔试",
+        "模拟面试",
+        "模拟面试",
+        "模拟Demo"
+      ],
+      "realRecords": 16,
+      "directInterview": 0,
+      "associatedDemo": 8,
+      "sourceLinks": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "types": {
+        "模拟笔试": 2,
+        "模拟面试": 2,
+        "模拟Demo": 1
+      }
+    },
+    {
+      "role": "任务策划",
+      "allPatterns": [
+        "模拟笔试",
+        "模拟笔试",
+        "模拟面试",
+        "模拟面试",
+        "模拟Demo"
+      ],
+      "realRecords": 7,
+      "directInterview": 0,
+      "associatedDemo": 0,
+      "sourceLinks": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "types": {
+        "模拟笔试": 2,
+        "模拟面试": 2,
+        "模拟Demo": 1
+      }
+    },
+    {
+      "role": "剧情/文案策划",
+      "allPatterns": [
+        "模拟笔试",
+        "模拟笔试",
+        "模拟面试",
+        "模拟面试",
+        "模拟Demo"
+      ],
+      "realRecords": 8,
+      "directInterview": 6,
+      "associatedDemo": 0,
+      "sourceLinks": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "types": {
+        "模拟笔试": 2,
+        "模拟面试": 2,
+        "模拟Demo": 1
+      }
+    },
+    {
+      "role": "技术策划",
+      "allPatterns": [
+        "模拟笔试",
+        "模拟笔试",
+        "模拟面试",
+        "模拟面试",
+        "模拟Demo"
+      ],
+      "realRecords": 10,
+      "directInterview": 0,
+      "associatedDemo": 8,
+      "sourceLinks": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "types": {
+        "模拟笔试": 2,
+        "模拟面试": 2,
+        "模拟Demo": 1
+      }
+    },
+    {
+      "role": "角色原画",
+      "allPatterns": [
+        "模拟笔试",
+        "模拟笔试",
+        "模拟面试",
+        "模拟面试",
+        "模拟Demo"
+      ],
+      "realRecords": 9,
+      "directInterview": 0,
+      "associatedDemo": 1,
+      "sourceLinks": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "types": {
+        "模拟笔试": 2,
+        "模拟面试": 2,
+        "模拟Demo": 1
+      }
+    },
+    {
+      "role": "场景原画",
+      "allPatterns": [
+        "模拟笔试",
+        "模拟笔试",
+        "模拟面试",
+        "模拟面试",
+        "模拟Demo"
+      ],
+      "realRecords": 8,
+      "directInterview": 3,
+      "associatedDemo": 1,
+      "sourceLinks": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "types": {
+        "模拟笔试": 2,
+        "模拟面试": 2,
+        "模拟Demo": 1
+      }
+    },
+    {
+      "role": "3D角色",
+      "allPatterns": [
+        "模拟笔试",
+        "模拟笔试",
+        "模拟面试",
+        "模拟面试",
+        "模拟Demo"
+      ],
+      "realRecords": 1,
+      "directInterview": 0,
+      "associatedDemo": 3,
+      "sourceLinks": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "types": {
+        "模拟笔试": 2,
+        "模拟面试": 2,
+        "模拟Demo": 1
+      }
+    },
+    {
+      "role": "3D场景/道具",
+      "allPatterns": [
+        "模拟笔试",
+        "模拟笔试",
+        "模拟面试",
+        "模拟面试",
+        "模拟Demo"
+      ],
+      "realRecords": 4,
+      "directInterview": 1,
+      "associatedDemo": 7,
+      "sourceLinks": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "types": {
+        "模拟笔试": 2,
+        "模拟面试": 2,
+        "模拟Demo": 1
+      }
+    },
+    {
+      "role": "地编",
+      "allPatterns": [
+        "模拟笔试",
+        "模拟笔试",
+        "模拟面试",
+        "模拟面试",
+        "模拟Demo"
+      ],
+      "realRecords": 2,
+      "directInterview": 0,
+      "associatedDemo": 6,
+      "sourceLinks": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "types": {
+        "模拟笔试": 2,
+        "模拟面试": 2,
+        "模拟Demo": 1
+      }
+    },
+    {
+      "role": "灯光",
+      "allPatterns": [
+        "模拟笔试",
+        "模拟笔试",
+        "模拟面试",
+        "模拟面试",
+        "模拟Demo"
+      ],
+      "realRecords": 4,
+      "directInterview": 0,
+      "associatedDemo": 2,
+      "sourceLinks": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "types": {
+        "模拟笔试": 2,
+        "模拟面试": 2,
+        "模拟Demo": 1
+      }
+    },
+    {
+      "role": "绑定",
+      "allPatterns": [
+        "模拟笔试",
+        "模拟笔试",
+        "模拟面试",
+        "模拟面试",
+        "模拟Demo"
+      ],
+      "realRecords": 1,
+      "directInterview": 0,
+      "associatedDemo": 1,
+      "sourceLinks": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "types": {
+        "模拟笔试": 2,
+        "模拟面试": 2,
+        "模拟Demo": 1
+      }
+    },
+    {
+      "role": "动画",
+      "allPatterns": [
+        "模拟笔试",
+        "模拟笔试",
+        "模拟面试",
+        "模拟面试",
+        "模拟Demo"
+      ],
+      "realRecords": 1,
+      "directInterview": 0,
+      "associatedDemo": 2,
+      "sourceLinks": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "types": {
+        "模拟笔试": 2,
+        "模拟面试": 2,
+        "模拟Demo": 1
+      }
+    },
+    {
+      "role": "特效",
+      "allPatterns": [
+        "模拟笔试",
+        "模拟笔试",
+        "模拟面试",
+        "模拟面试",
+        "模拟Demo"
+      ],
+      "realRecords": 3,
+      "directInterview": 0,
+      "associatedDemo": 2,
+      "sourceLinks": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "types": {
+        "模拟笔试": 2,
+        "模拟面试": 2,
+        "模拟Demo": 1
+      }
+    },
+    {
+      "role": "游戏UI/UX",
+      "allPatterns": [
+        "模拟笔试",
+        "模拟笔试",
+        "模拟面试",
+        "模拟面试",
+        "模拟Demo"
+      ],
+      "realRecords": 5,
+      "directInterview": 3,
+      "associatedDemo": 3,
+      "sourceLinks": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "types": {
+        "模拟笔试": 2,
+        "模拟面试": 2,
+        "模拟Demo": 1
+      }
+    },
+    {
+      "role": "技术美术",
+      "allPatterns": [
+        "模拟笔试",
+        "模拟笔试",
+        "模拟面试",
+        "模拟面试",
+        "模拟Demo"
+      ],
+      "realRecords": 7,
+      "directInterview": 3,
+      "associatedDemo": 4,
+      "sourceLinks": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "types": {
+        "模拟笔试": 2,
+        "模拟面试": 2,
+        "模拟Demo": 1
+      }
+    },
+    {
+      "role": "客户端开发",
+      "allPatterns": [
+        "模拟笔试",
+        "模拟笔试",
+        "模拟面试",
+        "模拟面试",
+        "模拟Demo"
+      ],
+      "realRecords": 16,
+      "directInterview": 8,
+      "associatedDemo": 9,
+      "sourceLinks": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "types": {
+        "模拟笔试": 2,
+        "模拟面试": 2,
+        "模拟Demo": 1
+      }
+    },
+    {
+      "role": "服务端开发",
+      "allPatterns": [
+        "模拟笔试",
+        "模拟笔试",
+        "模拟面试",
+        "模拟面试",
+        "模拟Demo"
+      ],
+      "realRecords": 15,
+      "directInterview": 7,
+      "associatedDemo": 1,
+      "sourceLinks": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "types": {
+        "模拟笔试": 2,
+        "模拟面试": 2,
+        "模拟Demo": 1
+      }
+    },
+    {
+      "role": "引擎/工具开发",
+      "allPatterns": [
+        "模拟笔试",
+        "模拟笔试",
+        "模拟面试",
+        "模拟面试",
+        "模拟Demo"
+      ],
+      "realRecords": 16,
+      "directInterview": 0,
+      "associatedDemo": 3,
+      "sourceLinks": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "types": {
+        "模拟笔试": 2,
+        "模拟面试": 2,
+        "模拟Demo": 1
+      }
+    },
+    {
+      "role": "QA测试",
+      "allPatterns": [
+        "模拟笔试",
+        "模拟笔试",
+        "模拟面试",
+        "模拟面试",
+        "模拟Demo"
+      ],
+      "realRecords": 9,
+      "directInterview": 8,
+      "associatedDemo": 2,
+      "sourceLinks": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "types": {
+        "模拟笔试": 2,
+        "模拟面试": 2,
+        "模拟Demo": 1
+      }
+    },
+    {
+      "role": "游戏音频",
+      "allPatterns": [
+        "模拟笔试",
+        "模拟笔试",
+        "模拟面试",
+        "模拟面试",
+        "模拟Demo"
+      ],
+      "realRecords": 1,
+      "directInterview": 1,
+      "associatedDemo": 2,
+      "sourceLinks": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "types": {
+        "模拟笔试": 2,
+        "模拟面试": 2,
+        "模拟Demo": 1
+      }
+    },
+    {
+      "role": "CG/过场动画",
+      "allPatterns": [
+        "模拟笔试",
+        "模拟笔试",
+        "模拟面试",
+        "模拟面试",
+        "模拟Demo"
+      ],
+      "realRecords": 3,
+      "directInterview": 0,
+      "associatedDemo": 3,
+      "sourceLinks": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "types": {
+        "模拟笔试": 2,
+        "模拟面试": 2,
+        "模拟Demo": 1
+      }
+    },
+    {
+      "role": "游戏数据分析",
+      "allPatterns": [
+        "模拟笔试",
+        "模拟笔试",
+        "模拟面试",
+        "模拟面试",
+        "模拟Demo"
+      ],
+      "realRecords": 7,
+      "directInterview": 2,
+      "associatedDemo": 1,
+      "sourceLinks": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "types": {
+        "模拟笔试": 2,
+        "模拟面试": 2,
+        "模拟Demo": 1
+      }
+    },
+    {
+      "role": "运营/发行",
+      "allPatterns": [
+        "模拟笔试",
+        "模拟笔试",
+        "模拟面试",
+        "模拟面试",
+        "模拟Demo"
+      ],
+      "realRecords": 10,
+      "directInterview": 3,
+      "associatedDemo": 3,
+      "sourceLinks": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "types": {
+        "模拟笔试": 2,
+        "模拟面试": 2,
+        "模拟Demo": 1
+      }
+    },
+    {
+      "role": "项目管理",
+      "allPatterns": [
+        "模拟笔试",
+        "模拟笔试",
+        "模拟面试",
+        "模拟面试",
+        "模拟Demo"
+      ],
+      "realRecords": 4,
+      "directInterview": 1,
+      "associatedDemo": 0,
+      "sourceLinks": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "types": {
+        "模拟笔试": 2,
+        "模拟面试": 2,
+        "模拟Demo": 1
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "key": "system",
+      "label": "机制设计、业务拆解与边界",
+      "summary": "公开策划考核常先问游戏及作品，再从一个具体机制追问规则、目的与异常。作业也可能是限时竞品拆解或设计文档。"
+    },
+    {
+      "key": "narrative",
+      "label": "世界观、角色表达与互动叙事",
+      "summary": "朝夕光年和多家游戏文案公开面经包含人物冲突、剧情反转、临时关键词创作、作品和互动表达。任务策划侧参考相邻文案/系统岗位的内容，模拟另加入原创任务状态和上下游配置。"
+    },
+    {
+      "key": "numeric",
+      "label": "概率、公式反推与数据验算",
+      "summary": "数值笔试既有数学与简单编程，也会把公式放回玩家体验；面试有机会重新解释笔试或拆解真实数值。"
+    },
+    {
+      "key": "combat",
+      "label": "技能定位、体验与生态",
+      "summary": "战斗方向公开回顾讨论PVP/PVE、角色技能、新旧角色共存以及与不同部门协调。原型练习将体验判断转成可观测参数。"
+    },
+    {
+      "key": "level",
+      "label": "关卡拆解、白盒与试玩验证",
+      "summary": "真题既包括竞品三消关卡作业，也包括引擎白盒；复盘会追问道具、空间与设计取舍。不同品类不共享同一具体题干。"
+    },
+    {
+      "key": "art",
+      "label": "参考→生产资产→测试复盘",
+      "summary": "公开美术实作分别展示从概念到角色、模块、道具或引擎场景；笔试与面试题较少公开时，用这些实作的生产约束转成教研问题。"
+    },
+    {
+      "key": "levelart",
+      "label": "模块场景、路线与环境生产",
+      "summary": "公开候选人场景实作写明灰材质或小型引擎场景；结合招聘流程中对场景资产融入、工作方法和时间分配的考核。"
+    },
+    {
+      "key": "light",
+      "label": "实时照明与场景表现",
+      "summary": "场景美术作业可观察照明方法、模块化与中性光交付；本次未找到独立灯光正式笔试，以下是邻近场景岗位证据转化。"
+    },
+    {
+      "key": "rig",
+      "label": "可动画控制、骨骼变形及交接",
+      "summary": "Emerald City Games公开署名的绑定测试明确区分身体/面部、驱动控制和干净文件；模拟改用原创四足角色。"
+    },
+    {
+      "key": "anim",
+      "label": "动作时序、多视图与可生产文件",
+      "summary": "Emerald City Games的公开动画测试以及候选人视频岗位作业说明，能看到连续动作、清晰展示与流程记录的重要性。"
+    },
+    {
+      "key": "vfx",
+      "label": "引擎特效、工具实现与技术约束",
+      "summary": "公开VFX测试要求在项目内完成指定场景效果及创作记录；技术美术借鉴同类Shader与引擎工具考核。"
+    },
+    {
+      "key": "ui",
+      "label": "交互流程、原型和答辩",
+      "summary": "网易交互候选人提交原型、源文件和演示，两轮解释方案；另一公开回顾也围绕作品集及游戏交互。"
+    },
+    {
+      "key": "tech",
+      "label": "真实场景编程、工具与可靠性",
+      "summary": "游戏技术面经涉及同步、数据结构、内存与项目实现；公开程序作业要求可运行工程或工具交付。"
+    },
+    {
+      "key": "client",
+      "label": "编程基础、网络一致性和功能原型",
+      "summary": "公开客户端/服务端面经包含TCP/UDP、帧/状态同步、数据库和实际项目；Unity程序实作提供可运行任务证据。"
+    },
+    {
+      "key": "qa",
+      "label": "业务场景测试、异常与回归",
+      "summary": "巨人、麦吉太文和米哈游候选人回忆包含掉落、活动宕机恢复、连锁技能、组队邀请和权限测试。"
+    },
+    {
+      "key": "audio",
+      "label": "线性配声与交互声音",
+      "summary": "高校报道记录了真实声音测试的26秒影像配声；公司招聘说明也确认可能有声音测试。交互声音部分是原创扩展。"
+    },
+    {
+      "key": "data",
+      "label": "指标口径、业务诊断与归因",
+      "summary": "网易游戏数据分析实习面经和腾讯游戏运营公开转载都考留存、用户分层及埋点诊断；可转成可复算的合成数据练习。"
+    },
+    {
+      "key": "ops",
+      "label": "增长、留存、活动与复盘",
+      "summary": "公开运营记录按用户增长、留存变化和数据指标追问；公开策划与用研作业则提供分析与方案提交形式。"
+    },
+    {
+      "key": "pm",
+      "label": "跨岗协调、排期与风险",
+      "summary": "网易项目管理三面公开回忆明确谈到初入团队、负责人沟通、游戏角色排期和PM价值；原创新项目题将排期改为可核算的团队依赖。"
+    }
+  ],
+  "newInterviews": [
+    {
+      "company": "西山居",
+      "role": "战斗策划实习",
+      "relatedRoles": [
+        "战斗策划",
+        "系统策划",
+        "数值策划"
+      ],
+      "recruit": "实习",
+      "batch": "2026届实习",
+      "event": null,
+      "published": "2025-04-17",
+      "rounds": "一面",
+      "quality": "单轮问题回顾",
+      "url": "https://www.nowcoder.com/discuss/742347298880962560",
+      "questions": [
+        {
+          "question": "在角色设计与武器设计之间如何选方向，各自的设计思路是什么？",
+          "answer": null
+        },
+        {
+          "question": "如何把PVP角色设计的经验迁移到PVE角色？",
+          "answer": null
+        },
+        {
+          "question": "人物设定的吸引力与战斗机制如何兼顾？",
+          "answer": null
+        },
+        {
+          "question": "设计全新角色时如何兼顾创新、配队多样性和现有生态？",
+          "answer": null
+        },
+        {
+          "question": "版本长期更新后老角色出场率下降，怎样处理？",
+          "answer": null
+        },
+        {
+          "question": "负责的玩法被玩家批评，或其他部门意见相左，如何应对？",
+          "answer": null
+        }
+      ],
+      "note": "候选人说明记忆不完整；公开回忆，无官方答案。"
+    },
+    {
+      "company": "麦吉太文",
+      "role": "三消关卡策划",
+      "relatedRoles": [
+        "关卡策划",
+        "玩法策划",
+        "数值策划"
+      ],
+      "recruit": "未注明",
+      "batch": "未注明",
+      "event": "2026-04",
+      "published": "05-14（原页未显示年份）",
+      "rounds": "笔试 / 一面 / 二面",
+      "quality": "多轮含部分公开回答",
+      "url": "https://www.nowcoder.com/feed/main/detail/3a6adac0f1a940d490468a788b1f4ca8",
+      "questions": [
+        {
+          "question": "笔试：体验并比较竞品，运用障碍物与道具设计关卡，评价设计优劣。",
+          "answer": null
+        },
+        {
+          "question": "一面：比较两款三消的障碍、道具行为和空间连通性。",
+          "answer": "作者认为PM更常使用低连通度末端和障碍清除目标。"
+        },
+        {
+          "question": "一面：现场设计一个关卡，再设计一种道具。",
+          "answer": "关卡以房间为灵感，作者提出X形分层。"
+        },
+        {
+          "question": "二面：从游戏整体框架到具体关卡，如何理解生产过程？",
+          "answer": "先讲上游输入，再讲具体关卡设计。"
+        },
+        {
+          "question": "二面：挑战的作用是什么，如何处理此前工作中的难题？",
+          "answer": null
+        }
+      ],
+      "note": "作者同时提及岗位有社招和校招，个人录用渠道不确定。标题和明确时间线提供事件年月，面试内容有省略。"
+    },
+    {
+      "company": "网易互娱",
+      "role": "游戏策划综合",
+      "relatedRoles": [
+        "系统策划",
+        "数值策划",
+        "战斗策划",
+        "关卡策划"
+      ],
+      "recruit": "校招",
+      "batch": "2025届秋招",
+      "event": null,
+      "published": "未注明",
+      "rounds": "一面（约37分钟）",
+      "quality": "单轮含部分公开回答",
+      "url": "https://www.nowcoder.com/feed/main/detail/3796830d5839486ba9a4f7bc8f1a1af2",
+      "questions": [
+        {
+          "question": "三国杀武将技能的机制设计如何开展？",
+          "answer": "作者从回合、花色等原有规则出发，控制结算、学习负担和角色主题。"
+        },
+        {
+          "question": "有没有实际设计项目，角色创作过程如何？",
+          "answer": "作者称曾参加武将设计比赛。"
+        },
+        {
+          "question": "如何讲清自己制作Demo的动机和过程？",
+          "answer": null
+        },
+        {
+          "question": "评价黑神话悟空的战斗、判定和探索体验，怎样理解开发取舍？",
+          "answer": "作者从判定窗口、碰撞、地图信息和制作资源取舍分析。"
+        }
+      ],
+      "note": "来源为公开引用帖，非企业原题。"
+    },
+    {
+      "company": "Tap4fun",
+      "role": "数值策划",
+      "relatedRoles": [
+        "数值策划",
+        "系统策划"
+      ],
+      "recruit": "校招",
+      "batch": "2022春招",
+      "event": "2022",
+      "published": "2022-05-03",
+      "rounds": "笔试 / 一面 / 二面 / 三面",
+      "quality": "多轮含部分公开回答",
+      "url": "https://www.nowcoder.com/discuss/353159652793851904",
+      "questions": [
+        {
+          "question": "笔试：逻辑概率、几何概率、数值公式反推与内容设计。",
+          "answer": null
+        },
+        {
+          "question": "一面：选择手游与主机游戏，分析其数值模型及数值对体验的作用。",
+          "answer": "作者尝试拆解云图计划与只狼的伤害属性及设计目的。"
+        },
+        {
+          "question": "一面：解释笔试中的几何概率题思路。",
+          "answer": null
+        },
+        {
+          "question": "二面：结合SLG体验谈资源积累消耗与社交设计。",
+          "answer": "作者结合万国觉醒讨论地图迷雾、资源与社交。"
+        },
+        {
+          "question": "三面：实习成果中最有成就感的部分是什么？未来希望制作什么类型？",
+          "answer": null
+        }
+      ],
+      "note": "事件范围为2022年1至4月；无法逐轮确定月份。"
+    },
+    {
+      "company": "博乐科技",
+      "role": "数值策划",
+      "relatedRoles": [
+        "数值策划",
+        "技术策划"
+      ],
+      "recruit": "校招",
+      "batch": "2022年秋招",
+      "event": "2022",
+      "published": "2022-12-11",
+      "rounds": "笔试 / 一面 / HR面",
+      "quality": "多轮含部分公开回答",
+      "url": "https://www.nowcoder.com/discuss/431277083344564224",
+      "questions": [
+        {
+          "question": "笔试：概率基础及矩阵的有效区域划分算法，说明实现方式。",
+          "answer": "候选人枚举矩形尺寸，按面积降序尝试扫描。"
+        },
+        {
+          "question": "一面：圆内随机点与半圆覆盖的几何概率问题。",
+          "answer": "作者把随机点化为极角，讨论角度范围。"
+        },
+        {
+          "question": "一面追问：点数扩展为n时，怎么通过程序近似概率？",
+          "answer": "抽样生成角度并判断满足条件的次数。"
+        }
+      ],
+      "note": "作者对笔试总题数记忆不清；未公布精确概率答案。"
+    },
+    {
+      "company": "腾讯IEG",
+      "role": "数值策划",
+      "relatedRoles": [
+        "数值策划",
+        "运营/发行"
+      ],
+      "recruit": "社招",
+      "batch": "不适用",
+      "event": null,
+      "published": "2021-07-23",
+      "rounds": "专业一面（电面约29分钟）",
+      "quality": "单轮含部分公开回答",
+      "url": "https://www.nowcoder.com/discuss/353158130433466368",
+      "questions": [
+        {
+          "question": "概括项目经历与实际职责。",
+          "answer": null
+        },
+        {
+          "question": "当数值持续膨胀时如何处理？",
+          "answer": "作者建议回到用户与游戏核心体验分析。"
+        },
+        {
+          "question": "评价目标项目并说明对商业化的理解。",
+          "answer": null
+        },
+        {
+          "question": "新项目研发和老项目运营各自更倾向哪一种？",
+          "answer": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "company": "巨人网络",
+      "role": "游戏测试工程师",
+      "relatedRoles": [
+        "QA测试",
+        "游戏数据分析"
+      ],
+      "recruit": "校招",
+      "batch": "2027届秋招",
+      "event": null,
+      "published": "11-24（年未显示）",
+      "rounds": "一面 / 二面",
+      "quality": "多轮问题回顾",
+      "url": "https://www.nowcoder.com/discuss/946837495214338048",
+      "questions": [
+        {
+          "question": "一面：使用SQL查询数据中位数；随后改为按字段排序定位第100位玩家。",
+          "answer": null
+        },
+        {
+          "question": "一面：等级相关Boss掉落，应如何设计测试？",
+          "answer": null
+        },
+        {
+          "question": "二面：分析两款熟悉的游戏。",
+          "answer": null
+        },
+        {
+          "question": "二面：运营转盘活动发生宕机恢复，需要检查哪些活动和玩家数据？",
+          "answer": null
+        }
+      ],
+      "note": "个人回忆只覆盖前两轮的部分内容。"
+    },
+    {
+      "company": "麦吉太文",
+      "role": "游戏测试",
+      "relatedRoles": [
+        "QA测试"
+      ],
+      "recruit": "校招",
+      "batch": "2027届秋招",
+      "event": null,
+      "published": "11-24（年未显示）",
+      "rounds": "业务面",
+      "quality": "零散问题回顾",
+      "url": "https://www.nowcoder.com/discuss/946837495214338048",
+      "questions": [
+        {
+          "question": "选择熟悉的游戏角色，设计其技能测试与连锁技能组合测试。",
+          "answer": null
+        },
+        {
+          "question": "登录异常时，如何分层排查？",
+          "answer": null
+        }
+      ],
+      "note": "与同一公开复盘中的巨人和米哈游记录为不同企业。"
+    },
+    {
+      "company": "米哈游",
+      "role": "游戏测试",
+      "relatedRoles": [
+        "QA测试",
+        "客户端开发"
+      ],
+      "recruit": "校招",
+      "batch": "2027届秋招",
+      "event": null,
+      "published": "11-24（年未显示）",
+      "rounds": "业务面",
+      "quality": "零散问题回顾",
+      "url": "https://www.nowcoder.com/discuss/946837495214338048",
+      "questions": [
+        {
+          "question": "结合抽卡功能说明测试思路。",
+          "answer": null
+        },
+        {
+          "question": "C#、Linux、Unity基础以及项目和实习经历。",
+          "answer": null
+        }
+      ],
+      "note": "具体语言基础题干未回忆，不扩写。"
+    },
+    {
+      "company": "米哈游",
+      "role": "游戏测试",
+      "relatedRoles": [
+        "QA测试",
+        "服务端开发"
+      ],
+      "recruit": "未注明",
+      "batch": "未注明",
+      "event": "2025-05-27",
+      "published": "2025-05-27",
+      "rounds": "一面（约45分钟）",
+      "quality": "单轮问题回顾",
+      "url": "https://www.nowcoder.com/feed/main/detail/db52deaef7764e9b822d119d02943740",
+      "questions": [
+        {
+          "question": "Go线程、协程、通信及并发map行为如何解释？",
+          "answer": null
+        },
+        {
+          "question": "MySQL隔离级别和幻读，以及Redis缓存常见故障如何区分？",
+          "answer": null
+        },
+        {
+          "question": "根据管理员、不同权限组、用户加入和修改权限功能，列出测试用例。",
+          "answer": null
+        },
+        {
+          "question": "针对近期游戏中的体验问题，分析可能成因并设计复现用例。",
+          "answer": null
+        },
+        {
+          "question": "如何理解从开发转为游戏测试的工作内容？",
+          "answer": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "company": "米哈游",
+      "role": "游戏测试",
+      "relatedRoles": [
+        "QA测试",
+        "客户端开发",
+        "服务端开发"
+      ],
+      "recruit": "校招",
+      "batch": "秋招（届别未注明）",
+      "event": null,
+      "published": "未注明",
+      "rounds": "二面",
+      "quality": "单轮含部分公开回答",
+      "url": "https://www.nowcoder.com/feed/main/detail/e40d259eaa20423f9c4aed4ca58e10db",
+      "questions": [
+        {
+          "question": "如何定位移动端功耗升高，图形设置为何影响功耗？",
+          "answer": "作者提到实习中的画质增强功能。"
+        },
+        {
+          "question": "组队匹配由四人改变为两人时，设计功能和异常用例。",
+          "answer": "作者先从玩家行为覆盖，面试官要求补充异常。"
+        },
+        {
+          "question": "队伍已满还收到邀请时，客户端、服务端分别如何验证？",
+          "answer": null
+        },
+        {
+          "question": "同一队伍向多名用户发邀请时，需要哪些入队判断？",
+          "answer": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "company": "网易游戏",
+      "role": "交互设计（UI）",
+      "relatedRoles": [
+        "游戏UI/UX"
+      ],
+      "recruit": "实习",
+      "batch": "暑期实习",
+      "event": null,
+      "published": "2022-08-02",
+      "rounds": "实作笔试 / 一面 / 二面",
+      "quality": "多轮含部分公开回答",
+      "url": "https://www.nowcoder.com/discuss/384108779015598080",
+      "questions": [
+        {
+          "question": "笔试：按照给定要求设计某游戏模块的主要交互流程。",
+          "answer": "作者提交线框图、高保真演示、可交互设计源文件。"
+        },
+        {
+          "question": "一面：解释交互方案如何形成，使用了什么软件。",
+          "answer": null
+        },
+        {
+          "question": "二面：说明设计参照、游戏体验和取舍。",
+          "answer": null
+        }
+      ],
+      "note": "具体业务模块原作者未公开，不补造。"
+    },
+    {
+      "company": "网易雷火",
+      "role": "游戏交互设计",
+      "relatedRoles": [
+        "游戏UI/UX"
+      ],
+      "recruit": "未注明",
+      "batch": "未注明",
+      "event": null,
+      "published": "未注明",
+      "rounds": "一轮 / 二轮（各约40分钟）",
+      "quality": "公开轮次回顾",
+      "url": "https://www.nowcoder.com/feed/main/detail/62d459422641451294a62c87e39acc1f",
+      "questions": [
+        {
+          "question": "第一轮：作品集中的界面与交互设计如何区分，个人职责是什么？",
+          "answer": "作者以项目过程说明自己主负责交互并协助UI。"
+        },
+        {
+          "question": "如何分析一款正在测试的手游的交互并提出修改建议？",
+          "answer": "作者用XD制作分析稿、现场口述。"
+        }
+      ],
+      "note": "收录来源明确给出的第一轮，其他轮次未核全不虚构。"
+    },
+    {
+      "company": "网易互娱",
+      "role": "项目管理（产品方向）",
+      "relatedRoles": [
+        "项目管理",
+        "运营/发行"
+      ],
+      "recruit": "校招",
+      "batch": "2020年秋招",
+      "event": "2020-10",
+      "published": "2020-10-22",
+      "rounds": "一面 / 二面 / 三面",
+      "quality": "多轮问题回顾",
+      "url": "https://www.nowcoder.com/discuss/353157172500570112",
+      "questions": [
+        {
+          "question": "一面：英语介绍岗位动机与职业规划，讨论实习、游戏体验和组织活动。",
+          "answer": null
+        },
+        {
+          "question": "二面：进入新团队当天如何开展工作？分别应向各职能负责人问哪些问题，为什么？",
+          "answer": null
+        },
+        {
+          "question": "二面：此前合作沟通中的冲突如何处理？",
+          "answer": null
+        },
+        {
+          "question": "三面：以制作新的游戏角色为例，怎样制定排期？",
+          "answer": null
+        },
+        {
+          "question": "三面：项目管理为项目带来的价值是什么？",
+          "answer": null
+        }
+      ],
+      "note": "日期依作者列出的10月15、20、22日轮次；仅收录岗位相关问题。"
+    },
+    {
+      "company": "腾讯IEG",
+      "role": "游戏运营（数据方向）",
+      "relatedRoles": [
+        "运营/发行",
+        "游戏数据分析"
+      ],
+      "recruit": "未注明",
+      "batch": "未注明",
+      "event": null,
+      "published": "2021-06-07",
+      "rounds": "初面 / 二面 / 总监面 / HR面",
+      "quality": "多轮问题回顾",
+      "url": "https://www.sohu.com/a/470870334_121140073",
+      "questions": [
+        {
+          "question": "初面：用户月增长提高20%，如何拆分成因？",
+          "answer": null
+        },
+        {
+          "question": "二面：内测留存明显下降，如何定位？",
+          "answer": null
+        },
+        {
+          "question": "总监面：阐述实习分析的指标口径和意义，再深入讨论用户和埋点。",
+          "answer": null
+        },
+        {
+          "question": "HR面：梳理实习中的团队协作和游戏经历。",
+          "answer": null
+        }
+      ],
+      "note": "公开媒体转载面经，非企业发布。"
+    },
+    {
+      "company": "网易互娱",
+      "role": "游戏数据分析",
+      "relatedRoles": [
+        "游戏数据分析",
+        "运营/发行"
+      ],
+      "recruit": "实习",
+      "batch": "暑期实习",
+      "event": "2025-06",
+      "published": "2025-07-19",
+      "rounds": "一面（47分钟）",
+      "quality": "单轮含部分公开回答",
+      "url": "https://www.nowcoder.com/discuss/760581447672475648",
+      "questions": [
+        {
+          "question": "周日用户三日留存明显下降，怎样定位原因？",
+          "answer": "作者按用户、时间、产品和外部因素分层。"
+        },
+        {
+          "question": "稳定运营的游戏如何缓解上述流失？",
+          "answer": "从用户分层和游戏本身分别提出措施。"
+        },
+        {
+          "question": "结合熟悉的游戏评价其机制、用户及付费体验。",
+          "answer": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "company": "腾讯天美",
+      "role": "游戏客户端",
+      "relatedRoles": [
+        "客户端开发",
+        "服务端开发"
+      ],
+      "recruit": "校招",
+      "batch": "2023届秋招",
+      "event": "2022-09-08",
+      "published": "2022-09-14",
+      "rounds": "三面（30分钟）",
+      "quality": "单轮含部分公开回答",
+      "url": "https://www.nowcoder.com/discuss/399573120045129728",
+      "questions": [
+        {
+          "question": "说明项目及实习中实际开发的部分。",
+          "answer": null
+        },
+        {
+          "question": "TCP与UDP的可靠性及适用场景如何比较？",
+          "answer": null
+        },
+        {
+          "question": "帧同步与状态同步的区别及选择条件？",
+          "answer": null
+        },
+        {
+          "question": "两款MOBA在角色、技能和操作节奏的设计差异有哪些？",
+          "answer": "作者按英雄技能、操作难度、画面与节奏分析。"
+        }
+      ],
+      "note": "作者指出前两轮另有技术考核，不把第三轮当作全部面试。"
+    },
+    {
+      "company": "库洛",
+      "role": "数值策划",
+      "relatedRoles": [
+        "数值策划",
+        "系统策划"
+      ],
+      "recruit": "未注明",
+      "batch": "未注明",
+      "event": null,
+      "published": "未注明",
+      "rounds": "笔试",
+      "quality": "题型与考点回顾",
+      "url": "https://www.nowcoder.com/feed/main/detail/546cb50f8fff499ea9b9a8f8922f69b0",
+      "questions": [
+        {
+          "question": "开放式主观设计题：以数值职责为基础解释游戏设计的内部逻辑，并把数学嵌入设计问题。",
+          "answer": null
+        }
+      ],
+      "note": "作者没有公开逐题题干，故仅保留题型线索。"
+    },
+    {
+      "company": "网易雷火",
+      "role": "游戏服务端",
+      "relatedRoles": [
+        "服务端开发",
+        "客户端开发"
+      ],
+      "recruit": "未注明",
+      "batch": "未注明",
+      "event": "2024-05-08",
+      "published": "2024-05-23",
+      "rounds": "一面（50分钟）",
+      "quality": "单轮含部分公开回答",
+      "url": "https://www.nowcoder.com/discuss/623129671823007744",
+      "questions": [
+        {
+          "question": "C++带前导0的整数字面量和位移运算应如何解释？",
+          "answer": "作者回顾正确理解为八进制并转换结果。"
+        },
+        {
+          "question": "构造析构期间调用虚函数与普通运行期的效果有什么区别？",
+          "answer": null
+        },
+        {
+          "question": "实际游戏里的网络同步如何实现？",
+          "answer": null
+        }
+      ],
+      "note": "候选人描述4月底笔试、5月8日一面；收录面试公开部分。"
+    },
+    {
+      "company": "网易游戏",
+      "role": "游戏服务端开发",
+      "relatedRoles": [
+        "服务端开发",
+        "引擎/工具开发"
+      ],
+      "recruit": "未注明",
+      "batch": "未注明",
+      "event": null,
+      "published": "2021-10-15",
+      "rounds": "一面 / 二面",
+      "quality": "多轮问题回顾",
+      "url": "https://www.nowcoder.com/discuss/353158736682360832",
+      "questions": [
+        {
+          "question": "一面：HTTP项目架构、报文解析、epoll的ET/LT以及线程池。",
+          "answer": null
+        },
+        {
+          "question": "解释C++多态、虚表与vector的扩容机制。",
+          "answer": null
+        },
+        {
+          "question": "比较MySQL存储引擎、覆盖索引与联合索引；解释匹配条件。",
+          "answer": null
+        }
+      ],
+      "note": "这里收录已核到的一面部分题，源文另含二面；不标为完整答卷。"
+    },
+    {
+      "company": "网易雷火",
+      "role": "游戏服务端开发",
+      "relatedRoles": [
+        "服务端开发",
+        "引擎/工具开发"
+      ],
+      "recruit": "实习",
+      "batch": "2021届实习",
+      "event": null,
+      "published": "2020年（来源时间）",
+      "rounds": "笔试 / 一面 / 二面",
+      "quality": "多轮问题回顾",
+      "url": "https://www.nowcoder.com/discuss/353156331521646592",
+      "questions": [
+        {
+          "question": "一面：根据玩家性别与所选角色性别的条件概率求逆向概率。",
+          "answer": null
+        },
+        {
+          "question": "根据树的两种遍历顺序推导另一种顺序；辨析编译期求值。",
+          "answer": null
+        },
+        {
+          "question": "二面：Reactor、Proactor、同步与异步I/O如何区分？",
+          "answer": null
+        },
+        {
+          "question": "事务、隔离级别、快照读及可重复读的关系是什么？",
+          "answer": null
+        },
+        {
+          "question": "C++对象拷贝、智能指针与类型转换的注意点。",
+          "answer": null
+        }
+      ],
+      "note": "原文属于实习复盘；具体题干和答案未全部公开。"
+    },
+    {
+      "company": "4399",
+      "role": "游戏文案策划",
+      "relatedRoles": [
+        "剧情/文案策划",
+        "任务策划"
+      ],
+      "recruit": "校招",
+      "batch": "2020年春招",
+      "event": "2020",
+      "published": "2020-05-25",
+      "rounds": "一面（电话）",
+      "quality": "单轮问题回顾",
+      "url": "https://www.nowcoder.com/discuss/353156460727181312",
+      "questions": [
+        {
+          "question": "怎样理解文案策划的职责？介绍实际写作类型和代表作。",
+          "answer": null
+        },
+        {
+          "question": "最满意的作品在哪些方面写得好？",
+          "answer": null
+        },
+        {
+          "question": "如何让角色人设充分成立，并以女性向手游举例说明表现载体。",
+          "answer": null
+        }
+      ],
+      "note": "原作者仅公开问题，明确未写回答。"
+    },
+    {
+      "company": "网易互娱",
+      "role": "游戏文案策划",
+      "relatedRoles": [
+        "剧情/文案策划"
+      ],
+      "recruit": "校招",
+      "batch": "2020年春招",
+      "event": "2020",
+      "published": "2020-05-25",
+      "rounds": "一面",
+      "quality": "单轮问题回顾",
+      "url": "https://www.nowcoder.com/discuss/353156460727181312",
+      "questions": [
+        {
+          "question": "说明游戏和写作经历、一次作品的创作契机与题材设定来源。",
+          "answer": null
+        },
+        {
+          "question": "以自己写过的同人作品说明表达目标与表达手法。",
+          "answer": null
+        }
+      ],
+      "note": "同一春招复盘的另一企业独立事件。"
+    },
+    {
+      "company": "诗悦网络",
+      "role": "游戏文案策划",
+      "relatedRoles": [
+        "剧情/文案策划",
+        "任务策划"
+      ],
+      "recruit": "校招",
+      "batch": "2020年春招",
+      "event": "2020",
+      "published": "2020-05-25",
+      "rounds": "HR一面",
+      "quality": "单轮问题回顾",
+      "url": "https://www.nowcoder.com/discuss/353156460727181312",
+      "questions": [
+        {
+          "question": "站在策划角度评价熟悉的游戏；选择文案优秀的游戏分析其世界观。",
+          "answer": null
+        },
+        {
+          "question": "写过哪些体裁，遇到的挫折怎么处理？",
+          "answer": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "company": "字节跳动 · 朝夕光年",
+      "role": "游戏文案策划",
+      "relatedRoles": [
+        "剧情/文案策划",
+        "任务策划",
+        "玩法策划"
+      ],
+      "recruit": "校招",
+      "batch": "秋招（届别未核）",
+      "event": null,
+      "published": "2020年（来源时间）",
+      "rounds": "笔试 / 一面 / 二面",
+      "quality": "多轮含部分公开回答",
+      "url": "https://www.nowcoder.com/discuss/353157223381671936",
+      "questions": [
+        {
+          "question": "笔试：在人物发生冲突的故事中写出数次情节转折。",
+          "answer": "作者选择有赛博朋克气质的世界设定。"
+        },
+        {
+          "question": "一面：如何通过项目玩法表达情节？如果改成电影有什么差别？",
+          "answer": null
+        },
+        {
+          "question": "现场按关键词短时构建世界观及故事。",
+          "answer": "作者构思复古上海和科幻元素的密室故事。"
+        },
+        {
+          "question": "二面：为何选择3D，如何与程序和美术共同生产？为什么有些互动不能发生？",
+          "answer": null
+        }
+      ],
+      "note": "公开作者复盘，非完整官方命题。"
+    },
+    {
+      "company": "网易游戏 · 天下事业部",
+      "role": "游戏服务端开发",
+      "relatedRoles": [
+        "服务端开发",
+        "引擎/工具开发",
+        "技术策划"
+      ],
+      "recruit": "社招",
+      "batch": "不适用",
+      "event": null,
+      "published": "2020-06-25",
+      "rounds": "一面 / 二面",
+      "quality": "多轮含部分公开回答",
+      "url": "https://www.nowcoder.com/discuss/353156544126722048",
+      "questions": [
+        {
+          "question": "ECS的设计目的、帧同步的预表现与行为树运行节点中断。",
+          "answer": null
+        },
+        {
+          "question": "导航网格烘焙、Douglas算法和GJK碰撞检测的技术问题。",
+          "answer": null
+        },
+        {
+          "question": "如何使用Python分析性能，解释GC和元类。",
+          "answer": null
+        },
+        {
+          "question": "二面：为何采用ECS与帧同步组合？",
+          "answer": null
+        }
+      ],
+      "note": "社招作者多公司复盘，仅收录该工作室的相关环节。"
+    }
+  ],
+  "newDemos": [
+    {
+      "id": "demo-20",
+      "company": "Emerald City Games",
+      "role": "游戏动画师 / Animation Artist",
+      "roles": [
+        "动画",
+        "CG/过场动画"
+      ],
+      "recruit": "未注明",
+      "batch": "未注明",
+      "date": "",
+      "published": "未注明",
+      "source": "官方公开命题",
+      "type": "美术/动画测试",
+      "title": "角色基础攻击、特殊攻击与循环移动",
+      "time": "无指定截止日",
+      "url": "https://static1.squarespace.com/static/61aa504aa8449a5f71338378/t/61d5f3244f7ecc3ec083876a/1641411365659/Art-Test-Animation.pdf",
+      "promptUrl": "",
+      "task": "从指定角色绑定中选择，制作基础与特殊攻击及一段动作循环。",
+      "constraints": "强调重心、预备、冲击、姿态和时序；不以镜头晃动或特效遮掩动作；使用指定资产。",
+      "deliver": "Maya ASCII场景、多视角视频、创作流程和每段耗时。",
+      "boundary": "公开可访问的公司署名PDF；资源附件不转载，正式申请规则以企业通知为准。"
+    },
+    {
+      "id": "demo-21",
+      "company": "Emerald City Games",
+      "role": "Technical Artist / Rigging",
+      "roles": [
+        "绑定",
+        "技术美术"
+      ],
+      "recruit": "未注明",
+      "batch": "未注明",
+      "date": "",
+      "published": "未注明",
+      "source": "官方公开命题",
+      "type": "绑定测试",
+      "title": "角色身体与面部骨骼绑定",
+      "time": "无指定截止日",
+      "url": "https://static1.squarespace.com/static/61aa504aa8449a5f71338378/t/62606b688ec6d14c4af3c9ea/1650486122384/Art%2BTest_Rigging.pdf",
+      "promptUrl": "",
+      "task": "从公司提供的角色选择其一，制作可拉伸脊柱和四肢及可控面部。",
+      "constraints": "遵循骨骼式变形和清晰命名；避免Blend Shape；无关键帧的干净层级；付费插件不能成为依赖。",
+      "deliver": "Maya ASCII、驱动系统及耗时说明、可选自编工具与使用说明。",
+      "boundary": "公开公司署名测试PDF，未复制原始资产、联系方式或附件。"
+    },
+    {
+      "id": "demo-22",
+      "company": "Emerald City Games",
+      "role": "VFX Artist",
+      "roles": [
+        "特效",
+        "技术美术"
+      ],
+      "recruit": "未注明",
+      "batch": "未注明",
+      "date": "",
+      "published": "未注明",
+      "source": "官方公开命题",
+      "type": "引擎特效测试",
+      "title": "Unity Timeline场景的火焰、雪地轨迹和释放效果",
+      "time": "无指定截止日",
+      "url": "https://static1.squarespace.com/static/61aa504aa8449a5f71338378/t/61d5f69520773676f1d82ef1/1641412247522/Art-Test-VFX.pdf",
+      "promptUrl": "",
+      "task": "给Unity既有Timeline序列添加环境火焰、角色雪地运动轨迹和最后一次能量释放。",
+      "constraints": "风格在真实和卡通之间；积极使用粒子与Shader来替代过大序列图；说明参考及制作流程。",
+      "deliver": "Unity工程效果、工作流程与概念参考；公开文档中另有公司提供项目，本站不分发。",
+      "boundary": "公司署名公开PDF；未转发原始工程。"
+    },
+    {
+      "id": "demo-23",
+      "company": "Unfrozen",
+      "role": "Unity程序（作者未写原岗位全称）",
+      "roles": [
+        "客户端开发",
+        "技术策划"
+      ],
+      "recruit": "未注明",
+      "batch": "未注明",
+      "date": "",
+      "published": "未注明",
+      "source": "候选人公开作品说明",
+      "type": "可执行Demo",
+      "title": "回合制队伍战斗的Unity实现",
+      "time": "未公开",
+      "url": "https://github.com/nkozhevn/Unity-turn-based-test-project",
+      "promptUrl": "",
+      "task": "候选人公开README称为工作室测试，展示双队轮流行动、攻击或跳过、受击反馈和战斗结束。",
+      "constraints": "实现使用Unity、Spine与异步流程；这些是作品实际做法，不能推断为企业硬性限制。",
+      "deliver": "公开工程 README、截图及源码展示。",
+      "boundary": "只有候选人公开成品说明；未核实企业完整题干、期限或评价。"
+    },
+    {
+      "id": "demo-24",
+      "company": "未公开企业",
+      "role": "环境美术/关卡场景测试",
+      "roles": [
+        "3D场景/道具",
+        "地编",
+        "灯光"
+      ],
+      "recruit": "未注明",
+      "batch": "未注明",
+      "date": "",
+      "published": "未注明",
+      "source": "候选人公开作品说明",
+      "type": "美术/关卡白盒测试",
+      "title": "灰材质模块化多入口场景",
+      "time": "2周",
+      "url": "https://jonjo.artstation.com/projects/3o85aJ",
+      "promptUrl": "",
+      "task": "创作者称面试作业要求使用中性灰材质搭建游戏关卡，主题和体量由自己控制。",
+      "constraints": "作者自行选择新古典主义银行，使用模块化模型和主要为静态的照明，含多入口及路线。",
+      "deliver": "公开场景截图和游玩演示；原提交文件形式没有公开。",
+      "boundary": "公司匿名；作品说明证据，不公布推测企业。"
+    },
+    {
+      "id": "demo-25",
+      "company": "未公开企业",
+      "role": "环境美术测试",
+      "roles": [
+        "3D场景/道具",
+        "地编",
+        "灯光"
+      ],
+      "recruit": "未注明",
+      "batch": "未注明",
+      "date": "",
+      "published": "未注明",
+      "source": "候选人公开作品说明",
+      "type": "引擎美术测试",
+      "title": "UE5.6废弃小屋俯视微缩景观",
+      "time": "7日内约36–40小时",
+      "url": "https://rustamzhukov.artstation.com/projects/bgAGWG",
+      "promptUrl": "",
+      "task": "作者称实际命题为UE5.6的小型废弃房屋微缩场景。",
+      "constraints": "成品约6万三角面、最高2K贴图、256px/m；这些为成品数据，未确认企业全部强制规格。",
+      "deliver": "成品画面、材质、模块化组件、制作拆解和中性灯光预览。",
+      "boundary": "作者公开作品过程，雇主、原题PDF和评分要求未披露。"
+    },
+    {
+      "id": "demo-26",
+      "company": "Sony Interactive Entertainment / Insomniac",
+      "role": "声音设计岗位",
+      "roles": [
+        "游戏音频",
+        "CG/过场动画"
+      ],
+      "recruit": "社招",
+      "batch": "不适用",
+      "date": "",
+      "published": "2021年刊",
+      "source": "行业公开二次整理",
+      "type": "视频音频重设计",
+      "title": "为26秒游戏片段进行音效设计",
+      "time": "10月末提交（年份未在段落明确）",
+      "url": "https://www.case.org/system/files/media/file/WmagS21.pdf#page=15",
+      "promptUrl": "",
+      "task": "高校校友报道记录应聘者收到一段26秒Spider-Man游戏影像，用于声音设计测试。",
+      "constraints": "候选人自行录制、设计、编辑声音并整理制作记录；完整评分和具体素材未公开。",
+      "deliver": "完成画面配声并记录关键声音设计过程。",
+      "boundary": "报道援引候选人公开陈述；学校刊物非企业原题，游戏视频不转载。"
+    },
+    {
+      "id": "demo-27",
+      "company": "麦吉太文",
+      "role": "三消关卡策划",
+      "roles": [
+        "关卡策划",
+        "玩法策划",
+        "数值策划"
+      ],
+      "recruit": "未注明",
+      "batch": "未注明",
+      "date": "2026-04",
+      "published": "05-14（年未显示）",
+      "source": "候选人公开回忆",
+      "type": "关卡方案/实作",
+      "title": "竞品拆解与障碍道具关卡设计",
+      "time": "1周",
+      "url": "https://www.nowcoder.com/feed/main/detail/3a6adac0f1a940d490468a788b1f4ca8",
+      "promptUrl": "",
+      "task": "体验三消竞品、拆解目标和结构，使用已经观察到的障碍及道具设计关卡、说明优劣。",
+      "constraints": "主观设计作业；原卷与详细关卡要求未公开；不应假设要求引擎可玩Demo。",
+      "deliver": "提交关卡方案和竞品分析；候选人随后两轮讨论笔试及游戏设计。",
+      "boundary": "候选人记录时间线为4月23、29、30日，标题注明2026。"
+    },
+    {
+      "id": "demo-28",
+      "company": "网易游戏",
+      "role": "游戏交互设计（UI）",
+      "roles": [
+        "游戏UI/UX"
+      ],
+      "recruit": "实习",
+      "batch": "暑期实习",
+      "date": "",
+      "published": "2022-08-02",
+      "source": "候选人公开回忆",
+      "type": "交互原型测试",
+      "title": "游戏模块主交互流程",
+      "time": "约1周",
+      "url": "https://www.nowcoder.com/discuss/384108779015598080",
+      "promptUrl": "",
+      "task": "依企业PDF给出的约束设计游戏内部某模块主交互。",
+      "constraints": "原作者明确不公开模块与完整题意；只能确认是交互流程作业。",
+      "deliver": "候选人提交PDF线框与高保真、XD交互源项目、主功能演示视频。",
+      "boundary": "实际公开回忆，作品形式是作者选择，不冒充所有官方要求。"
+    },
+    {
+      "id": "demo-29",
+      "company": "未公开企业",
+      "role": "Unity开发",
+      "roles": [
+        "客户端开发",
+        "玩法策划"
+      ],
+      "recruit": "未注明",
+      "batch": "未注明",
+      "date": "",
+      "published": "2022年（社区投稿）",
+      "source": "候选人公开回忆",
+      "type": "可执行Demo",
+      "title": "时间限制下的配送玩法原型",
+      "time": "3天",
+      "url": "https://www.reddit.com/r/Unity3D/comments/zkw07m",
+      "promptUrl": "",
+      "task": "候选人报告招聘测试要求制作一个游戏原型并于三天内交付。公开讨论显示作品涉及车辆移动、配送和交通交互。",
+      "constraints": "仅确认原型和时限；操作细节存在解释差异，不转写评论中的猜测为企业题干。",
+      "deliver": "作者公开演示成果并说明两天提交，完整需求与企业未公开。",
+      "boundary": "匿名个人回忆；社区对结果的判断不是企业评审。"
+    },
+    {
+      "id": "demo-30",
+      "company": "Techtive Games",
+      "role": "Environment Artist",
+      "roles": [
+        "3D场景/道具",
+        "地编"
+      ],
+      "recruit": "社招",
+      "batch": "不适用",
+      "date": "",
+      "published": "未注明",
+      "source": "企业招聘公告",
+      "type": "流程线索",
+      "title": "环境美术测试及二轮复盘",
+      "time": "未公开",
+      "url": "https://join.com/companies/techtivegames/16980724-environment-artist",
+      "promptUrl": "",
+      "task": "招聘公告说明有美术测试，次轮将基于测试讨论设计决策、制作过程和时间分配。",
+      "constraints": "游戏世界内的资产应能融入更大场景；具体测试题未公开。",
+      "deliver": "测试作品用于二轮交流；未公布交付清单。",
+      "boundary": "仅招聘流程线索，不能作为完整真题。"
+    },
+    {
+      "id": "demo-31",
+      "company": "Vicious Sound",
+      "role": "Senior Sound Designer",
+      "roles": [
+        "游戏音频"
+      ],
+      "recruit": "社招",
+      "batch": "不适用",
+      "date": "",
+      "published": "未注明",
+      "source": "企业招聘公告",
+      "type": "流程线索",
+      "title": "游戏音响作品集和可能的声音测试",
+      "time": "未公开",
+      "url": "https://www.vicioussound.com/careers",
+      "promptUrl": "",
+      "task": "官网招聘说明声音岗位需提交精选声音设计演示，可能另有实作。",
+      "constraints": "资深AAA声音设计岗位；声音演示不使用音乐。",
+      "deliver": "公开要求作品集/短演示；测试任务规格未披露。",
+      "boundary": "明确仅流程线索，不是实际完整命题。"
+    }
+  ],
+  "mockIndex": [
+    {
+      "id": "m32-01-1",
+      "role": "系统策划",
+      "type": "模拟笔试",
+      "title": "异步委托：重复领奖与跨日刷新",
+      "minutes": 35,
+      "level": "基础",
+      "pattern": "system",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/7bfd4aac12c3439aa9252c68b7d5aea2",
+          "label": "群面 → 一面 → 二面 → 笔试 → HR · 多轮流程记录",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/783047774336995328",
+          "label": "笔试 → 一面 · 多轮流程记录",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/creation/subject/21b06a70c08d4d259fd4c6ec1c6691a0",
+          "label": "一面 · 轮次问题回顾",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-01-2",
+      "role": "系统策划",
+      "type": "模拟笔试",
+      "title": "公会仓库：权限与资源去向",
+      "minutes": 40,
+      "level": "进阶",
+      "pattern": "system",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/7bfd4aac12c3439aa9252c68b7d5aea2",
+          "label": "群面 → 一面 → 二面 → 笔试 → HR · 多轮流程记录",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/783047774336995328",
+          "label": "笔试 → 一面 · 多轮流程记录",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/creation/subject/21b06a70c08d4d259fd4c6ec1c6691a0",
+          "label": "一面 · 轮次问题回顾",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-01-3",
+      "role": "系统策划",
+      "type": "模拟面试",
+      "title": "新系统上线后完成率低",
+      "minutes": 12,
+      "level": "基础",
+      "pattern": "system",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/7bfd4aac12c3439aa9252c68b7d5aea2",
+          "label": "群面 → 一面 → 二面 → 笔试 → HR · 多轮流程记录",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/783047774336995328",
+          "label": "笔试 → 一面 · 多轮流程记录",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/creation/subject/21b06a70c08d4d259fd4c6ec1c6691a0",
+          "label": "一面 · 轮次问题回顾",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-01-4",
+      "role": "系统策划",
+      "type": "模拟面试",
+      "title": "程序只剩半天、UI排期延迟",
+      "minutes": 15,
+      "level": "进阶",
+      "pattern": "system",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/7bfd4aac12c3439aa9252c68b7d5aea2",
+          "label": "群面 → 一面 → 二面 → 笔试 → HR · 多轮流程记录",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/783047774336995328",
+          "label": "笔试 → 一面 · 多轮流程记录",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/creation/subject/21b06a70c08d4d259fd4c6ec1c6691a0",
+          "label": "一面 · 轮次问题回顾",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-01-5",
+      "role": "系统策划",
+      "type": "模拟Demo",
+      "title": "远征派遣：可交互系统切片",
+      "minutes": 360,
+      "level": "进阶",
+      "pattern": "system",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/7bfd4aac12c3439aa9252c68b7d5aea2",
+          "label": "群面 → 一面 → 二面 → 笔试 → HR · 多轮流程记录",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/783047774336995328",
+          "label": "笔试 → 一面 · 多轮流程记录",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/creation/subject/21b06a70c08d4d259fd4c6ec1c6691a0",
+          "label": "一面 · 轮次问题回顾",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-02-1",
+      "role": "数值策划",
+      "type": "模拟笔试",
+      "title": "产耗与升级节奏",
+      "minutes": 40,
+      "level": "基础",
+      "pattern": "numeric",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/353159652793851904",
+          "label": "笔试 / 一面 / 二面 / 三面 · 多轮含部分公开回答",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/431277083344564224",
+          "label": "笔试 / 一面 / HR面 · 多轮含部分公开回答",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353158130433466368",
+          "label": "专业一面（电面约29分钟） · 单轮含部分公开回答",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-02-2",
+      "role": "数值策划",
+      "type": "模拟笔试",
+      "title": "概率与保底的现金流模拟",
+      "minutes": 45,
+      "level": "进阶",
+      "pattern": "numeric",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/353159652793851904",
+          "label": "笔试 / 一面 / 二面 / 三面 · 多轮含部分公开回答",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/431277083344564224",
+          "label": "笔试 / 一面 / HR面 · 多轮含部分公开回答",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353158130433466368",
+          "label": "专业一面（电面约29分钟） · 单轮含部分公开回答",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-02-3",
+      "role": "数值策划",
+      "type": "模拟面试",
+      "title": "经济膨胀还是局部供需错配",
+      "minutes": 15,
+      "level": "进阶",
+      "pattern": "numeric",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/353159652793851904",
+          "label": "笔试 / 一面 / 二面 / 三面 · 多轮含部分公开回答",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/431277083344564224",
+          "label": "笔试 / 一面 / HR面 · 多轮含部分公开回答",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353158130433466368",
+          "label": "专业一面（电面约29分钟） · 单轮含部分公开回答",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-02-4",
+      "role": "数值策划",
+      "type": "模拟面试",
+      "title": "反推伤害公式并验证",
+      "minutes": 12,
+      "level": "基础",
+      "pattern": "numeric",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/353159652793851904",
+          "label": "笔试 / 一面 / 二面 / 三面 · 多轮含部分公开回答",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/431277083344564224",
+          "label": "笔试 / 一面 / HR面 · 多轮含部分公开回答",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353158130433466368",
+          "label": "专业一面（电面约29分钟） · 单轮含部分公开回答",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-02-5",
+      "role": "数值策划",
+      "type": "模拟Demo",
+      "title": "14日经济与掉落压力测试",
+      "minutes": 420,
+      "level": "进阶",
+      "pattern": "numeric",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/353159652793851904",
+          "label": "笔试 / 一面 / 二面 / 三面 · 多轮含部分公开回答",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/431277083344564224",
+          "label": "笔试 / 一面 / HR面 · 多轮含部分公开回答",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353158130433466368",
+          "label": "专业一面（电面约29分钟） · 单轮含部分公开回答",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-03-1",
+      "role": "战斗策划",
+      "type": "模拟笔试",
+      "title": "帧表：前摇、命中与取消",
+      "minutes": 35,
+      "level": "基础",
+      "pattern": "combat",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/742347298880962560",
+          "label": "一面 · 单轮问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/3796830d5839486ba9a4f7bc8f1a1af2",
+          "label": "一面（约37分钟） · 单轮含部分公开回答",
+          "direct": false
+        },
+        {
+          "url": "https://www.workwithindies.com/careers/cheat-code-game-level-designer-multiplayer",
+          "label": "真实多人小游戏白盒",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-03-2",
+      "role": "战斗策划",
+      "type": "模拟笔试",
+      "title": "格挡敌人的两种解法",
+      "minutes": 45,
+      "level": "进阶",
+      "pattern": "combat",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/742347298880962560",
+          "label": "一面 · 单轮问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/3796830d5839486ba9a4f7bc8f1a1af2",
+          "label": "一面（约37分钟） · 单轮含部分公开回答",
+          "direct": false
+        },
+        {
+          "url": "https://www.workwithindies.com/careers/cheat-code-game-level-designer-multiplayer",
+          "label": "真实多人小游戏白盒",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-03-3",
+      "role": "战斗策划",
+      "type": "模拟面试",
+      "title": "反馈越强为什么越差",
+      "minutes": 12,
+      "level": "基础",
+      "pattern": "combat",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/742347298880962560",
+          "label": "一面 · 单轮问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/3796830d5839486ba9a4f7bc8f1a1af2",
+          "label": "一面（约37分钟） · 单轮含部分公开回答",
+          "direct": false
+        },
+        {
+          "url": "https://www.workwithindies.com/careers/cheat-code-game-level-designer-multiplayer",
+          "label": "真实多人小游戏白盒",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-03-4",
+      "role": "战斗策划",
+      "type": "模拟面试",
+      "title": "新增防御角色的生态",
+      "minutes": 15,
+      "level": "进阶",
+      "pattern": "combat",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/742347298880962560",
+          "label": "一面 · 单轮问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/3796830d5839486ba9a4f7bc8f1a1af2",
+          "label": "一面（约37分钟） · 单轮含部分公开回答",
+          "direct": false
+        },
+        {
+          "url": "https://www.workwithindies.com/careers/cheat-code-game-level-designer-multiplayer",
+          "label": "真实多人小游戏白盒",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-03-5",
+      "role": "战斗策划",
+      "type": "模拟Demo",
+      "title": "冲撞守卫战与可开关反馈",
+      "minutes": 480,
+      "level": "进阶",
+      "pattern": "combat",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/742347298880962560",
+          "label": "一面 · 单轮问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.workwithindies.com/careers/cheat-code-game-level-designer-multiplayer",
+          "label": "真实多人小游戏白盒",
+          "direct": false
+        },
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/3796830d5839486ba9a4f7bc8f1a1af2",
+          "label": "一面（约37分钟） · 单轮含部分公开回答",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-04-1",
+      "role": "关卡策划",
+      "type": "模拟笔试",
+      "title": "空间尺寸与教学顺序",
+      "minutes": 35,
+      "level": "基础",
+      "pattern": "level",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/3a6adac0f1a940d490468a788b1f4ca8",
+          "label": "笔试 / 一面 / 二面 · 多轮含部分公开回答",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/enterprise/4785/interview?pageSource=5011",
+          "label": "一面汇总 · 零散问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://api-cdn.nowcoder.com/creation/subject/8f6eab14fa664a4c9ba008c53b36a100",
+          "label": "一面 → 二面 · 多轮流程记录",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-04-2",
+      "role": "关卡策划",
+      "type": "模拟笔试",
+      "title": "双路线的选择代价",
+      "minutes": 40,
+      "level": "进阶",
+      "pattern": "level",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/3a6adac0f1a940d490468a788b1f4ca8",
+          "label": "笔试 / 一面 / 二面 · 多轮含部分公开回答",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/enterprise/4785/interview?pageSource=5011",
+          "label": "一面汇总 · 零散问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://api-cdn.nowcoder.com/creation/subject/8f6eab14fa664a4c9ba008c53b36a100",
+          "label": "一面 → 二面 · 多轮流程记录",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-04-3",
+      "role": "关卡策划",
+      "type": "模拟面试",
+      "title": "试玩有人一直迷路",
+      "minutes": 12,
+      "level": "基础",
+      "pattern": "level",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/3a6adac0f1a940d490468a788b1f4ca8",
+          "label": "笔试 / 一面 / 二面 · 多轮含部分公开回答",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/enterprise/4785/interview?pageSource=5011",
+          "label": "一面汇总 · 零散问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://api-cdn.nowcoder.com/creation/subject/8f6eab14fa664a4c9ba008c53b36a100",
+          "label": "一面 → 二面 · 多轮流程记录",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-04-4",
+      "role": "关卡策划",
+      "type": "模拟面试",
+      "title": "PVP与PVE关卡的复用边界",
+      "minutes": 15,
+      "level": "进阶",
+      "pattern": "level",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/3a6adac0f1a940d490468a788b1f4ca8",
+          "label": "笔试 / 一面 / 二面 · 多轮含部分公开回答",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/enterprise/4785/interview?pageSource=5011",
+          "label": "一面汇总 · 零散问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://api-cdn.nowcoder.com/creation/subject/8f6eab14fa664a4c9ba008c53b36a100",
+          "label": "一面 → 二面 · 多轮流程记录",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-04-5",
+      "role": "关卡策划",
+      "type": "模拟Demo",
+      "title": "四分钟水厂救援白盒",
+      "minutes": 420,
+      "level": "进阶",
+      "pattern": "level",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/3a6adac0f1a940d490468a788b1f4ca8",
+          "label": "竞品拆解与障碍道具关卡设计",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/enterprise/4785/interview?pageSource=5011",
+          "label": "一面汇总 · 零散问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://api-cdn.nowcoder.com/creation/subject/8f6eab14fa664a4c9ba008c53b36a100",
+          "label": "一面 → 二面 · 多轮流程记录",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-05-1",
+      "role": "玩法策划",
+      "type": "模拟笔试",
+      "title": "机制循环：选择而非重复",
+      "minutes": 35,
+      "level": "基础",
+      "pattern": "system",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/3a6adac0f1a940d490468a788b1f4ca8",
+          "label": "笔试 / 一面 / 二面 · 多轮含部分公开回答",
+          "direct": false
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353157223381671936",
+          "label": "笔试 / 一面 / 二面 · 多轮含部分公开回答",
+          "direct": false
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353158612447076352",
+          "label": "限时体验游戏并撰写分析设计",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-05-2",
+      "role": "玩法策划",
+      "type": "模拟笔试",
+      "title": "五分钟玩法的节奏预算",
+      "minutes": 40,
+      "level": "进阶",
+      "pattern": "system",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/3a6adac0f1a940d490468a788b1f4ca8",
+          "label": "笔试 / 一面 / 二面 · 多轮含部分公开回答",
+          "direct": false
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353157223381671936",
+          "label": "笔试 / 一面 / 二面 · 多轮含部分公开回答",
+          "direct": false
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353158612447076352",
+          "label": "限时体验游戏并撰写分析设计",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-05-3",
+      "role": "玩法策划",
+      "type": "模拟面试",
+      "title": "玩家只用一种玩法",
+      "minutes": 12,
+      "level": "基础",
+      "pattern": "system",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/3a6adac0f1a940d490468a788b1f4ca8",
+          "label": "笔试 / 一面 / 二面 · 多轮含部分公开回答",
+          "direct": false
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353157223381671936",
+          "label": "笔试 / 一面 / 二面 · 多轮含部分公开回答",
+          "direct": false
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353158612447076352",
+          "label": "限时体验游戏并撰写分析设计",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-05-4",
+      "role": "玩法策划",
+      "type": "模拟面试",
+      "title": "加入多人后单人乐趣消失",
+      "minutes": 15,
+      "level": "进阶",
+      "pattern": "system",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/3a6adac0f1a940d490468a788b1f4ca8",
+          "label": "笔试 / 一面 / 二面 · 多轮含部分公开回答",
+          "direct": false
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353157223381671936",
+          "label": "笔试 / 一面 / 二面 · 多轮含部分公开回答",
+          "direct": false
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353158612447076352",
+          "label": "限时体验游戏并撰写分析设计",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-05-5",
+      "role": "玩法策划",
+      "type": "模拟Demo",
+      "title": "风向搬运玩法原型",
+      "minutes": 360,
+      "level": "进阶",
+      "pattern": "system",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/353158612447076352",
+          "label": "限时体验游戏并撰写分析设计",
+          "direct": false
+        },
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/3a6adac0f1a940d490468a788b1f4ca8",
+          "label": "笔试 / 一面 / 二面 · 多轮含部分公开回答",
+          "direct": false
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353157223381671936",
+          "label": "笔试 / 一面 / 二面 · 多轮含部分公开回答",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-06-1",
+      "role": "任务策划",
+      "type": "模拟笔试",
+      "title": "跨地图任务状态表",
+      "minutes": 35,
+      "level": "基础",
+      "pattern": "narrative",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/353156460727181312",
+          "label": "一面（电话） · 单轮问题回顾",
+          "direct": false
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353157223381671936",
+          "label": "笔试 / 一面 / 二面 · 多轮含部分公开回答",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-06-2",
+      "role": "任务策划",
+      "type": "模拟笔试",
+      "title": "可选支线与主线依赖",
+      "minutes": 40,
+      "level": "进阶",
+      "pattern": "narrative",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/353156460727181312",
+          "label": "一面（电话） · 单轮问题回顾",
+          "direct": false
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353157223381671936",
+          "label": "笔试 / 一面 / 二面 · 多轮含部分公开回答",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-06-3",
+      "role": "任务策划",
+      "type": "模拟面试",
+      "title": "任务指引误导与日志",
+      "minutes": 12,
+      "level": "基础",
+      "pattern": "narrative",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/353156460727181312",
+          "label": "一面（电话） · 单轮问题回顾",
+          "direct": false
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353157223381671936",
+          "label": "笔试 / 一面 / 二面 · 多轮含部分公开回答",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-06-4",
+      "role": "任务策划",
+      "type": "模拟面试",
+      "title": "剧情改动导致任务大量返工",
+      "minutes": 15,
+      "level": "进阶",
+      "pattern": "narrative",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/353156460727181312",
+          "label": "一面（电话） · 单轮问题回顾",
+          "direct": false
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353157223381671936",
+          "label": "笔试 / 一面 / 二面 · 多轮含部分公开回答",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-06-5",
+      "role": "任务策划",
+      "type": "模拟Demo",
+      "title": "三段式可分支任务切片",
+      "minutes": 360,
+      "level": "进阶",
+      "pattern": "narrative",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/353156460727181312",
+          "label": "一面（电话） · 单轮问题回顾",
+          "direct": false
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353157223381671936",
+          "label": "笔试 / 一面 / 二面 · 多轮含部分公开回答",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-07-1",
+      "role": "剧情/文案策划",
+      "type": "模拟笔试",
+      "title": "可交互冲突，不替玩家下结论",
+      "minutes": 35,
+      "level": "基础",
+      "pattern": "narrative",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/353156460727181312",
+          "label": "一面（电话） · 单轮问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353157223381671936",
+          "label": "笔试 / 一面 / 二面 · 多轮含部分公开回答",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/ef423188b77b4a82a84e4b5634b53b6d",
+          "label": "一面 → 二面 · 多轮流程记录",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-07-2",
+      "role": "剧情/文案策划",
+      "type": "模拟笔试",
+      "title": "本地化与分支条件",
+      "minutes": 40,
+      "level": "进阶",
+      "pattern": "narrative",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/353156460727181312",
+          "label": "一面（电话） · 单轮问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353157223381671936",
+          "label": "笔试 / 一面 / 二面 · 多轮含部分公开回答",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/ef423188b77b4a82a84e4b5634b53b6d",
+          "label": "一面 → 二面 · 多轮流程记录",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-07-3",
+      "role": "剧情/文案策划",
+      "type": "模拟面试",
+      "title": "人物讨喜还是人物一致",
+      "minutes": 12,
+      "level": "基础",
+      "pattern": "narrative",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/353156460727181312",
+          "label": "一面（电话） · 单轮问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353157223381671936",
+          "label": "笔试 / 一面 / 二面 · 多轮含部分公开回答",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/ef423188b77b4a82a84e4b5634b53b6d",
+          "label": "一面 → 二面 · 多轮流程记录",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-07-4",
+      "role": "剧情/文案策划",
+      "type": "模拟面试",
+      "title": "剧情需求砍掉一半镜头",
+      "minutes": 15,
+      "level": "进阶",
+      "pattern": "narrative",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/353156460727181312",
+          "label": "一面（电话） · 单轮问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353157223381671936",
+          "label": "笔试 / 一面 / 二面 · 多轮含部分公开回答",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/ef423188b77b4a82a84e4b5634b53b6d",
+          "label": "一面 → 二面 · 多轮流程记录",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-07-5",
+      "role": "剧情/文案策划",
+      "type": "模拟Demo",
+      "title": "灯塔五分钟互动叙事",
+      "minutes": 360,
+      "level": "进阶",
+      "pattern": "narrative",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/353156460727181312",
+          "label": "一面（电话） · 单轮问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353157223381671936",
+          "label": "笔试 / 一面 / 二面 · 多轮含部分公开回答",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/ef423188b77b4a82a84e4b5634b53b6d",
+          "label": "一面 → 二面 · 多轮流程记录",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-08-1",
+      "role": "技术策划",
+      "type": "模拟笔试",
+      "title": "技能配置表与引用校验",
+      "minutes": 40,
+      "level": "基础",
+      "pattern": "tech",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/353156544126722048",
+          "label": "一面 / 二面 · 多轮含部分公开回答",
+          "direct": false
+        },
+        {
+          "url": "https://www.ballardgames.com/tales/hiring-dev-2025/",
+          "label": "Unity立方体与外部HTTP颜色服务",
+          "direct": false
+        },
+        {
+          "url": "https://github.com/nkozhevn/Unity-turn-based-test-project",
+          "label": "回合制队伍战斗的Unity实现",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-08-2",
+      "role": "技术策划",
+      "type": "模拟笔试",
+      "title": "触发器隔离与复用",
+      "minutes": 45,
+      "level": "进阶",
+      "pattern": "tech",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/353156544126722048",
+          "label": "一面 / 二面 · 多轮含部分公开回答",
+          "direct": false
+        },
+        {
+          "url": "https://www.ballardgames.com/tales/hiring-dev-2025/",
+          "label": "Unity立方体与外部HTTP颜色服务",
+          "direct": false
+        },
+        {
+          "url": "https://github.com/nkozhevn/Unity-turn-based-test-project",
+          "label": "回合制队伍战斗的Unity实现",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-08-3",
+      "role": "技术策划",
+      "type": "模拟面试",
+      "title": "设计师说数值没生效",
+      "minutes": 12,
+      "level": "基础",
+      "pattern": "tech",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/353156544126722048",
+          "label": "一面 / 二面 · 多轮含部分公开回答",
+          "direct": false
+        },
+        {
+          "url": "https://www.ballardgames.com/tales/hiring-dev-2025/",
+          "label": "Unity立方体与外部HTTP颜色服务",
+          "direct": false
+        },
+        {
+          "url": "https://github.com/nkozhevn/Unity-turn-based-test-project",
+          "label": "回合制队伍战斗的Unity实现",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-08-4",
+      "role": "技术策划",
+      "type": "模拟面试",
+      "title": "不写代码的人如何安全使用编辑器",
+      "minutes": 15,
+      "level": "进阶",
+      "pattern": "tech",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/353156544126722048",
+          "label": "一面 / 二面 · 多轮含部分公开回答",
+          "direct": false
+        },
+        {
+          "url": "https://www.ballardgames.com/tales/hiring-dev-2025/",
+          "label": "Unity立方体与外部HTTP颜色服务",
+          "direct": false
+        },
+        {
+          "url": "https://github.com/nkozhevn/Unity-turn-based-test-project",
+          "label": "回合制队伍战斗的Unity实现",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-08-5",
+      "role": "技术策划",
+      "type": "模拟Demo",
+      "title": "可配置房间触发器与校验器",
+      "minutes": 420,
+      "level": "进阶",
+      "pattern": "tech",
+      "sources": [
+        {
+          "url": "https://www.ballardgames.com/tales/hiring-dev-2025/",
+          "label": "Unity立方体与外部HTTP颜色服务",
+          "direct": false
+        },
+        {
+          "url": "https://github.com/nkozhevn/Unity-turn-based-test-project",
+          "label": "回合制队伍战斗的Unity实现",
+          "direct": false
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353156544126722048",
+          "label": "一面 / 二面 · 多轮含部分公开回答",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-09-1",
+      "role": "角色原画",
+      "type": "模拟笔试",
+      "title": "从职责提炼剪影",
+      "minutes": 30,
+      "level": "基础",
+      "pattern": "art",
+      "sources": [
+        {
+          "url": "https://timothyclifford.artstation.com/projects/lZ935",
+          "label": "19世纪风格的科幻人物",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-09-2",
+      "role": "角色原画",
+      "type": "模拟笔试",
+      "title": "跨岗角色生产图",
+      "minutes": 40,
+      "level": "进阶",
+      "pattern": "art",
+      "sources": [
+        {
+          "url": "https://timothyclifford.artstation.com/projects/lZ935",
+          "label": "19世纪风格的科幻人物",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-09-3",
+      "role": "角色原画",
+      "type": "模拟面试",
+      "title": "主美说画得好但看不清职业",
+      "minutes": 12,
+      "level": "基础",
+      "pattern": "art",
+      "sources": [
+        {
+          "url": "https://timothyclifford.artstation.com/projects/lZ935",
+          "label": "19世纪风格的科幻人物",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-09-4",
+      "role": "角色原画",
+      "type": "模拟面试",
+      "title": "3D反馈肩甲无法抬臂",
+      "minutes": 15,
+      "level": "进阶",
+      "pattern": "art",
+      "sources": [
+        {
+          "url": "https://timothyclifford.artstation.com/projects/lZ935",
+          "label": "19世纪风格的科幻人物",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-09-5",
+      "role": "角色原画",
+      "type": "模拟Demo",
+      "title": "原创救援潜水员概念定稿",
+      "minutes": 480,
+      "level": "进阶",
+      "pattern": "art",
+      "sources": [
+        {
+          "url": "https://timothyclifford.artstation.com/projects/lZ935",
+          "label": "19世纪风格的科幻人物",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-10-1",
+      "role": "场景原画",
+      "type": "模拟笔试",
+      "title": "根据地形确定视线焦点",
+      "minutes": 35,
+      "level": "基础",
+      "pattern": "art",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/353159443955261440",
+          "label": "初面 → 二面 · 多轮问答回顾",
+          "direct": true
+        },
+        {
+          "url": "https://callmejj.artstation.com/projects/vJ1D9D",
+          "label": "18世纪印度洋渔船道具",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-10-2",
+      "role": "场景原画",
+      "type": "模拟笔试",
+      "title": "模块与故事线约束",
+      "minutes": 40,
+      "level": "进阶",
+      "pattern": "art",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/353159443955261440",
+          "label": "初面 → 二面 · 多轮问答回顾",
+          "direct": true
+        },
+        {
+          "url": "https://callmejj.artstation.com/projects/vJ1D9D",
+          "label": "18世纪印度洋渔船道具",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-10-3",
+      "role": "场景原画",
+      "type": "模拟面试",
+      "title": "效果图和关卡路线冲突",
+      "minutes": 12,
+      "level": "基础",
+      "pattern": "art",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/353159443955261440",
+          "label": "初面 → 二面 · 多轮问答回顾",
+          "direct": true
+        },
+        {
+          "url": "https://callmejj.artstation.com/projects/vJ1D9D",
+          "label": "18世纪印度洋渔船道具",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-10-4",
+      "role": "场景原画",
+      "type": "模拟面试",
+      "title": "下游要拆成复用资产",
+      "minutes": 15,
+      "level": "进阶",
+      "pattern": "art",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/353159443955261440",
+          "label": "初面 → 二面 · 多轮问答回顾",
+          "direct": true
+        },
+        {
+          "url": "https://callmejj.artstation.com/projects/vJ1D9D",
+          "label": "18世纪印度洋渔船道具",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-10-5",
+      "role": "场景原画",
+      "type": "模拟Demo",
+      "title": "荒漠中继站场景概念包",
+      "minutes": 480,
+      "level": "进阶",
+      "pattern": "art",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/353159443955261440",
+          "label": "初面 → 二面 · 多轮问答回顾",
+          "direct": true
+        },
+        {
+          "url": "https://callmejj.artstation.com/projects/vJ1D9D",
+          "label": "18世纪印度洋渔船道具",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-11-1",
+      "role": "3D角色",
+      "type": "模拟笔试",
+      "title": "三角面规划与变形拓扑",
+      "minutes": 35,
+      "level": "基础",
+      "pattern": "art",
+      "sources": [
+        {
+          "url": "https://www.sohu.com/a/905311568_121984121",
+          "label": "风格化角色头部三维模型",
+          "direct": true
+        },
+        {
+          "url": "https://ziweipan.artstation.com/projects/ng3JO",
+          "label": "依据概念制作 Vampire Elf 角色",
+          "direct": true
+        },
+        {
+          "url": "https://allan_huang.artstation.com/projects/9mrbmR?album_id=288635",
+          "label": "风格化PBR场景与原创角色",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-11-2",
+      "role": "3D角色",
+      "type": "模拟笔试",
+      "title": "UV、烘焙与材质问题定位",
+      "minutes": 40,
+      "level": "进阶",
+      "pattern": "art",
+      "sources": [
+        {
+          "url": "https://www.sohu.com/a/905311568_121984121",
+          "label": "风格化角色头部三维模型",
+          "direct": true
+        },
+        {
+          "url": "https://ziweipan.artstation.com/projects/ng3JO",
+          "label": "依据概念制作 Vampire Elf 角色",
+          "direct": true
+        },
+        {
+          "url": "https://allan_huang.artstation.com/projects/9mrbmR?album_id=288635",
+          "label": "风格化PBR场景与原创角色",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-11-3",
+      "role": "3D角色",
+      "type": "模拟面试",
+      "title": "低模不符合概念轮廓",
+      "minutes": 12,
+      "level": "基础",
+      "pattern": "art",
+      "sources": [
+        {
+          "url": "https://www.sohu.com/a/905311568_121984121",
+          "label": "风格化角色头部三维模型",
+          "direct": true
+        },
+        {
+          "url": "https://ziweipan.artstation.com/projects/ng3JO",
+          "label": "依据概念制作 Vampire Elf 角色",
+          "direct": true
+        },
+        {
+          "url": "https://allan_huang.artstation.com/projects/9mrbmR?album_id=288635",
+          "label": "风格化PBR场景与原创角色",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-11-4",
+      "role": "3D角色",
+      "type": "模拟面试",
+      "title": "绑定发现肩部穿插",
+      "minutes": 15,
+      "level": "进阶",
+      "pattern": "art",
+      "sources": [
+        {
+          "url": "https://www.sohu.com/a/905311568_121984121",
+          "label": "风格化角色头部三维模型",
+          "direct": true
+        },
+        {
+          "url": "https://ziweipan.artstation.com/projects/ng3JO",
+          "label": "依据概念制作 Vampire Elf 角色",
+          "direct": true
+        },
+        {
+          "url": "https://allan_huang.artstation.com/projects/9mrbmR?album_id=288635",
+          "label": "风格化PBR场景与原创角色",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-11-5",
+      "role": "3D角色",
+      "type": "模拟Demo",
+      "title": "机械侦察员低模制作测试",
+      "minutes": 720,
+      "level": "进阶",
+      "pattern": "art",
+      "sources": [
+        {
+          "url": "https://www.sohu.com/a/905311568_121984121",
+          "label": "风格化角色头部三维模型",
+          "direct": true
+        },
+        {
+          "url": "https://ziweipan.artstation.com/projects/ng3JO",
+          "label": "依据概念制作 Vampire Elf 角色",
+          "direct": true
+        },
+        {
+          "url": "https://allan_huang.artstation.com/projects/9mrbmR?album_id=288635",
+          "label": "风格化PBR场景与原创角色",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-12-1",
+      "role": "3D场景/道具",
+      "type": "模拟笔试",
+      "title": "模块网格与Texel Density",
+      "minutes": 35,
+      "level": "基础",
+      "pattern": "art",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/400051994562494464",
+          "label": "未注明 · 零散问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.sohu.com/a/905311568_121984121",
+          "label": "工程车辆场景道具模型",
+          "direct": true
+        },
+        {
+          "url": "https://callmejj.artstation.com/projects/vJ1D9D",
+          "label": "18世纪印度洋渔船道具",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-12-2",
+      "role": "3D场景/道具",
+      "type": "模拟笔试",
+      "title": "LOD与材质实例预算",
+      "minutes": 40,
+      "level": "进阶",
+      "pattern": "art",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/400051994562494464",
+          "label": "未注明 · 零散问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.sohu.com/a/905311568_121984121",
+          "label": "工程车辆场景道具模型",
+          "direct": true
+        },
+        {
+          "url": "https://callmejj.artstation.com/projects/vJ1D9D",
+          "label": "18世纪印度洋渔船道具",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-12-3",
+      "role": "3D场景/道具",
+      "type": "模拟面试",
+      "title": "近看好看、游戏里太重",
+      "minutes": 12,
+      "level": "基础",
+      "pattern": "art",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/400051994562494464",
+          "label": "未注明 · 零散问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.sohu.com/a/905311568_121984121",
+          "label": "工程车辆场景道具模型",
+          "direct": true
+        },
+        {
+          "url": "https://callmejj.artstation.com/projects/vJ1D9D",
+          "label": "18世纪印度洋渔船道具",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-12-4",
+      "role": "3D场景/道具",
+      "type": "模拟面试",
+      "title": "模块反复拼接有缝",
+      "minutes": 15,
+      "level": "进阶",
+      "pattern": "art",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/400051994562494464",
+          "label": "未注明 · 零散问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.sohu.com/a/905311568_121984121",
+          "label": "工程车辆场景道具模型",
+          "direct": true
+        },
+        {
+          "url": "https://callmejj.artstation.com/projects/vJ1D9D",
+          "label": "18世纪印度洋渔船道具",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-12-5",
+      "role": "3D场景/道具",
+      "type": "模拟Demo",
+      "title": "通风间模块化微型场景",
+      "minutes": 720,
+      "level": "进阶",
+      "pattern": "art",
+      "sources": [
+        {
+          "url": "https://www.sohu.com/a/905311568_121984121",
+          "label": "工程车辆场景道具模型",
+          "direct": true
+        },
+        {
+          "url": "https://callmejj.artstation.com/projects/vJ1D9D",
+          "label": "18世纪印度洋渔船道具",
+          "direct": true
+        },
+        {
+          "url": "https://bastianbrem.artstation.com/projects/D5B0L0",
+          "label": "从提供概念制作钟楼",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-13-1",
+      "role": "地编",
+      "type": "模拟笔试",
+      "title": "地貌施工与路线约束",
+      "minutes": 35,
+      "level": "基础",
+      "pattern": "levelart",
+      "sources": [
+        {
+          "url": "https://jonjo.artstation.com/projects/3o85aJ",
+          "label": "灰材质模块化多入口场景",
+          "direct": false
+        },
+        {
+          "url": "https://rustamzhukov.artstation.com/projects/bgAGWG",
+          "label": "UE5.6废弃小屋俯视微缩景观",
+          "direct": false
+        },
+        {
+          "url": "https://join.com/companies/techtivegames/16980724-environment-artist",
+          "label": "环境美术测试及二轮复盘",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-13-2",
+      "role": "地编",
+      "type": "模拟笔试",
+      "title": "植被与碰撞分层",
+      "minutes": 40,
+      "level": "进阶",
+      "pattern": "levelart",
+      "sources": [
+        {
+          "url": "https://jonjo.artstation.com/projects/3o85aJ",
+          "label": "灰材质模块化多入口场景",
+          "direct": false
+        },
+        {
+          "url": "https://rustamzhukov.artstation.com/projects/bgAGWG",
+          "label": "UE5.6废弃小屋俯视微缩景观",
+          "direct": false
+        },
+        {
+          "url": "https://join.com/companies/techtivegames/16980724-environment-artist",
+          "label": "环境美术测试及二轮复盘",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-13-3",
+      "role": "地编",
+      "type": "模拟面试",
+      "title": "美术摆完玩家卡住",
+      "minutes": 12,
+      "level": "基础",
+      "pattern": "levelart",
+      "sources": [
+        {
+          "url": "https://jonjo.artstation.com/projects/3o85aJ",
+          "label": "灰材质模块化多入口场景",
+          "direct": false
+        },
+        {
+          "url": "https://rustamzhukov.artstation.com/projects/bgAGWG",
+          "label": "UE5.6废弃小屋俯视微缩景观",
+          "direct": false
+        },
+        {
+          "url": "https://join.com/companies/techtivegames/16980724-environment-artist",
+          "label": "环境美术测试及二轮复盘",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-13-4",
+      "role": "地编",
+      "type": "模拟面试",
+      "title": "天气变化后主路不明显",
+      "minutes": 15,
+      "level": "进阶",
+      "pattern": "levelart",
+      "sources": [
+        {
+          "url": "https://jonjo.artstation.com/projects/3o85aJ",
+          "label": "灰材质模块化多入口场景",
+          "direct": false
+        },
+        {
+          "url": "https://rustamzhukov.artstation.com/projects/bgAGWG",
+          "label": "UE5.6废弃小屋俯视微缩景观",
+          "direct": false
+        },
+        {
+          "url": "https://join.com/companies/techtivegames/16980724-environment-artist",
+          "label": "环境美术测试及二轮复盘",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-13-5",
+      "role": "地编",
+      "type": "模拟Demo",
+      "title": "山脊探索路段环境落地",
+      "minutes": 480,
+      "level": "进阶",
+      "pattern": "levelart",
+      "sources": [
+        {
+          "url": "https://jonjo.artstation.com/projects/3o85aJ",
+          "label": "灰材质模块化多入口场景",
+          "direct": false
+        },
+        {
+          "url": "https://rustamzhukov.artstation.com/projects/bgAGWG",
+          "label": "UE5.6废弃小屋俯视微缩景观",
+          "direct": false
+        },
+        {
+          "url": "https://join.com/companies/techtivegames/16980724-environment-artist",
+          "label": "环境美术测试及二轮复盘",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-14-1",
+      "role": "灯光",
+      "type": "模拟笔试",
+      "title": "照明层次与读图",
+      "minutes": 30,
+      "level": "基础",
+      "pattern": "light",
+      "sources": [
+        {
+          "url": "https://jonjo.artstation.com/projects/3o85aJ",
+          "label": "灰材质模块化多入口场景",
+          "direct": false
+        },
+        {
+          "url": "https://rustamzhukov.artstation.com/projects/bgAGWG",
+          "label": "UE5.6废弃小屋俯视微缩景观",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-14-2",
+      "role": "灯光",
+      "type": "模拟笔试",
+      "title": "实时预算与闪烁",
+      "minutes": 40,
+      "level": "进阶",
+      "pattern": "light",
+      "sources": [
+        {
+          "url": "https://jonjo.artstation.com/projects/3o85aJ",
+          "label": "灰材质模块化多入口场景",
+          "direct": false
+        },
+        {
+          "url": "https://rustamzhukov.artstation.com/projects/bgAGWG",
+          "label": "UE5.6废弃小屋俯视微缩景观",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-14-3",
+      "role": "灯光",
+      "type": "模拟面试",
+      "title": "玩家暗区看不到危险",
+      "minutes": 12,
+      "level": "基础",
+      "pattern": "light",
+      "sources": [
+        {
+          "url": "https://jonjo.artstation.com/projects/3o85aJ",
+          "label": "灰材质模块化多入口场景",
+          "direct": false
+        },
+        {
+          "url": "https://rustamzhukov.artstation.com/projects/bgAGWG",
+          "label": "UE5.6废弃小屋俯视微缩景观",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-14-4",
+      "role": "灯光",
+      "type": "模拟面试",
+      "title": "自动曝光导致画面跳变",
+      "minutes": 15,
+      "level": "进阶",
+      "pattern": "light",
+      "sources": [
+        {
+          "url": "https://jonjo.artstation.com/projects/3o85aJ",
+          "label": "灰材质模块化多入口场景",
+          "direct": false
+        },
+        {
+          "url": "https://rustamzhukov.artstation.com/projects/bgAGWG",
+          "label": "UE5.6废弃小屋俯视微缩景观",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-14-5",
+      "role": "灯光",
+      "type": "模拟Demo",
+      "title": "同景双时段照明测试",
+      "minutes": 420,
+      "level": "进阶",
+      "pattern": "light",
+      "sources": [
+        {
+          "url": "https://jonjo.artstation.com/projects/3o85aJ",
+          "label": "灰材质模块化多入口场景",
+          "direct": false
+        },
+        {
+          "url": "https://rustamzhukov.artstation.com/projects/bgAGWG",
+          "label": "UE5.6废弃小屋俯视微缩景观",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-15-1",
+      "role": "绑定",
+      "type": "模拟笔试",
+      "title": "四足骨骼拓扑及控制器",
+      "minutes": 35,
+      "level": "基础",
+      "pattern": "rig",
+      "sources": [
+        {
+          "url": "https://static1.squarespace.com/static/61aa504aa8449a5f71338378/t/62606b688ec6d14c4af3c9ea/1650486122384/Art%2BTest_Rigging.pdf",
+          "label": "角色身体与面部骨骼绑定",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-15-2",
+      "role": "绑定",
+      "type": "模拟笔试",
+      "title": "IK/FK切换与变形测试",
+      "minutes": 40,
+      "level": "进阶",
+      "pattern": "rig",
+      "sources": [
+        {
+          "url": "https://static1.squarespace.com/static/61aa504aa8449a5f71338378/t/62606b688ec6d14c4af3c9ea/1650486122384/Art%2BTest_Rigging.pdf",
+          "label": "角色身体与面部骨骼绑定",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-15-3",
+      "role": "绑定",
+      "type": "模拟面试",
+      "title": "动画师要求一键复位",
+      "minutes": 12,
+      "level": "基础",
+      "pattern": "rig",
+      "sources": [
+        {
+          "url": "https://static1.squarespace.com/static/61aa504aa8449a5f71338378/t/62606b688ec6d14c4af3c9ea/1650486122384/Art%2BTest_Rigging.pdf",
+          "label": "角色身体与面部骨骼绑定",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-15-4",
+      "role": "绑定",
+      "type": "模拟面试",
+      "title": "导出后骨骼方向错",
+      "minutes": 15,
+      "level": "进阶",
+      "pattern": "rig",
+      "sources": [
+        {
+          "url": "https://static1.squarespace.com/static/61aa504aa8449a5f71338378/t/62606b688ec6d14c4af3c9ea/1650486122384/Art%2BTest_Rigging.pdf",
+          "label": "角色身体与面部骨骼绑定",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-15-5",
+      "role": "绑定",
+      "type": "模拟Demo",
+      "title": "四足助手可动画绑定",
+      "minutes": 600,
+      "level": "进阶",
+      "pattern": "rig",
+      "sources": [
+        {
+          "url": "https://static1.squarespace.com/static/61aa504aa8449a5f71338378/t/62606b688ec6d14c4af3c9ea/1650486122384/Art%2BTest_Rigging.pdf",
+          "label": "角色身体与面部骨骼绑定",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-16-1",
+      "role": "动画",
+      "type": "模拟笔试",
+      "title": "移动循环标帧",
+      "minutes": 30,
+      "level": "基础",
+      "pattern": "anim",
+      "sources": [
+        {
+          "url": "https://static1.squarespace.com/static/61aa504aa8449a5f71338378/t/61d5f3244f7ecc3ec083876a/1641411365659/Art-Test-Animation.pdf",
+          "label": "角色基础攻击、特殊攻击与循环移动",
+          "direct": true
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1aZ4y1c7hf/",
+          "label": "四天完成两项视频项目",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-16-2",
+      "role": "动画",
+      "type": "模拟笔试",
+      "title": "急停重心与姿态",
+      "minutes": 40,
+      "level": "进阶",
+      "pattern": "anim",
+      "sources": [
+        {
+          "url": "https://static1.squarespace.com/static/61aa504aa8449a5f71338378/t/61d5f3244f7ecc3ec083876a/1641411365659/Art-Test-Animation.pdf",
+          "label": "角色基础攻击、特殊攻击与循环移动",
+          "direct": true
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1aZ4y1c7hf/",
+          "label": "四天完成两项视频项目",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-16-3",
+      "role": "动画",
+      "type": "模拟面试",
+      "title": "动效好看但玩家按键感觉延迟",
+      "minutes": 12,
+      "level": "基础",
+      "pattern": "anim",
+      "sources": [
+        {
+          "url": "https://static1.squarespace.com/static/61aa504aa8449a5f71338378/t/61d5f3244f7ecc3ec083876a/1641411365659/Art-Test-Animation.pdf",
+          "label": "角色基础攻击、特殊攻击与循环移动",
+          "direct": true
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1aZ4y1c7hf/",
+          "label": "四天完成两项视频项目",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-16-4",
+      "role": "动画",
+      "type": "模拟面试",
+      "title": "两个动画在过渡时穿插",
+      "minutes": 15,
+      "level": "进阶",
+      "pattern": "anim",
+      "sources": [
+        {
+          "url": "https://static1.squarespace.com/static/61aa504aa8449a5f71338378/t/61d5f3244f7ecc3ec083876a/1641411365659/Art-Test-Animation.pdf",
+          "label": "角色基础攻击、特殊攻击与循环移动",
+          "direct": true
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1aZ4y1c7hf/",
+          "label": "四天完成两项视频项目",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-16-5",
+      "role": "动画",
+      "type": "模拟Demo",
+      "title": "机器人移动到急停交互套件",
+      "minutes": 600,
+      "level": "进阶",
+      "pattern": "anim",
+      "sources": [
+        {
+          "url": "https://static1.squarespace.com/static/61aa504aa8449a5f71338378/t/61d5f3244f7ecc3ec083876a/1641411365659/Art-Test-Animation.pdf",
+          "label": "角色基础攻击、特殊攻击与循环移动",
+          "direct": true
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1aZ4y1c7hf/",
+          "label": "四天完成两项视频项目",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-17-1",
+      "role": "特效",
+      "type": "模拟笔试",
+      "title": "预警与命中时序",
+      "minutes": 30,
+      "level": "基础",
+      "pattern": "vfx",
+      "sources": [
+        {
+          "url": "https://static1.squarespace.com/static/61aa504aa8449a5f71338378/t/61d5f69520773676f1d82ef1/1641412247522/Art-Test-VFX.pdf",
+          "label": "Unity Timeline场景的火焰、雪地轨迹和释放效果",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-17-2",
+      "role": "特效",
+      "type": "模拟笔试",
+      "title": "粒子透明叠加的成本",
+      "minutes": 40,
+      "level": "进阶",
+      "pattern": "vfx",
+      "sources": [
+        {
+          "url": "https://static1.squarespace.com/static/61aa504aa8449a5f71338378/t/61d5f69520773676f1d82ef1/1641412247522/Art-Test-VFX.pdf",
+          "label": "Unity Timeline场景的火焰、雪地轨迹和释放效果",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-17-3",
+      "role": "特效",
+      "type": "模拟面试",
+      "title": "特效太炫遮住关键动作",
+      "minutes": 12,
+      "level": "基础",
+      "pattern": "vfx",
+      "sources": [
+        {
+          "url": "https://static1.squarespace.com/static/61aa504aa8449a5f71338378/t/61d5f69520773676f1d82ef1/1641412247522/Art-Test-VFX.pdf",
+          "label": "Unity Timeline场景的火焰、雪地轨迹和释放效果",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-17-4",
+      "role": "特效",
+      "type": "模拟面试",
+      "title": "同一效果适配不同技能",
+      "minutes": 15,
+      "level": "进阶",
+      "pattern": "vfx",
+      "sources": [
+        {
+          "url": "https://static1.squarespace.com/static/61aa504aa8449a5f71338378/t/61d5f69520773676f1d82ef1/1641412247522/Art-Test-VFX.pdf",
+          "label": "Unity Timeline场景的火焰、雪地轨迹和释放效果",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-17-5",
+      "role": "特效",
+      "type": "模拟Demo",
+      "title": "双状态技能可读性实验",
+      "minutes": 480,
+      "level": "进阶",
+      "pattern": "vfx",
+      "sources": [
+        {
+          "url": "https://static1.squarespace.com/static/61aa504aa8449a5f71338378/t/61d5f69520773676f1d82ef1/1641412247522/Art-Test-VFX.pdf",
+          "label": "Unity Timeline场景的火焰、雪地轨迹和释放效果",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-18-1",
+      "role": "游戏UI/UX",
+      "type": "模拟笔试",
+      "title": "建造主流程与异常",
+      "minutes": 35,
+      "level": "基础",
+      "pattern": "ui",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/384108779015598080",
+          "label": "实作笔试 / 一面 / 二面 · 多轮含部分公开回答",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/62d459422641451294a62c87e39acc1f",
+          "label": "一轮 / 二轮（各约40分钟） · 公开轮次回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/creation/subject/b674632902ad42478152266a6bac5b4c",
+          "label": "一面 · 轮次问题回顾",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-18-2",
+      "role": "游戏UI/UX",
+      "type": "模拟笔试",
+      "title": "界面信息优先级和适配",
+      "minutes": 40,
+      "level": "进阶",
+      "pattern": "ui",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/384108779015598080",
+          "label": "实作笔试 / 一面 / 二面 · 多轮含部分公开回答",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/62d459422641451294a62c87e39acc1f",
+          "label": "一轮 / 二轮（各约40分钟） · 公开轮次回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/creation/subject/b674632902ad42478152266a6bac5b4c",
+          "label": "一面 · 轮次问题回顾",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-18-3",
+      "role": "游戏UI/UX",
+      "type": "模拟面试",
+      "title": "用户找不到下一步",
+      "minutes": 12,
+      "level": "基础",
+      "pattern": "ui",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/384108779015598080",
+          "label": "实作笔试 / 一面 / 二面 · 多轮含部分公开回答",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/62d459422641451294a62c87e39acc1f",
+          "label": "一轮 / 二轮（各约40分钟） · 公开轮次回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/creation/subject/b674632902ad42478152266a6bac5b4c",
+          "label": "一面 · 轮次问题回顾",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-18-4",
+      "role": "游戏UI/UX",
+      "type": "模拟面试",
+      "title": "交互设计如何交给客户端",
+      "minutes": 15,
+      "level": "进阶",
+      "pattern": "ui",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/384108779015598080",
+          "label": "实作笔试 / 一面 / 二面 · 多轮含部分公开回答",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/62d459422641451294a62c87e39acc1f",
+          "label": "一轮 / 二轮（各约40分钟） · 公开轮次回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/creation/subject/b674632902ad42478152266a6bac5b4c",
+          "label": "一面 · 轮次问题回顾",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-18-5",
+      "role": "游戏UI/UX",
+      "type": "模拟Demo",
+      "title": "蓝图建造交互原型",
+      "minutes": 420,
+      "level": "进阶",
+      "pattern": "ui",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/384108779015598080",
+          "label": "游戏模块主交互流程",
+          "direct": true
+        },
+        {
+          "url": "https://www.reddit.com/r/gamedev/comments/nzmopo/i_just_had_an_interview_with_naughty_dog_and_i/",
+          "label": "重新设计两个既有界面",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/62d459422641451294a62c87e39acc1f",
+          "label": "一轮 / 二轮（各约40分钟） · 公开轮次回顾",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-19-1",
+      "role": "技术美术",
+      "type": "模拟笔试",
+      "title": "顶点风动与材质参数",
+      "minutes": 35,
+      "level": "基础",
+      "pattern": "vfx",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/5b19b77ce349438c9759edb91413cdf2",
+          "label": "技术面 → HR · 多轮问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://static1.squarespace.com/static/61aa504aa8449a5f71338378/t/61d5f69520773676f1d82ef1/1641412247522/Art-Test-VFX.pdf",
+          "label": "Unity Timeline场景的火焰、雪地轨迹和释放效果",
+          "direct": false
+        },
+        {
+          "url": "https://static1.squarespace.com/static/61aa504aa8449a5f71338378/t/62606b688ec6d14c4af3c9ea/1650486122384/Art%2BTest_Rigging.pdf",
+          "label": "角色身体与面部骨骼绑定",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-19-2",
+      "role": "技术美术",
+      "type": "模拟笔试",
+      "title": "资源检查与导入自动化",
+      "minutes": 45,
+      "level": "进阶",
+      "pattern": "vfx",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/5b19b77ce349438c9759edb91413cdf2",
+          "label": "技术面 → HR · 多轮问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://static1.squarespace.com/static/61aa504aa8449a5f71338378/t/61d5f69520773676f1d82ef1/1641412247522/Art-Test-VFX.pdf",
+          "label": "Unity Timeline场景的火焰、雪地轨迹和释放效果",
+          "direct": false
+        },
+        {
+          "url": "https://static1.squarespace.com/static/61aa504aa8449a5f71338378/t/62606b688ec6d14c4af3c9ea/1650486122384/Art%2BTest_Rigging.pdf",
+          "label": "角色身体与面部骨骼绑定",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-19-3",
+      "role": "技术美术",
+      "type": "模拟面试",
+      "title": "性能与视觉团队分歧",
+      "minutes": 12,
+      "level": "基础",
+      "pattern": "vfx",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/5b19b77ce349438c9759edb91413cdf2",
+          "label": "技术面 → HR · 多轮问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://static1.squarespace.com/static/61aa504aa8449a5f71338378/t/61d5f69520773676f1d82ef1/1641412247522/Art-Test-VFX.pdf",
+          "label": "Unity Timeline场景的火焰、雪地轨迹和释放效果",
+          "direct": false
+        },
+        {
+          "url": "https://static1.squarespace.com/static/61aa504aa8449a5f71338378/t/62606b688ec6d14c4af3c9ea/1650486122384/Art%2BTest_Rigging.pdf",
+          "label": "角色身体与面部骨骼绑定",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-19-4",
+      "role": "技术美术",
+      "type": "模拟面试",
+      "title": "三引擎资产迁移材质不一致",
+      "minutes": 15,
+      "level": "进阶",
+      "pattern": "vfx",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/5b19b77ce349438c9759edb91413cdf2",
+          "label": "技术面 → HR · 多轮问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://static1.squarespace.com/static/61aa504aa8449a5f71338378/t/61d5f69520773676f1d82ef1/1641412247522/Art-Test-VFX.pdf",
+          "label": "Unity Timeline场景的火焰、雪地轨迹和释放效果",
+          "direct": false
+        },
+        {
+          "url": "https://static1.squarespace.com/static/61aa504aa8449a5f71338378/t/62606b688ec6d14c4af3c9ea/1650486122384/Art%2BTest_Rigging.pdf",
+          "label": "角色身体与面部骨骼绑定",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-19-5",
+      "role": "技术美术",
+      "type": "模拟Demo",
+      "title": "风动Shader与资产检查工具",
+      "minutes": 480,
+      "level": "进阶",
+      "pattern": "vfx",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/5b19b77ce349438c9759edb91413cdf2",
+          "label": "技术面 → HR · 多轮问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://static1.squarespace.com/static/61aa504aa8449a5f71338378/t/61d5f69520773676f1d82ef1/1641412247522/Art-Test-VFX.pdf",
+          "label": "Unity Timeline场景的火焰、雪地轨迹和释放效果",
+          "direct": false
+        },
+        {
+          "url": "https://static1.squarespace.com/static/61aa504aa8449a5f71338378/t/62606b688ec6d14c4af3c9ea/1650486122384/Art%2BTest_Rigging.pdf",
+          "label": "角色身体与面部骨骼绑定",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-20-1",
+      "role": "客户端开发",
+      "type": "模拟笔试",
+      "title": "帧率无关移动及边界",
+      "minutes": 35,
+      "level": "基础",
+      "pattern": "client",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/399573120045129728",
+          "label": "三面（30分钟） · 单轮含部分公开回答",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/b594f3765fc0426d8e0f360d7a7073db",
+          "label": "交叉一二面 → 交叉三四面 · 多轮流程记录",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/creation/subject/86812b1988ca4691802bc8eb2a32e863",
+          "label": "一面 / 笔试 · 轮次问题回顾",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-20-2",
+      "role": "客户端开发",
+      "type": "模拟笔试",
+      "title": "对象池与事件生命周期",
+      "minutes": 45,
+      "level": "进阶",
+      "pattern": "client",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/399573120045129728",
+          "label": "三面（30分钟） · 单轮含部分公开回答",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/b594f3765fc0426d8e0f360d7a7073db",
+          "label": "交叉一二面 → 交叉三四面 · 多轮流程记录",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/creation/subject/86812b1988ca4691802bc8eb2a32e863",
+          "label": "一面 / 笔试 · 轮次问题回顾",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-20-3",
+      "role": "客户端开发",
+      "type": "模拟面试",
+      "title": "同一球偶尔计分两次",
+      "minutes": 12,
+      "level": "基础",
+      "pattern": "client",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/399573120045129728",
+          "label": "三面（30分钟） · 单轮含部分公开回答",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/b594f3765fc0426d8e0f360d7a7073db",
+          "label": "交叉一二面 → 交叉三四面 · 多轮流程记录",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/creation/subject/86812b1988ca4691802bc8eb2a32e863",
+          "label": "一面 / 笔试 · 轮次问题回顾",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-20-4",
+      "role": "客户端开发",
+      "type": "模拟面试",
+      "title": "联网输入延迟选择",
+      "minutes": 15,
+      "level": "进阶",
+      "pattern": "client",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/399573120045129728",
+          "label": "三面（30分钟） · 单轮含部分公开回答",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/b594f3765fc0426d8e0f360d7a7073db",
+          "label": "交叉一二面 → 交叉三四面 · 多轮流程记录",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/creation/subject/86812b1988ca4691802bc8eb2a32e863",
+          "label": "一面 / 笔试 · 轮次问题回顾",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-20-5",
+      "role": "客户端开发",
+      "type": "模拟Demo",
+      "title": "磁轨回收可玩程序测试",
+      "minutes": 480,
+      "level": "进阶",
+      "pattern": "client",
+      "sources": [
+        {
+          "url": "https://github.com/nkozhevn/Unity-turn-based-test-project",
+          "label": "回合制队伍战斗的Unity实现",
+          "direct": true
+        },
+        {
+          "url": "https://www.reddit.com/r/Unity3D/comments/zkw07m",
+          "label": "时间限制下的配送玩法原型",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/399573120045129728",
+          "label": "三面（30分钟） · 单轮含部分公开回答",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-21-1",
+      "role": "服务端开发",
+      "type": "模拟笔试",
+      "title": "交易幂等与原子性",
+      "minutes": 40,
+      "level": "基础",
+      "pattern": "client",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/623129671823007744",
+          "label": "一面（50分钟） · 单轮含部分公开回答",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353158736682360832",
+          "label": "一面 / 二面 · 多轮问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353156331521646592",
+          "label": "笔试 / 一面 / 二面 · 多轮问题回顾",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-21-2",
+      "role": "服务端开发",
+      "type": "模拟笔试",
+      "title": "房间并发与断线恢复",
+      "minutes": 45,
+      "level": "进阶",
+      "pattern": "client",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/623129671823007744",
+          "label": "一面（50分钟） · 单轮含部分公开回答",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353158736682360832",
+          "label": "一面 / 二面 · 多轮问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353156331521646592",
+          "label": "笔试 / 一面 / 二面 · 多轮问题回顾",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-21-3",
+      "role": "服务端开发",
+      "type": "模拟面试",
+      "title": "负载突然增加导致超时",
+      "minutes": 12,
+      "level": "基础",
+      "pattern": "client",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/623129671823007744",
+          "label": "一面（50分钟） · 单轮含部分公开回答",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353158736682360832",
+          "label": "一面 / 二面 · 多轮问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353156331521646592",
+          "label": "笔试 / 一面 / 二面 · 多轮问题回顾",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-21-4",
+      "role": "服务端开发",
+      "type": "模拟面试",
+      "title": "两个服务的数据不一致",
+      "minutes": 15,
+      "level": "进阶",
+      "pattern": "client",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/623129671823007744",
+          "label": "一面（50分钟） · 单轮含部分公开回答",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353158736682360832",
+          "label": "一面 / 二面 · 多轮问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353156331521646592",
+          "label": "笔试 / 一面 / 二面 · 多轮问题回顾",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-21-5",
+      "role": "服务端开发",
+      "type": "模拟Demo",
+      "title": "小型集市与队伍服务",
+      "minutes": 600,
+      "level": "进阶",
+      "pattern": "client",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/623129671823007744",
+          "label": "一面（50分钟） · 单轮含部分公开回答",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353158736682360832",
+          "label": "一面 / 二面 · 多轮问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353156331521646592",
+          "label": "笔试 / 一面 / 二面 · 多轮问题回顾",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-22-1",
+      "role": "引擎/工具开发",
+      "type": "模拟笔试",
+      "title": "帧预算与瓶颈识别",
+      "minutes": 35,
+      "level": "基础",
+      "pattern": "tech",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/353158736682360832",
+          "label": "一面 / 二面 · 多轮问题回顾",
+          "direct": false
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353156331521646592",
+          "label": "笔试 / 一面 / 二面 · 多轮问题回顾",
+          "direct": false
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353156544126722048",
+          "label": "一面 / 二面 · 多轮含部分公开回答",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-22-2",
+      "role": "引擎/工具开发",
+      "type": "模拟笔试",
+      "title": "依赖图与增量导入",
+      "minutes": 45,
+      "level": "进阶",
+      "pattern": "tech",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/353158736682360832",
+          "label": "一面 / 二面 · 多轮问题回顾",
+          "direct": false
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353156331521646592",
+          "label": "笔试 / 一面 / 二面 · 多轮问题回顾",
+          "direct": false
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353156544126722048",
+          "label": "一面 / 二面 · 多轮含部分公开回答",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-22-3",
+      "role": "引擎/工具开发",
+      "type": "模拟面试",
+      "title": "编辑器工具打断制作流程",
+      "minutes": 12,
+      "level": "基础",
+      "pattern": "tech",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/353158736682360832",
+          "label": "一面 / 二面 · 多轮问题回顾",
+          "direct": false
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353156331521646592",
+          "label": "笔试 / 一面 / 二面 · 多轮问题回顾",
+          "direct": false
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353156544126722048",
+          "label": "一面 / 二面 · 多轮含部分公开回答",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-22-4",
+      "role": "引擎/工具开发",
+      "type": "模拟面试",
+      "title": "跨平台运行时崩溃",
+      "minutes": 15,
+      "level": "进阶",
+      "pattern": "tech",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/353158736682360832",
+          "label": "一面 / 二面 · 多轮问题回顾",
+          "direct": false
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353156331521646592",
+          "label": "笔试 / 一面 / 二面 · 多轮问题回顾",
+          "direct": false
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353156544126722048",
+          "label": "一面 / 二面 · 多轮含部分公开回答",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-22-5",
+      "role": "引擎/工具开发",
+      "type": "模拟Demo",
+      "title": "资源依赖检查器与增量缓存",
+      "minutes": 600,
+      "level": "进阶",
+      "pattern": "tech",
+      "sources": [
+        {
+          "url": "https://www.ballardgames.com/tales/hiring-dev-2025/",
+          "label": "Unity立方体与外部HTTP颜色服务",
+          "direct": false
+        },
+        {
+          "url": "https://github.com/castbox/unity_interview_test",
+          "label": "Unity工程测试仓库规范",
+          "direct": false
+        },
+        {
+          "url": "https://www.reddit.com/r/gamedev/comments/xbcvvt/my_first_interviewing_experience_for_aaa_gameplay/",
+          "label": "有限网格细胞规则模拟",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-23-1",
+      "role": "QA测试",
+      "type": "模拟笔试",
+      "title": "组队与邀请测试矩阵",
+      "minutes": 35,
+      "level": "基础",
+      "pattern": "qa",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/946837495214338048",
+          "label": "一面 / 二面 · 多轮问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/db52deaef7764e9b822d119d02943740",
+          "label": "一面（约45分钟） · 单轮问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/e40d259eaa20423f9c4aed4ca58e10db",
+          "label": "二面 · 单轮含部分公开回答",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-23-2",
+      "role": "QA测试",
+      "type": "模拟笔试",
+      "title": "结算异常与数据核对",
+      "minutes": 40,
+      "level": "进阶",
+      "pattern": "qa",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/946837495214338048",
+          "label": "一面 / 二面 · 多轮问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/db52deaef7764e9b822d119d02943740",
+          "label": "一面（约45分钟） · 单轮问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/e40d259eaa20423f9c4aed4ca58e10db",
+          "label": "二面 · 单轮含部分公开回答",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-23-3",
+      "role": "QA测试",
+      "type": "模拟面试",
+      "title": "只有低端机发生崩溃",
+      "minutes": 12,
+      "level": "基础",
+      "pattern": "qa",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/946837495214338048",
+          "label": "一面 / 二面 · 多轮问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/db52deaef7764e9b822d119d02943740",
+          "label": "一面（约45分钟） · 单轮问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/e40d259eaa20423f9c4aed4ca58e10db",
+          "label": "二面 · 单轮含部分公开回答",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-23-4",
+      "role": "QA测试",
+      "type": "模拟面试",
+      "title": "上线前剩4小时",
+      "minutes": 15,
+      "level": "进阶",
+      "pattern": "qa",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/946837495214338048",
+          "label": "一面 / 二面 · 多轮问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/db52deaef7764e9b822d119d02943740",
+          "label": "一面（约45分钟） · 单轮问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/e40d259eaa20423f9c4aed4ca58e10db",
+          "label": "二面 · 单轮含部分公开回答",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-23-5",
+      "role": "QA测试",
+      "type": "模拟Demo",
+      "title": "远征功能QA交付包",
+      "minutes": 360,
+      "level": "进阶",
+      "pattern": "qa",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/946837495214338048",
+          "label": "一面 / 二面 · 多轮问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/db52deaef7764e9b822d119d02943740",
+          "label": "一面（约45分钟） · 单轮问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/e40d259eaa20423f9c4aed4ca58e10db",
+          "label": "二面 · 单轮含部分公开回答",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-24-1",
+      "role": "游戏音频",
+      "type": "模拟笔试",
+      "title": "声音事件与音量层级",
+      "minutes": 30,
+      "level": "基础",
+      "pattern": "audio",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/2476786267394b0ca0f037dfcbaa317c",
+          "label": "未注明 · 零散问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.case.org/system/files/media/file/WmagS21.pdf#page=15",
+          "label": "为26秒游戏片段进行音效设计",
+          "direct": true
+        },
+        {
+          "url": "https://www.vicioussound.com/careers",
+          "label": "游戏音响作品集和可能的声音测试",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-24-2",
+      "role": "游戏音频",
+      "type": "模拟笔试",
+      "title": "三种状态的循环/过渡",
+      "minutes": 40,
+      "level": "进阶",
+      "pattern": "audio",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/2476786267394b0ca0f037dfcbaa317c",
+          "label": "未注明 · 零散问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.case.org/system/files/media/file/WmagS21.pdf#page=15",
+          "label": "为26秒游戏片段进行音效设计",
+          "direct": true
+        },
+        {
+          "url": "https://www.vicioussound.com/careers",
+          "label": "游戏音响作品集和可能的声音测试",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-24-3",
+      "role": "游戏音频",
+      "type": "模拟面试",
+      "title": "玩家听不到交互提示",
+      "minutes": 12,
+      "level": "基础",
+      "pattern": "audio",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/2476786267394b0ca0f037dfcbaa317c",
+          "label": "未注明 · 零散问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.case.org/system/files/media/file/WmagS21.pdf#page=15",
+          "label": "为26秒游戏片段进行音效设计",
+          "direct": true
+        },
+        {
+          "url": "https://www.vicioussound.com/careers",
+          "label": "游戏音响作品集和可能的声音测试",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-24-4",
+      "role": "游戏音频",
+      "type": "模拟面试",
+      "title": "音效预算与程序协作",
+      "minutes": 15,
+      "level": "进阶",
+      "pattern": "audio",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/2476786267394b0ca0f037dfcbaa317c",
+          "label": "未注明 · 零散问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.case.org/system/files/media/file/WmagS21.pdf#page=15",
+          "label": "为26秒游戏片段进行音效设计",
+          "direct": true
+        },
+        {
+          "url": "https://www.vicioussound.com/careers",
+          "label": "游戏音响作品集和可能的声音测试",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-24-5",
+      "role": "游戏音频",
+      "type": "模拟Demo",
+      "title": "30秒检修镜头与交互音频",
+      "minutes": 480,
+      "level": "进阶",
+      "pattern": "audio",
+      "sources": [
+        {
+          "url": "https://www.case.org/system/files/media/file/WmagS21.pdf#page=15",
+          "label": "为26秒游戏片段进行音效设计",
+          "direct": true
+        },
+        {
+          "url": "https://www.vicioussound.com/careers",
+          "label": "游戏音响作品集和可能的声音测试",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/feed/main/detail/2476786267394b0ca0f037dfcbaa317c",
+          "label": "未注明 · 零散问题回顾",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-25-1",
+      "role": "CG/过场动画",
+      "type": "模拟笔试",
+      "title": "镜头拆解与信息顺序",
+      "minutes": 30,
+      "level": "基础",
+      "pattern": "anim",
+      "sources": [
+        {
+          "url": "https://static1.squarespace.com/static/61aa504aa8449a5f71338378/t/61d5f3244f7ecc3ec083876a/1641411365659/Art-Test-Animation.pdf",
+          "label": "角色基础攻击、特殊攻击与循环移动",
+          "direct": false
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1aZ4y1c7hf/",
+          "label": "四天完成两项视频项目",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-25-2",
+      "role": "CG/过场动画",
+      "type": "模拟笔试",
+      "title": "过场与可玩状态交接",
+      "minutes": 40,
+      "level": "进阶",
+      "pattern": "anim",
+      "sources": [
+        {
+          "url": "https://static1.squarespace.com/static/61aa504aa8449a5f71338378/t/61d5f3244f7ecc3ec083876a/1641411365659/Art-Test-Animation.pdf",
+          "label": "角色基础攻击、特殊攻击与循环移动",
+          "direct": false
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1aZ4y1c7hf/",
+          "label": "四天完成两项视频项目",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-25-3",
+      "role": "CG/过场动画",
+      "type": "模拟面试",
+      "title": "剪辑节奏让玩家看不懂结果",
+      "minutes": 12,
+      "level": "基础",
+      "pattern": "anim",
+      "sources": [
+        {
+          "url": "https://static1.squarespace.com/static/61aa504aa8449a5f71338378/t/61d5f3244f7ecc3ec083876a/1641411365659/Art-Test-Animation.pdf",
+          "label": "角色基础攻击、特殊攻击与循环移动",
+          "direct": false
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1aZ4y1c7hf/",
+          "label": "四天完成两项视频项目",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-25-4",
+      "role": "CG/过场动画",
+      "type": "模拟面试",
+      "title": "资产交付晚三天",
+      "minutes": 15,
+      "level": "进阶",
+      "pattern": "anim",
+      "sources": [
+        {
+          "url": "https://static1.squarespace.com/static/61aa504aa8449a5f71338378/t/61d5f3244f7ecc3ec083876a/1641411365659/Art-Test-Animation.pdf",
+          "label": "角色基础攻击、特殊攻击与循环移动",
+          "direct": false
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1aZ4y1c7hf/",
+          "label": "四天完成两项视频项目",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-25-5",
+      "role": "CG/过场动画",
+      "type": "模拟Demo",
+      "title": "20–30秒原创维修过场",
+      "minutes": 600,
+      "level": "进阶",
+      "pattern": "anim",
+      "sources": [
+        {
+          "url": "https://static1.squarespace.com/static/61aa504aa8449a5f71338378/t/61d5f3244f7ecc3ec083876a/1641411365659/Art-Test-Animation.pdf",
+          "label": "角色基础攻击、特殊攻击与循环移动",
+          "direct": false
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1aZ4y1c7hf/",
+          "label": "四天完成两项视频项目",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-26-1",
+      "role": "游戏数据分析",
+      "type": "模拟笔试",
+      "title": "留存口径与样例计算",
+      "minutes": 35,
+      "level": "基础",
+      "pattern": "data",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/760581447672475648",
+          "label": "一面（47分钟） · 单轮含部分公开回答",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353154781541769216",
+          "label": "技术一面 · 轮次问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.sohu.com/a/470870334_121140073",
+          "label": "初面 / 二面 / 总监面 / HR面 · 多轮问题回顾",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-26-2",
+      "role": "游戏数据分析",
+      "type": "模拟笔试",
+      "title": "漏斗与分层偏差",
+      "minutes": 45,
+      "level": "进阶",
+      "pattern": "data",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/760581447672475648",
+          "label": "一面（47分钟） · 单轮含部分公开回答",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353154781541769216",
+          "label": "技术一面 · 轮次问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.sohu.com/a/470870334_121140073",
+          "label": "初面 / 二面 / 总监面 / HR面 · 多轮问题回顾",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-26-3",
+      "role": "游戏数据分析",
+      "type": "模拟面试",
+      "title": "版本上线后D3留存下降",
+      "minutes": 15,
+      "level": "进阶",
+      "pattern": "data",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/760581447672475648",
+          "label": "一面（47分钟） · 单轮含部分公开回答",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353154781541769216",
+          "label": "技术一面 · 轮次问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.sohu.com/a/470870334_121140073",
+          "label": "初面 / 二面 / 总监面 / HR面 · 多轮问题回顾",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-26-4",
+      "role": "游戏数据分析",
+      "type": "模拟面试",
+      "title": "活动实验出现相反指标",
+      "minutes": 12,
+      "level": "基础",
+      "pattern": "data",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/760581447672475648",
+          "label": "一面（47分钟） · 单轮含部分公开回答",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353154781541769216",
+          "label": "技术一面 · 轮次问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.sohu.com/a/470870334_121140073",
+          "label": "初面 / 二面 / 总监面 / HR面 · 多轮问题回顾",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-26-5",
+      "role": "游戏数据分析",
+      "type": "模拟Demo",
+      "title": "活动质量诊断小项目",
+      "minutes": 420,
+      "level": "进阶",
+      "pattern": "data",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/760581447672475648",
+          "label": "一面（47分钟） · 单轮含部分公开回答",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353154781541769216",
+          "label": "技术一面 · 轮次问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353159324019138560",
+          "label": "游戏品类与新手体验用研方案",
+          "direct": false
+        }
+      ]
+    },
+    {
+      "id": "m32-27-1",
+      "role": "运营/发行",
+      "type": "模拟笔试",
+      "title": "运营漏斗预算计算",
+      "minutes": 35,
+      "level": "基础",
+      "pattern": "ops",
+      "sources": [
+        {
+          "url": "https://www.sohu.com/a/470870334_121140073",
+          "label": "初面 / 二面 / 总监面 / HR面 · 多轮问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353159149729030144",
+          "label": "一面 → 二面 → 三面 · 多轮流程记录",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/941411624550780928",
+          "label": "一面 · 轮次问题回顾",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-27-2",
+      "role": "运营/发行",
+      "type": "模拟笔试",
+      "title": "七日活动日历与补偿",
+      "minutes": 40,
+      "level": "进阶",
+      "pattern": "ops",
+      "sources": [
+        {
+          "url": "https://www.sohu.com/a/470870334_121140073",
+          "label": "初面 / 二面 / 总监面 / HR面 · 多轮问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353159149729030144",
+          "label": "一面 → 二面 → 三面 · 多轮流程记录",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/941411624550780928",
+          "label": "一面 · 轮次问题回顾",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-27-3",
+      "role": "运营/发行",
+      "type": "模拟面试",
+      "title": "新增增加但留存下降",
+      "minutes": 12,
+      "level": "基础",
+      "pattern": "ops",
+      "sources": [
+        {
+          "url": "https://www.sohu.com/a/470870334_121140073",
+          "label": "初面 / 二面 / 总监面 / HR面 · 多轮问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353159149729030144",
+          "label": "一面 → 二面 → 三面 · 多轮流程记录",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/941411624550780928",
+          "label": "一面 · 轮次问题回顾",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-27-4",
+      "role": "运营/发行",
+      "type": "模拟面试",
+      "title": "玩家集中批评新活动",
+      "minutes": 15,
+      "level": "进阶",
+      "pattern": "ops",
+      "sources": [
+        {
+          "url": "https://www.sohu.com/a/470870334_121140073",
+          "label": "初面 / 二面 / 总监面 / HR面 · 多轮问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353159149729030144",
+          "label": "一面 → 二面 → 三面 · 多轮流程记录",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/941411624550780928",
+          "label": "一面 · 轮次问题回顾",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-27-5",
+      "role": "运营/发行",
+      "type": "模拟Demo",
+      "title": "7日活动发行与运营复盘",
+      "minutes": 420,
+      "level": "进阶",
+      "pattern": "ops",
+      "sources": [
+        {
+          "url": "https://www.sohu.com/a/470870334_121140073",
+          "label": "初面 / 二面 / 总监面 / HR面 · 多轮问题回顾",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/353159149729030144",
+          "label": "一面 → 二面 → 三面 · 多轮流程记录",
+          "direct": true
+        },
+        {
+          "url": "https://www.nowcoder.com/discuss/941411624550780928",
+          "label": "一面 · 轮次问题回顾",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-28-1",
+      "role": "项目管理",
+      "type": "模拟笔试",
+      "title": "依赖与关键路径",
+      "minutes": 35,
+      "level": "基础",
+      "pattern": "pm",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/353157172500570112",
+          "label": "一面 / 二面 / 三面 · 多轮问题回顾",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-28-2",
+      "role": "项目管理",
+      "type": "模拟笔试",
+      "title": "两周容量与范围变更",
+      "minutes": 45,
+      "level": "进阶",
+      "pattern": "pm",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/353157172500570112",
+          "label": "一面 / 二面 / 三面 · 多轮问题回顾",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-28-3",
+      "role": "项目管理",
+      "type": "模拟面试",
+      "title": "新团队第一天该做什么",
+      "minutes": 12,
+      "level": "基础",
+      "pattern": "pm",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/353157172500570112",
+          "label": "一面 / 二面 / 三面 · 多轮问题回顾",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-28-4",
+      "role": "项目管理",
+      "type": "模拟面试",
+      "title": "面临发布与阻断缺陷",
+      "minutes": 15,
+      "level": "进阶",
+      "pattern": "pm",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/353157172500570112",
+          "label": "一面 / 二面 / 三面 · 多轮问题回顾",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "m32-28-5",
+      "role": "项目管理",
+      "type": "模拟Demo",
+      "title": "两周垂直切片制作管理包",
+      "minutes": 420,
+      "level": "进阶",
+      "pattern": "pm",
+      "sources": [
+        {
+          "url": "https://www.nowcoder.com/discuss/353157172500570112",
+          "label": "一面 / 二面 / 三面 · 多轮问题回顾",
+          "direct": true
+        }
+      ]
+    }
+  ]
+}

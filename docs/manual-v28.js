@@ -35,7 +35,7 @@ const manualTopics28=[
  {id:'career',title:'准备作品集、笔试面试与投递',intro:'快毕业或准备找实习时，把课程产出整理成能让招聘方看明白的作品，不只是展示最终效果。',steps:[
   ['对照目标岗位的JD','把招聘中反复出现的职责、技能和作品要求，与你已有的项目逐项对照。缺少实际经验的部分，用有明确目标的小项目补上。','#jd','招聘JD'],
   ['整理作品集','每个作品尽量说明做了什么、自己负责什么、如何制作、发现了什么问题以及怎样修改。展示必要源文件和可核验结果，遵守团队、版权与保密要求。','#cra','CRA及作品集建议'],
-  ['做笔试面试和Demo','在求职真题按岗位、公司、题型、年份月份、春秋招筛选，先看多轮流程和公开问答摘要，再做同类零散题。面试事件日期与发帖日期分开，未注明时不猜测。真实Demo与实作题独立列出，完整公司命题优先。全部原创模拟笔试、面试和Demo在原创模拟题库中按题型筛选；先限时作答，再用自己的作品说明设计或技术方案。','#interview','求职真题与模拟考核'],
+  ['做笔试面试和Demo','在求职真题按岗位、公司、题型、年份月份、春秋招筛选，先看多轮流程和公开问答摘要，再做同类零散题。面试事件日期与发帖日期分开，未注明时不猜测。真实Demo与实作题独立列出，完整公司命题优先。在原创模拟题库按岗位进入一套完整训练：两道具体笔试、两轮情境面试、一个原创实作。按建议用时和题目条件独立完成，之后展开参考思路、交付验收、真实考核方式与自评标准。计时、完成状态及自评分可自行操作；评分和完成标记保存在当前浏览器。','#interview','求职真题与模拟考核'],
   ['重新评估','学完一个阶段后回CRA重新评分。对比自己之前的作品和现在能独立完成的任务，调整下一阶段的学习安排。网站不提供录用概率或企业定级。','#cra','就业准备度评估']
  ]},
  {id:'records',title:'保存学习记录与作品',intro:'网站无需创建账号。你做的自评、互动教材笔记、部分参数和学习标记主要保存在当前浏览器；不是云端学习档案。',steps:[
@@ -47,6 +47,7 @@ const manualTopics28=[
 function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['classroom','互动教室']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="manual-home-actions"><a class="btn" href="#manual/start">第一次使用：查看手册 ↗</a><a class="btn btn-secondary" href="#courses">进入课程中心</a></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
 function manualVersions28(){
  let extra=[
+  ['V32','2026-12-06','补充真实笔面试与招聘实作资料，标记考生回忆、公司署名公开命题和仅有流程线索；归纳各岗位考核方式，重做28个岗位的原创模拟训练，含笔试、情境面试、实作、验收、计时和本地自评。',[['本轮求职考核调研与模拟题库归档','reports/question-research-v32-2026-12-06.json']]],
   ['V31','2026-12-06','招聘来源归并为第三方招聘平台和企业官网，扩大企业目录及岗位检索；CRA V3按目标、能力分数生成学习计划；真实Demo与实作题独立归档，全部原创笔试、面试、Demo归入原创模拟题库。',[['企业调研归档','reports/jd-employers-v31-2026-12-06.json'],['Demo调研归档','reports/demo-v31-2026-12-06.json'],['CRA评分与验收','reports/cra-v31-2026-12-06.json']]],
   ['V30','2026-12-06','互动教室统一分类、全站研发术语词典右侧抽屉、课程图例归档、推荐游戏案例与公开笔面试证据更新。',[['游戏案例归档','reports/game-case-v30-2026-12-06.json'],['网站验收归档','reports/site-v30-2026-12-06.json']]],
   ['V29','2026-12-06','1688个课时的标题概念、课堂操作与验收重整，加入书籍与研发资料脚注、文档预览及可编辑文件、跨岗流程图。',[['课程审校归档','reports/course-editorial-v29-2026-12-06.json']]],
