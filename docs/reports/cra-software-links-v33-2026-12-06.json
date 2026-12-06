@@ -1,0 +1,296 @@
+{
+  "date": "2026-12-06",
+  "purpose": "逐岗位、逐级别、逐软件功能关联具体课程与三引擎手册；延伸关联不冒充专门教程。",
+  "roles": [
+    {
+      "role": "系统策划",
+      "items": 6,
+      "features": 10,
+      "lessons": 19,
+      "manuals": 3,
+      "related": 4
+    },
+    {
+      "role": "数值策划",
+      "items": 5,
+      "features": 8,
+      "lessons": 16,
+      "manuals": 0,
+      "related": 0
+    },
+    {
+      "role": "战斗策划",
+      "items": 4,
+      "features": 12,
+      "lessons": 20,
+      "manuals": 14,
+      "related": 1
+    },
+    {
+      "role": "关卡策划",
+      "items": 4,
+      "features": 10,
+      "lessons": 18,
+      "manuals": 11,
+      "related": 2
+    },
+    {
+      "role": "玩法策划",
+      "items": 4,
+      "features": 7,
+      "lessons": 16,
+      "manuals": 7,
+      "related": 2
+    },
+    {
+      "role": "任务策划",
+      "items": 5,
+      "features": 8,
+      "lessons": 16,
+      "manuals": 7,
+      "related": 1
+    },
+    {
+      "role": "剧情/文案策划",
+      "items": 5,
+      "features": 9,
+      "lessons": 18,
+      "manuals": 4,
+      "related": 2
+    },
+    {
+      "role": "技术策划",
+      "items": 5,
+      "features": 10,
+      "lessons": 19,
+      "manuals": 11,
+      "related": 1
+    },
+    {
+      "role": "角色原画",
+      "items": 5,
+      "features": 7,
+      "lessons": 15,
+      "manuals": 1,
+      "related": 3
+    },
+    {
+      "role": "场景原画",
+      "items": 4,
+      "features": 8,
+      "lessons": 17,
+      "manuals": 3,
+      "related": 2
+    },
+    {
+      "role": "3D角色",
+      "items": 5,
+      "features": 9,
+      "lessons": 19,
+      "manuals": 5,
+      "related": 0
+    },
+    {
+      "role": "3D场景/道具",
+      "items": 4,
+      "features": 9,
+      "lessons": 16,
+      "manuals": 8,
+      "related": 1
+    },
+    {
+      "role": "地编",
+      "items": 3,
+      "features": 10,
+      "lessons": 18,
+      "manuals": 14,
+      "related": 3
+    },
+    {
+      "role": "灯光",
+      "items": 4,
+      "features": 9,
+      "lessons": 19,
+      "manuals": 8,
+      "related": 1
+    },
+    {
+      "role": "绑定",
+      "items": 3,
+      "features": 9,
+      "lessons": 18,
+      "manuals": 6,
+      "related": 1
+    },
+    {
+      "role": "动画",
+      "items": 4,
+      "features": 9,
+      "lessons": 18,
+      "manuals": 5,
+      "related": 2
+    },
+    {
+      "role": "特效",
+      "items": 4,
+      "features": 8,
+      "lessons": 18,
+      "manuals": 10,
+      "related": 2
+    },
+    {
+      "role": "游戏UI/UX",
+      "items": 4,
+      "features": 9,
+      "lessons": 20,
+      "manuals": 6,
+      "related": 2
+    },
+    {
+      "role": "技术美术",
+      "items": 5,
+      "features": 11,
+      "lessons": 23,
+      "manuals": 14,
+      "related": 3
+    },
+    {
+      "role": "客户端开发",
+      "items": 6,
+      "features": 12,
+      "lessons": 24,
+      "manuals": 14,
+      "related": 0
+    },
+    {
+      "role": "服务端开发",
+      "items": 6,
+      "features": 11,
+      "lessons": 25,
+      "manuals": 1,
+      "related": 2
+    },
+    {
+      "role": "引擎/工具开发",
+      "items": 6,
+      "features": 10,
+      "lessons": 22,
+      "manuals": 8,
+      "related": 1
+    },
+    {
+      "role": "QA测试",
+      "items": 5,
+      "features": 8,
+      "lessons": 15,
+      "manuals": 6,
+      "related": 2
+    },
+    {
+      "role": "游戏音频",
+      "items": 4,
+      "features": 10,
+      "lessons": 22,
+      "manuals": 10,
+      "related": 3
+    },
+    {
+      "role": "CG/过场动画",
+      "items": 5,
+      "features": 10,
+      "lessons": 22,
+      "manuals": 9,
+      "related": 1
+    },
+    {
+      "role": "游戏数据分析",
+      "items": 6,
+      "features": 11,
+      "lessons": 22,
+      "manuals": 0,
+      "related": 3
+    },
+    {
+      "role": "运营/发行",
+      "items": 5,
+      "features": 9,
+      "lessons": 18,
+      "manuals": 0,
+      "related": 2
+    },
+    {
+      "role": "项目管理",
+      "items": 5,
+      "features": 9,
+      "lessons": 20,
+      "manuals": 0,
+      "related": 3
+    }
+  ],
+  "issues": [],
+  "totals": {
+    "items": 131,
+    "features": 262,
+    "lessons": 533,
+    "manuals": 185,
+    "related": 50
+  },
+  "newManualDocs": [
+    {
+      "id": "ue-worldpartition",
+      "title": "World Partition 世界分区",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/world-partition-in-unreal-engine?lang=en-US"
+    },
+    {
+      "id": "ue-levelinstance",
+      "title": "Level Instancing 关卡实例",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/level-instancing-in-unreal-engine?lang=zh-CN"
+    },
+    {
+      "id": "ue-hlod",
+      "title": "World Partition HLOD 层级细节",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/world-partition-hierarchical-level-of-detail-in-unreal-engine"
+    },
+    {
+      "id": "unity-loadscene",
+      "title": "SceneManager.LoadSceneAsync 异步加载",
+      "url": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/SceneManagement.SceneManager.LoadSceneAsync.html"
+    },
+    {
+      "id": "unity-additivescene",
+      "title": "LoadSceneMode.Additive 叠加场景",
+      "url": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/SceneManagement.LoadSceneMode.Additive.html"
+    },
+    {
+      "id": "godot-background",
+      "title": "Background loading 背景加载",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/io/background_loading.html"
+    },
+    {
+      "id": "godot-sceneswap",
+      "title": "Change scenes manually 场景切换",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/change_scenes_manually.html"
+    },
+    {
+      "id": "ue-metasounds",
+      "title": "MetaSounds Quick Start 节点式声音",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/metasounds-quick-start"
+    },
+    {
+      "id": "ue-mrq",
+      "title": "Movie Render Pipeline / Queue 电影渲染队列",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/movie-render-pipeline-in-unreal-engine"
+    },
+    {
+      "id": "unity-recorder",
+      "title": "Recorder 5.1 录制包",
+      "url": "https://docs.unity3d.com/Packages/com.unity.recorder@5.1/manual/index.html"
+    },
+    {
+      "id": "godot-movie",
+      "title": "Movie Maker 离线影片输出",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/animation/creating_movies.html"
+    }
+  ],
+  "manualTopicCount": 33
+}
