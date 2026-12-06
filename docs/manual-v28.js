@@ -46,6 +46,7 @@ const manualTopics28=[
 function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['classroom','公共基础互动教室'],['courses/activities','互动教材'],['realtime','实时互动教材']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="manual-home-actions"><a class="btn" href="#manual/start">第一次使用：查看手册 ↗</a><a class="btn btn-secondary" href="#courses">进入课程中心</a></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
 function manualVersions28(){
  let extra=[
+  ['V29','2026-12-06','1688个课时的标题概念、课堂操作与验收重整，加入书籍与研发资料脚注、文档预览及可编辑文件、跨岗流程图。',[['课程审校归档','reports/course-editorial-v29-2026-12-06.json']]],
   ['V28','2026-12-06','首页与导航整理；网站使用手册集中收录学生学习方法、操作说明、版本记录和旧研究归档。',[]],
   ['V27','2026-12-06','数据库列表每页最多40条；新增页码、翻页、直接跳页及筛选重置。',[['数据库',' #resources'.trim()]]],
   ['V26','2026-12-06','普查299个互动入口，109个增加即时操控训练；收录樱井政博日文官方频道300个视频目录条目，对应课程增加导读。',[['实时教材调研','reports/realtime-audit-v26-2026-12-06.json'],['樱井视频归档','reports/sakurai-channel-v26-2026-12-06.json']]],

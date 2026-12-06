@@ -1,0 +1,68 @@
+/* Course editorial UI — readable, compact terms; paper-like examples; responsive handoff diagram. */
+.ed29-terms,.ed29-document,.ed29-flow,.ed29-industry{margin:16px 0;padding:16px;border-radius:12px;border:1px solid #394653;background:#171d26;color:#f3f5f8;min-width:0}
+.ed29-terms{background:#1a2532;border-color:#42546a;border-left:4px solid #65b6f4}
+.ed29-terms h4,.ed29-document h4,.ed29-flow h4,.ed29-industry h4{margin:0 0 12px!important;color:#f5f7fc!important;font-size:1.04rem}
+.ed29-term-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:10px}
+.ed29-term{background:#121a25;border:1px solid #354761;padding:12px;border-radius:8px}
+.ed29-term h5{color:#a5d8ff;margin:0 0 6px;font-size:1rem}
+.ed29-term h5 small{font-weight:500;font-size:.79em;color:#c0c9d5}
+.ed29-term p{line-height:1.65;color:#e1e8f0;font-size:.92rem;margin:6px 0}
+.ed29-term p b{color:#ffbf89}
+.ed29-foot{margin:0 2px}
+.ed29-cite{font:inherit;color:#8ccfff!important;background:transparent!important;border:0!important;box-shadow:none!important;min-width:0;padding:0 2px!important;cursor:pointer;line-height:1.15;text-decoration:underline;font-weight:700!important;font-size:.78rem}
+.ed29-cite:focus-visible{outline:2px solid #fdb37a;outline-offset:2px}
+.ed29-dialog{background:#202837;color:#f6f7f9;border:1px solid #66788f;border-radius:14px;max-width:min(92vw,620px);width:620px;max-height:85vh;overflow:auto;padding:0;box-shadow:0 18px 80px #0009}
+.ed29-dialog::backdrop{background:#04080ed0}
+.ed29-dialog-body{padding:25px;position:relative}
+.ed29-dialog-close{position:absolute;right:12px;top:10px;min-width:36px;padding:5px!important;border:1px solid #768597!important;background:#283242!important;font-size:1.2rem}
+.ed29-source-type{font-size:.82rem;font-weight:700;color:#ffd09e;text-transform:uppercase;margin:2px 40px 10px 0}
+.ed29-dialog h3{font-size:1.35rem;color:#fff;margin:0 28px 10px 0;line-height:1.4}
+.ed29-source-location{font-size:.9rem;color:#b8c9de}
+.ed29-dialog p{line-height:1.7;color:#e4ecf4}
+.ed29-dialog blockquote{margin:12px 0 18px;padding:14px 18px;background:#0e1927;border-left:4px solid #fb9857;font-size:1.04rem;color:#fff;font-style:normal}
+.ed29-dialog small{color:#b5c6d8}
+.ed29-dialog a{color:#8dd5ff}
+.ed29-industry{background:#252119;border-left:4px solid #f7b273}
+.ed29-industry p{color:#f3ebe0;line-height:1.7}
+.ed29-document{background:#222931;border-color:#506171;padding:16px}
+.ed29-doc-window{border:1px solid #a3aebf;border-radius:9px;overflow:hidden;background:#e9edf2;color:#263142;font-family:system-ui,"Microsoft YaHei",sans-serif}
+.ed29-doc-top{background:#26394b;color:white;padding:10px 12px;display:flex;gap:10px;align-items:center;min-width:0}
+.ed29-file-icon{display:grid;place-items:center;min-width:28px;height:30px;border-radius:5px;background:#477ca1;color:white;font-weight:800}
+.ed29-doc-top>div{min-width:0;flex:1}.ed29-doc-top b{display:block;color:white;font-size:.92rem;overflow-wrap:anywhere}.ed29-doc-top small{display:block;color:#d1deec;font-size:.72rem}
+.ed29-file-type{font-size:.78rem;color:#d3e2f4;white-space:nowrap}
+.ed29-doc-ribbon{display:flex;gap:18px;padding:8px 12px;background:#e0e8f1;color:#253546;border-bottom:1px solid #bdc8d6;font-size:.75rem;flex-wrap:wrap}
+.ed29-doc-ribbon span{color:#26384e}
+.ed29-doc-sheet{margin:15px auto;padding:22px;background:#fff;color:#121e2c;max-width:95%;box-shadow:0 1px 5px #0003;border:1px solid #d2d9e4}
+.ed29-doc-head{border-bottom:2px solid #3f5b7d;padding-bottom:8px;margin-bottom:12px}
+.ed29-doc-head>div{color:#536d8b;font-size:.66rem;letter-spacing:.11em;font-weight:700}
+.ed29-doc-head h5{color:#122a46!important;line-height:1.4;margin:6px 0;font-size:1.35rem;overflow-wrap:anywhere}
+.ed29-doc-head p{color:#496079!important;margin:3px 0;font-size:.83rem}
+.ed29-doc-meta{display:flex;flex-wrap:wrap;gap:8px 18px;padding:7px 0;color:#304760;font-size:.78rem;border-bottom:1px solid #d5deea}
+.ed29-doc-text{color:#263a50!important;line-height:1.65;font-size:.84rem;margin:12px 0!important;overflow-wrap:anywhere}
+.ed29-doc-text b{color:#173956}
+.ed29-table-scroll{overflow-x:auto;max-width:100%;border:1px solid #c0cedb;margin:10px 0}
+.ed29-doc-sheet table{border-collapse:collapse;width:100%;table-layout:fixed;min-width:440px;background:#fff;margin:0!important}
+.ed29-doc-sheet th{background:#d8e6f4!important;color:#1a3853!important;font-size:.78rem;text-align:left;font-weight:700;padding:9px!important;line-height:1.4;border:1px solid #b7c7d8!important}
+.ed29-doc-sheet td{background:#fff!important;color:#24364b!important;font-size:.76rem;vertical-align:top;padding:9px!important;overflow-wrap:anywhere;line-height:1.45;border:1px solid #ccd6e0!important}
+.ed29-doc-sheet tbody tr:nth-child(even) td{background:#f1f6fa!important}
+.ed29-doc-sheet th:first-child,.ed29-doc-sheet td:first-child{width:16%}
+.ed29-doc-rev{font-size:.73rem;border-top:1px solid #cbd4df;color:#5a6b7f;padding-top:10px}
+.ed29-doc-bottom{background:#dfe7f0;color:#43576c;padding:6px 12px;font-size:.72rem;display:flex;justify-content:space-between}
+.ed29-doc-note,.ed29-flow-note{font-size:.82rem;line-height:1.55;color:#c6d3e2!important;margin:10px 0 0}
+.ed29-flow{background:#172122;border-color:#426763;border-left:4px solid #55c4b1}
+.ed29-flow-chart{list-style:none!important;padding:0!important;margin:0!important;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.ed29-flow-chart li{position:relative;background:#263234;padding:12px;border:1px solid #527f7c;border-radius:8px;min-width:0;margin:0!important}
+.ed29-flow-chart li:not(:last-child)::after{content:"→";position:absolute;right:-20px;top:45%;color:#85e1ce;font-size:20px;font-weight:bold}
+.ed29-flow-chart li:nth-child(2){border-color:#ffa667;background:#39281d}
+.ed29-flow-step{font-size:.75rem;color:#b8d6cf;font-weight:800}
+.ed29-flow-chart h5{font-size:.88rem;color:#fff;margin:4px 0}
+.ed29-flow-chart strong{color:#b8f4df;font-size:.88rem;line-height:1.4;display:block;overflow-wrap:anywhere}
+.ed29-flow-chart li:nth-child(2) strong{color:#ffd2a8}
+.ed29-flow-chart p{color:#e1eee8;font-size:.8rem;line-height:1.5;margin:7px 0 0;overflow-wrap:anywhere}
+.ed29-feedback{display:flex;gap:10px;align-items:center;background:#223838;border:1px dashed #5f9f90;border-radius:8px;margin:12px 0 0;padding:10px 12px}
+.ed29-feedback span{font-size:1.6rem;font-weight:700;color:#9ce7cf}.ed29-feedback p{margin:0;font-size:.84rem;color:#e0f0e9;line-height:1.6}
+@media(max-width:780px){.ed29-flow-chart{grid-template-columns:1fr;gap:25px}.ed29-flow-chart li:not(:last-child)::after{content:"↓";top:auto;right:50%;bottom:-24px}.ed29-doc-sheet{padding:12px;margin:10px auto}.ed29-document,.ed29-flow,.ed29-terms{padding:12px}.ed29-doc-ribbon{gap:14px}.ed29-dialog-body{padding:20px}.ed29-doc-sheet h5{font-size:1.12rem}}
+.ed29-doc-download{display:inline-flex;margin:0 0 12px;padding:7px 12px!important;border:1px solid #e6a46f!important;color:#ffdfbe!important;background:#402d22!important;border-radius:7px;font-size:.81rem;cursor:pointer}
+.ed29-terms,.ed29-industry,.ed29-document,.ed29-flow{scroll-margin-top:96px}
+.ed29-dialog-close{color:#f5f7fc!important}
+@media(max-width:780px){.ed29-table-scroll{scrollbar-color:#8498af #dfe5ed}}

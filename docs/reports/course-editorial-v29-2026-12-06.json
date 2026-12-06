@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-06",
+  "version": "V29",
+  "scope": "逐课时术语、课堂内容、阅读脚注、文档示例和岗位流程图",
+  "results": {
+    "lessons": 1688,
+    "stages": {
+      "公共基础": {
+        "lessons": 24,
+        "docs": 19,
+        "flows": 8,
+        "titleDefinitions": 24,
+        "books": 24,
+        "web": 24
+      },
+      "专业基础": {
+        "lessons": 64,
+        "docs": 35,
+        "flows": 18,
+        "titleDefinitions": 64,
+        "books": 64,
+        "web": 64
+      },
+      "岗位专项": {
+        "lessons": 1024,
+        "docs": 354,
+        "flows": 175,
+        "titleDefinitions": 1024,
+        "books": 1024,
+        "web": 1024
+      },
+      "就业实战": {
+        "lessons": 576,
+        "docs": 370,
+        "flows": 415,
+        "titleDefinitions": 576,
+        "books": 576,
+        "web": 576
+      }
+    },
+    "roles": 28,
+    "titleDefinitionLessons": 1688,
+    "uniqueIntros": 1688,
+    "uniqueAgendas": 1688,
+    "documents": 778,
+    "handoffDiagrams": 616,
+    "lessonsWithQuote": 232,
+    "lessonsWithWebSource": 1688,
+    "lessonsWithBook": 1688
+  },
+  "sourcePolicy": "书籍原文短引经本地文本核对。其他阅读为教研转述或岗位关联阅读。示例文档所填参数及案例为课堂假设。",
+  "books": "短引涉及Fullerton、Salmond、李世钦、Sylvester、似水无痕及Dille/Platten；其他书籍按章节定位。",
+  "verification": "1688个课时逐项渲染与检查，覆盖28个岗位方向。"
+}
