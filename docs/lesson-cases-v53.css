@@ -1,0 +1,15 @@
+/* V53 case passages: clear separation from synthetic practice, concise on the default view. */
+.v53-main-cases{margin:20px 0 22px;border:1px solid #a66837;border-left:4px solid #eb9657;border-radius:12px;padding:14px;background:#171719;color:#f2eee8}
+.v53-case-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}.v53-case-heading h4{margin:0;color:#ffca94;font-size:1.02rem}.v53-case-heading small{color:#b9b3ad;white-space:nowrap}
+.v53-case-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(225px,100%),1fr));gap:12px;margin:10px 0}
+.v53-case{border:1px solid #57504b;background:#242327;border-radius:9px;overflow:hidden;padding:12px;min-width:0;display:flex;flex-direction:column;gap:7px}
+.v53-case-top h5{font-size:1rem;margin:5px 0 1px;color:#f6e8d9;overflow-wrap:anywhere}.v53-source-chip{display:inline-block;font-size:.72rem;color:#ffcc9e;border:1px solid #805c45;background:#39291f;padding:2px 7px;border-radius:15px}
+.v53-case p{margin:0!important;font-size:.88rem;line-height:1.55;color:#e3ddd7}
+.v53-case-link{display:block;overflow-wrap:anywhere;font-size:.79rem;line-height:1.45;color:#ffbb85!important;text-decoration:underline;text-underline-offset:2px;margin-top:auto}.v53-case-duration{color:#b5aaa1}
+.v53-case-figure{margin:0;overflow:hidden;background:#17171a;border-radius:6px}.v53-case-figure a{display:block}.v53-case-figure img{width:100%;aspect-ratio:16/9;object-fit:contain;background:#141416;display:block;border-radius:6px;height:auto;max-height:175px}.v53-case-figure figcaption{padding:5px 7px;font-size:.69rem;line-height:1.35;color:#c0b6ab;overflow-wrap:anywhere}.v53-case-figure figcaption a{display:inline;color:#ffbb85!important}
+.v53-image-error img,.v53-case-figure img[hidden]{display:none}.v53-image-error::before{content:"外部图片暂不可用";display:block;padding:8px;color:#c5bdb4;font-size:.76rem}
+.v53-case-note{font-size:.76rem;color:#c2b9ae!important;line-height:1.45;margin:8px 0 1px!important}
+.v53-term-cases{margin-top:12px}.v53-term-detail,.v53-formula-cases{border:1px solid #69584b;border-radius:8px;background:#1c1c20;margin:8px 0;padding:8px 10px}
+.v53-term-detail summary,.v53-formula-cases summary{color:#ffc994;cursor:pointer;line-height:1.4;font-size:.85rem;overflow-wrap:anywhere}
+@media(max-width:650px){.v53-main-cases{padding:10px;margin:15px 0}.v53-case-heading{align-items:flex-start;flex-direction:column;gap:3px}.v53-case-grid{grid-template-columns:minmax(0,1fr)}.v53-case-figure img{max-height:205px}}
+.v53-main-cases,.v53-term-cases{scroll-margin-top:95px}.v53-focus{color:#e4c6ac;font-size:.87rem;line-height:1.5;margin:8px 0!important}

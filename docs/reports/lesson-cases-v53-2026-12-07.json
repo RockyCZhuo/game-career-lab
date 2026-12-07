@@ -1,0 +1,4453 @@
+{
+ "version": "V53",
+ "checkedAt": "2026-12-07",
+ "method": "以当前课程的知识点为索引策划案例；GDC影片ID、标题来自已核对的官方频道长视频目录，部分用官方GDC Vault和YouTube详情再次抽查。观察建议是本站教学分析，不等同开发者逐字内容、内部实现或实测数据。引擎案例使用官方研发/教学文档；Steam游戏商店截图通过官方公开应用元数据匹配作品。GDC视频封面不是游戏截图。无图片授权转存，不下载外部媒体。",
+ "stats": {
+  "groups": 72,
+  "caseEntries": 151,
+  "distinctGames": 75,
+  "gdcEntries": 142,
+  "distinctGdcVideos": 101,
+  "officialOtherEntries": 9,
+  "entriesWithOfficialStoreScreenshots": 86,
+  "distinctStoreImages": 40,
+  "dictionaryTermMappings": 596,
+  "formulaMappings": 23
+ },
+ "termPacks": {
+  "岗位证据与能力定位": [
+   "career"
+  ],
+  "职级": [
+   "career"
+  ],
+  "岗位说明": [
+   "career"
+  ],
+  "技能差距": [
+   "career"
+  ],
+  "求职方向": [
+   "career"
+  ],
+  "匹配": [
+   "career"
+  ],
+  "作品证据与专业表达": [
+   "career"
+  ],
+  "模拟面试": [
+   "career"
+  ],
+  "作品集": [
+   "career"
+  ],
+  "作品集证据": [
+   "career"
+  ],
+  "设计评审": [
+   "career"
+  ],
+  "交付物": [
+   "deliver"
+  ],
+  "交付": [
+   "deliver"
+  ],
+  "资产交接": [
+   "deliver",
+   "merge"
+  ],
+  "设计详图": [
+   "deliver",
+   "concept"
+  ],
+  "资源清单": [
+   "deliver"
+  ],
+  "文件夹结构规范": [
+   "deliver"
+  ],
+  "文件交换格式": [
+   "deliver",
+   "merge"
+  ],
+  "FBX": [
+   "deliver"
+  ],
+  "资源命名": [
+   "deliver",
+   "localization",
+   "merge"
+  ],
+  "数据契约": [
+   "deliver",
+   "systems"
+  ],
+  "需求拆解": [
+   "deliver"
+  ],
+  "可执行需求与交付规格": [
+   "deliver"
+  ],
+  "功能规格": [
+   "deliver"
+  ],
+  "设计简报": [
+   "deliver"
+  ],
+  "成功标准": [
+   "deliver"
+  ],
+  "验收条件": [
+   "deliver",
+   "qa"
+  ],
+  "美术需求": [
+   "deliver"
+  ],
+  "生产阶段与项目范围": [
+   "scope"
+  ],
+  "制作阶段": [
+   "scope"
+  ],
+  "阶段目标": [
+   "scope"
+  ],
+  "项目范围": [
+   "scope"
+  ],
+  "预制作": [
+   "scope"
+  ],
+  "全面制作": [
+   "scope"
+  ],
+  "垂直切片": [
+   "scope"
+  ],
+  "里程碑": [
+   "scope",
+   "scheduler"
+  ],
+  "完成定义": [
+   "scope"
+  ],
+  "里程碑验收": [
+   "scope"
+  ],
+  "有效范围": [
+   "scope"
+  ],
+  "成本收益分析": [
+   "scope"
+  ],
+  "投入产出": [
+   "scope"
+  ],
+  "变更控制": [
+   "scope"
+  ],
+  "甘特图": [
+   "scope",
+   "scheduler"
+  ],
+  "工作分解结构": [
+   "scope",
+   "scheduler"
+  ],
+  "生产计划与依赖管理": [
+   "scope",
+   "scheduler"
+  ],
+  "责任矩阵": [
+   "scope"
+  ],
+  "风险登记册": [
+   "scope"
+  ],
+  "职责矩阵": [
+   "scope"
+  ],
+  "估时偏差": [
+   "scope",
+   "scheduler"
+  ],
+  "变更请求": [
+   "scope"
+  ],
+  "阻塞": [
+   "scope",
+   "scheduler"
+  ],
+  "风险矩阵": [
+   "scope"
+  ],
+  "风险缓解": [
+   "scope"
+  ],
+  "质量门槛": [
+   "scope"
+  ],
+  "质量目标": [
+   "scope"
+  ],
+  "风险": [
+   "scope"
+  ],
+  "项目计划": [
+   "scope",
+   "scheduler"
+  ],
+  "游戏设计文档": [
+   "gdd"
+  ],
+  "GDD一页文档": [
+   "gdd"
+  ],
+  "玩法": [
+   "gdd",
+   "design-task"
+  ],
+  "约束": [
+   "gdd"
+  ],
+  "胜负条件": [
+   "gdd",
+   "design-task"
+  ],
+  "规则契约": [
+   "gdd",
+   "systems",
+   "gas"
+  ],
+  "规则": [
+   "gdd",
+   "states"
+  ],
+  "游戏机制": [
+   "gdd"
+  ],
+  "行动与挑战": [
+   "gdd"
+  ],
+  "系统边界": [
+   "gdd"
+  ],
+  "体验目标": [
+   "gdd"
+  ],
+  "动机与冲突": [
+   "gdd",
+   "narrative"
+  ],
+  "以玩家体验驱动设计": [
+   "gdd"
+  ],
+  "系统循环与因果关系": [
+   "loop"
+  ],
+  "核心循环": [
+   "loop"
+  ],
+  "游戏循环": [
+   "loop"
+  ],
+  "资源流": [
+   "loop"
+  ],
+  "强化反馈": [
+   "loop"
+  ],
+  "平衡反馈": [
+   "loop"
+  ],
+  "延迟": [
+   "loop",
+   "net",
+   "rollback"
+  ],
+  "认知负荷": [
+   "loop",
+   "access"
+  ],
+  "心智模型": [
+   "loop"
+  ],
+  "假设验证回路": [
+   "loop"
+  ],
+  "时间尺度": [
+   "loop"
+  ],
+  "引擎型循环": [
+   "loop"
+  ],
+  "经济型循环": [
+   "loop"
+  ],
+  "生态型循环": [
+   "loop"
+  ],
+  "涌现": [
+   "loop"
+  ],
+  "可选策略": [
+   "loop"
+  ],
+  "策略空间": [
+   "loop"
+  ],
+  "策略局面": [
+   "loop"
+  ],
+  "游戏资源": [
+   "loop"
+  ],
+  "资源守恒": [
+   "loop"
+  ],
+  "资源": [
+   "loop"
+  ],
+  "状态与边界": [
+   "states"
+  ],
+  "状态": [
+   "states"
+  ],
+  "配置数据": [
+   "states",
+   "systems"
+  ],
+  "状态机": [
+   "states"
+  ],
+  "事件": [
+   "states"
+  ],
+  "优先级": [
+   "states"
+  ],
+  "变量与条件": [
+   "states"
+  ],
+  "互斥事件": [
+   "states"
+  ],
+  "重置": [
+   "states",
+   "net"
+  ],
+  "异常恢复": [
+   "states",
+   "qa-recovery"
+  ],
+  "加载失败": [
+   "states",
+   "stream",
+   "qa-recovery"
+  ],
+  "空状态": [
+   "states"
+  ],
+  "禁用状态": [
+   "states"
+  ],
+  "悬停状态": [
+   "states"
+  ],
+  "解锁条件": [
+   "states"
+  ],
+  "标识符": [
+   "states"
+  ],
+  "边界检查": [
+   "states",
+   "qa-tool"
+  ],
+  "触发器": [
+   "states"
+  ],
+  "脚本化对象": [
+   "states"
+  ],
+  "触发事件": [
+   "states",
+   "audio3d",
+   "sound-event"
+  ],
+  "事件分发器": [
+   "states"
+  ],
+  "教学关卡": [
+   "states"
+  ],
+  "非玩家角色": [
+   "states"
+  ],
+  "所有权": [
+   "states"
+  ],
+  "原型验证与观察证据": [
+   "prototype"
+  ],
+  "原型": [
+   "prototype",
+   "design-task"
+  ],
+  "试玩测试": [
+   "prototype"
+  ],
+  "原型验证": [
+   "prototype"
+  ],
+  "设计假设": [
+   "prototype",
+   "design-task"
+  ],
+  "观察指标": [
+   "prototype",
+   "exp"
+  ],
+  "迭代": [
+   "prototype"
+  ],
+  "护栏指标": [
+   "prototype",
+   "exp"
+  ],
+  "低保真原型": [
+   "prototype"
+  ],
+  "基线": [
+   "prototype"
+  ],
+  "布局验证": [
+   "prototype"
+  ],
+  "实时参数控制": [
+   "prototype"
+  ],
+  "可调参数": [
+   "prototype",
+   "systems"
+  ],
+  "操作演示": [
+   "prototype"
+  ],
+  "健康检查": [
+   "prototype"
+  ],
+  "游戏经济与资源库存": [
+   "econ"
+  ],
+  "游戏经济": [
+   "econ"
+  ],
+  "资源存量": [
+   "econ"
+  ],
+  "资源源与汇": [
+   "econ",
+   "reward"
+  ],
+  "套利": [
+   "econ"
+  ],
+  "通货膨胀": [
+   "econ"
+  ],
+  "未满足消耗": [
+   "econ",
+   "reward"
+  ],
+  "经济复盘": [
+   "econ"
+  ],
+  "一次性与重复性产出": [
+   "econ",
+   "reward"
+  ],
+  "经济模式": [
+   "econ"
+  ],
+  "经济输入/输出": [
+   "econ"
+  ],
+  "价值锚": [
+   "econ"
+  ],
+  "绑定资源": [
+   "econ"
+  ],
+  "币制": [
+   "econ"
+  ],
+  "产耗模型": [
+   "econ"
+  ],
+  "净供给": [
+   "econ"
+  ],
+  "资源库存递推": [
+   "econ"
+  ],
+  "游戏平衡": [
+   "balance"
+  ],
+  "职业平衡": [
+   "balance"
+  ],
+  "能力量化": [
+   "balance",
+   "systems"
+  ],
+  "属性预算": [
+   "balance",
+   "damage"
+  ],
+  "支配策略": [
+   "balance"
+  ],
+  "相克关系": [
+   "balance"
+  ],
+  "能力预算": [
+   "balance"
+  ],
+  "技能定位": [
+   "balance"
+  ],
+  "反制窗口": [
+   "balance"
+  ],
+  "技能能力预算示例": [
+   "balance"
+  ],
+  "对局胜率与样本规模": [
+   "balance"
+  ],
+  "成长目标与参数关系": [
+   "growth"
+  ],
+  "成长曲线": [
+   "growth"
+  ],
+  "经验值": [
+   "growth"
+  ],
+  "基础属性": [
+   "growth"
+  ],
+  "次级属性": [
+   "growth",
+   "damage"
+  ],
+  "属性": [
+   "growth"
+  ],
+  "边际收益": [
+   "growth"
+  ],
+  "离散化": [
+   "growth"
+  ],
+  "增量": [
+   "growth"
+  ],
+  "成长标杆": [
+   "growth"
+  ],
+  "数值复盘": [
+   "growth"
+  ],
+  "成长复盘": [
+   "growth"
+  ],
+  "阶段成长时间": [
+   "growth"
+  ],
+  "成长时间": [
+   "growth"
+  ],
+  "概率": [
+   "prob",
+   "prob"
+  ],
+  "期望与波动": [
+   "prob"
+  ],
+  "独立随机事件": [
+   "prob"
+  ],
+  "单次圆桌判定": [
+   "prob"
+  ],
+  "抽样": [
+   "prob"
+  ],
+  "累积分布函数": [
+   "prob"
+  ],
+  "方差": [
+   "prob"
+  ],
+  "期望值": [
+   "prob"
+  ],
+  "权重随机": [
+   "prob"
+  ],
+  "仿真": [
+   "prob"
+  ],
+  "掉落包": [
+   "prob",
+   "reward"
+  ],
+  "随机性": [
+   "prob"
+  ],
+  "可复现种子": [
+   "prob"
+  ],
+  "蒙特卡洛模拟": [
+   "prob"
+  ],
+  "随机种子": [
+   "prob"
+  ],
+  "胜负判定": [
+   "prob"
+  ],
+  "保底机制": [
+   "prob",
+   "reward"
+  ],
+  "加权概率与期望": [
+   "prob"
+  ],
+  "命中与条件暴击的结果分布": [
+   "prob"
+  ],
+  "暴击期望伤害": [
+   "prob"
+  ],
+  "战斗数值模型": [
+   "damage"
+  ],
+  "结算顺序": [
+   "damage",
+   "statsformula"
+  ],
+  "比例减伤": [
+   "damage",
+   "statsformula"
+  ],
+  "减伤": [
+   "damage",
+   "statsformula"
+  ],
+  "每秒伤害": [
+   "damage",
+   "statsformula"
+  ],
+  "伤害公式": [
+   "damage",
+   "statsformula"
+  ],
+  "击杀时长": [
+   "damage",
+   "statsformula"
+  ],
+  "暴击": [
+   "damage"
+  ],
+  "战斗复盘": [
+   "damage"
+  ],
+  "示例伤害": [
+   "damage",
+   "statsformula"
+  ],
+  "DPS与击杀时长": [
+   "damage",
+   "statsformula"
+  ],
+  "动作阶段与命中反馈": [
+   "combat"
+  ],
+  "攻击时序": [
+   "combat"
+  ],
+  "前摇": [
+   "combat"
+  ],
+  "后摇": [
+   "combat"
+  ],
+  "冷却时间": [
+   "combat",
+   "gas"
+  ],
+  "战斗循环": [
+   "combat"
+  ],
+  "手感诊断": [
+   "combat"
+  ],
+  "取消窗口": [
+   "combat"
+  ],
+  "技能设计": [
+   "combat",
+   "systems",
+   "gas"
+  ],
+  "命中停顿": [
+   "combat"
+  ],
+  "有效帧": [
+   "combat"
+  ],
+  "表现同步": [
+   "combat"
+  ],
+  "动画通知点": [
+   "combat"
+  ],
+  "战斗与玩法策划": [
+   "combat"
+  ],
+  "输入": [
+   "feel"
+  ],
+  "运动与游戏感": [
+   "feel"
+  ],
+  "反馈": [
+   "feel",
+   "mobcamera"
+  ],
+  "3C": [
+   "feel",
+   "mobcamera"
+  ],
+  "输入映射": [
+   "feel",
+   "mobcamera"
+  ],
+  "输入响应": [
+   "feel",
+   "access",
+   "mobcamera"
+  ],
+  "移动离散更新与制动近似": [
+   "feel",
+   "mobcamera"
+  ],
+  "运动轨迹": [
+   "feel"
+  ],
+  "方向点积": [
+   "feel",
+   "physics"
+  ],
+  "二维距离": [
+   "feel",
+   "physics"
+  ],
+  "固定时间步": [
+   "feel"
+  ],
+  "相机跟随": [
+   "feel",
+   "camera",
+   "mobcamera"
+  ],
+  "摄像机安全区": [
+   "feel",
+   "mobcamera"
+  ],
+  "旋转": [
+   "feel"
+  ],
+  "向量点积": [
+   "feel",
+   "physics"
+  ],
+  "向量叉积": [
+   "feel",
+   "physics"
+  ],
+  "坐标变换": [
+   "feel",
+   "physics"
+  ],
+  "变换": [
+   "feel"
+  ],
+  "物理": [
+   "feel"
+  ],
+  "敌人行为与空间约束": [
+   "ai"
+  ],
+  "遭遇设计": [
+   "ai"
+  ],
+  "敌我规则": [
+   "ai"
+  ],
+  "人工智能": [
+   "ai"
+  ],
+  "行为黑板": [
+   "ai"
+  ],
+  "行为树": [
+   "ai"
+  ],
+  "感知系统": [
+   "ai"
+  ],
+  "视场角": [
+   "ai"
+  ],
+  "敌人AI": [
+   "ai"
+  ],
+  "导航网格": [
+   "ai"
+  ],
+  "刷新逻辑": [
+   "ai"
+  ],
+  "掩体": [
+   "ai"
+  ],
+  "空间热区": [
+   "ai"
+  ],
+  "寻路": [
+   "ai"
+  ],
+  "导航": [
+   "ai"
+  ],
+  "射线检测": [
+   "ai",
+   "physics"
+  ],
+  "白盒": [
+   "level"
+  ],
+  "路径与可读性": [
+   "level"
+  ],
+  "路径": [
+   "level"
+  ],
+  "场景白盒": [
+   "level"
+  ],
+  "关卡实体": [
+   "level"
+  ],
+  "关卡布局": [
+   "level"
+  ],
+  "主路径": [
+   "level"
+  ],
+  "关键路径": [
+   "level",
+   "scheduler"
+  ],
+  "空间可读性": [
+   "level",
+   "environment",
+   "storyspace"
+  ],
+  "空间尺度": [
+   "level"
+  ],
+  "尺度规范": [
+   "level"
+  ],
+  "空间动线": [
+   "level"
+  ],
+  "导航导向": [
+   "level"
+  ],
+  "气泡图": [
+   "level"
+  ],
+  "功能分区": [
+   "level"
+  ],
+  "兴趣点": [
+   "level",
+   "storyspace"
+  ],
+  "空间地标": [
+   "level",
+   "storyspace"
+  ],
+  "地形": [
+   "level",
+   "world"
+  ],
+  "空间分区": [
+   "level"
+  ],
+  "建模": [
+   "level"
+  ],
+  "玩法变体": [
+   "level"
+  ],
+  "程序化生成": [
+   "world"
+  ],
+  "程序化内容生成": [
+   "world"
+  ],
+  "模块化资产": [
+   "world"
+  ],
+  "场景": [
+   "world"
+  ],
+  "地编": [
+   "world"
+  ],
+  "遮挡": [
+   "world"
+  ],
+  "场景建模": [
+   "world"
+  ],
+  "交互叙事与任务事实": [
+   "narrative"
+  ],
+  "任务": [
+   "narrative",
+   "design-task"
+  ],
+  "节点": [
+   "narrative"
+  ],
+  "分支": [
+   "narrative"
+  ],
+  "任务状态": [
+   "narrative"
+  ],
+  "分支叙事": [
+   "narrative"
+  ],
+  "对话系统": [
+   "narrative"
+  ],
+  "故事节拍": [
+   "narrative"
+  ],
+  "世界设定": [
+   "narrative",
+   "storyspace"
+  ],
+  "主题": [
+   "narrative"
+  ],
+  "叙事目标": [
+   "narrative",
+   "storyspace"
+  ],
+  "人物语气": [
+   "narrative",
+   "localization"
+  ],
+  "环境叙事": [
+   "environment",
+   "storyspace"
+  ],
+  "环境提示": [
+   "environment",
+   "storyspace"
+  ],
+  "空间视觉与读图": [
+   "environment"
+  ],
+  "构图": [
+   "environment",
+   "artstyle"
+  ],
+  "景深": [
+   "environment",
+   "camera"
+  ],
+  "明暗分组": [
+   "environment",
+   "lighting-key"
+  ],
+  "视觉层级": [
+   "environment",
+   "vfx"
+  ],
+  "视觉语言": [
+   "environment",
+   "artstyle"
+  ],
+  "主视觉": [
+   "environment",
+   "artstyle",
+   "marketing"
+  ],
+  "风格": [
+   "environment"
+  ],
+  "信号": [
+   "environment"
+  ],
+  "贴花": [
+   "environment"
+  ],
+  "用户界面": [
+   "ui"
+  ],
+  "交互设计与界面状态": [
+   "ui"
+  ],
+  "信息架构": [
+   "ui"
+  ],
+  "导航与返回": [
+   "ui"
+  ],
+  "工具界面": [
+   "ui"
+  ],
+  "可用性": [
+   "ui"
+  ],
+  "可用性说明": [
+   "ui"
+  ],
+  "栅格布局": [
+   "ui"
+  ],
+  "自适应布局": [
+   "ui"
+  ],
+  "信息层级": [
+   "ui",
+   "localization"
+  ],
+  "信息密度": [
+   "ui"
+  ],
+  "焦点导航": [
+   "ui"
+  ],
+  "平视显示": [
+   "ui"
+  ],
+  "标签": [
+   "ui"
+  ],
+  "输入校验": [
+   "ui"
+  ],
+  "无障碍设计": [
+   "access"
+  ],
+  "轮廓可读性": [
+   "access"
+  ],
+  "技能预警": [
+   "access"
+  ],
+  "概念设计与可生产规格": [
+   "concept"
+  ],
+  "概念设计": [
+   "concept"
+  ],
+  "角色身份": [
+   "concept",
+   "face"
+  ],
+  "概念参考": [
+   "concept",
+   "artstyle"
+  ],
+  "剪影": [
+   "concept"
+  ],
+  "形状语言": [
+   "concept"
+  ],
+  "形体": [
+   "concept"
+  ],
+  "体块": [
+   "concept"
+  ],
+  "解剖结构": [
+   "concept"
+  ],
+  "色彩分布": [
+   "concept",
+   "artstyle"
+  ],
+  "灰阶": [
+   "concept"
+  ],
+  "色彩分级": [
+   "concept",
+   "artstyle"
+  ],
+  "情绪参考板": [
+   "concept"
+  ],
+  "三视图": [
+   "concept"
+  ],
+  "正侧背": [
+   "concept"
+  ],
+  "透视": [
+   "concept"
+  ],
+  "光影对比": [
+   "artstyle",
+   "lighting"
+  ],
+  "光色": [
+   "artstyle"
+  ],
+  "画质评估": [
+   "artstyle",
+   "lighting"
+  ],
+  "网格生产与目标平台预算": [
+   "mesh"
+  ],
+  "网格": [
+   "mesh"
+  ],
+  "拓扑": [
+   "mesh"
+  ],
+  "线框图": [
+   "mesh"
+  ],
+  "拓扑布线": [
+   "mesh"
+  ],
+  "高低模": [
+   "mesh"
+  ],
+  "细节层级": [
+   "mesh",
+   "texturetime"
+  ],
+  "LOD层级": [
+   "mesh",
+   "texturetime"
+  ],
+  "HLOD": [
+   "mesh",
+   "texturetime"
+  ],
+  "分件": [
+   "mesh"
+  ],
+  "附件": [
+   "mesh"
+  ],
+  "雕刻": [
+   "mesh"
+  ],
+  "重拓扑": [
+   "mesh"
+  ],
+  "倒角": [
+   "mesh"
+  ],
+  "静态网格": [
+   "mesh"
+  ],
+  "枢轴": [
+   "mesh",
+   "physics"
+  ],
+  "UV缝线": [
+   "mesh"
+  ],
+  "碰撞体": [
+   "mesh",
+   "physics"
+  ],
+  "纹理": [
+   "uv"
+  ],
+  "材质及着色工作流": [
+   "uv"
+  ],
+  "UV展开": [
+   "uv"
+  ],
+  "UV岛": [
+   "uv"
+  ],
+  "法线": [
+   "uv"
+  ],
+  "法线贴图": [
+   "uv"
+  ],
+  "纹理贴图": [
+   "uv"
+  ],
+  "烘焙": [
+   "uv"
+  ],
+  "烘焙误差": [
+   "uv"
+  ],
+  "纹理密度": [
+   "uv",
+   "texturetime"
+  ],
+  "纹素密度": [
+   "uv",
+   "texturetime"
+  ],
+  "纹素密度示意": [
+   "uv",
+   "texturetime"
+  ],
+  "切线空间": [
+   "uv"
+  ],
+  "环境遮蔽": [
+   "uv"
+  ],
+  "纹理色彩空间": [
+   "uv"
+  ],
+  "自发光贴图": [
+   "uv"
+  ],
+  "贴图集": [
+   "uv",
+   "texturetime"
+  ],
+  "材质": [
+   "material"
+  ],
+  "材质实例": [
+   "material"
+  ],
+  "材质球参数": [
+   "material"
+  ],
+  "基于物理的渲染": [
+   "material"
+  ],
+  "粗糙度": [
+   "material"
+  ],
+  "金属度": [
+   "material"
+  ],
+  "粗糙度与金属度": [
+   "material"
+  ],
+  "反射": [
+   "material"
+  ],
+  "着色器": [
+   "material"
+  ],
+  "图形着色器": [
+   "material"
+  ],
+  "片元着色器": [
+   "material"
+  ],
+  "顶点着色器": [
+   "material"
+  ],
+  "菲涅尔效应": [
+   "material"
+  ],
+  "渲染管线": [
+   "material",
+   "render"
+  ],
+  "图形处理器": [
+   "material",
+   "perf",
+   "render"
+  ],
+  "光照": [
+   "lighting",
+   "lighting-key"
+  ],
+  "主光": [
+   "lighting",
+   "lighting-key",
+   "lighting-key"
+  ],
+  "辅光": [
+   "lighting",
+   "lighting-key",
+   "lighting-key"
+  ],
+  "轮廓光": [
+   "lighting",
+   "lighting-key",
+   "lighting-key"
+  ],
+  "环境光": [
+   "lighting",
+   "lighting-key"
+  ],
+  "灯位": [
+   "lighting",
+   "lighting-key"
+  ],
+  "色温": [
+   "lighting",
+   "lighting-key"
+  ],
+  "体积雾": [
+   "lighting"
+  ],
+  "动态全局光照": [
+   "lighting"
+  ],
+  "全局光照": [
+   "lighting"
+  ],
+  "后期处理": [
+   "lighting"
+  ],
+  "衰减": [
+   "lighting",
+   "audio3d"
+  ],
+  "曝光": [
+   "lighting",
+   "exp"
+  ],
+  "骨骼绑定与变形验证": [
+   "rig"
+  ],
+  "绑定": [
+   "rig"
+  ],
+  "骨架": [
+   "rig"
+  ],
+  "控制器": [
+   "rig"
+  ],
+  "蒙皮": [
+   "rig",
+   "cloth"
+  ],
+  "正向运动学": [
+   "rig"
+  ],
+  "逆向运动学": [
+   "rig"
+  ],
+  "关节变形": [
+   "rig",
+   "cloth"
+  ],
+  "骨骼蒙皮": [
+   "rig",
+   "cloth"
+  ],
+  "骨骼网格": [
+   "rig"
+  ],
+  "骨骼层级": [
+   "rig"
+  ],
+  "重定向": [
+   "rig"
+  ],
+  "动画重定向": [
+   "rig",
+   "cloth"
+  ],
+  "姿态修型": [
+   "rig",
+   "cloth"
+  ],
+  "穿模": [
+   "rig"
+  ],
+  "形态目标": [
+   "rig"
+  ],
+  "线性蒙皮权重归一": [
+   "rig"
+  ],
+  "两骨骼可达范围": [
+   "rig"
+  ],
+  "权重": [
+   "rig"
+  ],
+  "动画时序与表现同步": [
+   "anim"
+  ],
+  "姿势": [
+   "anim"
+  ],
+  "待机动画": [
+   "anim"
+  ],
+  "文件格式": [
+   "anim",
+   "engine",
+   "localization"
+  ],
+  "活动空间": [
+   "anim"
+  ],
+  "关键帧": [
+   "anim"
+  ],
+  "重心转移": [
+   "anim"
+  ],
+  "动画通知": [
+   "anim"
+  ],
+  "动画混合": [
+   "anim"
+  ],
+  "动画过渡": [
+   "anim"
+  ],
+  "脚滑": [
+   "anim"
+  ],
+  "动画参考": [
+   "anim"
+  ],
+  "动画曲线": [
+   "anim"
+  ],
+  "曲线编辑": [
+   "anim"
+  ],
+  "缓入缓出": [
+   "anim"
+  ],
+  "动画片段": [
+   "anim"
+  ],
+  "根运动": [
+   "anim",
+   "cloth"
+  ],
+  "动画压缩": [
+   "anim"
+  ],
+  "运动循环": [
+   "anim"
+  ],
+  "无缝循环": [
+   "anim",
+   "music"
+  ],
+  "帧数与时间转换": [
+   "anim"
+  ],
+  "线性插值 Lerp": [
+   "anim",
+   "physics"
+  ],
+  "插值": [
+   "anim"
+  ],
+  "动画同步": [
+   "anim"
+  ],
+  "动画蒙太奇": [
+   "anim"
+  ],
+  "表情": [
+   "face"
+  ],
+  "面部": [
+   "face"
+  ],
+  "表演": [
+   "face"
+  ],
+  "虚拟摄影机": [
+   "camera"
+  ],
+  "机位": [
+   "camera"
+  ],
+  "景别": [
+   "camera"
+  ],
+  "切换": [
+   "camera"
+  ],
+  "序列器": [
+   "camera",
+   "ue"
+  ],
+  "分镜": [
+   "camera"
+  ],
+  "焦距": [
+   "camera"
+  ],
+  "动态预演": [
+   "camera"
+  ],
+  "相机切换轨": [
+   "camera"
+  ],
+  "推拉摇移": [
+   "camera"
+  ],
+  "镜头连续性": [
+   "camera"
+  ],
+  "节奏": [
+   "camera",
+   "music",
+   "difficulty"
+  ],
+  "正交投影": [
+   "camera"
+  ],
+  "实时特效：可读性与成本": [
+   "vfx"
+  ],
+  "视觉特效": [
+   "vfx"
+  ],
+  "Niagara特效系统": [
+   "vfx",
+   "ue"
+  ],
+  "Niagara 粒子系统": [
+   "vfx",
+   "ue"
+  ],
+  "粒子系统": [
+   "vfx"
+  ],
+  "粒子发射": [
+   "vfx"
+  ],
+  "发射器": [
+   "vfx"
+  ],
+  "溶解": [
+   "vfx"
+  ],
+  "稳态存活粒子估算": [
+   "vfx"
+  ],
+  "时间噪声": [
+   "vfx",
+   "physics"
+  ],
+  "过度绘制": [
+   "vfx"
+  ],
+  "性能分析与测量": [
+   "perf"
+  ],
+  "帧率": [
+   "perf"
+  ],
+  "帧时间": [
+   "perf",
+   "render"
+  ],
+  "帧率与每帧时间": [
+   "perf"
+  ],
+  "中央处理器": [
+   "perf"
+  ],
+  "性能分析器": [
+   "perf"
+  ],
+  "性能瓶颈": [
+   "perf",
+   "stream",
+   "render"
+  ],
+  "图形调试器": [
+   "perf",
+   "render"
+  ],
+  "绘制调用": [
+   "perf",
+   "render"
+  ],
+  "渲染通道": [
+   "perf",
+   "render"
+  ],
+  "渲染阶段": [
+   "perf",
+   "render"
+  ],
+  "批处理": [
+   "perf"
+  ],
+  "实例化渲染": [
+   "perf"
+  ],
+  "透明排序": [
+   "perf"
+  ],
+  "资产预算": [
+   "perf",
+   "merge",
+   "texturetime"
+  ],
+  "渲染输出": [
+   "perf",
+   "stream",
+   "render"
+  ],
+  "影片渲染队列": [
+   "perf"
+  ],
+  "Alpha版本": [
+   "perf"
+  ],
+  "内存管理": [
+   "stream",
+   "cpp",
+   "texturetime"
+  ],
+  "资源加载": [
+   "stream"
+  ],
+  "内存回收": [
+   "stream"
+  ],
+  "垃圾回收": [
+   "stream",
+   "unity"
+  ],
+  "对象池": [
+   "stream"
+  ],
+  "持久化": [
+   "stream"
+  ],
+  "缓存": [
+   "stream"
+  ],
+  "程序工程与可复现构建": [
+   "engine"
+  ],
+  "开发环境": [
+   "engine"
+  ],
+  "编辑器": [
+   "engine"
+  ],
+  "编辑器内运行": [
+   "engine"
+  ],
+  "占位资源": [
+   "engine"
+  ],
+  "插件": [
+   "engine"
+  ],
+  "重新导入": [
+   "engine"
+  ],
+  "导入管线": [
+   "engine",
+   "merge"
+  ],
+  "导入预设": [
+   "engine"
+  ],
+  "构建": [
+   "engine"
+  ],
+  "运行包": [
+   "engine"
+  ],
+  "版本控制": [
+   "engine"
+  ],
+  "回滚": [
+   "engine"
+  ],
+  "提交": [
+   "engine"
+  ],
+  "变更": [
+   "engine"
+  ],
+  "依赖": [
+   "engine",
+   "scheduler"
+  ],
+  "版本计划": [
+   "engine"
+  ],
+  "持续集成": [
+   "engine"
+  ],
+  "代码审查": [
+   "engine"
+  ],
+  "编译与调试": [
+   "engine"
+  ],
+  "调试器": [
+   "engine",
+   "qa-tool"
+  ],
+  "调用栈": [
+   "engine",
+   "qa-tool"
+  ],
+  "日志": [
+   "engine",
+   "qa-tool"
+  ],
+  "组件责任与程序状态": [
+   "component"
+  ],
+  "对象引用": [
+   "component",
+   "unity"
+  ],
+  "游戏对象": [
+   "component",
+   "unity",
+   "systems"
+  ],
+  "预制件": [
+   "component",
+   "unity"
+  ],
+  "组件": [
+   "component"
+  ],
+  "面向对象": [
+   "component"
+  ],
+  "生命周期": [
+   "component"
+  ],
+  "接口": [
+   "component"
+  ],
+  "组件状态": [
+   "component",
+   "unity"
+  ],
+  "封装": [
+   "component"
+  ],
+  "实体类": [
+   "component",
+   "cpp"
+  ],
+  "指针": [
+   "component",
+   "cpp"
+  ],
+  "继承": [
+   "component"
+  ],
+  "泛型": [
+   "component"
+  ],
+  "资源验证": [
+   "component",
+   "merge"
+  ],
+  "实体组件系统": [
+   "component"
+  ],
+  "模块化": [
+   "component"
+  ],
+  "硬编码": [
+   "component"
+  ],
+  "断言": [
+   "component"
+  ],
+  "引用": [
+   "component"
+  ],
+  "实例化": [
+   "component"
+  ],
+  "序列化": [
+   "component"
+  ],
+  "结构化数据文本": [
+   "component"
+  ],
+  "数据结构": [
+   "component",
+   "data",
+   "systems"
+  ],
+  "配置模式": [
+   "component",
+   "systems"
+  ],
+  "配置导表": [
+   "component",
+   "systems"
+  ],
+  "数据驱动设计": [
+   "component",
+   "systems"
+  ],
+  "联机状态与一致性": [
+   "net"
+  ],
+  "最小联机": [
+   "net"
+  ],
+  "权威服务端": [
+   "net",
+   "onlineflow"
+  ],
+  "服务端权威": [
+   "net",
+   "onlineflow"
+  ],
+  "一致性": [
+   "net"
+  ],
+  "重连": [
+   "net",
+   "rollback"
+  ],
+  "丢包": [
+   "net"
+  ],
+  "传输控制协议": [
+   "net",
+   "onlineflow"
+  ],
+  "消息协议": [
+   "net",
+   "onlineflow"
+  ],
+  "心跳": [
+   "net"
+  ],
+  "会话": [
+   "net"
+  ],
+  "快照同步": [
+   "net"
+  ],
+  "快照插值": [
+   "net",
+   "rollback"
+  ],
+  "状态快照": [
+   "net",
+   "rollback"
+  ],
+  "远程过程调用": [
+   "net",
+   "onlineflow"
+  ],
+  "并发": [
+   "net",
+   "onlineflow"
+  ],
+  "异步": [
+   "net",
+   "onlineflow"
+  ],
+  "竞态条件": [
+   "net",
+   "onlineflow"
+  ],
+  "线程安全": [
+   "net",
+   "onlineflow"
+  ],
+  "主线程": [
+   "net",
+   "cpp",
+   "onlineflow"
+  ],
+  "频率限制": [
+   "net",
+   "rollback"
+  ],
+  "幂等性": [
+   "net"
+  ],
+  "请求幂等": [
+   "net"
+  ],
+  "事务": [
+   "net"
+  ],
+  "维护成本": [
+   "net"
+  ],
+  "联机同步": [
+   "rollback"
+  ],
+  "网络": [
+   "rollback"
+  ],
+  "游戏数学与物理查询": [
+   "physics"
+  ],
+  "刚体": [
+   "physics"
+  ],
+  "向量": [
+   "physics"
+  ],
+  "坐标": [
+   "physics"
+  ],
+  "QA用例及验收证据": [
+   "qa"
+  ],
+  "质量保证": [
+   "qa"
+  ],
+  "测试用例": [
+   "qa"
+  ],
+  "缺陷复现": [
+   "qa",
+   "qa-recovery"
+  ],
+  "回归测试": [
+   "qa",
+   "qa-recovery"
+  ],
+  "游戏测试矩阵": [
+   "qa"
+  ],
+  "测试证据": [
+   "qa",
+   "qa-tool"
+  ],
+  "测试覆盖": [
+   "qa",
+   "qa-recovery"
+  ],
+  "边界值分析": [
+   "qa",
+   "qa-recovery"
+  ],
+  "等价类划分": [
+   "qa",
+   "qa-recovery"
+  ],
+  "严重度": [
+   "qa",
+   "qa-recovery"
+  ],
+  "缺陷单": [
+   "qa",
+   "qa-recovery"
+  ],
+  "复现步骤": [
+   "qa",
+   "qa-recovery"
+  ],
+  "单元测试": [
+   "qa",
+   "qa-tool"
+  ],
+  "自动化测试": [
+   "qa",
+   "qa-tool"
+  ],
+  "测试验收": [
+   "qa"
+  ],
+  "本地化": [
+   "localization"
+  ],
+  "数据口径与业务判断": [
+   "data"
+  ],
+  "聚合": [
+   "data",
+   "stat"
+  ],
+  "转化率": [
+   "data"
+  ],
+  "留存率": [
+   "data"
+  ],
+  "分母": [
+   "data",
+   "stat"
+  ],
+  "漏斗": [
+   "data"
+  ],
+  "数据清洗": [
+   "data",
+   "stat"
+  ],
+  "数据表": [
+   "data",
+   "systems",
+   "stat"
+  ],
+  "数据埋点": [
+   "data"
+  ],
+  "事件埋点": [
+   "data"
+  ],
+  "数据口径": [
+   "data"
+  ],
+  "数据质量": [
+   "data",
+   "qa-tool",
+   "stat"
+  ],
+  "行动建议": [
+   "data"
+  ],
+  "日活跃用户": [
+   "data"
+  ],
+  "窗口函数": [
+   "data",
+   "stat"
+  ],
+  "关联查询": [
+   "data",
+   "stat"
+  ],
+  "用户特征": [
+   "data",
+   "stat"
+  ],
+  "可复现分析": [
+   "data",
+   "stat"
+  ],
+  "结构化查询语言": [
+   "data",
+   "stat"
+  ],
+  "数据库": [
+   "data",
+   "stat"
+  ],
+  "分群": [
+   "data",
+   "stat"
+  ],
+  "留存与转化率": [
+   "data"
+  ],
+  "指标看板": [
+   "data"
+  ],
+  "监控指标": [
+   "data"
+  ],
+  "产品目标": [
+   "data",
+   "ops"
+  ],
+  "点击率": [
+   "data",
+   "ops",
+   "marketing",
+   "stat"
+  ],
+  "最小样本量": [
+   "data",
+   "exp"
+  ],
+  "实验设计与证据强度": [
+   "exp"
+  ],
+  "A/B测试": [
+   "exp"
+  ],
+  "实验分流": [
+   "exp"
+  ],
+  "置信区间": [
+   "exp"
+  ],
+  "两组比例差": [
+   "exp"
+  ],
+  "敏感性分析": [
+   "exp"
+  ],
+  "近似查找": [
+   "exp"
+  ],
+  "数值工作簿": [
+   "exp"
+  ],
+  "逗号分隔表": [
+   "exp"
+  ],
+  "运营": [
+   "ops"
+  ],
+  "发行与业务验证": [
+   "ops"
+  ],
+  "玩家群体": [
+   "ops"
+  ],
+  "运营活动": [
+   "ops"
+  ],
+  "渠道归因": [
+   "ops",
+   "marketing"
+  ],
+  "每付费用户平均收入": [
+   "ops"
+  ],
+  "每用户平均收入": [
+   "ops"
+  ],
+  "收入指标": [
+   "ops"
+  ],
+  "收入与付费口径": [
+   "ops"
+  ],
+  "获客成本": [
+   "ops",
+   "marketing"
+  ],
+  "竞品分析": [
+   "ops",
+   "marketing"
+  ],
+  "传播素材": [
+   "ops",
+   "marketing"
+  ],
+  "愿望单": [
+   "ops",
+   "marketing"
+  ],
+  "舆情应对": [
+   "ops"
+  ],
+  "商业化": [
+   "ops"
+  ],
+  "游戏品类": [
+   "ops"
+  ],
+  "游戏音频与反馈事件": [
+   "audio"
+  ],
+  "动态范围": [
+   "audio"
+  ],
+  "声音分层": [
+   "audio",
+   "audio3d",
+   "music",
+   "sound-event"
+  ],
+  "数字音频工作站": [
+   "audio",
+   "sound-event"
+  ],
+  "音频总线": [
+   "audio",
+   "music"
+  ],
+  "混音": [
+   "audio"
+  ],
+  "均衡器": [
+   "audio"
+  ],
+  "响度": [
+   "audio"
+  ],
+  "音频中间件": [
+   "audio",
+   "audio3d"
+  ],
+  "声音库": [
+   "audio",
+   "sound-event"
+  ],
+  "录音剪辑": [
+   "audio",
+   "sound-event"
+  ],
+  "相对幅度与分贝": [
+   "audio"
+  ],
+  "音乐动机": [
+   "audio",
+   "music",
+   "sound-event"
+  ],
+  "音画同步": [
+   "audio",
+   "audio3d",
+   "music",
+   "sound-event"
+  ],
+  "空间声音": [
+   "audio",
+   "audio3d"
+  ],
+  "版权许可": [
+   "audio"
+  ],
+  "Unreal Engine 虚幻引擎": [
+   "ue"
+  ],
+  "蓝图": [
+   "ue",
+   "editorblueprint"
+  ],
+  "蓝图可视化脚本": [
+   "ue",
+   "editorblueprint"
+  ],
+  "Gameplay Ability System": [
+   "ue",
+   "gas"
+  ],
+  "Unity 引擎": [
+   "unity"
+  ],
+  "C#语言": [
+   "unity"
+  ],
+  "Godot 引擎": [
+   "godot"
+  ],
+  "C++语言": [
+   "cpp"
+  ],
+  "热调整": [
+   "systems"
+  ],
+  "奖励": [
+   "reward"
+  ],
+  "难度峰值": [
+   "difficulty"
+  ],
+  "难度": [
+   "difficulty"
+  ],
+  "挑战": [
+   "difficulty"
+  ],
+  "合并": [
+   "merge"
+  ],
+  "任务最早完成时间": [
+   "scheduler"
+  ],
+  "主光、辅光、轮廓光": [
+   "lighting-key"
+  ],
+  "示例伤害、DPS与击杀时长": [
+   "statsformula"
+  ],
+  "核心交付": [
+   "deliver"
+  ],
+  "范围蔓延": [
+   "scope"
+  ]
+ },
+ "topics": {
+  "岗位证据与能力定位": "career",
+  "以玩家体验驱动设计": "gdd",
+  "系统循环与因果关系": "loop",
+  "规则、状态与边界": "states",
+  "生产阶段与项目范围": "scope",
+  "可执行需求与交付规格": "deliver",
+  "游戏经济与资源库存": "econ",
+  "QA用例及验收证据": "qa",
+  "程序工程与可复现构建": "engine",
+  "原型验证与观察证据": "prototype",
+  "生产计划与依赖管理": "scheduler",
+  "作品证据与专业表达": "career",
+  "空间视觉与读图": "environment",
+  "交互设计与界面状态": "ui",
+  "成长目标与参数关系": "growth",
+  "联机状态与一致性": "net",
+  "组件责任与程序状态": "component",
+  "数据口径与业务判断": "data",
+  "战斗数值模型": "damage",
+  "概率、期望与波动": "prob",
+  "运营、发行与业务验证": "ops",
+  "动作阶段与命中反馈": "combat",
+  "输入、运动与游戏感": "feel",
+  "动画时序与表现同步": "anim",
+  "敌人行为与空间约束": "ai",
+  "实验设计与证据强度": "exp",
+  "白盒、路径与可读性": "level",
+  "网格生产与目标平台预算": "mesh",
+  "概念设计与可生产规格": "concept",
+  "交互叙事与任务事实": "narrative",
+  "性能分析与测量": "perf",
+  "纹理、材质及着色工作流": "uv",
+  "骨骼绑定与变形验证": "rig",
+  "游戏数学与物理查询": "physics",
+  "实时特效：可读性与成本": "vfx",
+  "游戏音频与反馈事件": "audio"
+ },
+ "packs": {
+  "career": [
+   {
+    "game": "League of Legends",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=dhJXtPPfKbg",
+    "title": "Creating League of Legends Champions: Our Production Framework Revealed",
+    "lesson": "看英雄从方案到多职能制作的生产框架；任选一个环节，列出负责岗位及应展示的作品文件。",
+    "videoId": "dhJXtPPfKbg",
+    "duration": "29:52"
+   },
+   {
+    "game": "Horizon Zero Dawn",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=KRJkBxKv1VM",
+    "title": "Creating a Tools Pipeline for Horizon: Zero Dawn",
+    "lesson": "看开放世界工具管线的分工；区分工具开发、内容制作者和验收者的工作，不用游戏成品推测招聘职级。",
+    "videoId": "KRJkBxKv1VM",
+    "duration": "58:29",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151640/ss_d09106060fb7de8bf342c23df18b14debc8a15a3.600x338.jpg?t=1776465788",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151640/ss_d09106060fb7de8bf342c23df18b14debc8a15a3.1920x1080.jpg?t=1776465788",
+     "source": "https://store.steampowered.com/app/1151640/",
+     "title": "Horizon Zero Dawn™ Complete Edition",
+     "kind": "Steam 商店截图"
+    }
+   }
+  ],
+  "deliver": [
+   {
+    "game": "Horizon Zero Dawn",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=KRJkBxKv1VM",
+    "title": "Creating a Tools Pipeline for Horizon: Zero Dawn",
+    "lesson": "追踪内容制作者如何通过工具管线交付资产；为一件资源写输入格式、导入验证和接收岗位。",
+    "videoId": "KRJkBxKv1VM",
+    "duration": "58:29",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151640/ss_d09106060fb7de8bf342c23df18b14debc8a15a3.600x338.jpg?t=1776465788",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151640/ss_d09106060fb7de8bf342c23df18b14debc8a15a3.1920x1080.jpg?t=1776465788",
+     "source": "https://store.steampowered.com/app/1151640/",
+     "title": "Horizon Zero Dawn™ Complete Edition",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "Wild Rift",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=fupHL5p-MtQ",
+    "title": "The Art of Not Reinventing the Wheel in 'Wild Rift' Asset Pipeline",
+    "lesson": "对照手游资产流程如何避免重复建设；画出美术源件、转换、引擎资源和验证这四站。",
+    "videoId": "fupHL5p-MtQ",
+    "duration": "42:17"
+   }
+  ],
+  "scope": [
+   {
+    "game": "Heat Signature",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=r4-O_7wSyAQ",
+    "title": "Dealing with Scope Change in Heat Signature and Gunpoint",
+    "lesson": "从开发中出现的范围变化理解取舍：哪些功能支持核心体验，哪些应延期；写出一个明确的删减决定。",
+    "videoId": "r4-O_7wSyAQ",
+    "duration": "31:44",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268130/ss_d9b2da2bfc6f7c1ca7b72ebbfbaea3c74423a33b.600x338.jpg?t=1773867562",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268130/ss_d9b2da2bfc6f7c1ca7b72ebbfbaea3c74423a33b.1920x1080.jpg?t=1773867562",
+     "source": "https://store.steampowered.com/app/268130/",
+     "title": "Heat Signature",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "Hardspace: Shipbreaker",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=MuScxiDIR5U",
+    "title": "Forging Hardspace: Shipbreaker: Creating Processes for Original IPs",
+    "lesson": "原创新IP的生产流程是讲座核心；按原型、内容生产、整合与验收划分课堂项目，不把推演当成原团队排期。",
+    "videoId": "MuScxiDIR5U",
+    "duration": "33:01",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1161580/ss_aa434acace88144c378655f93e31545196b3b050.600x338.jpg?t=1796247528",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1161580/ss_aa434acace88144c378655f93e31545196b3b050.1920x1080.jpg?t=1796247528",
+     "source": "https://store.steampowered.com/app/1161580/",
+     "title": "Hardspace: Shipbreaker",
+     "kind": "Steam 商店截图"
+    }
+   }
+  ],
+  "gdd": [
+   {
+    "game": "Portal",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=c2YRVWZupwo",
+    "title": "Integrating Narrative into Game Design: A Portal Post-Mortem",
+    "lesson": "观察传送门规则、房间目标与叙事如何结合，把某一房间写成输入、规则、反馈、成功条件。",
+    "videoId": "c2YRVWZupwo",
+    "duration": "1:18:52",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/0000002582.600x338.jpg?t=1745368554",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/0000002582.1920x1080.jpg?t=1745368554",
+     "source": "https://store.steampowered.com/app/400/",
+     "title": "Portal",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "Into the Breach",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=s_I07Iq_2XM",
+    "title": "Into the Breach Design Postmortem",
+    "lesson": "观察棋盘回合里预告的敌方行动、移动限制与城市保护目标；用一页方案解释玩法为何成立。",
+    "videoId": "s_I07Iq_2XM",
+    "duration": "59:25",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590380/ss_6113590509c195f98fa64cd738df534762e0c358.600x338.jpg?t=1755610784",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590380/ss_6113590509c195f98fa64cd738df534762e0c358.1920x1080.jpg?t=1755610784",
+     "source": "https://store.steampowered.com/app/590380/",
+     "title": "Into the Breach",
+     "kind": "Steam 商店截图"
+    }
+   }
+  ],
+  "loop": [
+   {
+    "game": "Subnautica",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=7R-x9NSBS2Y",
+    "title": "The Design of Subnautica",
+    "lesson": "把探索、采集、制造、升级装备、探索更深区域串成循环；指出氧气和材料如何限制无限扩张。",
+    "videoId": "7R-x9NSBS2Y",
+    "duration": "1:02:06",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264710/ss_e182b6b20bb797500f9f63c561586d920d44e37c.600x338.jpg?t=1777456112",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264710/ss_e182b6b20bb797500f9f63c561586d920d44e37c.1920x1080.jpg?t=1777456112",
+     "source": "https://store.steampowered.com/app/264710/",
+     "title": "Subnautica",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "Slay the Spire",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=7rqfbvnO_H0",
+    "title": "Slay the Spire: Metrics Driven Design and Balance",
+    "lesson": "把战斗获胜、选卡、调整牌组、继续爬塔画成循环；思考强卡和删卡如何改变下一局面。",
+    "videoId": "7rqfbvnO_H0",
+    "duration": "35:27",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/ss_c171816f7ecd35b5b46d2fa27532f4c5b8ca3cc5.600x338.jpg?t=1774015376",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/ss_c171816f7ecd35b5b46d2fa27532f4c5b8ca3cc5.1920x1080.jpg?t=1774015376",
+     "source": "https://store.steampowered.com/app/646570/",
+     "title": "Slay the Spire",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "Frostpunk",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=e7p4GPqpf18",
+    "title": "Ghost in the Machine: Authorial Voice in System Design, 'Frostpunk' & Beyond",
+    "lesson": "作者性系统设计演讲；观察温度、资源、建设与居民诉求如何相互制约，画正负反馈箭头。",
+    "videoId": "e7p4GPqpf18",
+    "duration": "29:19"
+   }
+  ],
+  "states": [
+   {
+    "game": "Patrick's Parabox",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=HAvS-RwkjdA",
+    "title": "System-Centric Puzzle Design in 'Patrick's Parabox'",
+    "lesson": "观察推箱、进入箱体与目标格的规则变化；画出进出不同递归层级时的状态和禁止条件。",
+    "videoId": "HAvS-RwkjdA",
+    "duration": "27:50",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1260520/ss_fc9994b3d063276aaaeacbc86c6d740dabeebdc0.600x338.jpg?t=1745611653",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1260520/ss_fc9994b3d063276aaaeacbc86c6d740dabeebdc0.1920x1080.jpg?t=1745611653",
+     "source": "https://store.steampowered.com/app/1260520/",
+     "title": "Patrick's Parabox",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "Firewatch",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=wj-2vbiyHnI",
+    "title": "Do You Copy? Dialog System and Tools in Firewatch",
+    "lesson": "从对话系统演讲观察玩家所在位置与对话条件如何决定可选项；记录触发、发出、结束和取消的状态。",
+    "videoId": "wj-2vbiyHnI",
+    "duration": "58:22",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/383870/ss_80432f2d4f4192017115c23e7dff090df95b204a.600x338.jpg?t=1755789801",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/383870/ss_80432f2d4f4192017115c23e7dff090df95b204a.1920x1080.jpg?t=1755789801",
+     "source": "https://store.steampowered.com/app/383870/",
+     "title": "Firewatch",
+     "kind": "Steam 商店截图"
+    }
+   }
+  ],
+  "prototype": [
+   {
+    "game": "Uncharted 4",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=TW7T9s1nYiU",
+    "title": "Making Your Games Better with Psychology and Playtesting, the Uncharted Way",
+    "lesson": "听团队如何利用心理学与试玩改善作品；选择一段攀爬或导航环节，先记录可观察行为再提出改动。",
+    "videoId": "TW7T9s1nYiU",
+    "duration": "1:08:10"
+   },
+   {
+    "game": "God of War",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=Zr4u5Kf_CT4",
+    "title": "Playtesting 'God of War'",
+    "lesson": "用真实试玩案例对照设计者预期和玩家反应；课堂记录假设、观察、改版及复测。",
+    "videoId": "Zr4u5Kf_CT4",
+    "duration": "1:01:35",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_6eccc970b5de2943546d93d319be1b5c0618f21b.600x338.jpg?t=1763059412",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_6eccc970b5de2943546d93d319be1b5c0618f21b.1920x1080.jpg?t=1763059412",
+     "source": "https://store.steampowered.com/app/1593500/",
+     "title": "God of War",
+     "kind": "Steam 商店截图"
+    }
+   }
+  ],
+  "econ": [
+   {
+    "game": "Albion Online",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=aX8f1lE09uY",
+    "title": "Balancing the Economy for Albion Online",
+    "lesson": "观察玩家生产、市场交易与装备损失相关资源流；用课堂模型画产出与消耗，不能臆造官方参数。",
+    "videoId": "aX8f1lE09uY",
+    "duration": "56:47",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/761890/b2e8001cc44c176c4bf47aa9ca81b9bd41c0a041/ss_b2e8001cc44c176c4bf47aa9ca81b9bd41c0a041.600x338.jpg?t=1788194761",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/761890/b2e8001cc44c176c4bf47aa9ca81b9bd41c0a041/ss_b2e8001cc44c176c4bf47aa9ca81b9bd41c0a041.1920x1080.jpg?t=1788194761",
+     "source": "https://store.steampowered.com/app/761890/",
+     "title": "Albion Online",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "Astroneer",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=oCwQtZcLrVs",
+    "title": "Mining Your Own Design: Crafting the Crafting System in Astroneer",
+    "lesson": "从采集原料、加工和配方制造观察物资转化；挑选一项配方记录库存前后变化。",
+    "videoId": "oCwQtZcLrVs",
+    "duration": "44:11",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/ss_539bc5211ccdad2bc6cc70e4af40194d74eb0256.600x338.jpg?t=1770767049",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/ss_539bc5211ccdad2bc6cc70e4af40194d74eb0256.1920x1080.jpg?t=1770767049",
+     "source": "https://store.steampowered.com/app/361420/",
+     "title": "ASTRONEER",
+     "kind": "Steam 商店截图"
+    }
+   }
+  ],
+  "balance": [
+   {
+    "game": "League of Legends",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=ii_Q4OCoHvU",
+    "title": "Balancing League of Legends for Every Player, from Bronze to Bengi",
+    "lesson": "观察不同熟练度玩家对英雄强度的差异；按分段和版本比较胜率，不只看总体数值。",
+    "videoId": "ii_Q4OCoHvU",
+    "duration": "59:36"
+   },
+   {
+    "game": "Slay the Spire",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=7rqfbvnO_H0",
+    "title": "Slay the Spire: Metrics Driven Design and Balance",
+    "lesson": "对比卡牌费用、收益与使用情境；结合玩家数据和社区反馈讨论强弱，而非只比较伤害。",
+    "videoId": "7rqfbvnO_H0",
+    "duration": "35:27",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/ss_c171816f7ecd35b5b46d2fa27532f4c5b8ca3cc5.600x338.jpg?t=1774015376",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/ss_c171816f7ecd35b5b46d2fa27532f4c5b8ca3cc5.1920x1080.jpg?t=1774015376",
+     "source": "https://store.steampowered.com/app/646570/",
+     "title": "Slay the Spire",
+     "kind": "Steam 商店截图"
+    }
+   }
+  ],
+  "growth": [
+   {
+    "game": "Horizon Zero Dawn",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=TawhcWao9ls",
+    "title": "Horizon Zero Dawn: A Game Design Postmortem",
+    "lesson": "观察技能树与装备解锁如何扩展可行策略；比较早期与中期的能力变化。",
+    "videoId": "TawhcWao9ls",
+    "duration": "59:13",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151640/ss_d09106060fb7de8bf342c23df18b14debc8a15a3.600x338.jpg?t=1776465788",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151640/ss_d09106060fb7de8bf342c23df18b14debc8a15a3.1920x1080.jpg?t=1776465788",
+     "source": "https://store.steampowered.com/app/1151640/",
+     "title": "Horizon Zero Dawn™ Complete Edition",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "Slay the Spire",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=7rqfbvnO_H0",
+    "title": "Slay the Spire: Metrics Driven Design and Balance",
+    "lesson": "观察一局中卡牌升级、遗物和牌组变化，不把永久成长和单局成长混为一谈；画阶段能力曲线。",
+    "videoId": "7rqfbvnO_H0",
+    "duration": "35:27",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/ss_c171816f7ecd35b5b46d2fa27532f4c5b8ca3cc5.600x338.jpg?t=1774015376",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/ss_c171816f7ecd35b5b46d2fa27532f4c5b8ca3cc5.1920x1080.jpg?t=1774015376",
+     "source": "https://store.steampowered.com/app/646570/",
+     "title": "Slay the Spire",
+     "kind": "Steam 商店截图"
+    }
+   }
+  ],
+  "prob": [
+   {
+    "game": "Slay the Spire",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=7rqfbvnO_H0",
+    "title": "Slay the Spire: Metrics Driven Design and Balance",
+    "lesson": "比较多次开局的卡牌奖励和敌人组合；用自己的样本计算分布和期望，不能把实验值当成官方权重。",
+    "videoId": "7rqfbvnO_H0",
+    "duration": "35:27",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/ss_c171816f7ecd35b5b46d2fa27532f4c5b8ca3cc5.600x338.jpg?t=1774015376",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/ss_c171816f7ecd35b5b46d2fa27532f4c5b8ca3cc5.1920x1080.jpg?t=1774015376",
+     "source": "https://store.steampowered.com/app/646570/",
+     "title": "Slay the Spire",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "Brawl Stars",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=p5plb-zU5F8",
+    "title": "Brawl Stars': Learnings from the Removal of Loot Boxes",
+    "lesson": "讲座讨论取消随机战利品箱的影响；对照随机获取与确定性成长，检验期望相同而波动不同的体验。",
+    "videoId": "p5plb-zU5F8",
+    "duration": "1:00:46"
+   }
+  ],
+  "damage": [
+   {
+    "game": "Ghost of Tsushima",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=dKS2kaI3aXE",
+    "title": "Honoring the Blade: Lethality and Combat Balance in 'Ghost of Tsushima'",
+    "lesson": "演讲讨论致命感与虚拟战斗平衡；比较不同难度下击败游戏敌人的节奏，不声称已知内部伤害公式。",
+    "videoId": "dKS2kaI3aXE",
+    "duration": "25:06",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/ss_51eb1a47a41271abb0aa781de576f704d95b601b.600x338.jpg?t=1763409398",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/ss_51eb1a47a41271abb0aa781de576f704d95b601b.1920x1080.jpg?t=1763409398",
+     "source": "https://store.steampowered.com/app/2215430/",
+     "title": "Ghost of Tsushima DIRECTOR'S CUT",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "League of Legends",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=ii_Q4OCoHvU",
+    "title": "Balancing League of Legends for Every Player, from Bronze to Bengi",
+    "lesson": "在训练模式对比属性、伤害与技能频率的可见结果；用同一目标和条件测量虚拟输出，不把课堂公式当成游戏源码。",
+    "videoId": "ii_Q4OCoHvU",
+    "duration": "59:36"
+   }
+  ],
+  "combat": [
+   {
+    "game": "God of War",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=hE5tWF-Ou2k",
+    "title": "Evolving Combat in 'God of War' for a New Perspective",
+    "lesson": "新视角下虚拟战斗的设计演进；选一段游戏动作逐帧标记准备、反馈和恢复，观察镜头与操作限制。",
+    "videoId": "hE5tWF-Ou2k",
+    "duration": "59:52",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_6eccc970b5de2943546d93d319be1b5c0618f21b.600x338.jpg?t=1763059412",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_6eccc970b5de2943546d93d319be1b5c0618f21b.1920x1080.jpg?t=1763059412",
+     "source": "https://store.steampowered.com/app/1593500/",
+     "title": "God of War",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "Ghost of Tsushima",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=1ih5BxnJu2I",
+    "title": "Master of the Katana: Melee Combat in 'Ghost of Tsushima'",
+    "lesson": "开发者讨论游戏近身战斗；观察不同游戏动作的节奏、反馈及玩家可重新移动的时点，比较可读性。",
+    "videoId": "1ih5BxnJu2I",
+    "duration": "49:31",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/ss_51eb1a47a41271abb0aa781de576f704d95b601b.600x338.jpg?t=1763409398",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/ss_51eb1a47a41271abb0aa781de576f704d95b601b.1920x1080.jpg?t=1763409398",
+     "source": "https://store.steampowered.com/app/2215430/",
+     "title": "Ghost of Tsushima DIRECTOR'S CUT",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "DOOM (2016)",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=2KQNpQD8Ayo",
+    "title": "Embracing Push Forward Combat in DOOM",
+    "lesson": "开发者介绍推进行为如何支撑虚拟战斗循环；对照界面、画面反馈与可见的资源激励，分析动作设计取舍。",
+    "videoId": "2KQNpQD8Ayo",
+    "duration": "49:22"
+   }
+  ],
+  "feel": [
+   {
+    "game": "Marvel's Spider-Man",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=OEaGEaCUq3g",
+    "title": "Concrete Jungle Gym: Building Traversal in Marvel's Spider-Man",
+    "lesson": "从摆荡穿越讲座观察移动输入、速度、镜头、城市空间之间如何相互服务。",
+    "videoId": "OEaGEaCUq3g",
+    "duration": "1:00:10",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_dfe778bf6d66e952e4acd4e1f926f7615b609ddf.600x338.jpg?t=1787838689",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_dfe778bf6d66e952e4acd4e1f926f7615b609ddf.1920x1080.jpg?t=1787838689",
+     "source": "https://store.steampowered.com/app/1817070/",
+     "title": "Marvel’s Spider-Man Remastered",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "Celeste",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=4RlpMhBKNr0",
+    "title": "Level Design Workshop: Designing Celeste",
+    "lesson": "在关卡中观察跳跃、攀爬及冲刺的响应；对照不同落点、重复尝试和目标间距。",
+    "videoId": "4RlpMhBKNr0",
+    "duration": "31:34",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/ss_1ad297c2044cdcf450ee83e56350cafb590da755.600x338.jpg?t=1714089525",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/ss_1ad297c2044cdcf450ee83e56350cafb590da755.1920x1080.jpg?t=1714089525",
+     "source": "https://store.steampowered.com/app/504230/",
+     "title": "Celeste",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "Rocket League",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=ueEmiDM94IE",
+    "title": "It IS Rocket Science! The Physics of Rocket League Detailed",
+    "lesson": "车辆物理演讲；同样的控制输入在不同速度下产生不同位移，训练场测量自己的制动和转向结果。",
+    "videoId": "ueEmiDM94IE",
+    "duration": "1:01:59"
+   }
+  ],
+  "ai": [
+   {
+    "game": "Dishonored 2",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=VoXSJBVqdek",
+    "title": "Taking Back What's Ours: The AI of Dishonored 2",
+    "lesson": "从AI复盘了解虚拟NPC行为；在游戏关卡观察巡逻、察觉、搜索和返回的状态转换。",
+    "videoId": "VoXSJBVqdek",
+    "duration": "1:00:32",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/403640/ss_f2206b92cfde7e2c63a106e35ddc847700a2f7d8.600x338.jpg?t=1750785918",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/403640/ss_f2206b92cfde7e2c63a106e35ddc847700a2f7d8.1920x1080.jpg?t=1750785918",
+     "source": "https://store.steampowered.com/app/403640/",
+     "title": "Dishonored 2",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "Uncharted 4",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=G8W7EQKBgcg",
+    "title": "Authored vs. Systemic: Finding a Balance for Combat AI in Uncharted 4",
+    "lesson": "讲座比较手工编排与系统化游戏AI；记录遭遇中虚拟角色移动、掩体选择与路径变化，作为行为树练习。",
+    "videoId": "G8W7EQKBgcg",
+    "duration": "57:03"
+   }
+  ],
+  "level": [
+   {
+    "game": "Celeste",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=4RlpMhBKNr0",
+    "title": "Level Design Workshop: Designing Celeste",
+    "lesson": "开发者讲述大量平台关卡的设计工具和流程；画一间房的入口、路径、障碍及终点，记录能力要求。",
+    "videoId": "4RlpMhBKNr0",
+    "duration": "31:34",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/ss_1ad297c2044cdcf450ee83e56350cafb590da755.600x338.jpg?t=1714089525",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/ss_1ad297c2044cdcf450ee83e56350cafb590da755.1920x1080.jpg?t=1714089525",
+     "source": "https://store.steampowered.com/app/504230/",
+     "title": "Celeste",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "Ghost of Tsushima",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=b5rUPBWgwuw",
+    "title": "Exploration in 'Ghost of Tsushima': Letting the Island Guide You",
+    "lesson": "观察自然地标、风和远景如何引导探索；绘制节点与路线，并标无地图标记时可见的提示。",
+    "videoId": "b5rUPBWgwuw",
+    "duration": "51:20",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/ss_51eb1a47a41271abb0aa781de576f704d95b601b.600x338.jpg?t=1763409398",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/ss_51eb1a47a41271abb0aa781de576f704d95b601b.1920x1080.jpg?t=1763409398",
+     "source": "https://store.steampowered.com/app/2215430/",
+     "title": "Ghost of Tsushima DIRECTOR'S CUT",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "Hitman",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=hc8_W2PERZE",
+    "title": "Level Design in Hitman: Guiding Players in a Non-Linear Sandbox",
+    "lesson": "非线性沙盒导引演讲；对比目标空间的多条入口、地标和可选路径，画出路线分叉及重合点。",
+    "videoId": "hc8_W2PERZE",
+    "duration": "59:58"
+   }
+  ],
+  "world": [
+   {
+    "game": "Marvel's Spider-Man",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=4aw9uyj9MAE",
+    "title": "Procedurally Crafting Manhattan for Marvel's Spider-Man",
+    "lesson": "讲座围绕曼哈顿的程序化环境制作；观察街区、建筑重复单元与组合差异，设计课堂模块及放置规则。",
+    "videoId": "4aw9uyj9MAE",
+    "duration": "1:07:26",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_dfe778bf6d66e952e4acd4e1f926f7615b609ddf.600x338.jpg?t=1787838689",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_dfe778bf6d66e952e4acd4e1f926f7615b609ddf.1920x1080.jpg?t=1787838689",
+     "source": "https://store.steampowered.com/app/1817070/",
+     "title": "Marvel’s Spider-Man Remastered",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "No Man's Sky",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=sCRzxEEcO2Y",
+    "title": "Continuous World Generation in No Man's Sky",
+    "lesson": "公开讲座讨论连续世界生成；观察空间地貌变化及连续移动，区分生成规则与手工资产。",
+    "videoId": "sCRzxEEcO2Y",
+    "duration": "55:40",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275850/7d45478fbac8b1a41172adf8e598784a7d04b41d/ss_7d45478fbac8b1a41172adf8e598784a7d04b41d.600x338.jpg?t=1795617043",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275850/7d45478fbac8b1a41172adf8e598784a7d04b41d/ss_7d45478fbac8b1a41172adf8e598784a7d04b41d.1920x1080.jpg?t=1795617043",
+     "source": "https://store.steampowered.com/app/275850/",
+     "title": "No Man's Sky",
+     "kind": "Steam 商店截图"
+    }
+   }
+  ],
+  "narrative": [
+   {
+    "game": "The Witcher 3",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=nAkH86__g0o",
+    "title": "10 Key Quest Design Lessons from 'The Witcher 3' and 'Cyberpunk 2077'",
+    "lesson": "从任务设计经验比较角色动机、选择、任务结果与后续影响，画任务节点图。",
+    "videoId": "nAkH86__g0o",
+    "duration": "1:02:43",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/f7f564ecedd09b3e503b071a637aeefdedbeedd8/ss_f7f564ecedd09b3e503b071a637aeefdedbeedd8.600x338.jpg?t=1793900434",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/f7f564ecedd09b3e503b071a637aeefdedbeedd8/ss_f7f564ecedd09b3e503b071a637aeefdedbeedd8.1920x1080.jpg?t=1793900434",
+     "source": "https://store.steampowered.com/app/292030/",
+     "title": "The Witcher 3: Wild Hunt — Remastered",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "Hades",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=m5KJSAj4afg",
+    "title": "Breathing Life into Greek Myth: The Dialogue of 'Hades'",
+    "lesson": "观察反复挑战后对话如何更新，分析角色语气和剧情推进；用表列触发条件及台词功能。",
+    "videoId": "m5KJSAj4afg",
+    "duration": "59:29",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_c0fed447426b69981cf1721756acf75369801b31.600x338.jpg?t=1758127023",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_c0fed447426b69981cf1721756acf75369801b31.1920x1080.jpg?t=1758127023",
+     "source": "https://store.steampowered.com/app/1145360/",
+     "title": "Hades",
+     "kind": "Steam 商店截图"
+    }
+   }
+  ],
+  "environment": [
+   {
+    "game": "Firewatch",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=SdxQ3HlhTE8",
+    "title": "The Art of Firewatch",
+    "lesson": "观察色块、树木、远山和小屋在实际视角中的关系；画灰阶缩略图，标玩家首先看到的位置。",
+    "videoId": "SdxQ3HlhTE8",
+    "duration": "26:44",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/383870/ss_80432f2d4f4192017115c23e7dff090df95b204a.600x338.jpg?t=1755789801",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/383870/ss_80432f2d4f4192017115c23e7dff090df95b204a.1920x1080.jpg?t=1755789801",
+     "source": "https://store.steampowered.com/app/383870/",
+     "title": "Firewatch",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "Outer Wilds",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=QaGu9tGCNbI",
+    "title": "Sparking Curiosity-Driven Exploration Through Narrative in 'Outer Wilds'",
+    "lesson": "用星球建筑、遗迹和信息线索串连探索；记录哪一处环境信息激发玩家去另一个地点。",
+    "videoId": "QaGu9tGCNbI",
+    "duration": "55:42",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/ss_ec95a283483f0438be40d033f08b9d956e748d54.600x338.jpg?t=1785424341",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/ss_ec95a283483f0438be40d033f08b9d956e748d54.1920x1080.jpg?t=1785424341",
+     "source": "https://store.steampowered.com/app/753640/",
+     "title": "Outer Wilds",
+     "kind": "Steam 商店截图"
+    }
+   }
+  ],
+  "ui": [
+   {
+    "game": "God of War Ragnarök",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=C5gfkeFXDq8",
+    "title": "'God of War Ragnarök': Building the UI for a AAA Sequel",
+    "lesson": "从UI制作讲座观察菜单布局、状态反馈与大型续作界面；以装备界面为例绘制信息层级及返回路径。",
+    "videoId": "C5gfkeFXDq8",
+    "duration": "1:03:25",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_7c59382e67eadf779e0e15c3837ee91158237f11.600x338.jpg?t=1776465233",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_7c59382e67eadf779e0e15c3837ee91158237f11.1920x1080.jpg?t=1776465233",
+     "source": "https://store.steampowered.com/app/2322010/",
+     "title": "God of War Ragnarök",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "War Dragons",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=t3nx0sMi-5A",
+    "title": "Changing Navigation Mid-Flight: 'War Dragons', a UX Redesign on Mobile",
+    "lesson": "从移动端UX改版讲座比较导航结构，记录同一任务所需点击、返回与可发现性。",
+    "videoId": "t3nx0sMi-5A",
+    "duration": "31:39"
+   }
+  ],
+  "access": [
+   {
+    "game": "God of War Ragnarök",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=iA8tpcHwVtg",
+    "title": "Breaking Barriers: Combat Accessibility in 'God of War Ragnarök'",
+    "lesson": "观察游戏内战斗可访问性选项如何支持不同玩家；比较可见和可听提示，不替玩家定义唯一方式。",
+    "videoId": "iA8tpcHwVtg",
+    "duration": "29:51",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_7c59382e67eadf779e0e15c3837ee91158237f11.600x338.jpg?t=1776465233",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_7c59382e67eadf779e0e15c3837ee91158237f11.1920x1080.jpg?t=1776465233",
+     "source": "https://store.steampowered.com/app/2322010/",
+     "title": "God of War Ragnarök",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "Borderlands 3",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=4OQDLTdhTX8",
+    "title": "Baked in Accessibility: How Features Were Approached in Borderlands 3",
+    "lesson": "开发者讨论无障碍功能的设计过程；选一种显示/输入设置设计可用性验收任务。",
+    "videoId": "4OQDLTdhTX8",
+    "duration": "20:00",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/ss_9868ee40f39749a4c8222502cf86525ee32c1bef.600x338.jpg?t=1795638441",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/ss_9868ee40f39749a4c8222502cf86525ee32c1bef.1920x1080.jpg?t=1795638441",
+     "source": "https://store.steampowered.com/app/397540/",
+     "title": "Borderlands 3",
+     "kind": "Steam 商店截图"
+    }
+   }
+  ],
+  "concept": [
+   {
+    "game": "Horizon Zero Dawn",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=iDqDPsjrz94",
+    "title": "A No-Nonsense Approach to Designing Horizon Zero Dawn's Robot Dinosaurs",
+    "lesson": "机器人生物从设计功能、轮廓到机械结构的关系；挑两种机械轮廓做剪影对照。",
+    "videoId": "iDqDPsjrz94",
+    "duration": "1:00:57",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151640/ss_d09106060fb7de8bf342c23df18b14debc8a15a3.600x338.jpg?t=1776465788",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151640/ss_d09106060fb7de8bf342c23df18b14debc8a15a3.1920x1080.jpg?t=1776465788",
+     "source": "https://store.steampowered.com/app/1151640/",
+     "title": "Horizon Zero Dawn™ Complete Edition",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "League of Legends",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=VwFnQVnO8pE",
+    "title": "Illustrating Fantasy in League of Legends",
+    "lesson": "看幻想角色插画的视觉表达；对照角色姿态、颜色和焦点如何服务身份辨识，转化成自己的参考板。",
+    "videoId": "VwFnQVnO8pE",
+    "duration": "31:02"
+   }
+  ],
+  "artstyle": [
+   {
+    "game": "Journey",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=RoHrwAacTwo",
+    "title": "The Art of Journey",
+    "lesson": "观察沙漠、遗迹与远山的颜色、尺度及孤立剪影；比较不同场景的色彩情绪。",
+    "videoId": "RoHrwAacTwo",
+    "duration": "26:08",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638230/ss_d4c7bfb15df749b78b6957320a4a23d71d531858.600x338.jpg?t=1729099361",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638230/ss_d4c7bfb15df749b78b6957320a4a23d71d531858.1920x1080.jpg?t=1729099361",
+     "source": "https://store.steampowered.com/app/638230/",
+     "title": "Journey",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "Genshin Impact",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=-JFyAdI_rO8",
+    "title": "'Genshin Impact': Crafting an Anime-Style Open World",
+    "lesson": "开发分享围绕动漫风格开放世界；观察地形色调和轮廓层级，区分美术风格与技术实现。",
+    "videoId": "-JFyAdI_rO8",
+    "duration": "26:42"
+   }
+  ],
+  "mesh": [
+   {
+    "game": "Horizon Zero Dawn",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=2QRCwY382ck",
+    "title": "Repopulating the Earth: Character Production on Horizon Zero Dawn",
+    "lesson": "角色制作讲座涉及大量世界角色的生产；观察角色资产可复用结构，结合自己模型检查分件和变形。",
+    "videoId": "2QRCwY382ck",
+    "duration": "1:03:24",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151640/ss_d09106060fb7de8bf342c23df18b14debc8a15a3.600x338.jpg?t=1776465788",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151640/ss_d09106060fb7de8bf342c23df18b14debc8a15a3.1920x1080.jpg?t=1776465788",
+     "source": "https://store.steampowered.com/app/1151640/",
+     "title": "Horizon Zero Dawn™ Complete Edition",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "Destiny",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=V9KBUXyGnAA",
+    "title": "Building Customizable Characters for Bungie's Destiny",
+    "lesson": "从可定制角色制作了解模块部件之间的兼容性；用自己角色替换部件检查拓扑、连接与轮廓。",
+    "videoId": "V9KBUXyGnAA",
+    "duration": "55:35"
+   }
+  ],
+  "uv": [
+   {
+    "game": "Uncharted 4",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=UNxOxiR5T_M",
+    "title": "Texturing Uncharted 4: A Matter of Substance (presented by Allegorithmic)",
+    "lesson": "讲座讨论纹理制作；观察不同表面如何在不同距离表现细节；用自己的网格检查UV、接缝及纹素密度。",
+    "videoId": "UNxOxiR5T_M",
+    "duration": "1:03:46"
+   },
+   {
+    "game": "Titanfall 2",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=4BuvKotqpWo",
+    "title": "Efficient Texture Streaming in Titanfall 2",
+    "lesson": "从纹理流送讲座理解高低分辨率纹理和内存预算；观察不同距离材质细节，不能从画面猜测实际纹素值。",
+    "videoId": "4BuvKotqpWo",
+    "duration": "30:52",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1237970/ss_d5c13576c0ab4e6ca93b51aa39aa74271672e75f.600x338.jpg?t=1779987598",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1237970/ss_d5c13576c0ab4e6ca93b51aa39aa74271672e75f.1920x1080.jpg?t=1779987598",
+     "source": "https://store.steampowered.com/app/1237970/",
+     "title": "Titanfall® 2",
+     "kind": "Steam 商店截图"
+    }
+   }
+  ],
+  "material": [
+   {
+    "game": "Assassin's Creed Shadows",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=yj5pYktC3X8",
+    "title": "Rendering 'Assassin's Creed Shadows'",
+    "lesson": "从公开渲染技术演讲观察场景中的材质、光照与反射；记录技术取舍而非凭画面倒推参数。",
+    "videoId": "yj5pYktC3X8",
+    "duration": "1:02:05",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3159330/7257f31bb96b01f5b596ae5e0fa714319e43d64a/ss_7257f31bb96b01f5b596ae5e0fa714319e43d64a.600x338.jpg?t=1792778493",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3159330/7257f31bb96b01f5b596ae5e0fa714319e43d64a/ss_7257f31bb96b01f5b596ae5e0fa714319e43d64a.1920x1080.jpg?t=1792778493",
+     "source": "https://store.steampowered.com/app/3159330/",
+     "title": "Assassin’s Creed Shadows",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "Journey",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=wt2yYnBRD3U",
+    "title": "Sand Rendering in Journey",
+    "lesson": "讲座专讲沙面渲染；比较砂粒、光泽和视角的变化，将观察转为自己的材质实验。",
+    "videoId": "wt2yYnBRD3U",
+    "duration": "22:18",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638230/ss_d4c7bfb15df749b78b6957320a4a23d71d531858.600x338.jpg?t=1729099361",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638230/ss_d4c7bfb15df749b78b6957320a4a23d71d531858.1920x1080.jpg?t=1729099361",
+     "source": "https://store.steampowered.com/app/638230/",
+     "title": "Journey",
+     "kind": "Steam 商店截图"
+    }
+   }
+  ],
+  "lighting": [
+   {
+    "game": "Ratchet and Clank: Rift Apart",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=geErfczxwjc",
+    "title": "Recalibrating Our Limits: Lighting on 'Ratchet and Clank: Rift Apart'",
+    "lesson": "公开灯光演讲讨论技术边界；观察角色背光、环境亮度与视觉焦点，设计固定机位A/B。",
+    "videoId": "geErfczxwjc",
+    "duration": "50:11"
+   },
+   {
+    "game": "Detroit: Become Human",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=7dVv6XwkLbM",
+    "title": "The Lighting Technology of Detroit: Become Human",
+    "lesson": "讲座讨论灯光技术；对照不同室内/室外镜头的主光、环境光和面部可读性，不猜测内部GI算法。",
+    "videoId": "7dVv6XwkLbM",
+    "duration": "52:46",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_9c900def2b1d9a003b7d3e202ea2a7556a36e081.600x338.jpg?t=1667468479",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_9c900def2b1d9a003b7d3e202ea2a7556a36e081.1920x1080.jpg?t=1667468479",
+     "source": "https://store.steampowered.com/app/1222140/",
+     "title": "Detroit: Become Human",
+     "kind": "Steam 商店截图"
+    }
+   }
+  ],
+  "rig": [
+   {
+    "game": "Destiny",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=U_4u0kbf-JE",
+    "title": "Tools-Based Rigging in Bungie's Destiny",
+    "lesson": "讲座介绍工具驱动的rig制作；画层级和控制器关系，用自己的角色做关节极限测试。",
+    "videoId": "U_4u0kbf-JE",
+    "duration": "59:33"
+   },
+   {
+    "game": "Marvel's Spider-Man",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=hVRdKoxvruA",
+    "title": "Animating the Main Villain in Marvel's Spider-Man (or \"What, I'm Rigging HOW Many Legs?!\")",
+    "lesson": "主反派多肢动画制作讲座；观察多个可动肢体的协调，思考IK目标、变形范围与控制器命名。",
+    "videoId": "hVRdKoxvruA",
+    "duration": "29:30",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_dfe778bf6d66e952e4acd4e1f926f7615b609ddf.600x338.jpg?t=1787838689",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_dfe778bf6d66e952e4acd4e1f926f7615b609ddf.1920x1080.jpg?t=1787838689",
+     "source": "https://store.steampowered.com/app/1817070/",
+     "title": "Marvel’s Spider-Man Remastered",
+     "kind": "Steam 商店截图"
+    }
+   }
+  ],
+  "anim": [
+   {
+    "game": "Marvel's Spider-Man 2",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=WMlEyfqVZLk",
+    "title": "Thwips and Hugs: The Animation of 'Marvel's Spider-Man 2'",
+    "lesson": "讲座围绕动作与角色交互动画；观察姿势连续性、重心和动作是否与手脚接触匹配。",
+    "videoId": "WMlEyfqVZLk",
+    "duration": "1:03:40"
+   },
+   {
+    "game": "Ori and the Blind Forest",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=m8lOwrWNbEY",
+    "title": "The Animation Process Of Ori & The Blind Forest",
+    "lesson": "动画制作流程分享；观察奔跑、起跳、落地的动作与玩家输入之间的衔接，画自己的关键姿势和时序。",
+    "videoId": "m8lOwrWNbEY",
+    "duration": "29:34"
+   }
+  ],
+  "face": [
+   {
+    "game": "Marvel's Guardians of the Galaxy",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=6bOfLEVy5Qo",
+    "title": "The Facial Animation Pipeline of 'Marvel's Guardians of the Galaxy'",
+    "lesson": "面部动画管线演讲；观察角色目光、口型、表情和对白时点，按镜头列修订需求。",
+    "videoId": "6bOfLEVy5Qo",
+    "duration": "30:04"
+   },
+   {
+    "game": "Baldur's Gate 3",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=5lNDq5yZKJE",
+    "title": "260 Hours of MoCap: Baldur's Gate 3's Karlach Actor on Game Performance | GDC Side Quest",
+    "lesson": "卡菈克演员的动捕访谈；比较角色身体表演与对白情绪，注意采访不等同技术参数公开。",
+    "videoId": "5lNDq5yZKJE",
+    "duration": "28:47",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/ss_c73bc54415178c07fef85f54ee26621728c77504.600x338.jpg?t=1777363040",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/ss_c73bc54415178c07fef85f54ee26621728c77504.1920x1080.jpg?t=1777363040",
+     "source": "https://store.steampowered.com/app/1086940/",
+     "title": "Baldur's Gate 3",
+     "kind": "Steam 商店截图"
+    }
+   }
+  ],
+  "camera": [
+   {
+    "game": "God of War",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=z0-ddTqz0XE",
+    "title": "Creating a Deeper Emotional Connection: The Cinematography of God of War",
+    "lesson": "演讲讨论电影摄影与情感连接；选一段镜头记录距离、构图与移动方向如何突出角色。",
+    "videoId": "z0-ddTqz0XE",
+    "duration": "1:01:39",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_6eccc970b5de2943546d93d319be1b5c0618f21b.600x338.jpg?t=1763059412",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_6eccc970b5de2943546d93d319be1b5c0618f21b.1920x1080.jpg?t=1763059412",
+     "source": "https://store.steampowered.com/app/1593500/",
+     "title": "God of War",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "Horizon Forbidden West",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=gSzOv4e1ej4",
+    "title": "The Cinematics of 'Horizon Forbidden West'",
+    "lesson": "过场动画制作演讲；逐镜头记录视线、镜头转换和动作连续性，并绘制原创分镜。",
+    "videoId": "gSzOv4e1ej4",
+    "duration": "54:26"
+   }
+  ],
+  "vfx": [
+   {
+    "game": "Returnal",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=qbkb8ap7vts",
+    "title": "Can We Do It with Particles?: VFX Learnings from 'Returnal'",
+    "lesson": "从粒子特效讲座观察大小、运动和消散如何组织视觉反馈；比较画面持续时间与层次。",
+    "videoId": "qbkb8ap7vts",
+    "duration": "27:23",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1649240/ss_3c260834df0c87cfc9ac1b457d0ec0eb3b9f367c.600x338.jpg?t=1750956860",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1649240/ss_3c260834df0c87cfc9ac1b457d0ec0eb3b9f367c.1920x1080.jpg?t=1750956860",
+     "source": "https://store.steampowered.com/app/1649240/",
+     "title": "Returnal™",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "Forza Horizon 5",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=8Pk-yAp7J_8",
+    "title": "How Parameters Drive the Particle Effects of 'Forza Horizon 5'",
+    "lesson": "讲座直接讨论参数驱动粒子；观察路面、车辆状态变化引发的可见效果，设置自己发射率、寿命参数。",
+    "videoId": "8Pk-yAp7J_8",
+    "duration": "48:20",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_cf56e25a0290556ba83229eb0ab370d10be0407c.600x338.jpg?t=1788546569",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/ss_cf56e25a0290556ba83229eb0ab370d10be0407c.1920x1080.jpg?t=1788546569",
+     "source": "https://store.steampowered.com/app/1551360/",
+     "title": "Forza Horizon 5",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "God of War",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=ajNSrTprWsg",
+    "title": "Disintegrating Meshes with Particles in 'God of War'",
+    "lesson": "讲座围绕网格与粒子消散效果；观察表面转为粒子时的轮廓和时间变化，用自己的引擎复现概念。",
+    "videoId": "ajNSrTprWsg",
+    "duration": "22:58",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_6eccc970b5de2943546d93d319be1b5c0618f21b.600x338.jpg?t=1763059412",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_6eccc970b5de2943546d93d319be1b5c0618f21b.1920x1080.jpg?t=1763059412",
+     "source": "https://store.steampowered.com/app/1593500/",
+     "title": "God of War",
+     "kind": "Steam 商店截图"
+    }
+   }
+  ],
+  "perf": [
+   {
+    "game": "Forza Motorsport",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=COqSiGFnK50",
+    "title": "Art Direct for 100 MPH: Balancing Visuals with Performance for Forza Motorsport",
+    "lesson": "从车辆高速运动的视觉与性能权衡讲座分析画质预算；以固定赛道镜头记录效果开关与品质变化。",
+    "videoId": "COqSiGFnK50",
+    "duration": "55:13"
+   },
+   {
+    "game": "Middle-earth: Shadow of War",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=nkCaQ-x-zyA",
+    "title": "Performance and Memory Postmortem for Middle-earth: Shadow of War",
+    "lesson": "性能与内存复盘；关注测量、瓶颈定位和同条件修改后的证据，不声称具体性能数值。",
+    "videoId": "nkCaQ-x-zyA",
+    "duration": "1:08:46"
+   }
+  ],
+  "stream": [
+   {
+    "game": "Ghost of Tsushima",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=Ur53sJdS8rQ",
+    "title": "Zen of Streaming: Building and Loading 'Ghost of Tsushima'",
+    "lesson": "世界构建和流送讲座；观察连续移动时场景分区与加载可见性，画加载/释放状态图。",
+    "videoId": "Ur53sJdS8rQ",
+    "duration": "55:42",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/ss_51eb1a47a41271abb0aa781de576f704d95b601b.600x338.jpg?t=1763409398",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/ss_51eb1a47a41271abb0aa781de576f704d95b601b.1920x1080.jpg?t=1763409398",
+     "source": "https://store.steampowered.com/app/2215430/",
+     "title": "Ghost of Tsushima DIRECTOR'S CUT",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "Titanfall 2",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=4BuvKotqpWo",
+    "title": "Efficient Texture Streaming in Titanfall 2",
+    "lesson": "纹理流送案例；理解不同镜头条件的纹理与内存约束，区分显存压力和磁盘加载。",
+    "videoId": "4BuvKotqpWo",
+    "duration": "30:52",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1237970/ss_d5c13576c0ab4e6ca93b51aa39aa74271672e75f.600x338.jpg?t=1779987598",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1237970/ss_d5c13576c0ab4e6ca93b51aa39aa74271672e75f.1920x1080.jpg?t=1779987598",
+     "source": "https://store.steampowered.com/app/1237970/",
+     "title": "Titanfall® 2",
+     "kind": "Steam 商店截图"
+    }
+   }
+  ],
+  "engine": [
+   {
+    "game": "Sea of Thieves",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=cKfz2nEgaX8",
+    "title": "Adopting Continuous Delivery (In Sea of Thieves)",
+    "lesson": "持续交付讲座展示真实产品工程化交付主题；拆自己的提交、构建、测试、发布与回滚流程。",
+    "videoId": "cKfz2nEgaX8",
+    "duration": "57:18",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172620/ss_ec623c77d75dfa098c622b547b1ab21ad4cae0a8.600x338.jpg?t=1793617680",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172620/ss_ec623c77d75dfa098c622b547b1ab21ad4cae0a8.1920x1080.jpg?t=1793617680",
+     "source": "https://store.steampowered.com/app/1172620/",
+     "title": "Sea of Thieves: 2026 Edition",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "Horizon Zero Dawn",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=KRJkBxKv1VM",
+    "title": "Creating a Tools Pipeline for Horizon: Zero Dawn",
+    "lesson": "工具链案例，观察编辑器、资产转换及内容验证的分工；设计一个可复现的课程构建步骤。",
+    "videoId": "KRJkBxKv1VM",
+    "duration": "58:29",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151640/ss_d09106060fb7de8bf342c23df18b14debc8a15a3.600x338.jpg?t=1776465788",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151640/ss_d09106060fb7de8bf342c23df18b14debc8a15a3.1920x1080.jpg?t=1776465788",
+     "source": "https://store.steampowered.com/app/1151640/",
+     "title": "Horizon Zero Dawn™ Complete Edition",
+     "kind": "Steam 商店截图"
+    }
+   }
+  ],
+  "component": [
+   {
+    "game": "Fortnite",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=BZKGFZyWeKc",
+    "title": "How 'Fortnite' Designers Made Their Own Tools",
+    "lesson": "观察策划自制编辑工具的输入输出与复用方式；画一个交互物体的共享规格和实例状态，不假称游戏使用某课堂代码。",
+    "videoId": "BZKGFZyWeKc",
+    "duration": "53:39"
+   },
+   {
+    "game": "Horizon Zero Dawn",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=KRJkBxKv1VM",
+    "title": "Creating a Tools Pipeline for Horizon: Zero Dawn",
+    "lesson": "观察内容管线如何支持内容生产；把一类游戏资产分为稳定的数据规格、可变实例和验证工具。",
+    "videoId": "KRJkBxKv1VM",
+    "duration": "58:29",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151640/ss_d09106060fb7de8bf342c23df18b14debc8a15a3.600x338.jpg?t=1776465788",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151640/ss_d09106060fb7de8bf342c23df18b14debc8a15a3.1920x1080.jpg?t=1776465788",
+     "source": "https://store.steampowered.com/app/1151640/",
+     "title": "Horizon Zero Dawn™ Complete Edition",
+     "kind": "Steam 商店截图"
+    }
+   }
+  ],
+  "net": [
+   {
+    "game": "Destiny 2",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=CKe5s2Hb6aE",
+    "title": "Bringing Players Together: Building Cross Play for 'Destiny 2'",
+    "lesson": "跨平台联机讲座；理解不同平台玩家身份、组队和状态一致性，课堂构建本地两端合法模拟。",
+    "videoId": "CKe5s2Hb6aE",
+    "duration": "1:00:52",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/d7038cee22b9de60003e7bbc07d65069ad6044ab/ss_d7038cee22b9de60003e7bbc07d65069ad6044ab.600x338.jpg?t=1781815889",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/d7038cee22b9de60003e7bbc07d65069ad6044ab/ss_d7038cee22b9de60003e7bbc07d65069ad6044ab.1920x1080.jpg?t=1781815889",
+     "source": "https://store.steampowered.com/app/1085660/",
+     "title": "Destiny 2",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "EVE Online",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=RR0YTEEMLFg",
+    "title": "Quasar, Brightest in the Galaxy: Expanding 'EVE Online's' Server Potential with gRPC",
+    "lesson": "演讲讨论服务器通过gRPC扩展能力；区分服务接口、消息状态和失败处理，不推断未公开协议。",
+    "videoId": "RR0YTEEMLFg",
+    "duration": "50:22"
+   }
+  ],
+  "rollback": [
+   {
+    "game": "Mortal Kombat / Injustice 2",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=7jb0FOcImdg",
+    "title": "8 Frames in 16ms: Rollback Networking in Mortal Kombat and Injustice 2",
+    "lesson": "回滚网络讲座；观察虚拟格斗输入到画面反馈的时序，理解本地预测与状态修正概念。",
+    "videoId": "7jb0FOcImdg",
+    "duration": "59:38"
+   },
+   {
+    "game": "Halo: Reach",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=h47zZrqjgLc",
+    "title": "I Shot You First: Networking the Gameplay of Halo: Reach",
+    "lesson": "游戏网络讲座；画客户端表现和服务端确认时间轴，使用自制合法联机原型比较延迟。",
+    "videoId": "h47zZrqjgLc",
+    "duration": "1:49:07"
+   }
+  ],
+  "physics": [
+   {
+    "game": "Rocket League",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=ueEmiDM94IE",
+    "title": "It IS Rocket Science! The Physics of Rocket League Detailed",
+    "lesson": "讲座介绍车辆足球游戏的物理；观察车、球和地面间接触，画速度方向、弹跳及惯性。",
+    "videoId": "ueEmiDM94IE",
+    "duration": "1:01:59"
+   },
+   {
+    "game": "Titanfall",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=6BIfqfC1i7U",
+    "title": "Extreme SIMD: Optimized Collision Detection in Titanfall",
+    "lesson": "碰撞检测优化演讲；理解粗筛与精检是游戏引擎计算，不以画面外形代替碰撞体。",
+    "videoId": "6BIfqfC1i7U",
+    "duration": "56:39"
+   }
+  ],
+  "qa": [
+   {
+    "game": "Sea of Thieves",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=X673tOi8pU8",
+    "title": "Automated Testing of Gameplay Features in 'Sea of Thieves'",
+    "lesson": "公开自动化玩法测试案例；挑一个交互列前置、动作、预期、实际及回归条件。",
+    "videoId": "X673tOi8pU8",
+    "duration": "1:05:50",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172620/ss_ec623c77d75dfa098c622b547b1ab21ad4cae0a8.600x338.jpg?t=1793617680",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172620/ss_ec623c77d75dfa098c622b547b1ab21ad4cae0a8.1920x1080.jpg?t=1793617680",
+     "source": "https://store.steampowered.com/app/1172620/",
+     "title": "Sea of Thieves: 2026 Edition",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "Horizon Zero Dawn",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=2VDlX3Dqm0w",
+    "title": "Horizon Zero Dawn: A QA Open World Case Study",
+    "lesson": "开放世界QA案例；用区域、状态与任务组合组织测试矩阵，区分复现证据和风险预测。",
+    "videoId": "2VDlX3Dqm0w",
+    "duration": "1:00:58",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151640/ss_d09106060fb7de8bf342c23df18b14debc8a15a3.600x338.jpg?t=1776465788",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151640/ss_d09106060fb7de8bf342c23df18b14debc8a15a3.1920x1080.jpg?t=1776465788",
+     "source": "https://store.steampowered.com/app/1151640/",
+     "title": "Horizon Zero Dawn™ Complete Edition",
+     "kind": "Steam 商店截图"
+    }
+   }
+  ],
+  "localization": [
+   {
+    "game": "Destiny",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=t6Wwe1_NnOc",
+    "title": "Localizing Bungie's Destiny for the World",
+    "lesson": "讲座直接讨论国际化语言制作；比较不同语言文本长度、可读性与资源交付，设定本地化检查清单。",
+    "videoId": "t6Wwe1_NnOc",
+    "duration": "1:01:48"
+   },
+   {
+    "game": "Gone Home",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=3xcyUaJ3IVs",
+    "title": "Crowdsourcing the Localization of Gone Home",
+    "lesson": "从众包本地化讲座观察独立游戏如何处理语言资源和校验；思考翻译上下文与版本管理。",
+    "videoId": "3xcyUaJ3IVs",
+    "duration": "24:28"
+   }
+  ],
+  "data": [
+   {
+    "game": "League of Legends",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=iqk0I8tO5AI",
+    "title": "Data Informed Decisions with the Champions of League of Legends",
+    "lesson": "以英雄为例的指标驱动决策讲座；定义版本、玩家分段、样本及统计口径，再解释一个平衡问题。",
+    "videoId": "iqk0I8tO5AI",
+    "duration": "1:01:13"
+   },
+   {
+    "game": "Halo",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=o098roxWAkA",
+    "title": "Making \"Big Data\" Work for Halo: A Case Study",
+    "lesson": "游戏大数据案例；从可观察的对局结果设计事件表和去重条件，审查指标能否回答设计问题。",
+    "videoId": "o098roxWAkA",
+    "duration": "1:00:46"
+   },
+   {
+    "game": "Slay the Spire",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=7rqfbvnO_H0",
+    "title": "Slay the Spire: Metrics Driven Design and Balance",
+    "lesson": "开发者以指标和社区反馈开展平衡迭代；将一次版本变化、样本口径和设计问题关联起来。",
+    "videoId": "7rqfbvnO_H0",
+    "duration": "35:27",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/ss_c171816f7ecd35b5b46d2fa27532f4c5b8ca3cc5.600x338.jpg?t=1774015376",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/ss_c171816f7ecd35b5b46d2fa27532f4c5b8ca3cc5.1920x1080.jpg?t=1774015376",
+     "source": "https://store.steampowered.com/app/646570/",
+     "title": "Slay the Spire",
+     "kind": "Steam 商店截图"
+    }
+   }
+  ],
+  "exp": [
+   {
+    "game": "Destiny",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=izZcrG4WqGI",
+    "title": "User Research on Destiny",
+    "lesson": "用研讲座提供真实产品研究背景；设计课堂比较不同教程提示的实验，预先定义组别、完成率和限制。",
+    "videoId": "izZcrG4WqGI",
+    "duration": "59:18"
+   },
+   {
+    "game": "Slay the Spire",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=7rqfbvnO_H0",
+    "title": "Slay the Spire: Metrics Driven Design and Balance",
+    "lesson": "用数据和玩家反馈持续调整平衡的真实案例；对比两种卡牌参数的样本，避免用一次测试直接证明因果。",
+    "videoId": "7rqfbvnO_H0",
+    "duration": "35:27",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/ss_c171816f7ecd35b5b46d2fa27532f4c5b8ca3cc5.600x338.jpg?t=1774015376",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/ss_c171816f7ecd35b5b46d2fa27532f4c5b8ca3cc5.1920x1080.jpg?t=1774015376",
+     "source": "https://store.steampowered.com/app/646570/",
+     "title": "Slay the Spire",
+     "kind": "Steam 商店截图"
+    }
+   }
+  ],
+  "ops": [
+   {
+    "game": "Destiny 2",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=ZLbvMWEAoyY",
+    "title": "From Box Products to Live Service: How 'Destiny 2' Transformed Bungie",
+    "lesson": "游戏由盒装产品向长期服务转型的讲座；比较内容节奏、玩家持续参与与版本资源安排。",
+    "videoId": "ZLbvMWEAoyY",
+    "duration": "1:01:19",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/d7038cee22b9de60003e7bbc07d65069ad6044ab/ss_d7038cee22b9de60003e7bbc07d65069ad6044ab.600x338.jpg?t=1781815889",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/d7038cee22b9de60003e7bbc07d65069ad6044ab/ss_d7038cee22b9de60003e7bbc07d65069ad6044ab.1920x1080.jpg?t=1781815889",
+     "source": "https://store.steampowered.com/app/1085660/",
+     "title": "Destiny 2",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "Clash of Clans",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=jl9JCmaF9Y0",
+    "title": "Clash of Clans: Bigger, Better, Battle Pass",
+    "lesson": "战斗通行证案例；观察活动入口和奖励周期，定义参与和完成指标，但不臆测收入、转化数据。",
+    "videoId": "jl9JCmaF9Y0",
+    "duration": "53:54"
+   }
+  ],
+  "marketing": [
+   {
+    "game": "Slay the Spire",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=j-5BaEoSU8Y",
+    "title": "Slay the Spire: Success through Marketability",
+    "lesson": "分享市场吸引力；对比商店介绍如何传达独特的牌组构筑玩法。",
+    "videoId": "j-5BaEoSU8Y",
+    "duration": "1:01:27",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/ss_c171816f7ecd35b5b46d2fa27532f4c5b8ca3cc5.600x338.jpg?t=1774015376",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/ss_c171816f7ecd35b5b46d2fa27532f4c5b8ca3cc5.1920x1080.jpg?t=1774015376",
+     "source": "https://store.steampowered.com/app/646570/",
+     "title": "Slay the Spire",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "Chicory",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=Z6Gb7tQRIQw",
+    "title": "'Chicory' Marketing and PR Postmortem",
+    "lesson": "营销与公关复盘；观察游戏视觉、定位与传播素材如何协调，构建自己的发行清单。",
+    "videoId": "Z6Gb7tQRIQw",
+    "duration": "1:03:47",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1123450/ss_2f643ac851b504a1c10e0b6f1cfdc3089707ab55.600x338.jpg?t=1783360001",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1123450/ss_2f643ac851b504a1c10e0b6f1cfdc3089707ab55.1920x1080.jpg?t=1783360001",
+     "source": "https://store.steampowered.com/app/1123450/",
+     "title": "Chicory: A Colorful Tale",
+     "kind": "Steam 商店截图"
+    }
+   }
+  ],
+  "audio": [
+   {
+    "game": "TUNIC",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=sCIK78OHrIY",
+    "title": "The 'TUNIC' Audio Talk",
+    "lesson": "从音频讲座观察探索、互动和氛围如何用不同声音组织；对比音效与背景音乐层级。",
+    "videoId": "sCIK78OHrIY",
+    "duration": "1:02:04",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553420/ss_9c0184ba83022786f74f4a70ebae5c47d2a3c35c.600x338.jpg?t=1783359656",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553420/ss_9c0184ba83022786f74f4a70ebae5c47d2a3c35c.1920x1080.jpg?t=1783359656",
+     "source": "https://store.steampowered.com/app/553420/",
+     "title": "TUNIC",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "Unpacking",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=mA4nZQA2wrs",
+    "title": "'Unpacking': The Fun Behind the Foley",
+    "lesson": "讲座专谈拟音；听物体放在不同表面的反馈，记录素材、触发时点和声音差异。",
+    "videoId": "mA4nZQA2wrs",
+    "duration": "52:49",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1135690/ss_b32bfdd3f68e1f9e264bd37e10a464629ca034f8.600x338.jpg?t=1789426289",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1135690/ss_b32bfdd3f68e1f9e264bd37e10a464629ca034f8.1920x1080.jpg?t=1789426289",
+     "source": "https://store.steampowered.com/app/1135690/",
+     "title": "Unpacking",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "The Legend of Zelda: Tears of the Kingdom",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=N-dPDsLTrTE",
+    "title": "Tunes of the Kingdom: Evolving Physics and Sounds for ‘The Legend of Zelda: Tears of the Kingdom’",
+    "lesson": "物理与声音分享；比较游戏中物体碰撞、材料和动作如何改变反馈声，记录触发与声源。",
+    "videoId": "N-dPDsLTrTE",
+    "duration": "1:02:41"
+   }
+  ],
+  "audio3d": [
+   {
+    "game": "Budget Cuts",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=zQIC16TzVrI",
+    "title": "Spatial Audio in 'Budget Cuts': A VR Stealth Game",
+    "lesson": "VR潜行游戏空间音频演讲；在游戏中观察虚拟声源方向与距离反馈，做听感对照。",
+    "videoId": "zQIC16TzVrI",
+    "duration": "35:56"
+   },
+   {
+    "game": "Marvel's Spider-Man",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=idGHSezExTs",
+    "title": "Designing the Bustling Soundscape of New York City in 'Marvel's Spider-Man'",
+    "lesson": "纽约城市声景讲座；观察街区环境音与角色交互音在移动中的层级关系。",
+    "videoId": "idGHSezExTs",
+    "duration": "58:08",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_dfe778bf6d66e952e4acd4e1f926f7615b609ddf.600x338.jpg?t=1787838689",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_dfe778bf6d66e952e4acd4e1f926f7615b609ddf.1920x1080.jpg?t=1787838689",
+     "source": "https://store.steampowered.com/app/1817070/",
+     "title": "Marvel’s Spider-Man Remastered",
+     "kind": "Steam 商店截图"
+    }
+   }
+  ],
+  "music": [
+   {
+    "game": "Ghost of Tsushima",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=F_3kTjcYwKw",
+    "title": "Scoring the Open World Samurai Epic  'Ghost of Tsushima'",
+    "lesson": "公开配乐讲座围绕开放世界；观察探索和剧情背景音乐如何支持情绪节奏。",
+    "videoId": "F_3kTjcYwKw",
+    "duration": "59:55",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/ss_51eb1a47a41271abb0aa781de576f704d95b601b.600x338.jpg?t=1763409398",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/ss_51eb1a47a41271abb0aa781de576f704d95b601b.1920x1080.jpg?t=1763409398",
+     "source": "https://store.steampowered.com/app/2215430/",
+     "title": "Ghost of Tsushima DIRECTOR'S CUT",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "DOOM (2016)",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=U4FNBMZsqrY",
+    "title": "DOOM: Behind the Music",
+    "lesson": "听游戏音乐创作分享，比较不同场景声音能量和重复段落；不假称公开了具体中间件配置。",
+    "videoId": "U4FNBMZsqrY",
+    "duration": "1:00:57"
+   }
+  ],
+  "ue": [
+   {
+    "game": "Fortnite",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=BZKGFZyWeKc",
+    "title": "How 'Fortnite' Designers Made Their Own Tools",
+    "lesson": "Epic团队公开讲解设计工具；从会议标题和官方UE资料理解编辑器支持内容生产，具体蓝图API以引擎手册为准。",
+    "videoId": "BZKGFZyWeKc",
+    "duration": "53:39"
+   },
+   {
+    "game": "Battle Breakers",
+    "source": "开发者／引擎官方资料",
+    "url": "https://cdn2.unrealengine.com/workflow-on-fortnite-whitepaper-final-181633758.pdf",
+    "title": "Epic 官方 Fortnite 文档／研发分享",
+    "lesson": "Epic 官方工作流白皮书涉及内容更新流程；用来观察UE项目协作，不推断特定API在作品中的使用。"
+   }
+  ],
+  "unity": [
+   {
+    "game": "Subnautica",
+    "source": "开发者／引擎官方资料",
+    "url": "https://create.unity.com/creating-the-undersea-world-of-subnautica-case-study",
+    "title": "Unity 官方跨平台案例",
+    "lesson": "Unity 官方案例讨论跨平台优化和资源管理；观察场景、资源预算和目标平台差别。",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264710/ss_e182b6b20bb797500f9f63c561586d920d44e37c.600x338.jpg?t=1777456112",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264710/ss_e182b6b20bb797500f9f63c561586d920d44e37c.1920x1080.jpg?t=1777456112",
+     "source": "https://store.steampowered.com/app/264710/",
+     "title": "Subnautica",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "Subnautica: Below Zero",
+    "source": "开发者／引擎官方资料",
+    "url": "https://create.unity.com/subnautica-case-study",
+    "title": "Unity 官方跨平台案例",
+    "lesson": "同系列另一部游戏也涉及平台移植、内存及可寻址资源调整；比较两代作品资源需求，代码结构仍以Unity文档为准。",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/848450/ss_5011daad83f8494eda0826e4bbc91181239ad5d7.600x338.jpg?t=1777456254",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/848450/ss_5011daad83f8494eda0826e4bbc91181239ad5d7.1920x1080.jpg?t=1777456254",
+     "source": "https://store.steampowered.com/app/848450/",
+     "title": "Subnautica: Below Zero",
+     "kind": "Steam 商店截图"
+    }
+   }
+  ],
+  "godot": [
+   {
+    "game": "Cassette Beasts",
+    "source": "开发者／引擎官方资料",
+    "url": "https://godotengine.org/article/godot-showcase-cassette-beasts/",
+    "title": "Godot 官方开发者案例",
+    "lesson": "Godot 官方访谈展示小团队用引擎完成开放世界角色扮演；观察回合战斗、地图、界面及融合系统。",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1321440/ss_8c6d904950b675f8cb2e0255a1f5b06d7898bc5b.600x338.jpg?t=1789482081",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1321440/ss_8c6d904950b675f8cb2e0255a1f5b06d7898bc5b.1920x1080.jpg?t=1789482081",
+     "source": "https://store.steampowered.com/app/1321440/",
+     "title": "Cassette Beasts",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "Brotato",
+    "source": "开发者／引擎官方资料",
+    "url": "https://godotengine.org/article/gdc-2023-godot-games/",
+    "title": "Godot 官方开发者案例",
+    "lesson": "Godot 官方GDC展示文章收录；观察自动攻击游戏的角色、敌人、波次及升级界面。",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1942280/ss_79be0eea0299da76bc50cef160fb669509f74e0b.600x338.jpg?t=1796270201",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1942280/ss_79be0eea0299da76bc50cef160fb669509f74e0b.1920x1080.jpg?t=1796270201",
+     "source": "https://store.steampowered.com/app/1942280/",
+     "title": "Brotato",
+     "kind": "Steam 商店截图"
+    }
+   }
+  ],
+  "cpp": [
+   {
+    "game": "Titanfall",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=6BIfqfC1i7U",
+    "title": "Extreme SIMD: Optimized Collision Detection in Titanfall",
+    "lesson": "从游戏的底层碰撞优化议题理解数据布局、循环和测量，课堂使用C++演示，不据此断言源码实际语言。",
+    "videoId": "6BIfqfC1i7U",
+    "duration": "56:39"
+   },
+   {
+    "game": "Destiny",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=v2Q_zHG3vqg",
+    "title": "Multithreading the Entire Destiny Engine",
+    "lesson": "全引擎多线程演讲；以游戏线程调度议题说明对象生命周期、共享状态与性能，课堂源码为自制练习。",
+    "videoId": "v2Q_zHG3vqg",
+    "duration": "59:34"
+   }
+  ],
+  "systems": [
+   {
+    "game": "For Honor",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=JgSvuSaXs3E",
+    "title": "Data-Driven Dynamic Gameplay Effects on For Honor",
+    "lesson": "讲座以数据驱动动态游戏效果为核心；观察效果触发状态，设计字段、取值范围和配置校验。",
+    "videoId": "JgSvuSaXs3E",
+    "duration": "50:52"
+   },
+   {
+    "game": "Assassin's Creed: Origins",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=VVq_hgaX8MQ",
+    "title": "Assassin's Creed Origins: Monitoring and Validation of World Design Data",
+    "lesson": "世界设计数据监控及校验演讲；理解数据配置、检查及内容覆盖，尝试写一份数据验证规则。",
+    "videoId": "VVq_hgaX8MQ",
+    "duration": "56:17",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582160/e223f4124625e641c2174678479402b69f4e1f74/ss_e223f4124625e641c2174678479402b69f4e1f74.600x338.jpg?t=1793886930",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582160/e223f4124625e641c2174678479402b69f4e1f74/ss_e223f4124625e641c2174678479402b69f4e1f74.1920x1080.jpg?t=1793886930",
+     "source": "https://store.steampowered.com/app/582160/",
+     "title": "Assassin's Creed® Origins",
+     "kind": "Steam 商店截图"
+    }
+   }
+  ],
+  "qa-tool": [
+   {
+    "game": "Call of Duty",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=8d0wzyiikXM",
+    "title": "Automated Testing and Profiling for Call of Duty",
+    "lesson": "自动化测试与性能分析讲座；在合法自制项目比较测试日志、失败重现和基准，不执行外部系统攻击。",
+    "videoId": "8d0wzyiikXM",
+    "duration": "45:48"
+   },
+   {
+    "game": "Sea of Thieves",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=X673tOi8pU8",
+    "title": "Automated Testing of Gameplay Features in 'Sea of Thieves'",
+    "lesson": "玩法功能自动化讲座；从公开内容设计能重复运行的课堂测试，并保留输出。",
+    "videoId": "X673tOi8pU8",
+    "duration": "1:05:50",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172620/ss_ec623c77d75dfa098c622b547b1ab21ad4cae0a8.600x338.jpg?t=1793617680",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172620/ss_ec623c77d75dfa098c622b547b1ab21ad4cae0a8.1920x1080.jpg?t=1793617680",
+     "source": "https://store.steampowered.com/app/1172620/",
+     "title": "Sea of Thieves: 2026 Edition",
+     "kind": "Steam 商店截图"
+    }
+   }
+  ],
+  "design-task": [
+   {
+    "game": "Portal 2",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=BYFvwbby2YM",
+    "title": "Portal 2: Creating a Sequel to a Game That Doesn't Need One",
+    "lesson": "比较续作新增机制如何建立在传送门玩法上；拆解一段游戏房间的目标与规则。",
+    "videoId": "BYFvwbby2YM",
+    "duration": "59:26",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/ss_f3f6787d74739d3b2ec8a484b5c994b3d31ef325.600x338.jpg?t=1790187113",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/ss_f3f6787d74739d3b2ec8a484b5c994b3d31ef325.1920x1080.jpg?t=1790187113",
+     "source": "https://store.steampowered.com/app/620/",
+     "title": "Portal 2",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "A Short Hike",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=ZW8gWgpptI8",
+    "title": "Crafting A Tiny Open World: A Short Hike Postmortem",
+    "lesson": "从小型开放世界复盘了解范围控制与探索动机，记录目标、路径及可选择行为。",
+    "videoId": "ZW8gWgpptI8",
+    "duration": "31:07",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1055540/ss_f2123fea859e299736a3e99d130238c784d53e75.600x338.jpg?t=1777758958",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1055540/ss_f2123fea859e299736a3e99d130238c784d53e75.1920x1080.jpg?t=1777758958",
+     "source": "https://store.steampowered.com/app/1055540/",
+     "title": "A Short Hike",
+     "kind": "Steam 商店截图"
+    }
+   }
+  ],
+  "reward": [
+   {
+    "game": "Slay the Spire",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=7rqfbvnO_H0",
+    "title": "Slay the Spire: Metrics Driven Design and Balance",
+    "lesson": "观察战斗奖励中的金币、卡牌选择及遗物，区分一次奖励、选择和长期资源效应。",
+    "videoId": "7rqfbvnO_H0",
+    "duration": "35:27",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/ss_c171816f7ecd35b5b46d2fa27532f4c5b8ca3cc5.600x338.jpg?t=1774015376",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/ss_c171816f7ecd35b5b46d2fa27532f4c5b8ca3cc5.1920x1080.jpg?t=1774015376",
+     "source": "https://store.steampowered.com/app/646570/",
+     "title": "Slay the Spire",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "Brawl Stars",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=p5plb-zU5F8",
+    "title": "Brawl Stars': Learnings from the Removal of Loot Boxes",
+    "lesson": "讲座讨论移除随机奖励箱；比较新旧获得途径以及玩家对进度可预期性的感受。",
+    "videoId": "p5plb-zU5F8",
+    "duration": "1:00:46"
+   }
+  ],
+  "difficulty": [
+   {
+    "game": "Celeste",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=4RlpMhBKNr0",
+    "title": "Level Design Workshop: Designing Celeste",
+    "lesson": "对照同章节早中晚关卡的动作组合与失败次数，观察每个房间是否先教动作再增加难度。",
+    "videoId": "4RlpMhBKNr0",
+    "duration": "31:34",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/ss_1ad297c2044cdcf450ee83e56350cafb590da755.600x338.jpg?t=1714089525",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/ss_1ad297c2044cdcf450ee83e56350cafb590da755.1920x1080.jpg?t=1714089525",
+     "source": "https://store.steampowered.com/app/504230/",
+     "title": "Celeste",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "Mortal Kombat 11",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=mbSyH3lo1Zg",
+    "title": "Mastering Kombat: Designing Mortal Kombat 11's Empowering Tutorial Mode",
+    "lesson": "开发者介绍游戏教程模式；观察从基础输入到组合操作的学习顺序，识别不能立即理解的挑战点。",
+    "videoId": "mbSyH3lo1Zg",
+    "duration": "1:06:08"
+   }
+  ],
+  "merge": [
+   {
+    "game": "Wild Rift",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=fupHL5p-MtQ",
+    "title": "The Art of Not Reinventing the Wheel in 'Wild Rift' Asset Pipeline",
+    "lesson": "从移动端资产管线案例观察资源复用及版本一致性，合并前确认命名、尺寸和材质。",
+    "videoId": "fupHL5p-MtQ",
+    "duration": "42:17"
+   },
+   {
+    "game": "Horizon Zero Dawn",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=KRJkBxKv1VM",
+    "title": "Creating a Tools Pipeline for Horizon: Zero Dawn",
+    "lesson": "从工具管线演讲学习如何让不同制作者交付同一游戏世界的内容，建立课堂合并检查与回退点。",
+    "videoId": "KRJkBxKv1VM",
+    "duration": "58:29",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151640/ss_d09106060fb7de8bf342c23df18b14debc8a15a3.600x338.jpg?t=1776465788",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151640/ss_d09106060fb7de8bf342c23df18b14debc8a15a3.1920x1080.jpg?t=1776465788",
+     "source": "https://store.steampowered.com/app/1151640/",
+     "title": "Horizon Zero Dawn™ Complete Edition",
+     "kind": "Steam 商店截图"
+    }
+   }
+  ],
+  "scheduler": [
+   {
+    "game": "League of Legends",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=dhJXtPPfKbg",
+    "title": "Creating League of Legends Champions: Our Production Framework Revealed",
+    "lesson": "从英雄生产框架列出方案、资源、动画、特效与上线的前置关系；自己估时并计算最早完成时间，非Riot排期。",
+    "videoId": "dhJXtPPfKbg",
+    "duration": "29:52"
+   },
+   {
+    "game": "Hardspace: Shipbreaker",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=MuScxiDIR5U",
+    "title": "Forging Hardspace: Shipbreaker: Creating Processes for Original IPs",
+    "lesson": "从生产流程设计演讲识别原型与内容生产的依赖，建立课堂WBS和关键路径，勿臆造团队工期。",
+    "videoId": "MuScxiDIR5U",
+    "duration": "33:01",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1161580/ss_aa434acace88144c378655f93e31545196b3b050.600x338.jpg?t=1796247528",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1161580/ss_aa434acace88144c378655f93e31545196b3b050.1920x1080.jpg?t=1796247528",
+     "source": "https://store.steampowered.com/app/1161580/",
+     "title": "Hardspace: Shipbreaker",
+     "kind": "Steam 商店截图"
+    }
+   }
+  ],
+  "gas": [
+   {
+    "game": "Lyra Sample Game",
+    "source": "开发者／引擎官方资料",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/abilities-in-lyra-in-unreal-engine?lang=en-US",
+    "title": "Epic 官方 Lyra 项目文档",
+    "lesson": "Epic公开可运行学习项目明确使用GAS；查Abilities的激活组、授予条件与Gameplay Effect，观察属性和技能状态的关系。"
+   },
+   {
+    "game": "Fortnite",
+    "source": "开发者／引擎官方资料",
+    "url": "https://dev.epicgames.com/documentation/fortnite/ability-system-in-unreal-editor-for-fortnite?lang=en-US",
+    "title": "Epic 官方 Fortnite 文档／研发分享",
+    "lesson": "UEFN的Verse Ability System可在游戏编辑器中试验能力、上下文、效果和生命周期；它不是UE原生GAS同一套API，适合比较概念。"
+   }
+  ],
+  "cloth": [
+   {
+    "game": "Marvel's Spider-Man",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=kGvqlLlZUis",
+    "title": "Real-Time Cloth Solutions on 'Marvel's Spider-Man'",
+    "lesson": "公开实时布料技术讲解；观察角色快速变换姿态时衣物是否保持合理外形，区分布料模拟与骨骼蒙皮。",
+    "videoId": "kGvqlLlZUis",
+    "duration": "1:04:00",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_dfe778bf6d66e952e4acd4e1f926f7615b609ddf.600x338.jpg?t=1787838689",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_dfe778bf6d66e952e4acd4e1f926f7615b609ddf.1920x1080.jpg?t=1787838689",
+     "source": "https://store.steampowered.com/app/1817070/",
+     "title": "Marvel’s Spider-Man Remastered",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "Destiny",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=U_4u0kbf-JE",
+    "title": "Tools-Based Rigging in Bungie's Destiny",
+    "lesson": "工具化绑定流程演讲；以多角色骨骼为例学习控制器、变形以及复用需求，自己的权重用引擎实际测试。",
+    "videoId": "U_4u0kbf-JE",
+    "duration": "59:33"
+   }
+  ],
+  "lighting-key": [
+   {
+    "game": "God of War",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=z0-ddTqz0XE",
+    "title": "Creating a Deeper Emotional Connection: The Cinematography of God of War",
+    "lesson": "电影摄影讲座可观察人物主光方向、面部阴影与背景分离；画出光位示意，只分析可见表现。",
+    "videoId": "z0-ddTqz0XE",
+    "duration": "1:01:39",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_6eccc970b5de2943546d93d319be1b5c0618f21b.600x338.jpg?t=1763059412",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_6eccc970b5de2943546d93d319be1b5c0618f21b.1920x1080.jpg?t=1763059412",
+     "source": "https://store.steampowered.com/app/1593500/",
+     "title": "God of War",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "Ratchet and Clank: Rift Apart",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=geErfczxwjc",
+    "title": "Recalibrating Our Limits: Lighting on 'Ratchet and Clank: Rift Apart'",
+    "lesson": "在角色和环境灯光案例中比较轮廓光及视觉焦点，标清主光与补光的依据是画面观察。",
+    "videoId": "geErfczxwjc",
+    "duration": "50:11"
+   }
+  ],
+  "editorblueprint": [
+   {
+    "game": "Lyra Sample Game",
+    "source": "开发者／引擎官方资料",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/animation-in-lyra-sample-game-in-unreal-engine",
+    "title": "Epic 官方 Lyra 项目文档",
+    "lesson": "官方项目文档明确动画蓝图，打开AnimGraph观察输入状态、动画节点及输出姿势。"
+   },
+   {
+    "game": "Fortnite",
+    "source": "开发者／引擎官方资料",
+    "url": "https://www.unrealengine.com/news/an-update-on-blueprints-and-the-path-to-ue6",
+    "title": "Epic 官方开发白皮书",
+    "lesson": "Epic官方公告讨论Fortnite蓝图；用于确认真实项目应用，学生在自己UE工程中练习节点和事件。"
+   }
+  ],
+  "onlineflow": [
+   {
+    "game": "EVE Online",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=RR0YTEEMLFg",
+    "title": "Quasar, Brightest in the Galaxy: Expanding 'EVE Online's' Server Potential with gRPC",
+    "lesson": "gRPC服务器扩展演讲涉及服务之间的信令；在课程自己的服务端绘制请求、处理与完成状态。",
+    "videoId": "RR0YTEEMLFg",
+    "duration": "50:22"
+   },
+   {
+    "game": "Destiny",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=v2Q_zHG3vqg",
+    "title": "Multithreading the Entire Destiny Engine",
+    "lesson": "引擎多线程分享，理解多个任务并行与共享状态；用简化本地队列做复现，不推断游戏私有调度。",
+    "videoId": "v2Q_zHG3vqg",
+    "duration": "59:34"
+   }
+  ],
+  "stat": [
+   {
+    "game": "Halo",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=o098roxWAkA",
+    "title": "Making \"Big Data\" Work for Halo: A Case Study",
+    "lesson": "大数据案例为研究背景；以自制对局记录表确定玩家ID与对局ID，实作COUNT去重、按日期和段位聚合。",
+    "videoId": "o098roxWAkA",
+    "duration": "1:00:46"
+   },
+   {
+    "game": "League of Legends",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=iqk0I8tO5AI",
+    "title": "Data Informed Decisions with the Champions of League of Legends",
+    "lesson": "英雄数据决策讲座；构造有清楚版本口径的样本，按英雄和玩家群体计算指标，避免用模拟样本冒充官方数据。",
+    "videoId": "iqk0I8tO5AI",
+    "duration": "1:01:13"
+   }
+  ],
+  "qa-recovery": [
+   {
+    "game": "Horizon Zero Dawn",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=2VDlX3Dqm0w",
+    "title": "Horizon Zero Dawn: A QA Open World Case Study",
+    "lesson": "开放世界QA研究；在游戏中以地图区、任务前置和玩家状态枚举测试，记录可复现步骤和回归范围。",
+    "videoId": "2VDlX3Dqm0w",
+    "duration": "1:00:58",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151640/ss_d09106060fb7de8bf342c23df18b14debc8a15a3.600x338.jpg?t=1776465788",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151640/ss_d09106060fb7de8bf342c23df18b14debc8a15a3.1920x1080.jpg?t=1776465788",
+     "source": "https://store.steampowered.com/app/1151640/",
+     "title": "Horizon Zero Dawn™ Complete Edition",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "Sea of Thieves",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=X673tOi8pU8",
+    "title": "Automated Testing of Gameplay Features in 'Sea of Thieves'",
+    "lesson": "自动化功能测试演讲；将可重复动作及结果写成测试步骤，失败记录要包含版本与前置，不等同官方测试脚本。",
+    "videoId": "X673tOi8pU8",
+    "duration": "1:05:50",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172620/ss_ec623c77d75dfa098c622b547b1ab21ad4cae0a8.600x338.jpg?t=1793617680",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172620/ss_ec623c77d75dfa098c622b547b1ab21ad4cae0a8.1920x1080.jpg?t=1793617680",
+     "source": "https://store.steampowered.com/app/1172620/",
+     "title": "Sea of Thieves: 2026 Edition",
+     "kind": "Steam 商店截图"
+    }
+   }
+  ],
+  "texturetime": [
+   {
+    "game": "Titanfall 2",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=4BuvKotqpWo",
+    "title": "Efficient Texture Streaming in Titanfall 2",
+    "lesson": "官方演讲聚焦纹理流送；比较近远镜头不同资源细节，说明贴图分辨率、显存及流送取舍。",
+    "videoId": "4BuvKotqpWo",
+    "duration": "30:52",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1237970/ss_d5c13576c0ab4e6ca93b51aa39aa74271672e75f.600x338.jpg?t=1779987598",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1237970/ss_d5c13576c0ab4e6ca93b51aa39aa74271672e75f.1920x1080.jpg?t=1779987598",
+     "source": "https://store.steampowered.com/app/1237970/",
+     "title": "Titanfall® 2",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "Uncharted 4",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=UNxOxiR5T_M",
+    "title": "Texturing Uncharted 4: A Matter of Substance (presented by Allegorithmic)",
+    "lesson": "纹理生产分享；从多种材质表面视觉观察细节一致性，自己的项目以UV实际尺寸计算纹素。",
+    "videoId": "UNxOxiR5T_M",
+    "duration": "1:03:46"
+   }
+  ],
+  "render": [
+   {
+    "game": "Assassin's Creed Shadows",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=yj5pYktC3X8",
+    "title": "Rendering 'Assassin's Creed Shadows'",
+    "lesson": "以渲染演讲为开发实例，观察不同场景的画面与光照阶段，把讲座公开的技术画成流程图。",
+    "videoId": "yj5pYktC3X8",
+    "duration": "1:02:05",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3159330/7257f31bb96b01f5b596ae5e0fa714319e43d64a/ss_7257f31bb96b01f5b596ae5e0fa714319e43d64a.600x338.jpg?t=1792778493",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3159330/7257f31bb96b01f5b596ae5e0fa714319e43d64a/ss_7257f31bb96b01f5b596ae5e0fa714319e43d64a.1920x1080.jpg?t=1792778493",
+     "source": "https://store.steampowered.com/app/3159330/",
+     "title": "Assassin’s Creed Shadows",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "Rainbow Six Siege",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=RAy8UoO2blc",
+    "title": "Rendering Rainbow Six Siege",
+    "lesson": "渲染讲座为另一种实时环境案例，比较目标画质、材料与性能；在自己的合法工程里使用Profiler验证。",
+    "videoId": "RAy8UoO2blc",
+    "duration": "53:58"
+   }
+  ],
+  "sound-event": [
+   {
+    "game": "Unpacking",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=mA4nZQA2wrs",
+    "title": "'Unpacking': The Fun Behind the Foley",
+    "lesson": "拟音讲座与真实摆放操作可对照；记录物品材质、放置动作、触发声及录音列表。",
+    "videoId": "mA4nZQA2wrs",
+    "duration": "52:49",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1135690/ss_b32bfdd3f68e1f9e264bd37e10a464629ca034f8.600x338.jpg?t=1789426289",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1135690/ss_b32bfdd3f68e1f9e264bd37e10a464629ca034f8.1920x1080.jpg?t=1789426289",
+     "source": "https://store.steampowered.com/app/1135690/",
+     "title": "Unpacking",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "The Legend of Zelda: Tears of the Kingdom",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=N-dPDsLTrTE",
+    "title": "Tunes of the Kingdom: Evolving Physics and Sounds for ‘The Legend of Zelda: Tears of the Kingdom’",
+    "lesson": "物理与声音演讲；观察物体相互作用改变声响，课堂将操作事件和音效参数写入声音事件表。",
+    "videoId": "N-dPDsLTrTE",
+    "duration": "1:02:41"
+   }
+  ],
+  "storyspace": [
+   {
+    "game": "Outer Wilds",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=QaGu9tGCNbI",
+    "title": "Sparking Curiosity-Driven Exploration Through Narrative in 'Outer Wilds'",
+    "lesson": "从好奇驱动探索分享，记录真实遗迹如何提示下一地点，玩家如何主动拼合信息。",
+    "videoId": "QaGu9tGCNbI",
+    "duration": "55:42",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/ss_ec95a283483f0438be40d033f08b9d956e748d54.600x338.jpg?t=1785424341",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/ss_ec95a283483f0438be40d033f08b9d956e748d54.1920x1080.jpg?t=1785424341",
+     "source": "https://store.steampowered.com/app/753640/",
+     "title": "Outer Wilds",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "The Last of Us Part II",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=4vQ_HGUtZmk",
+    "title": "Designing the Museum Flashback: 'The Last of Us Part II'",
+    "lesson": "开发者分享博物馆闪回的设计；观察鲸骨、陈列、互动和行走顺序如何服务关卡叙事。",
+    "videoId": "4vQ_HGUtZmk",
+    "duration": "1:00:48"
+   }
+  ],
+  "mobcamera": [
+   {
+    "game": "Marvel's Spider-Man",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=OEaGEaCUq3g",
+    "title": "Concrete Jungle Gym: Building Traversal in Marvel's Spider-Man",
+    "lesson": "观察摆荡中玩家输入、镜头运动、速度与停止响应，比较角色和相机的协调。",
+    "videoId": "OEaGEaCUq3g",
+    "duration": "1:00:10",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_dfe778bf6d66e952e4acd4e1f926f7615b609ddf.600x338.jpg?t=1787838689",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_dfe778bf6d66e952e4acd4e1f926f7615b609ddf.1920x1080.jpg?t=1787838689",
+     "source": "https://store.steampowered.com/app/1817070/",
+     "title": "Marvel’s Spider-Man Remastered",
+     "kind": "Steam 商店截图"
+    }
+   },
+   {
+    "game": "Rocket League",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=ueEmiDM94IE",
+    "title": "It IS Rocket Science! The Physics of Rocket League Detailed",
+    "lesson": "车辆物理讲座；在训练模式对比加速、转弯与制动的控制结果，为原创原型记录相同初始条件。",
+    "videoId": "ueEmiDM94IE",
+    "duration": "1:01:59"
+   }
+  ],
+  "statsformula": [
+   {
+    "game": "League of Legends",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=ii_Q4OCoHvU",
+    "title": "Balancing League of Legends for Every Player, from Bronze to Bengi",
+    "lesson": "使用游戏训练模式的可见技能/普通攻击结果，固定目标和测试时长自己求虚拟DPS；不复制内部公式。",
+    "videoId": "ii_Q4OCoHvU",
+    "duration": "59:36"
+   },
+   {
+    "game": "Ghost of Tsushima",
+    "source": "GDC 官方视频",
+    "url": "https://www.youtube.com/watch?v=dKS2kaI3aXE",
+    "title": "Honoring the Blade: Lethality and Combat Balance in 'Ghost of Tsushima'",
+    "lesson": "讲座讨论游戏的致命感与平衡；对照游戏虚拟敌人击败所需时间如何影响体验，课堂公式只是估算。",
+    "videoId": "dKS2kaI3aXE",
+    "duration": "25:06",
+    "image": {
+     "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/ss_51eb1a47a41271abb0aa781de576f704d95b601b.600x338.jpg?t=1763409398",
+     "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/ss_51eb1a47a41271abb0aa781de576f704d95b601b.1920x1080.jpg?t=1763409398",
+     "source": "https://store.steampowered.com/app/2215430/",
+     "title": "Ghost of Tsushima DIRECTOR'S CUT",
+     "kind": "Steam 商店截图"
+    }
+   }
+  ]
+ },
+ "audit": {
+  "uniqueLessons": 1660,
+  "mappedLessons": 1660,
+  "visibleConcepts": 328,
+  "caseAssociations": 11723,
+  "formulaContexts": 320,
+  "visibleFormulaTypes": 23,
+  "byStage": {
+   "公共基础": 24,
+   "专业基础": 64,
+   "岗位专项": 1012,
+   "就业实战": 560
+  },
+  "missing": 0,
+  "errors": 0
+ }
+}
