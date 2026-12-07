@@ -1,0 +1,492 @@
+{
+  "version": "V68",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "completed": 106,
+  "remaining": 320,
+  "excluded": 674,
+  "focus": "战斗与玩法策划：反馈、虚构角色职责、挑战构成、难度、变体、手感分析（本方向已全部完成）",
+  "newArticles": [
+    {
+      "key": "2|战斗与玩法策划|9|0",
+      "role": "战斗与玩法策划",
+      "theme": "定义命中与防御反馈",
+      "game": "Super Smash Bros. Ultimate",
+      "title": "When a Flash Needs a Meaning",
+      "titleZh": "同样是闪光，为什么必须看出区别？",
+      "englishWords": 457,
+      "sources": [
+        [
+          "Masahiro Sakurai — Hit Marks",
+          "https://www.youtube.com/watch?v=B-P4ysHSjCg"
+        ],
+        [
+          "Nintendo — Super Smash Bros. Ultimate techniques",
+          "https://www.smashbros.com/en_US/howtoplay/technique.html"
+        ],
+        [
+          "SmashWiki — Perfect shield, Ultimate visual effects",
+          "https://www.ssbwiki.com/Power_shield"
+        ]
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|9|1",
+      "role": "战斗与玩法策划",
+      "theme": "实现命中停顿和镜头",
+      "game": "Super Smash Bros. Ultimate",
+      "title": "The Tiny Interval in Which Motion Becomes Punctuation",
+      "titleZh": "在运动之中加一个标点",
+      "englishWords": 465,
+      "sources": [
+        [
+          "Masahiro Sakurai — Stop for Big Moments!",
+          "https://www.youtube.com/watch?v=OdVkEOzdCPw"
+        ],
+        [
+          "Masahiro Sakurai — Hit Marks",
+          "https://www.youtube.com/watch?v=B-P4ysHSjCg"
+        ],
+        [
+          "Nintendo — Super Smash Bros. Ultimate",
+          "https://www.smashbros.com/en_US/"
+        ]
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|9|2",
+      "role": "战斗与玩法策划",
+      "theme": "配置特效及音效时序",
+      "game": "Forza Horizon 5",
+      "title": "The Sound Between Two States",
+      "titleZh": "两种状态之间，声音如何过渡",
+      "englishWords": 474,
+      "sources": [
+        [
+          "Playground Games — Road to Mexico, July Update",
+          "https://forza.net/news/forza-horizon-5-road-to-mexico-july-update"
+        ],
+        [
+          "A Sound Effect — interview with lead audio designer Fraser Strachan",
+          "https://www.asoundeffect.com/forza-5-game-audio/"
+        ],
+        [
+          "Dolby — interview with Fraser Strachan",
+          "https://professional.dolby.com/gaming/gaming-blog/forza-horizon-5/"
+        ]
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|9|3",
+      "role": "战斗与玩法策划",
+      "theme": "验证反馈强弱",
+      "game": "Tetris Effect",
+      "title": "A Beautiful Distraction Is Still a Distraction",
+      "titleZh": "再美的干扰也是干扰",
+      "englishWords": 467,
+      "sources": [
+        [
+          "Enhance — Tetris Effect: Connected, Journey and Effect Modes",
+          "https://www.tetriseffect.game/connected/"
+        ],
+        [
+          "SpecialEffect — Tetris Effect controls walkthrough",
+          "https://gameaccess.info/tetris-effect-controls-walkthrough/"
+        ],
+        [
+          "GameFAQs — Connected settings reference",
+          "https://gamefaqs.gamespot.com/pc/296457-tetris-effect-connected/faqs/78800/settings"
+        ]
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|10|0",
+      "role": "战斗与玩法策划",
+      "theme": "分析敌人职责",
+      "game": "Pac-Man",
+      "title": "Four Faces, Four Personalities",
+      "titleZh": "四张面孔，为什么是四种性格？",
+      "englishWords": 469,
+      "sources": [
+        [
+          "Toru Iwatani — Postmortem: Pac-Man, Iwatani's rhapsody in yellow",
+          "https://www.gamedeveloper.com/audio/postmortem-i-pac-man-i-iwatani-s-rhapsody-in-yellow"
+        ],
+        [
+          "Game Developer — Iwatani's GDC 2011 retrospective",
+          "https://www.gamedeveloper.com/game-platforms/gdc-2011-i-pac-man-i-creator-iwatani-discusses-female-friendly-design-lessons"
+        ],
+        [
+          "Nintendo World Report — GDC Pac-Man Postmortem",
+          "https://www.nintendoworldreport.com/feature/25579/gdc-2011-toru-iwatani-pac-man-postmortem"
+        ]
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|10|1",
+      "role": "战斗与玩法策划",
+      "theme": "设计感知条件",
+      "game": "Untitled Goose Game",
+      "title": "The Comedy of Somebody Noticing Something",
+      "titleZh": "“有人察觉到了”的喜剧",
+      "englishWords": 463,
+      "sources": [
+        [
+          "John Harris — Behind the HONK: An Untitled Goose Game Q&A with Nico Disseldorp",
+          "https://www.gamedeveloper.com/design/behind-the-honk-an-i-untitled-goose-game-i-q-a"
+        ],
+        [
+          "Joel Couture — Road to the IGF: House House's Untitled Goose Game",
+          "https://www.gamedeveloper.com/game-platforms/road-to-the-igf-house-house-s-i-untitled-goose-game-i-"
+        ],
+        [
+          "House House — official game",
+          "https://goose.game/"
+        ]
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|11|0",
+      "role": "战斗与玩法策划",
+      "theme": "设计单敌人遭遇",
+      "game": "The Witness",
+      "title": "One Panel Is Enough for the First Lesson",
+      "titleZh": "只用一面谜题板，也能完成第一课",
+      "englishWords": 461,
+      "sources": [
+        [
+          "GameSpot — E3 2014: Catching Up With Jonathan Blow and The Witness",
+          "https://www.gamespot.com/articles/e3-2014-catching-up-with-jonathan-blow-and-the-witness/1100-6420422/"
+        ],
+        [
+          "TIME — The Witness review",
+          "https://time.com/4191490/the-witness-review/"
+        ],
+        [
+          "Thekla — The Witness official site",
+          "https://the-witness.net/"
+        ]
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|11|1",
+      "role": "战斗与玩法策划",
+      "theme": "组合多类敌人",
+      "game": "Baba Is You",
+      "title": "The Trouble with Calling a Rock a Rock",
+      "titleZh": "石头并不总是我们以为的石头",
+      "englishWords": 466,
+      "sources": [
+        [
+          "Arvi Teikari — GDC: Reading the Rules of Baba Is You",
+          "https://www.youtube.com/watch?v=Jf5O8S5GiOo"
+        ],
+        [
+          "Game Developer — Designing Baba Is You's rule-writing system",
+          "https://www.gamedeveloper.com/design/designing-i-baba-is-you-i-s-delightfully-innovative-rule-writing-system"
+        ],
+        [
+          "Hempuli — Baba Is You official site",
+          "https://hempuli.com/baba/"
+        ]
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|11|2",
+      "role": "战斗与玩法策划",
+      "theme": "布置掩体与逃生空间",
+      "game": "Captain Toad: Treasure Tracker",
+      "title": "The Other Side of a Tiny World",
+      "titleZh": "小小立体盒景的另一面",
+      "englishWords": 455,
+      "sources": [
+        [
+          "Nintendo — Captain Toad: Treasure Tracker, Nintendo Switch",
+          "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Captain-Toad-Treasure-Tracker-1348071.html"
+        ],
+        [
+          "Nintendo — Wii U digital manual, camera controls",
+          "https://csassets.nintendo.com/noaext/image/private/t_KA_PDF/manual-WiiU-Captain_Toad_Treasure_Tracker_en?_a=DATC1RAAZAA0"
+        ],
+        [
+          "Meristation — Captain Toad: Treasure Tracker review",
+          "https://as.com/meristation/2018/07/11/analisis/1531314000_182525.html"
+        ]
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|11|3",
+      "role": "战斗与玩法策划",
+      "theme": "试玩难度梯度",
+      "game": "Celeste",
+      "title": "Difficulty Is a Story with Separate Chapters",
+      "titleZh": "难度并非一条直线，而是有章节的故事",
+      "englishWords": 461,
+      "sources": [
+        [
+          "Maddy Thorson — GDC Level Design Workshop: Designing Celeste",
+          "https://www.youtube.com/watch?v=4RlpMhBKNr0"
+        ],
+        [
+          "Extremely OK Games — Celeste changelog",
+          "https://www.celestegame.com/changelog.html"
+        ],
+        [
+          "Game Developer — Dissecting Design: The (In) Accessible Nature of Celeste",
+          "https://www.gamedeveloper.com/design/dissecting-design----the-in-accessible-nature-of-celeste"
+        ]
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|12|0",
+      "role": "战斗与玩法策划",
+      "theme": "设计三种局面",
+      "game": "Overcooked! 2",
+      "title": "The Kitchen Is the Situation",
+      "titleZh": "厨房本身就是题目",
+      "englishWords": 453,
+      "sources": [
+        [
+          "Team17 — Overcooked! 2 FAQ",
+          "https://www.team17.com/news/overcooked-2-faq"
+        ],
+        [
+          "Team17 — The A-Z of Overcooked! 2",
+          "https://www.team17.com/news/the-a-z-of-overcooked-2"
+        ],
+        [
+          "Team17 — PlayStation Blog launch article",
+          "https://blog.playstation.com/?p=203390"
+        ]
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|12|1",
+      "role": "战斗与玩法策划",
+      "theme": "引入新的约束",
+      "game": "Mini Metro",
+      "title": "The Missing Line Is the New Rule",
+      "titleZh": "手里少一条线，就多了一个问题",
+      "englishWords": 465,
+      "sources": [
+        [
+          "Dinosaur Polo Club — Mini Metro press kit",
+          "https://dinopoloclub.com/press/mini-metro/"
+        ],
+        [
+          "Dinosaur Polo Club — Mini Metro game",
+          "https://dinopoloclub.com/games/mini-metro/"
+        ],
+        [
+          "DiGRA — Cities in Video Games, Mini Metro discussion",
+          "https://dl.digra.org/index.php/dl/article/download/955/955/952"
+        ]
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|12|2",
+      "role": "战斗与玩法策划",
+      "theme": "测试策略差异",
+      "game": "Dorfromantik",
+      "title": "Two People Can Make a Different Kind of Landscape",
+      "titleZh": "两个人可以拼出不同意义的风景",
+      "englishWords": 464,
+      "sources": [
+        [
+          "Toukana Interactive — Dorfromantik press kit",
+          "https://www.toukana.com/dorfromantik/presskit"
+        ],
+        [
+          "Toukana Interactive — Dorfromantik Steam page",
+          "https://store.steampowered.com/app/1455840/Dorfromantik/"
+        ],
+        [
+          "Toukana Interactive — official update announcements, game modes",
+          "https://store.steampowered.com/news/posts/?enddate=1649696491&feed=steam_community_announcements"
+        ]
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|12|3",
+      "role": "战斗与玩法策划",
+      "theme": "选出有效变体",
+      "game": "A Little to the Left",
+      "title": "An Answer Is Not the Only Answer",
+      "titleZh": "一个答案，并不意味着只有这一个答案",
+      "englishWords": 467,
+      "sources": [
+        [
+          "Max Inferno — official press kit",
+          "https://www.maxinferno.com/press/"
+        ],
+        [
+          "Max Inferno — A Little to the Left game page",
+          "https://store.steampowered.com/app/1629520/A_Little_to_the_Left/"
+        ],
+        [
+          "Game Developer — The methodical catharsis of tidying in A Little to the Left, creator interview",
+          "https://www.gamedeveloper.com/design/the-methodical-catharsis-of-tidying-in-a-little-to-the-left"
+        ],
+        [
+          "MCV/DEVELOP — When We Made… A Little to the Left",
+          "https://mcvuk.com/business-news/when-we-made-a-little-to-the-left/"
+        ]
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|13|2",
+      "role": "战斗与玩法策划",
+      "theme": "诊断手感痛点",
+      "game": "A Short Hike",
+      "title": "The Bird Who Does Not Always Fly the Same Way",
+      "titleZh": "一只小鸟，不止一种飞行的感受",
+      "englishWords": 491,
+      "sources": [
+        [
+          "Adam Robinson-Yu — A Short Hike official site",
+          "https://www.ashorthike.com/"
+        ],
+        [
+          "Adam Robinson-Yu — GDC: Crafting A Tiny Open World",
+          "https://www.youtube.com/watch?v=ZW8gWgpptI8"
+        ],
+        [
+          "Game Developer — developer interview, Road to the IGF",
+          "https://www.gamedeveloper.com/business/road-to-the-igf-adam-robinson-yu-s-i-a-short-hike-i-"
+        ],
+        [
+          "Shacknews — A Short Hike review",
+          "https://www.shacknews.com/article/127854/a-short-hike-review-a-slice-of-animal-life"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "0|shared": {
+      "completed": 4,
+      "pending": 0
+    },
+    "1|策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "2|系统策划": {
+      "completed": 22,
+      "pending": 0
+    },
+    "2|数值策划": {
+      "completed": 24,
+      "pending": 0
+    },
+    "2|战斗与玩法策划": {
+      "completed": 45,
+      "pending": 0
+    },
+    "2|关卡策划": {
+      "completed": 3,
+      "pending": 20
+    },
+    "2|任务策划": {
+      "completed": 1,
+      "pending": 16
+    },
+    "2|角色原画": {
+      "completed": 1,
+      "pending": 27
+    },
+    "2|场景原画": {
+      "completed": 1,
+      "pending": 29
+    },
+    "2|游戏UI/UX": {
+      "completed": 1,
+      "pending": 22
+    },
+    "1|音频": {
+      "completed": 1,
+      "pending": 1
+    },
+    "1|运营数据": {
+      "completed": 1,
+      "pending": 1
+    },
+    "2|剧情/文案策划": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|技术策划": {
+      "completed": 0,
+      "pending": 2
+    },
+    "1|美术": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|3D角色": {
+      "completed": 0,
+      "pending": 16
+    },
+    "2|3D场景/道具": {
+      "completed": 0,
+      "pending": 11
+    },
+    "2|地编": {
+      "completed": 0,
+      "pending": 23
+    },
+    "2|灯光": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|绑定": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|动画": {
+      "completed": 0,
+      "pending": 21
+    },
+    "2|特效": {
+      "completed": 0,
+      "pending": 18
+    },
+    "2|技术美术": {
+      "completed": 0,
+      "pending": 8
+    },
+    "2|客户端开发": {
+      "completed": 0,
+      "pending": 6
+    },
+    "2|服务端开发": {
+      "completed": 0,
+      "pending": 1
+    },
+    "2|游戏音频": {
+      "completed": 0,
+      "pending": 14
+    },
+    "1|CG": {
+      "completed": 0,
+      "pending": 5
+    },
+    "2|CG/过场动画": {
+      "completed": 0,
+      "pending": 24
+    },
+    "2|游戏数据分析": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|运营/发行": {
+      "completed": 0,
+      "pending": 8
+    }
+  },
+  "quality": {
+    "minEnglishWords": 453,
+    "maxEnglishWords": 491,
+    "fullBilingual": true,
+    "sourceReview": "官方游戏、GDC、开发者访谈及游戏机制资料；所有设计实验为明确标注的原创非暴力抽象例题。"
+  }
+}
