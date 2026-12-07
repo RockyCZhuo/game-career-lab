@@ -1,0 +1,600 @@
+{
+  "version": "V62",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "completed": 38,
+  "remaining": 388,
+  "excluded": 674,
+  "focus": "公共基础设计概念、策划方向基础和系统策划专项已完整覆盖；其他岗位继续按课时筛选范围推进。",
+  "newArticles": [
+    {
+      "key": "1|策划|0|0",
+      "role": "系统策划",
+      "theme": "制作体验与规则简报",
+      "game": "The Witness",
+      "title": "Writing a Rule Without Writing It Down",
+      "titleZh": "不把规则写出来，玩家该怎么学会它？",
+      "englishWords": 459,
+      "sources": [
+        [
+          "Jonathan Blow — The Witness development site",
+          "https://the-witness.net/news/2010/07/hey-who-is-making-this-game/"
+        ],
+        [
+          "The Witness Wiki — Puzzle elements, coloured squares",
+          "https://thewitness.fandom.com/wiki/Puzzle_elements"
+        ],
+        [
+          "GameFAQs — Puzzles & Symbols in The Witness",
+          "https://gamefaqs.gamespot.com/pc/969704-the-witness/faqs/82392/puzzles-and-symbols"
+        ]
+      ]
+    },
+    {
+      "key": "2|系统策划|0|0",
+      "role": "系统策划",
+      "theme": "从整体体验定义系统目标",
+      "game": "Papers, Please",
+      "title": "The Desk Is the Argument",
+      "titleZh": "一张办公桌如何承担整部游戏的主题",
+      "englishWords": 461,
+      "sources": [
+        [
+          "Lucas Pope — development notes on stamping and rulebook",
+          "https://dukope.com/devlogs/papers-please/tig-10/"
+        ],
+        [
+          "Leigh Alexander — Designing the bleak genius of Papers, Please (Game Developer)",
+          "https://www.gamedeveloper.com/design/designing-the-bleak-genius-of-i-papers-please-i-"
+        ],
+        [
+          "Papers, Please and the systemic approach — Dan Staines",
+          "https://danstaines.com/wp-content/uploads/2019/06/papersplease.pdf"
+        ]
+      ]
+    },
+    {
+      "key": "2|系统策划|0|1",
+      "role": "系统策划",
+      "theme": "拆解产品层级与系统边界",
+      "game": "Frostpunk",
+      "title": "Where the Furnace Stops",
+      "titleZh": "围着熔炉画一道边界",
+      "englishWords": 474,
+      "sources": [
+        [
+          "Frostpunk Wiki — Generator",
+          "https://frostpunk.fandom.com/wiki/Generator"
+        ],
+        [
+          "Frostpunk Wiki — Steam Hub",
+          "https://frostpunk.fandom.com/wiki/Steam_Hub"
+        ],
+        [
+          "Christopher Livingston — Frostpunk review (PC Gamer)",
+          "https://www.pcgamer.com/frostpunk-review/"
+        ]
+      ]
+    },
+    {
+      "key": "2|系统策划|0|2",
+      "role": "系统策划",
+      "theme": "玩家需求和心智模型",
+      "game": "Return of the Obra Dinn",
+      "title": "When a Detective Knows, But the Book Does Not",
+      "titleZh": "侦探心里有数，账册却还没点头",
+      "englishWords": 488,
+      "sources": [
+        [
+          "Lucas Pope interview and game description — The Washington Post",
+          "https://www.washingtonpost.com/arts-entertainment/2019/01/04/developer-lucas-pope-continues-play-with-ideas-game-player-worker-return-obra-dinn/"
+        ],
+        [
+          "Exploring Return of the Obra Dinn's rule of three — Film Stories",
+          "https://filmstories.co.uk/features/exploring-return-of-the-obra-dinns-rule-of-three/"
+        ],
+        [
+          "Return of the Obra Dinn review — RPGFan",
+          "https://www.rpgfan.com/review/return-of-the-obra-dinn-2/"
+        ]
+      ]
+    },
+    {
+      "key": "2|系统策划|0|3",
+      "role": "系统策划",
+      "theme": "确定最小范围和可验证成功标准",
+      "game": "Uncharted 4",
+      "title": "One Swing Before a Whole Island",
+      "titleZh": "先荡过一道缺口，再谈整座岛",
+      "englishWords": 453,
+      "sources": [
+        [
+          "Rodney Reece — Pirate Colony, level design portfolio",
+          "https://rodreece.com/portfolio/pirate-colony/"
+        ],
+        [
+          "Naughty Dog — Rope Simulation in Uncharted 4 and The Last of Us 2 (GDC)",
+          "https://www.gdcvault.com/play/1027351"
+        ],
+        [
+          "PlayStation Blog — Behind the Uncharted 4 E3 demonstration",
+          "https://blog.playstation.com/archive/2015/06/23/the-inside-track-on-that-stunning-e3-uncharted-4-a-thiefs-end-demo/"
+        ]
+      ]
+    },
+    {
+      "key": "2|系统策划|1|0",
+      "role": "系统策划",
+      "theme": "玩家交互循环与核心循环",
+      "game": "Slay the Spire",
+      "title": "The Campfire That Rewrites Tomorrow",
+      "titleZh": "篝火边决定接下来怎么走",
+      "englishWords": 492,
+      "sources": [
+        [
+          "Mega Crit — original game on Steam",
+          "https://store.steampowered.com/app/646570/Slay_the_Spire/"
+        ],
+        [
+          "Slay the Spire Wiki — Map Locations and Rest Site options",
+          "https://slaythespire.wiki.gg/wiki/Map_Locations"
+        ],
+        [
+          "PCG Workshop — Analysis of Uncertainty in Procedural Maps in Slay the Spire",
+          "https://pcgworkshop.com/archive/bazzaz2025uncertainty.pdf"
+        ]
+      ]
+    },
+    {
+      "key": "2|系统策划|1|1",
+      "role": "系统策划",
+      "theme": "四种循环与不同时间尺度",
+      "game": "Frostpunk",
+      "title": "The Four Clocks in a Frozen City",
+      "titleZh": "一座冻城里的四只钟",
+      "englishWords": 469,
+      "sources": [
+        [
+          "Frostpunk Wiki — Book of Laws and cooldowns",
+          "https://frostpunk.fandom.com/wiki/Book_of_Laws"
+        ],
+        [
+          "Frostpunk Game Vault — Book of Laws and promises",
+          "https://frostpunk.game-vault.net/wiki/Book_of_laws"
+        ],
+        [
+          "PC Gamer — Frostpunk developers on hope, misery and the book of laws",
+          "https://www.pcgamer.com/frostpunk-developers-on-hope-misery-and-the-ultimately-terrifying-book-of-laws/"
+        ]
+      ]
+    },
+    {
+      "key": "2|系统策划|1|2",
+      "role": "系统策划",
+      "theme": "引擎型、经济型与生态型循环",
+      "game": "Astroneer",
+      "title": "A Machine That Makes the Next Machine Possible",
+      "titleZh": "给下一台机器腾出可能性",
+      "englishWords": 468,
+      "sources": [
+        [
+          "Astroneer Wiki — Research mechanic, Bytes and schematics",
+          "https://astroneer.wiki.gg/wiki/Research_%28Mechanic%29"
+        ],
+        [
+          "System Era — Megatech Automation Guide",
+          "https://blog.astroneer.space/p/megatech-automation-guide/"
+        ],
+        [
+          "System Era — Update 1.18 patch notes",
+          "https://blog.astroneer.space/p/update-1-18-patch-notes/"
+        ]
+      ]
+    },
+    {
+      "key": "2|系统策划|2|0",
+      "role": "系统策划",
+      "theme": "对象、属性、行为与关系",
+      "game": "Baba Is You",
+      "title": "A Rock Is Not Its Job",
+      "titleZh": "石头不等于“可以推”",
+      "englishWords": 471,
+      "sources": [
+        [
+          "Arvi Teikari — Reading the Rules of Baba Is You (GDC 2020)",
+          "https://www.youtube.com/watch?v=Jf5O8S5GiOo"
+        ],
+        [
+          "Game Developer — Designing Baba Is You's rule-writing system",
+          "https://www.gamedeveloper.com/design/designing-i-baba-is-you-i-s-delightfully-innovative-rule-writing-system"
+        ],
+        [
+          "Baba Is Universal (FUN 2024), p. 2",
+          "https://drops.dagstuhl.de/storage/00lipics/lipics-vol291-fun2024/LIPIcs.FUN.2024.1/LIPIcs.FUN.2024.1.pdf#page=2"
+        ]
+      ]
+    },
+    {
+      "key": "2|系统策划|2|3",
+      "role": "系统策划",
+      "theme": "局部规则、复合变化及异常",
+      "game": "Patrick's Parabox",
+      "title": "A Box With No Final Inside",
+      "titleZh": "如果一个箱子里面永远还是箱子",
+      "englishWords": 466,
+      "sources": [
+        [
+          "Patrick Traynor — System-Centric Puzzle Design in Patrick's Parabox (GDC 2024)",
+          "https://www.youtube.com/watch?v=HAvS-RwkjdA"
+        ],
+        [
+          "PlayStation — Patrick's Parabox launch trailer",
+          "https://www.youtube.com/watch?v=kDy6PMIz0Pg"
+        ],
+        [
+          "Nintendo Life — Patrick's Parabox review",
+          "https://www.nintendolife.com/reviews/switch-eshop/patricks-parabox"
+        ]
+      ]
+    },
+    {
+      "key": "2|系统策划|3|0",
+      "role": "系统策划",
+      "theme": "资源流量、存量和经济瓶颈",
+      "game": "Astroneer",
+      "title": "The Full Canister and the Idle Machine",
+      "titleZh": "为什么罐子满了，机器却不转了？",
+      "englishWords": 480,
+      "sources": [
+        [
+          "Astroneer Wiki — Auto Extractor",
+          "https://astroneer.wiki.gg/wiki/Extractor"
+        ],
+        [
+          "Astroneer Wiki — Power",
+          "https://astroneer.wiki.gg/wiki/Power_Sources"
+        ],
+        [
+          "Astroneer Wiki — Canisters",
+          "https://astroneer.wiki.gg/wiki/Canisters"
+        ]
+      ]
+    },
+    {
+      "key": "2|系统策划|3|1",
+      "role": "系统策划",
+      "theme": "成长阶段与成本收益关系",
+      "game": "Horizon Zero Dawn",
+      "title": "When the Second Skill Costs More",
+      "titleZh": "当第二层技能不再只卖一个技能点",
+      "englishWords": 478,
+      "sources": [
+        [
+          "Gamer Guides — Horizon Zero Dawn skills and tier costs",
+          "https://earth.gamerguides.com/horizon-zero-dawn/guide/the-basics/gameplay/skills"
+        ],
+        [
+          "Horizon Zero Dawn skills interface illustrated in Schäfer's Altercharacter and Identity, p. 133",
+          "https://eprints.soton.ac.uk/471423/1/2022_11_07_Sch_fer_Altercharacter_and_Identity._The_Practice_of_Choice-Making_in_Narrative_Video_Games_PDFA.pdf#page=133"
+        ],
+        [
+          "Guerrilla — The Making of Horizon Zero Dawn’s Machines",
+          "https://blog.playstation.com/2017/02/24/the-making-of-horizon-zero-dawns-machines/"
+        ]
+      ]
+    },
+    {
+      "key": "2|系统策划|3|2",
+      "role": "系统策划",
+      "theme": "多策略模拟：强化、平衡与延迟",
+      "game": "Factorio",
+      "title": "A Battery Remembers the Afternoon",
+      "titleZh": "一块电池记住了白天",
+      "englishWords": 475,
+      "sources": [
+        [
+          "Factorio Wiki — Electric system and network statistics",
+          "https://wiki.factorio.com/Electric_system"
+        ],
+        [
+          "Factorio Wiki — Solar panel",
+          "https://wiki.factorio.com/Solar_panel"
+        ],
+        [
+          "Factorio Wiki — Accumulator",
+          "https://wiki.factorio.com/Accumulator"
+        ]
+      ]
+    },
+    {
+      "key": "2|系统策划|3|3",
+      "role": "系统策划",
+      "theme": "识别套利、通胀、停滞与支配策略",
+      "game": "Animal Crossing: New Horizons",
+      "title": "A Market That Smells Eventually",
+      "titleZh": "一周以后，市场上的萝卜就会发臭",
+      "englishWords": 479,
+      "sources": [
+        [
+          "Nintendo — Beginner Basics, Daisy Mae and turnip prices",
+          "https://www.nintendo.com/jp/ichikara/acbaa/03_en.html"
+        ],
+        [
+          "Nookipedia — Stalk Market and spoilage",
+          "https://nookipedia.com/wiki/Stalk_Market"
+        ],
+        [
+          "Tong et al. — Players’ Stories and Secrets in Animal Crossing: New Horizons (CHI PLAY 2021)",
+          "https://clab.iat.sfu.ca/pubs/Tong-AnimalCrossing-CHIPLAY2021.pdf"
+        ]
+      ]
+    },
+    {
+      "key": "2|系统策划|4|0",
+      "role": "系统策划",
+      "theme": "从规则映射玩家任务与信息架构",
+      "game": "Firewatch",
+      "title": "A Map That Has to Be Held",
+      "titleZh": "那张必须拿在手里的地图",
+      "englishWords": 471,
+      "sources": [
+        [
+          "Alex Wawro — How Firewatch builds character through map design (Game Developer)",
+          "https://www.gamedeveloper.com/design/how-firewatch-builds-character-through-map-design"
+        ],
+        [
+          "Ryan Thorn — How to Play with Maps, figure 4.12",
+          "https://geography.wisc.edu/cartography/projects/StudentTheses/Thorn_2018_HowToPlayWithMaps.pdf#page=77"
+        ],
+        [
+          "Campo Santo — Firewatch official site",
+          "https://www.firewatchgame.com/"
+        ]
+      ]
+    },
+    {
+      "key": "2|系统策划|4|1",
+      "role": "系统策划",
+      "theme": "核心操作、反馈和认知负荷",
+      "game": "Subnautica",
+      "title": "An Underwater World That Can Wait",
+      "titleZh": "那个允许玩家晚一点出发的海底世界",
+      "englishWords": 468,
+      "sources": [
+        [
+          "Charlie Cleveland — The Design of Subnautica (GDC 2019)",
+          "https://www.gdcvault.com/play/1025745/The-Design-of-Subnauticann"
+        ],
+        [
+          "Subnautica Wiki — Signals and Beacon Manager",
+          "https://subnautica.fandom.com/wiki/Signals"
+        ],
+        [
+          "Subnautica Wiki — Walkthrough, Lifepod 17",
+          "https://subnautica.fandom.com/wiki/Walkthrough_%28Subnautica%29"
+        ]
+      ]
+    },
+    {
+      "key": "2|系统策划|4|2",
+      "role": "系统策划",
+      "theme": "状态组件、异常反馈及非强迫选择",
+      "game": "A Short Hike",
+      "title": "Claire Does Not Need a Quest Log to Climb",
+      "titleZh": "克莱尔不必打开任务簿才知道该爬山",
+      "englishWords": 464,
+      "sources": [
+        [
+          "Adam Robinson-Yu — Crafting a tiny open world (PlayStation Blog)",
+          "https://blog.playstation.com/?p=351732"
+        ],
+        [
+          "Adam Robinson-Yu — Crafting A Tiny Open World: A Short Hike Postmortem (GDC 2020)",
+          "https://www.youtube.com/watch?v=ZW8gWgpptI8"
+        ],
+        [
+          "GameSpot — A Short Hike review and feather mechanics",
+          "https://www.gamespot.com/reviews/a-short-hike-review/1900-6417553/"
+        ]
+      ]
+    },
+    {
+      "key": "2|系统策划|4|3",
+      "role": "系统策划",
+      "theme": "玩家观察与低保真迭代",
+      "game": "Subnautica",
+      "title": "An Unexplained Ocean Was Not Quite Enough",
+      "titleZh": "只留下一个没有解释的海洋，还不够",
+      "englishWords": 459,
+      "sources": [
+        [
+          "Charlie Cleveland — The Design of Subnautica (GDC 2019)",
+          "https://www.gdcvault.com/play/1025745/The-Design-of-Subnauticann"
+        ],
+        [
+          "Charlie Cleveland — Extended developer interview (Ars Technica)",
+          "https://arstechnica.com/video/watch/subnautica-director-charlie-cleveland-extended-interview/"
+        ],
+        [
+          "GDC 2019 slides — The Design of Subnautica, project snapshots",
+          "https://media.gdcvault.com/gdc2019/presentations/Cleveland_Charlie_Design_Of_Subnautica.pdf"
+        ]
+      ]
+    },
+    {
+      "key": "2|系统策划|6|0",
+      "role": "系统策划",
+      "theme": "将系统目标转成测试指标与假设",
+      "game": "Celeste",
+      "title": "The Same Mountain, Two Different Difficulties",
+      "titleZh": "同一座山，究竟是两种什么难度",
+      "englishWords": 466,
+      "sources": [
+        [
+          "Game Maker's Toolkit — Why Does Celeste Feel So Good to Play?",
+          "https://www.youtube.com/watch?v=yorTG9at90g"
+        ],
+        [
+          "Indiana University Press — Ability Machines, prologue discussing Celeste's Assist Mode",
+          "https://publish.iupress.indiana.edu/read/ability-machines/section/a3f9a066-887a-47e5-a4e3-db17ff2dc64f"
+        ],
+        [
+          "Wireframe, issue 59, interview with Maddy Thorson",
+          "https://www.mclibre.org/descargar/docs/revistas/wireframe/wireframe-59-en-202202.pdf#page=71"
+        ]
+      ]
+    },
+    {
+      "key": "2|系统策划|7|2",
+      "role": "系统策划",
+      "theme": "可玩演示：两个循环及异常恢复",
+      "game": "Hades",
+      "title": "What the House Lets You Keep",
+      "titleZh": "回到冥府之后，哪些东西还在？",
+      "englishWords": 482,
+      "sources": [
+        [
+          "Hades Wiki — Mirror of Night, persistent upgrades",
+          "https://hades.wiki.gg/wiki/Hades%3AMirror_of_Night"
+        ],
+        [
+          "Hades Wiki — How to play guide and permanent resources",
+          "https://hades.fandom.com/wiki/How_to_play_guide_for_Hades"
+        ],
+        [
+          "Greg Kasavin and Darren Korb — Breathing Life into Greek Myth: The Dialogue of Hades (GDC 2021)",
+          "https://www.gdcvault.com/play/1026975/Breathing-Life-into-Greek-Myth"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "0|shared": {
+      "completed": 4,
+      "pending": 0
+    },
+    "1|策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "2|系统策划": {
+      "completed": 22,
+      "pending": 0
+    },
+    "2|数值策划": {
+      "completed": 1,
+      "pending": 23
+    },
+    "2|关卡策划": {
+      "completed": 3,
+      "pending": 20
+    },
+    "2|任务策划": {
+      "completed": 1,
+      "pending": 16
+    },
+    "2|角色原画": {
+      "completed": 1,
+      "pending": 27
+    },
+    "2|场景原画": {
+      "completed": 1,
+      "pending": 29
+    },
+    "2|游戏UI/UX": {
+      "completed": 1,
+      "pending": 22
+    },
+    "1|音频": {
+      "completed": 1,
+      "pending": 1
+    },
+    "1|运营数据": {
+      "completed": 1,
+      "pending": 1
+    },
+    "2|战斗与玩法策划": {
+      "completed": 0,
+      "pending": 45
+    },
+    "2|剧情/文案策划": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|技术策划": {
+      "completed": 0,
+      "pending": 2
+    },
+    "1|美术": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|3D角色": {
+      "completed": 0,
+      "pending": 16
+    },
+    "2|3D场景/道具": {
+      "completed": 0,
+      "pending": 11
+    },
+    "2|地编": {
+      "completed": 0,
+      "pending": 23
+    },
+    "2|灯光": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|绑定": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|动画": {
+      "completed": 0,
+      "pending": 21
+    },
+    "2|特效": {
+      "completed": 0,
+      "pending": 18
+    },
+    "2|技术美术": {
+      "completed": 0,
+      "pending": 8
+    },
+    "2|客户端开发": {
+      "completed": 0,
+      "pending": 6
+    },
+    "2|服务端开发": {
+      "completed": 0,
+      "pending": 1
+    },
+    "2|游戏音频": {
+      "completed": 0,
+      "pending": 14
+    },
+    "1|CG": {
+      "completed": 0,
+      "pending": 5
+    },
+    "2|CG/过场动画": {
+      "completed": 0,
+      "pending": 24
+    },
+    "2|游戏数据分析": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|运营/发行": {
+      "completed": 0,
+      "pending": 8
+    }
+  },
+  "quality": {
+    "minimumEnglishWords": 453,
+    "maximumEnglishWords": 492,
+    "translation": "完整中文，保留原文段落及证据编号",
+    "sources": "优先使用官方演讲、开发记录与真实游戏机制资料，区分事实、阐释和提议的课堂测试。",
+    "excluded": "职业定位、纯引擎操作、协作、交付和技术验证类不显示分析区。"
+  }
+}
