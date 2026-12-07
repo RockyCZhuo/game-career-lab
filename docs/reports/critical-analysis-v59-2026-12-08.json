@@ -1,0 +1,330 @@
+{
+  "version": "V59",
+  "date": "2026-12-08",
+  "title": "批判性游戏分析：方法及首批核验结果",
+  "framework": {
+    "methodBook": "Clara Fernández-Vara, Introduction to Game Analysis, 3rd edition (Routledge, 2024)",
+    "methodChapters": [
+      "Ch. 2 evidence and sources",
+      "Ch. 3–5 context, overview, formal elements",
+      "Ch. 6 close reading and thesis",
+      "Ch. 7 review"
+    ],
+    "studentGuidePages": 10,
+    "referenceEssaysRead": 9,
+    "requirements": [
+      "英文正文400–600词并有相应完整中文版本",
+      "围绕课时与游戏的具体可论证问题",
+      "游戏实证与解释分开，至少两项具体证据",
+      "优先官方、开发者及可靠攻略；没有可靠资料不写成亲历或内部事实",
+      "指出替代解释和结论的适用范围",
+      "每篇独立写作，未完成的课时不生成模板占位"
+    ]
+  },
+  "totalLessons": 1100,
+  "completed": 12,
+  "remaining": 1088,
+  "essays": [
+    {
+      "key": "0|shared|1|0",
+      "role": "系统策划",
+      "theme": "拆解玩家体验和动机",
+      "game": "Portal",
+      "title": "Learning to Want the Exit: How Portal Creates Motivation Before Explaining Its Rules",
+      "titleZh": "先让玩家想要抵达出口：《传送门》如何在解释规则之前建立动机",
+      "englishWords": 539,
+      "sources": [
+        [
+          "Fernández-Vara (2024), Introduction to Game Analysis, 3rd ed., p. 204 (PDF p. 223)",
+          ""
+        ],
+        [
+          "Prima Games, Portal Guide: Chambers 00–01",
+          "https://primagames.com/eguides/portal-eguide/walkthrough/test-chambers/chambers-00-01"
+        ],
+        [
+          "Thonky, Test Chamber 00 and cube/button sequence",
+          "https://www.thonky.com/portal-walkthrough/test-chamber-00"
+        ]
+      ]
+    },
+    {
+      "key": "0|shared|1|1",
+      "role": "系统策划",
+      "theme": "识别核心玩法动词",
+      "game": "Subnautica",
+      "title": "From Swimming to Exploring: What Counts as a Gameplay Verb in Subnautica?",
+      "titleZh": "从游泳到探索：《深海迷航》中的玩法动词究竟是什么？",
+      "englishWords": 546,
+      "sources": [
+        [
+          "Unknown Worlds, Subnautica (original game), official Steam description",
+          "https://store.steampowered.com/app/264710/Subnautica/"
+        ],
+        [
+          "GDC, The Design of Subnautica (developer talk; further viewing)",
+          "https://www.youtube.com/watch?v=7R-x9NSBS2Y"
+        ],
+        [
+          "Subnautica Wiki, High Capacity O₂ Tank (original game; community item documentation)",
+          "https://subnautica.fandom.com/wiki/High_Capacity_O%E2%82%82_Tank_%28Subnautica%29"
+        ]
+      ]
+    },
+    {
+      "key": "0|shared|1|2",
+      "role": "系统策划",
+      "theme": "分析机制规则与约束",
+      "game": "Into the Breach",
+      "title": "A Rule Is Not a Button: Forecasts and Constraints in Into the Breach",
+      "titleZh": "规则不等于按钮：《陷阵之志》中的预告、约束与状态",
+      "englishWords": 541,
+      "sources": [
+        [
+          "Subset Games, Into the Breach — official game overview",
+          "https://subsetgames.com/itb.html"
+        ],
+        [
+          "Subset Games, Into the Breach on Steam",
+          "https://store.steampowered.com/app/590380/Into_the_Breach/"
+        ],
+        [
+          "Subset Games, GDC 2019 Into the Breach Design Postmortem, slide 37 (design dependency diagram)",
+          "https://media.gdcvault.com/gdc2019/presentations/Into%20the%20Breach%20Postmortem%20Final.pdf#page=37"
+        ]
+      ]
+    },
+    {
+      "key": "1|策划|0|1",
+      "role": "系统策划",
+      "theme": "梳理流程及状态条件",
+      "game": "Patrick's Parabox",
+      "title": "Where Is Inside? State, Representation and Recursion in Patrick’s Parabox",
+      "titleZh": "哪里是内部？《Patrick's Parabox》中的状态、表征与递归",
+      "englishWords": 529,
+      "sources": [
+        [
+          "Patrick Traynor, Patrick’s Parabox official website",
+          "https://www.patricksparabox.com/"
+        ],
+        [
+          "Patrick Traynor, official Steam page",
+          "https://store.steampowered.com/app/1260520/Patricks_Parabox/"
+        ],
+        [
+          "GDC, System-Centric Puzzle Design in Patrick’s Parabox — developer presentation (further viewing)",
+          "https://www.youtube.com/watch?v=HAvS-RwkjdA"
+        ],
+        [
+          "Wikipedia, Patrick's Parabox (secondary description of box entry/exit and goals)",
+          "https://en.wikipedia.org/wiki/Patrick%27s_Parabox"
+        ]
+      ]
+    },
+    {
+      "key": "2|系统策划|1|3",
+      "role": "系统策划",
+      "theme": "强化、平衡、延迟与涌现",
+      "game": "Oxygen Not Included",
+      "title": "When an Output Becomes a Condition: Interdependent Feedback in Oxygen Not Included",
+      "titleZh": "当产出成为条件：《缺氧》中的相互依赖与反馈",
+      "englishWords": 519,
+      "sources": [
+        [
+          "Klei, Oxygen Not Included official Steam description",
+          "https://store.steampowered.com/app/457140/Oxygen_Not_Included/"
+        ],
+        [
+          "Oxygen Not Included Wiki, Electrolyzer (secondary documentation of the simulated machine)",
+          "https://oxygennotincluded.wiki.gg/wiki/Electrolyzer"
+        ],
+        [
+          "Adams & Dormans, Game Mechanics, Advanced Game Design, ch. 3 and ch. 6",
+          ""
+        ]
+      ]
+    },
+    {
+      "key": "2|系统策划|2|1",
+      "role": "系统策划",
+      "theme": "来源、库存、消耗、转换与判定",
+      "game": "Astroneer",
+      "title": "Why Soil Is Not Just Another Currency: Resource Conversion in Astroneer",
+      "titleZh": "土壤不只是另一种货币：《异星探险家》的资源转换",
+      "englishWords": 521,
+      "sources": [
+        [
+          "Official Astroneer Wiki, Soil Centrifuge",
+          "https://astroneer.wiki.gg/wiki/Soil_Centrifuge"
+        ],
+        [
+          "Official Astroneer Wiki, Crafting",
+          "https://astroneer.wiki.gg/wiki/Crafting"
+        ],
+        [
+          "Official Astroneer Wiki, Smelting Furnace",
+          "https://astroneer.wiki.gg/wiki/Furnace"
+        ],
+        [
+          "GDC, Mining Your Own Design: Crafting the Crafting System in Astroneer (further viewing)",
+          "https://www.youtube.com/watch?v=oCwQtZcLrVs"
+        ],
+        [
+          "Adams & Dormans, Game Mechanics, Advanced Game Design, Ch. 4–5",
+          ""
+        ]
+      ]
+    },
+    {
+      "key": "2|关卡策划|5|0",
+      "role": "关卡策划",
+      "theme": "定义教学目标与条件",
+      "game": "Celeste",
+      "title": "A Falling Bridge That Teaches: The Dash as a Learning Objective in Celeste",
+      "titleZh": "会教学的坍塌桥梁：《蔚蓝》把冲刺变成明确的学习目标",
+      "englishWords": 492,
+      "sources": [
+        [
+          "Celeste, official Steam product page",
+          "https://store.steampowered.com/app/504230/Celeste/"
+        ],
+        [
+          "Celeste Wiki, Prologue (community walkthrough)",
+          "https://celestegame.fandom.com/wiki/Prologue"
+        ],
+        [
+          "Point'n Think, Celeste: The philosophy of game design, a study of the prologue",
+          "https://www.pointnthink.fr/en/celeste-philosophy/"
+        ],
+        [
+          "GDC, Level Design Workshop: Designing Celeste (further viewing)",
+          "https://www.youtube.com/watch?v=4RlpMhBKNr0"
+        ]
+      ]
+    },
+    {
+      "key": "2|关卡策划|5|1",
+      "role": "关卡策划",
+      "theme": "设计门锁钥匙",
+      "game": "The Legend of Zelda: A Link to the Past",
+      "title": "The Locked Door as a Promise: Progression and Player Agency in A Link to the Past",
+      "titleZh": "作为承诺的锁门：《塞尔达传说：众神的三角力量》中的渐进与能动性",
+      "englishWords": 554,
+      "sources": [
+        [
+          "Fernández-Vara (2024), Introduction to Game Analysis, 3rd ed., p. 203 (PDF p. 222)",
+          ""
+        ],
+        [
+          "Adams & Dormans, Game Mechanics, Advanced Game Design, ch. 11.1, lock-and-key mechanisms; Zelda series",
+          ""
+        ],
+        [
+          "Zelda Universe, Chapter 2: Eastern Palace walkthrough (community documentation)",
+          "https://zeldauniverse.net/guides/a-link-to-the-past/walkthrough/chapter-2-eastern-palace/"
+        ]
+      ]
+    },
+    {
+      "key": "2|场景原画|5|2",
+      "role": "场景原画",
+      "theme": "测试远景层次",
+      "game": "Journey",
+      "title": "A Mountain That Remains a Goal: Depth and Visual Hierarchy in Journey",
+      "titleZh": "始终作为目标的山峰：《风之旅人》中的远景层次与视觉焦点",
+      "englishWords": 518,
+      "sources": [
+        [
+          "Richard Lemarchand, Designing for Attention, Not Immersion, GDC 2012, slide 79 (Journey opening composition)",
+          "https://media.gdcvault.com/gdc2012/slides/Design%20Track/Lemarchand_Richard_Design_Attention_Not_Immersion.pdf#page=79"
+        ],
+        [
+          "Computer Graphics World, Mysterious Journey (interview with art director Matt Nava)",
+          "https://www.cgw.com/Publications/CGW/2012/Volume-35-Issue-4-June-July-2012/Mysterious-Journey.aspx"
+        ],
+        [
+          "GDC Vault, Matt Nava, The Art of Journey (art direction presentation)",
+          "https://www.gdcvault.com/play/1017799/The-Art-of"
+        ],
+        [
+          "The Guardian, Journey and the art of emotional game design",
+          "https://www.theguardian.com/technology/gamesblog/2012/nov/21/journey-emotional-game-design"
+        ]
+      ]
+    },
+    {
+      "key": "2|游戏UI/UX|4|3",
+      "role": "游戏UI/UX",
+      "theme": "测试对比可读性",
+      "game": "God of War Ragnarök",
+      "title": "Readability Is a Player-Controlled Relationship: Accessibility in God of War Ragnarök",
+      "titleZh": "可读性是一种由玩家控制的关系：《战神：诸神黄昏》的无障碍设计",
+      "englishWords": 520,
+      "sources": [
+        [
+          "PlayStation, God of War Ragnarök accessibility options (UI text size, icon size, High Contrast HUD, High Contrast Display)",
+          "https://www.playstation.com/en-us/games/god-of-war-ragnarok/accessibility/"
+        ],
+        [
+          "Santa Monica Studio, God of War Ragnarök Accessibility Features (2022 announcement)",
+          "https://sms.playstation.com/stories/god-of-war-ragnarok-accessibility-features"
+        ],
+        [
+          "GDC, God of War Ragnarök: Building the UI for a AAA Sequel (further viewing)",
+          "https://www.youtube.com/watch?v=C5gfkeFXDq8"
+        ]
+      ]
+    },
+    {
+      "key": "1|音频|0|0",
+      "role": "游戏音频",
+      "theme": "拆解声音层次",
+      "game": "Unpacking",
+      "title": "Hearing the Surface: Why Foley in Unpacking Makes an Ordinary Object Legible",
+      "titleZh": "听见表面：《Unpacking》的拟音如何让普通物件变得可理解",
+      "englishWords": 497,
+      "sources": [
+        [
+          "Witch Beam, Unpacking official site",
+          "https://www.unpackinggame.com/"
+        ],
+        [
+          "Game Developer, Intimacy from the inanimate in house-moving puzzler Unpacking (interview with Wren Brier and Jeff van Dyck)",
+          "https://www.gamedeveloper.com/design/intimacy-from-the-inanimate-in-house-moving-puzzler-unpacking"
+        ],
+        [
+          "Game Developer, Auditory tales from the making of zen puzzler Unpacking (report on GDC)",
+          "https://www.gamedeveloper.com/marketing/auditory-tales-from-the-making-of-zen-puzzler-unpacking"
+        ],
+        [
+          "GDC, Unpacking: The Fun Behind the Foley",
+          "https://www.youtube.com/watch?v=mA4nZQA2wrs"
+        ]
+      ]
+    },
+    {
+      "key": "1|运营数据|0|2",
+      "role": "游戏数据分析",
+      "theme": "定义事件及指标口径",
+      "game": "Slay the Spire",
+      "title": "A Card Is Not a Player: Designing the Denominator in Slay the Spire",
+      "titleZh": "一张牌不是一位玩家：《杀戮尖塔》的数据分母为什么重要",
+      "englishWords": 497,
+      "sources": [
+        [
+          "Game Developer, How Slay the Spire's devs use data to balance their roguelike deck-builder (Anthony Giovannetti interview/report)",
+          "https://www.gamedeveloper.com/design/how-i-slay-the-spire-i-s-devs-use-data-to-balance-their-roguelike-deck-builder"
+        ],
+        [
+          "GDC, Slay the Spire: Metrics Driven Design and Balance",
+          "https://www.youtube.com/watch?v=7rqfbvnO_H0"
+        ],
+        [
+          "Brent Smith, Slay the Spire Card Selection Study (independent analysis and described reward selection)",
+          "https://www.brentsmith.dev/slay-the-spire/"
+        ]
+      ]
+    }
+  ],
+  "errors": []
+}

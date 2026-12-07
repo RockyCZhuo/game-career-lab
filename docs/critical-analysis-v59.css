@@ -1,0 +1,21 @@
+/* Separate long-form reading from the lesson itself, while preserving the dark/orange palette. */
+.gcl59-critical{margin-top:1.3rem;border:1px solid #8f6545;border-radius:12px;padding:1.1rem 1.35rem;background:#201d20;color:#f1eee9;min-width:0;overflow-wrap:anywhere}
+.gcl59-heading{border-bottom:1px solid #5d4b42;padding-bottom:.55rem;margin-bottom:.9rem}
+.gcl59-heading small{font-size:.73rem;letter-spacing:.12em;color:#cda773}
+.gcl59-heading h3{color:#ffc179!important;font-size:1.2rem;margin:.15rem 0}
+.gcl59-critical h4{font-size:1.23rem;color:#f7e8d6;margin:.75rem 0 .25rem;line-height:1.5}
+.gcl59-critical .gcl59-title-en{font-size:.95rem;color:#dbb993;line-height:1.5;margin:0 0 .8rem}
+.gcl59-meta{display:flex;flex-wrap:wrap;gap:.35rem .55rem;margin-bottom:1.1rem}
+.gcl59-meta span{padding:.22rem .48rem;background:#3a322e;color:#f3dbc0;border-radius:5px;font-size:.77rem}
+.gcl59-critical .gcl59-prose p{font-size:1rem;line-height:1.85;margin:0 0 1.02rem;color:#ece6df}
+.gcl59-critical .gcl59-english{margin:.9rem 0;border:1px solid #6f6258;border-radius:8px;background:#272428;padding:.65rem .9rem}
+.gcl59-english summary{cursor:pointer;color:#f8c18a;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+.gcl59-english summary span{font-size:.82rem;color:#dfc9b0}
+.gcl59-english[open] .gcl59-prose{margin-top:1rem}
+.gcl59-references{border-top:1px solid #5d4b42;padding-top:.8rem;margin-top:1rem}
+.gcl59-references h5{font-size:.95rem;color:#ffbf81;margin:0 0 .45rem}
+.gcl59-references ol{padding-left:1.27rem}
+.gcl59-references li{margin:0 0 .35rem;color:#decfc2;font-size:.88rem;line-height:1.5}
+.gcl59-references a{color:#ffbd81;text-decoration:underline;text-underline-offset:2px}
+.gcl59-scope,.gcl59-method{font-size:.82rem!important;line-height:1.65!important;color:#cbbcaf!important}
+@media(max-width:600px){.gcl59-critical{padding:.8rem}.gcl59-critical h4{font-size:1.05rem}.gcl59-critical .gcl59-prose p{font-size:.94rem;line-height:1.8}.gcl59-critical .gcl59-english{padding:.6rem}}
