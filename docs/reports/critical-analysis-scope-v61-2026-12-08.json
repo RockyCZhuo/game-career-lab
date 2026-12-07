@@ -1,0 +1,192 @@
+{
+  "version": "V61",
+  "date": "2026-12-08",
+  "totalLessons": 1100,
+  "designConceptLessons": 426,
+  "excludedLessons": 674,
+  "completed": 18,
+  "remainingDesignLessons": 408,
+  "scope": "仅针对实际提供设计概念的课时。包括玩法、系统、数值、关卡、叙事、视觉、交互和听觉设计；排除以职业定位、软件使用、工程实现、版本管理、协作、交付或质量工程为主的课时。同一游戏可以因不同课时的论题而再次出现，但不重复使用同一论述。",
+  "writing": "以不同体裁的阅读为参照，不复刻特定作者语气。文章从游戏细节、问题、冲突、形式特征或反例切入，按证据自然安排段落；不设通用开头或结尾，不替换同义词制造假差异。明确区分资料所证实的内容和作者的解释，避免假设玩家反应为实测结果。中文独立润色，保持完整论证。",
+  "styleReading": [
+    [
+      "Michael Burden 与 Sean Gouglas：The Algorithmic Experience: Portal as Art",
+      "https://gamestudies.org/1202/articles/the_algorithmic_experience",
+      "学术细读与游戏规则、叙事之间的联系"
+    ],
+    [
+      "Matt Peckham：Firewatch review, TIME",
+      "https://time.com/4211182/firewatch-review/",
+      "面向读者的具体批评和反面观察"
+    ],
+    [
+      "The making of Outer Wilds, GamesRadar+",
+      "https://www.gamesradar.com/the-making-of-outer-wilds/",
+      "开发报道的事实材料和阶段性叙述"
+    ],
+    [
+      "Greg Kasavin interview, GamesHub",
+      "https://www.gameshub.com/news/features/hades-greg-kasavin-breaks-down-supergiants-unique-approach-to-narrative-262459-2193/",
+      "人物与设计者视角中的具体观察"
+    ]
+  ],
+  "newArticles": [
+    {
+      "key": "0|shared|1|3",
+      "role": "系统策划",
+      "theme": "评估选择反馈及挑战",
+      "game": "Portal",
+      "title": "An Exit That Costs a Companion",
+      "titleZh": "走出房间之前，先丢掉一个同伴",
+      "englishWords": 483,
+      "sources": [
+        [
+          "Prima Games — Test Chamber 17",
+          "https://primagames.com/eguides/portal-eguide/walkthrough/test-chambers/chamber-17"
+        ],
+        [
+          "Thonky — Test Chamber 17 walkthrough",
+          "https://www.thonky.com/portal-walkthrough/test-chamber-17"
+        ],
+        [
+          "Michael Burden and Sean Gouglas — The Algorithmic Experience: Portal as Art (Game Studies, 2012)",
+          "https://gamestudies.org/1202/articles/the_algorithmic_experience"
+        ]
+      ],
+      "form": "场景特写与文学细读：以普通物件引出机械目标和情感反抗。"
+    },
+    {
+      "key": "2|系统策划|2|2",
+      "role": "系统策划",
+      "theme": "规则决策表与状态迁移",
+      "game": "Firewatch",
+      "title": "The Things Delilah Is Allowed to Know",
+      "titleZh": "黛利拉应该知道什么？",
+      "englishWords": 502,
+      "sources": [
+        [
+          "William Armstrong and Patrick Ewing — Do You Copy? Dialog System and Tools in Firewatch (GDC 2017)",
+          "https://www.gdcvault.com/play/1024415/Do-You-Copy-Dialog-System"
+        ],
+        [
+          "GDC accompanying slides and speaker notes, pp. 32–36, 50–56",
+          "https://media.gdcvault.com/gdc2017/Presentations/Armstrong_Do_you_copy.pdf"
+        ],
+        [
+          "Matt Peckham — Firewatch review, Time",
+          "https://time.com/4211182/firewatch-review/"
+        ]
+      ],
+      "form": "开发案例复盘：从具体的对话事实错误出发，检视规则与前置条件。"
+    },
+    {
+      "key": "2|数值策划|4|0",
+      "role": "数值策划",
+      "theme": "区分封闭、市场/计划经济与I/O(B)结构",
+      "game": "Albion Online",
+      "title": "Who Made the Loot in That Chest?",
+      "titleZh": "宝箱里的装备是谁做的？",
+      "englishWords": 512,
+      "sources": [
+        [
+          "Sandbox Interactive — The Black Market feature announcement",
+          "https://albiononline.com/news/video-black-market-feature"
+        ],
+        [
+          "Sandbox Interactive — Hector update announcement",
+          "https://albiononline.com/news/may-update-hector-announcement"
+        ],
+        [
+          "Albion Online Wiki — Black Market",
+          "https://wiki.albiononline.com/wiki/Black_Market"
+        ]
+      ],
+      "form": "经济机制评论：先提出玩家生产与系统掉落的竞争问题，再区分两种库存流。"
+    },
+    {
+      "key": "2|关卡策划|1|2",
+      "role": "关卡策划",
+      "theme": "确定地标与视线",
+      "game": "Outer Wilds",
+      "title": "A Landmark Is a Question Seen from a Distance",
+      "titleZh": "从远处望见一个问题",
+      "englishWords": 496,
+      "sources": [
+        [
+          "Kelsey Beachum — Sparking Curiosity-Driven Exploration Through Narrative in Outer Wilds (GDC 2021)",
+          "https://www.gdcvault.com/play/1027368/Independent-Games-Summit-Sparking-Curiosity"
+        ],
+        [
+          "GDC presentation, slide 14 — the moon’s vantage point",
+          "https://media.gdcvault.com/GDC%2B2021/beachum_gdc_2021%281%29.pdf#page=14"
+        ],
+        [
+          "Outer Wilds Wiki — Attlerock, Eye Signal Locator",
+          "https://outerwilds.fandom.com/wiki/Attlerock"
+        ],
+        [
+          "GamesRadar+ — The making of Outer Wilds",
+          "https://www.gamesradar.com/the-making-of-outer-wilds/"
+        ],
+        [
+          "Game Developer — Road to the IGF: Alex Beachum’s Outer Wilds",
+          "https://www.gamedeveloper.com/design/road-to-the-igf-alex-beachum-s-i-outer-wilds-i-"
+        ]
+      ],
+      "form": "空间评论：用旅行场景和地标之间的知识联系推进论述。"
+    },
+    {
+      "key": "2|任务策划|2|1",
+      "role": "任务策划",
+      "theme": "设置NPC与交互",
+      "game": "Hades",
+      "title": "Skelly Has More Than One Job",
+      "titleZh": "骷髅小弟不只是个练习靶",
+      "englishWords": 494,
+      "sources": [
+        [
+          "Greg Kasavin and Darren Korb — Breathing Life into Greek Myth: The Dialogue of Hades (GDC 2021)",
+          "https://www.gdcvault.com/play/1026975/Breathing-Life-into-Greek-Myth"
+        ],
+        [
+          "Hades Wiki — Skelly’s dialogue and gift exchanges",
+          "https://hades.fandom.com/wiki/Skelly/Quotes_%28Hades%29"
+        ],
+        [
+          "Hades Wiki — Keepsakes, including Lucky Tooth",
+          "https://hades.fandom.com/wiki/Keepsakes"
+        ],
+        [
+          "GamesHub — Greg Kasavin breaks down Supergiant's unique approach to narrative",
+          "https://www.gameshub.com/news/features/hades-greg-kasavin-breaks-down-supergiants-unique-approach-to-narrative-262459-2193/"
+        ]
+      ],
+      "form": "人物小品：由人物的日常和赠礼切入，讨论功能与关系间的冲突。"
+    },
+    {
+      "key": "2|角色原画|1|0",
+      "role": "角色原画",
+      "theme": "绘制六组剪影",
+      "game": "Horizon Zero Dawn",
+      "title": "The Animal That Isn't Quite an Animal",
+      "titleZh": "似兽非兽：《地平线》的机械生物剪影",
+      "englishWords": 485,
+      "sources": [
+        [
+          "Guerrilla — The Making of Horizon Zero Dawn’s Machines (PlayStation Blog)",
+          "https://blog.playstation.com/2017/02/24/the-making-of-horizon-zero-dawns-machines/"
+        ],
+        [
+          "Richard Oud — Bringing Life to the Machines of Horizon Zero Dawn (GDC 2018)",
+          "https://www.youtube.com/watch?v=50mIKB-NACU"
+        ],
+        [
+          "Guerrilla — Building Machines for a Better Future in Horizon (GDC 2022)",
+          "https://www.youtube.com/watch?v=dr17S0I_h78"
+        ]
+      ],
+      "form": "视觉形式分析：设想去掉细节和材质，比较两个剪影并检视辨识度。"
+    }
+  ],
+  "verification": "完整1100课时渲染检查；18篇双语，均符合400–600英文词、双语段落匹配、来源不少于两条、课堂展开末尾呈现。非选定和暂未完成的课时不展示空白分析。"
+}

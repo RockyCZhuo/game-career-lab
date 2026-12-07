@@ -4,7 +4,7 @@ function gcl59WordCount(s){
  return (String(s).replace(/\[[\d, ]+\]/g,'').match(/[\p{L}\p{N}]+(?:['’\-][\p{L}\p{N}]+)*/gu)||[]).length;
 }
 function gcl59AnalysisHtml(key){
- const a=gcl59Analyses[key];if(!a)return '';
+ const a=gcl59Analyses[key];if(!gcl61AnalysisEligible.has(key)||!a)return '';
  let count=gcl59WordCount(a.en.join(' '));
  const paragraphs=(ps,lang)=>ps.map(x=>'<p lang="'+lang+'">'+esc(x)+'</p>').join('');
  return '<article class="gcl59-critical" data-gcl59-analysis="'+esc(key)+'" aria-label="批判性游戏分析"><div class="gcl59-heading"><small>CRITICAL GAME ANALYSIS</small><h3>批判性游戏分析</h3></div><h4>'+esc(a.titleZh)+'</h4><p class="gcl59-title-en" lang="en">'+esc(a.title)+'</p><div class="gcl59-meta"><span>研究对象：'+esc(a.game)+'</span><span>英文正文 '+count+' 词</span><span>来源资料细读 · 非亲自实测</span></div><div class="gcl59-prose gcl59-zh">'+paragraphs(a.zh,'zh-CN')+'</div><details class="gcl59-english"><summary><b>English version / 英文全文</b><span>'+count+' words　▾</span></summary><div class="gcl59-prose" lang="en">'+paragraphs(a.en,'en')+'</div></details><div class="gcl59-references"><h5>证据与资料来源</h5><p class="gcl59-scope" lang="en">'+esc(a.scope)+'</p><ol>'+a.sources.map(([name,url])=>'<li>'+(url?'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(name)+' ↗</a>':esc(name))+'</li>').join('')+'</ol><p class="gcl59-method">分析方法：Clara Fernández-Vara, <i>Introduction to Game Analysis</i>（第3版，2024）第2、4–6章；结合课堂写作指导中的具体论点、细读证据、机制与意义、反思及自检。</p></div></article>';
@@ -19,7 +19,7 @@ gcl55ClassroomHtml=function(it,m,t,s,mi,li,p){
 const gcl59ConceptsOld=gclConcepts;
 gclConcepts=function(it,m,t,stage,p){
  const h=gcl59ConceptsOld(it,m,t,stage,p),key=gcl58LessonKey(it,m,t,stage),a=gcl59Analyses[key];
- if(!a)return h;
+ if(!gcl61AnalysisEligible.has(key)||!a)return h;
  const primary=v53Primary(it,m,t,stage,p),same=(x,y)=>String(x).toLowerCase().normalize('NFKD').replace(/[\W_]/g,'')===String(y).toLowerCase().normalize('NFKD').replace(/[\W_]/g,'');
  if((v53CasePacks[primary]||[]).some(x=>same(x.game,a.game)))return h;
  const source=a.sources.find(x=>x[1]),cite=source?'<a class="v53-case-link" href="'+esc(source[1])+'" target="_blank" rel="noopener noreferrer">'+esc(source[0])+' ↗</a>':'<small>原书案例，详见课时分析。</small>';
