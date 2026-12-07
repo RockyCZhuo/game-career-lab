@@ -8,14 +8,14 @@ const manualTopics28=[
   ['做一次自评','选择目标岗位、准备阶段和每周学习时间。依据目前能展示的作品和实际操作逐项选择0–5分，暂不清楚的选未评估。填完六项才显示完整综合分；按系统推荐的四周计划与单项课外任务学习并保存证据。','#cra','CRA就业准备度评估']
  ]},
  {id:'courses',title:'按课程学习',intro:'选定岗位后，就按照该岗位的课程顺序学习。中途换方向也可以，不需要把所有岗位的课程都学完。',steps:[
-  ['选择岗位','进入课程中心，在目标岗位下拉菜单里选自己的方向。页面会列出该岗位的公共基础、专业基础、岗位专项和就业实战。','#courses','课程中心'],
-  ['先修基础','公共基础24课时，专业方向基础8课时。打开每个课时，先看学习目标和准备要求，再按课堂安排完成任务。已掌握的内容通过练习确认即可。','#classroom/public','公共基础互动教室'],
-  ['做岗位专项','专项课程才是你主要投入时间的部分。每节课完成自己的过程文件和产出；实战课程用一个较完整的项目把前面学到的内容连起来。','#courses','岗位专项及就业实战'],
-  ['合理安排时间','网站的完整单岗位路径按方向约72–104小时。每课按60分钟设计，教师预先准备小样，完整项目、模型、代码和文档在课外继续制作与修改。岗位体验8小时即专项前两个模块，不重复计入总时长。学习一个专业方向的基础课即可。','#courses','查看学习路径'],
+  ['选择岗位','进入课程中心，在目标岗位下拉菜单里选自己的方向。选择公共基础课、专业方向基础或岗位专项；从左侧目录直接打开课时。就业实战在求职真题的模拟题库中。','#courses','课程中心'],
+  ['先修基础','公共基础24课时，专业方向基础8课时。打开每个课时，先看学习目标和准备要求，再按课堂安排完成任务。已掌握的内容通过练习确认即可。','#courses','公共基础课程'],
+  ['做岗位专项','岗位专项课程是专业训练的重点。每节课完成自己的过程文件；实战项目与模拟题库合并，用完整项目串联已学内容。','#interview/mock','模拟题库与就业实战'],
+  ['合理安排时间','网站的完整单岗位路径按方向约72–104小时。每课按60分钟设计，教师预先准备小样，完整项目、模型、代码和文档在课外继续制作与修改。如想体验某个方向，先完成岗位专项前两个模块，不必重复修读。学习一个专业方向的基础课即可。','#courses','查看学习路径'],
   ['课程与真实岗位','课时软件为学习建议；实际岗位要求以企业招聘JD为准。课内练习和模拟项目用于就业准备，不代表完成课时即可达到招聘要求。公开大纲、书籍和研发文章保留原始来源；标注来源不代表企业官方培训。','#jd','查阅招聘JD']
  ]},
  {id:'practice',title:'做互动练习与项目',intro:'在课时里遇到互动教材，先做一轮原始方案，再换一个参数或设计条件试一遍。观察实际差别，写清楚为什么改。',steps:[
-  ['从对应课时进入','课程中的蓝色操作区和「互动教材」按钮可以直接打开本课活动。不确定练习在哪里时，到互动教材总览按岗位和关键词查找。','#classroom/activities','互动教材总览'],
+  ['从对应课时进入','先在课程中心选择岗位和课程，再打开对应课时。蓝色互动教材区域可以直接运行练习，无需离开本课。','#courses','课程中心'],
   ['即时操控练习','实时教材有角色移动、关卡编辑、敌人AI、系统分层、动作、时间轴、粒子、音频、网络、镜头和骨骼等练习。先读具体控制方式，再开始操作。','#classroom/realtime','实时互动教材'],
   ['体验手感和打击感','在游戏感实验里比较移动与反馈；在战斗实验里使用轻击、重击、闪避等操作，逐项开关效果。为了看清单一因素的影响，两轮实验尽量使用相同场景和动作。','#feel/move','游戏感实验场'],
   ['写设计文档','GDD教室适合从一页设计意图开始写，随后补充机械规则、状态、数值、交互与测试条件。把它用作课堂草稿，正式项目文档仍应在合适的协作工具内维护。','#gdd','GDD写作教室'],
@@ -45,9 +45,10 @@ const manualTopics28=[
   ['核对外部链接','外部招聘、视频、书籍和文档可能需要账号、订阅或因地区无法访问。网站链接到公开来源，不代替原平台，也不提供未获授权的书籍、课程或视频下载。','#resources','课外自学']
  ]}
 ];
-function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['classroom','互动教室']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="manual-home-actions"><a class="btn" href="#manual/start">第一次使用：查看手册 ↗</a><a class="btn btn-secondary" href="#courses">进入课程中心</a></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
+function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['interview/mock','模拟题库与就业实战']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="manual-home-actions"><a class="btn" href="#manual/start">第一次使用：查看手册 ↗</a><a class="btn btn-secondary" href="#courses">进入课程中心</a></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
 function manualVersions28(){
  let extra=[
+  ['V38','2026-12-07','课程中心改为三个课程区块、突出目标岗位筛选、左侧完整课程目录；互动教材嵌入课时；就业实战统一归入模拟题库。',[['课程重构与验收','reports/course-restructure-v38-2026-12-07.json']]],
   ['V37','2026-12-07','精简课程中心：移除重复的总体课时与教学口径说明、阶段简介、重复交付目标和通用提示；保留所选岗位时间、课时、课纲、工具、互动、作业与验收。说明性内容集中至使用手册。',[['课程精简与保留项','reports/course-cleanup-v37-2026-12-07.json']]],
   ['V36','2026-12-07','GDD写作教室提供实时A4 Word版式预览、可编辑DOCX下载、空白模板与评审证据包；研发术语词典补充策划、程序、美术、项目管理、对接、工作流、规范与标准，并明确来源与项目约定。',[['GDD与术语词典教研归档','reports/gdd-glossary-v36-2026-12-07.json']]],
   ['V35','2026-12-06','升级游戏感实验场：加入五处原创运动试验场、可调输入/移动/跳跃/碰撞/机动/镜头/反馈参数、逐帧和速度曲线、A/B实测及实验导出。',[['游戏感教研与验收','reports/motion-lab-v35-2026-12-06.json']]],
