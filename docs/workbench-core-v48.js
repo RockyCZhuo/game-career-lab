@@ -1,0 +1,74 @@
+/* V48: shared workbench shell; each stage has its own data, operation and validator. */
+const gcl48Defs={};
+const gcl48Key=id=>'gcl-workbench-v48:'+id;
+const gcl48Copy=x=>JSON.parse(JSON.stringify(x));
+const gcl48Number=(x,min,max)=>Number.isFinite(+x)?Math.min(max,Math.max(min,+x)):min;
+const gcl48Num=(k,label,min,max,step=1)=>({k,label,type:'number',min,max,step});
+const gcl48Range=(k,label,min,max,step=1)=>({k,label,type:'range',min,max,step});
+const gcl48Text=(k,label,placeholder='')=>({k,label,type:'text',placeholder});
+const gcl48Area=(k,label,placeholder='')=>({k,label,type:'textarea',placeholder});
+const gcl48Select=(k,label,options)=>({k,label,type:'select',options:options.map(x=>Array.isArray(x)?x:[x,x])});
+const gcl48Color=(k,label)=>({k,label,type:'color'});
+const gcl48Check=(label,ok,detail='')=>({label,ok:!!ok,detail});
+const gcl48Result=(checks,heads,rows,output={},extra={})=>({checks,heads,rows,output,...extra});
+const gcl48Words=x=>String(x||'').split(/[,，、;；\n]+/).map(x=>x.trim()).filter(Boolean);
+const gcl48Fmt=(x,n=2)=>Number.isFinite(x)?Number(x.toFixed(n)):'—';
+function gcl48Register(id,name,seed,tasks,options={}){let r=slRecordMap.get(id);if(!r||tasks.length!==r.lessons.length)throw Error('workbench registration '+id);const t=v38RoleBy(r.role),mi=t.modules.findIndex(m=>m.name===r.module);if(mi<0)throw Error('workbench scope '+id);gcl48Defs[id]={id,name,seed,tasks,role:r.role,module:r.module,mi,lessons:r.lessons,...options}}
+function gcl48Seed(id){const d=gcl48Defs[id],t=v38RoleBy(d.role),project=gcl47Get(t);return {schema:'gcl-workbench-v48',id,data:d.seed(project),notes:{},runs:{},saves:{},version:1,log:[],upstream:''}}
+function gcl48Load(id){let s=v40LoadLocal(gcl48Key(id),null);return s?.schema==='gcl-workbench-v48'&&s.id===id&&s.data&&s.runs&&s.saves?s:gcl48Seed(id)}
+function gcl48Store(s){v40SaveLocal(gcl48Key(s.id),s)}
+function gcl48Log(s,m){s.log.push({time:new Date().toISOString(),message:m});if(s.log.length>80)s.log.shift();gcl48Store(s)}
+function gcl48Sig(s,i){let task=gcl48Defs[s.id].tasks[i];return JSON.stringify(task.signature?task.signature(s.data):s.data)}
+function gcl48Run(s,i){let d=gcl48Defs[s.id],task=d.tasks[i],result=task.run(s.data,s);s.runs[i]={sig:gcl48Sig(s,i),result,time:Date.now()};gcl48Log(s,'已执行：'+d.lessons[i].theme);return result}
+function gcl48Checks(s,i){const run=s.runs[i],fresh=run?.sig===gcl48Sig(s,i),t=gcl48Defs[s.id].tasks[i];return [gcl48Check('当前参数已执行检查',fresh,'改变参数后重新运行。'),...(fresh?run.result.checks:[]),gcl48Check(t.noteLabel||'说明本次判断与改动',String(s.notes[i]||'').trim().length>=3)]}
+function gcl48FieldHtml(f,d){let v=d[f.k]??'',attr=' data-gcl48-field="'+esc(f.k)+'"';if(f.type==='textarea')return '<label class="gcl48-field">'+esc(f.label)+'<textarea rows="3" maxlength="1500"'+attr+' placeholder="'+esc(f.placeholder||'')+'">'+esc(v)+'</textarea></label>';if(f.type==='select')return '<label class="gcl48-field">'+esc(f.label)+'<select'+attr+'>'+f.options.map(([k,n])=>'<option value="'+esc(k)+'" '+(String(v)===String(k)?'selected':'')+'>'+esc(n)+'</option>').join('')+'</select></label>';const numeric=f.type==='number'||f.type==='range';return '<label class="gcl48-field">'+esc(f.label)+(f.type==='range'?'<output data-gcl48-val="'+esc(f.k)+'">'+esc(v)+'</output>':'')+'<input type="'+f.type+'" value="'+esc(v)+'"'+attr+(numeric?' min="'+f.min+'" max="'+f.max+'" step="'+f.step+'"':' maxlength="160" placeholder="'+esc(f.placeholder||'')+'"')+'></label>'}
+function gcl48Table(head,rows){return gcl46Table(head,rows)}
+function gcl48BarRows(rows,labels=['值']){let max=Math.max(1,...rows.flatMap(x=>x.slice(1)).map(Number).filter(Number.isFinite));return '<div class="gcl48-bars">'+rows.map(x=>'<div><b>'+esc(x[0])+'</b>'+x.slice(1).map((y,j)=>'<span><i style="width:'+Math.max(0,Math.min(100,(Number(y)||0)/max*100))+'%;background:'+['#f8a566','#85c8e3','#a6d1a9'][j%3]+'"></i><small>'+esc(labels[j]||'')+' '+esc(y)+'</small></span>').join('')+'</div>').join('')+'</div>'}
+function gcl48Csv(rows){return gcl46Csv(rows)}
+function gcl48Evidence(s,i){let def=gcl48Defs[s.id],run=s.runs[i],checks=gcl48Checks(s,i);return {schema:'GCL-V48-Lesson-Evidence',id:s.id,lesson:i+1,title:def.lessons[i].theme,output:def.lessons[i].output,version:s.version,checks,notes:s.notes[i]||'',data:gcl48Copy(run?.result.output||{}),results:gcl48Copy({heads:run?.result.heads,rows:run?.result.rows,source:run?.result.source||''}),time:new Date().toISOString()}}
+function gcl48Route(route){let m=String(route||'').match(/^#labs\/(lab-\d+)\/([1-4])$/);return m&&gcl48Defs[m[1]]?{id:m[1],i:+m[2]-1}:null}
+function gcl48ImportData(def,q,base){
+ const fields=new Map();for(const task of def.tasks){const list=typeof task.fields==='function'?task.fields(base.data):task.fields||[];for(const f of list)fields.set(f.k,f)}
+ const str=(x,n=1500)=>typeof x==='string'?x.slice(0,n):'';
+ for(const [k,v] of Object.entries(base.data)){const x=q.data[k],f=fields.get(k);if(x==null||typeof x!==typeof v)continue;
+  if(typeof v==='number'&&Number.isFinite(x)){base.data[k]=f?.min!=null?gcl48Number(x,f.min,f.max):Math.max(-1000000,Math.min(1000000,x));continue}
+  if(typeof v==='string'){if(f?.type==='select'&&!f.options.some(([a])=>String(a)===x))continue;if(f?.type==='color'&&!/^#[0-9a-f]{6}$/i.test(x))continue;base.data[k]=str(x);continue}
+  if(k==='tiles'&&Array.isArray(x)&&x.length===48)base.data[k]=x.map(z=>[0,1,2].includes(z)?z:0);
+  if(k==='views'&&x&&!Array.isArray(x))base.data[k]=Object.fromEntries(['front','side','back'].filter(z=>Number.isFinite(x[z])).map(z=>[z,gcl48Number(x[z],0,360)]));
+  if(k==='files'&&Array.isArray(x))base.data[k]=v.map(z=>({...z,staged:!!x.find(y=>y?.name===z.name)?.staged}));
+  if(k==='commits'&&Array.isArray(x))base.data[k]=x.slice(0,50).filter(z=>z&&typeof z==='object').map(z=>({message:str(z.message,160),id:str(z.id,50),files:Array.isArray(z.files)?z.files.map(y=>str(y,40)).slice(0,3):[]}));
+  if(k==='nodes'&&Array.isArray(x))base.data[k]=x.slice(0,30).filter(z=>z&&Number.isInteger(z.id)&&Number.isInteger(z.x)&&Number.isInteger(z.y)).map(z=>({id:z.id,x:gcl48Number(z.x,0,7),y:gcl48Number(z.y,0,5),type:str(z.type,40),name:str(z.name||z.label,160),label:str(z.label||z.name,160)}));
+  if(k==='loopNodes'&&Array.isArray(x))base.data[k]=x.slice(0,30).filter(z=>z&&Number.isInteger(z.id)).map(z=>({id:z.id,type:str(z.type,40),name:str(z.name,160)}));
+  if(['edges','loopEdges'].includes(k)&&Array.isArray(x))base.data[k]=x.slice(0,100).filter(z=>z&&Number.isInteger(z.from)&&Number.isInteger(z.to)).map(z=>({from:z.from,to:z.to,type:str(z.type,30),kind:str(z.kind,30),label:str(z.label,160)}));
+ }
+ if(def.id==='lab-045'&&!base.data.nodes.some(z=>z.type==='entry'))base.data.nodes=def.seed(gcl47Get(v38RoleBy(def.role))).nodes;
+ if(q.notes&&typeof q.notes==='object')for(let i=0;i<4;i++)base.notes[i]=str(q.notes[i],4000);return base
+}
+function gcl48Mount(id,i){
+ const def=gcl48Defs[id],task=def.tasks[i],lesson=def.lessons[i],root=$('#sl-lab-content');if(!root)return;let s=gcl48Load(id),ui={message:'',preview:null};
+ const intro=i?def.lessons[i-1].output:task.input||'使用项目简报及示范样件。';
+ root.innerHTML='<section class="gcl48-workbench"><div class="gcl48-wb-head"><div><small>岗位实训 · '+esc(def.role)+'</small><h2>'+esc(def.name)+'</h2></div><span data-gcl48-version>项目版本 '+s.version+'</span></div><div class="gcl48-wb-steps" data-gcl48-steps></div><div class="gcl48-wb-task"><h3>'+esc(lesson.theme)+'</h3><p><b>任务：</b>'+esc(task.goal)+'</p><p><b>怎么做：</b>'+esc(task.guide)+'</p><div class="gcl48-wb-chain"><div><small>输入 / 前序材料</small>'+esc(intro)+(i&&s.saves[i-1]?' · 已保存':'')+'</div><div><small>本课产出</small>'+esc(lesson.output)+'</div><div><small>下一课</small>'+esc(def.lessons[i+1]?.output||'保存为阶段交付')+'</div></div></div><div data-gcl48-bridge></div><div class="gcl48-wb-controls"><div data-gcl48-fields></div><div data-gcl48-preview></div><div data-gcl48-extra></div><button data-gcl48-act="run">运行并检查结果</button><div data-gcl48-result></div></div><p class="gcl48-wb-status" data-gcl48-status role="status">先看本课目标，完成操作后运行一次。</p><section class="gcl48-wb-check"><h3>当前课时验收</h3><ul data-gcl48-checks></ul><label>我的制作说明<textarea data-gcl48-note rows="3" maxlength="4000" placeholder="'+esc(task.noteLabel||'说说你改了什么、为什么改，以及下一课怎样使用这个成果。')+'">'+esc(s.notes[i]||'')+'</textarea></label><div class="gcl48-actions"><button data-gcl48-act="save">保存本课成果</button><button data-gcl48-act="transfer">加入实践作业与项目</button><button class="secondary" data-gcl48-act="download">下载成果 JSON</button><button class="secondary" data-gcl48-act="artifact">下载可编辑结果</button></div><p data-gcl48-saved></p></section><details class="gcl48-wb-file"><summary>阶段项目文件</summary><p>同一阶段四课共享当前项目。导入会保留提供的数据，须重新运行验收。</p><div class="gcl48-actions"><button class="secondary" data-gcl48-act="export">导出整个项目</button><label>导入项目<input type="file" accept=".json,application/json" data-gcl48-import></label><button class="secondary" data-gcl48-act="reset">恢复示范</button></div></details></section>';
+ const fields=root.querySelector('[data-gcl48-fields]'),preview=root.querySelector('[data-gcl48-preview]'),extra=root.querySelector('[data-gcl48-extra]'),out=root.querySelector('[data-gcl48-result]'),status=root.querySelector('[data-gcl48-status]'),note=root.querySelector('[data-gcl48-note]');
+ const fieldsList=()=>typeof task.fields==='function'?task.fields(s.data):task.fields||[];
+ function renderChecks(){const c=gcl48Checks(s,i);root.querySelector('[data-gcl48-checks]').innerHTML=c.map(x=>'<li class="'+(x.ok?'pass':'fail')+'"><span>'+(x.ok?'✓':'○')+'</span><div>'+esc(x.label)+(x.detail?'<small>'+esc(x.detail)+'</small>':'')+'</div></li>').join('');root.querySelector('[data-gcl48-saved]').textContent=c.every(x=>x.ok)?'这些检查已通过，可以保存本课成果。':s.saves[i]?'有历史保存成果；当前修改仍需复核。':'尚未登记本课成果。';root.querySelector('[data-gcl48-version]').textContent='项目版本 '+s.version;root.querySelector('[data-gcl48-steps]').innerHTML=def.lessons.map((l,j)=>'<div class="'+(i===j?'current':'')+'"><small>'+(j+1)+'</small><strong>'+esc(l.theme)+'</strong><span>'+(s.saves[j]?'✓ 已保存':'待制作')+'</span></div>').join('')}
+ function renderPreview(){preview.innerHTML=task.preview?task.preview(s.data,s,ui):'';extra.innerHTML=task.extra?task.extra(s.data,s,ui):'';if(task.bind)task.bind(root,s,ui,()=>{gcl48Store(s);renderResults();renderChecks()})}
+ function renderResults(){const r=s.runs[i];out.innerHTML=r?'<div class="gcl48-run-result">'+(r.sig!==gcl48Sig(s,i)?'<p class="gcl48-stale">参数已改变。下方是修改前的结果，请重新运行比较。</p>':'<h4>当前运行结果</h4>')+(r.result.heads?.length?gcl48Table(r.result.heads,r.result.rows):'')+(r.result.message?'<p>'+esc(r.result.message)+'</p>':'')+(r.result.source?'<details><summary>查看可编辑代码 / 文本</summary><pre>'+esc(r.result.source)+'</pre></details>':'')+'</div>':''}
+ function draw(){fields.innerHTML='<div class="gcl48-wb-fields">'+fieldsList().map(f=>gcl48FieldHtml(f,s.data)).join('')+'</div>';renderPreview();renderResults();renderChecks()}
+ function valid(){let c=gcl48Checks(s,i);if(!c.every(x=>x.ok)){status.textContent='先看下方未通过的检查项。修改后重新运行，再写下你的判断。';renderChecks();return null}return gcl48Evidence(s,i)}
+ function save(){let e=valid();if(!e)return null;s.version++;e.version=s.version;s.saves[i]={time:e.time,evidence:e};gcl48Log(s,'保存：'+lesson.output);status.textContent='本课成果已保存。下一课可以继续使用这些数据。';renderChecks();return e}
+ const bridge=root.querySelector('[data-gcl48-bridge]');function renderBridge(){const b=def.readUpstream?.(s);bridge.innerHTML=b?'<div class="gcl48-bridge"><b>可读取前一阶段：'+esc(b.label)+'</b><p>'+esc(b.description)+'</p><button data-gcl48-act="bridge" class="secondary">应用前序成果</button></div>':s.upstream?'<p class="gcl48-caption">已读取：'+esc(s.upstream)+'</p>':''}
+ root.onclick=e=>{let b=e.target.closest('[data-gcl48-act]');if(!b||!root.contains(b))return;const a=b.dataset.gcl48Act,arg=b.dataset.arg||'';
+  if(a==='run'){try{gcl48Run(s,i);status.textContent='结果已生成。请对照下方检查项，判断是否需要修改。';renderResults();renderChecks();renderPreview()}catch(err){status.textContent='执行失败：'+err.message}return}
+  if(a==='save'){save();return}if(a==='transfer'){let record=save();if(!record)return;if(parent===window){status.textContent='独立工作台可下载成果。';return}parent.postMessage({type:'gcl48-evidence-transfer',id,lesson:i+1,record},location.origin==='null'?'*':location.origin);status.textContent='结果已发送到实践作业，请确认项目登记。';return}
+  if(a==='download'){let record=valid();if(record)v40Download(new Blob([JSON.stringify(record,null,2)],{type:'application/json'}),'GCL-'+id+'-'+(i+1)+'.json');return}
+  if(a==='artifact'){let record=valid();if(!record)return;let r=s.runs[i].result;if(r.artifact){let obj=r.artifact;v40Download(new Blob([obj.content],{type:obj.type}),obj.name)}else if(r.source){v40Download(new Blob([r.source],{type:'text/plain;charset=utf-8'}),v40FileName(lesson.output)+'.txt')}else if(r.heads?.length){v40Download(new Blob([gcl48Csv([r.heads,...r.rows])],{type:'text/csv;charset=utf-8'}),v40FileName(lesson.output)+'.csv')}return}
+  if(a==='export'){v40Download(new Blob([JSON.stringify(s,null,2)],{type:'application/json'}),'GCL-'+id+'-project.json');return}
+  if(a==='reset'){if(!confirm('恢复该阶段示范会替换当前四课的编辑状态。确认？'))return;s=gcl48Seed(id);gcl48Store(s);note.value='';draw();renderBridge();status.textContent='已恢复示范。';return}
+  if(a==='bridge'){let b=def.readUpstream?.(s);if(!b)return;if(!confirm('将前序阶段的数据应用到本阶段（保留其他字段），确认？'))return;Object.assign(s.data,b.patch);s.upstream=b.label;gcl48Log(s,'读取 '+b.label);draw();renderBridge();status.textContent='已导入前序成果，请重新运行。';return}
+  if(task.action){task.action(s.data,a,arg,s,ui);gcl48Store(s);draw()}
+ };
+ function field(e){let el=e.target,k=el.dataset.gcl48Field;if(!k)return;let f=fieldsList().find(x=>x.k===k);if(!f)return;let val=el.value;if(f.type==='number'||f.type==='range'){if(val==='')return;val=gcl48Number(val,f.min,f.max);if(f.step===1)val=Math.round(val)}s.data[k]=val;gcl48Store(s);const v=root.querySelector('[data-gcl48-val="'+k+'"]');if(v)v.textContent=val;status.textContent='参数已改。再运行一次，比较前后结果。';renderPreview();renderResults();renderChecks()}
+ fields.oninput=e=>{if(e.target.type!=='select-one')field(e)};fields.onchange=e=>{if(e.target.type==='select-one')field(e)};note.oninput=()=>{s.notes[i]=note.value;gcl48Store(s);renderChecks()};
+ root.querySelector('[data-gcl48-import]').onchange=async e=>{let f=e.target.files?.[0];if(!f)return;try{if(f.size>3e6)throw Error('文件过大');let q=JSON.parse(await f.text());if(q.schema!=='gcl-workbench-v48'||q.id!==id||!q.data)throw Error('项目格式不符');let base=gcl48ImportData(def,q,gcl48Seed(id));if(!confirm('导入会替换本阶段编辑状态，请确认。'))return;s=base;gcl48Store(s);note.value=s.notes[i]||'';draw();renderBridge();status.textContent='已导入数据，请重新检查。'}catch(err){status.textContent='导入失败：'+err.message}e.target.value=''};
+ window.gcl48Read=()=>({id,lesson:i+1,state:gcl48Copy(s),checks:gcl48Checks(s,i)});draw();renderBridge()
+}

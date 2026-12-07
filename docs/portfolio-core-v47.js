@@ -68,14 +68,14 @@ function gcl47Zip(files){
 }
 async function gcl47Export(t){const p=gcl47Get(t),rows=gcl47Rows(t),focus=gcl47RoleFocus[t.name],included=[],missing=[],files=[];
  const readme=['# '+p.title,'','目标岗位：'+t.name,'当前版本：'+p.version,'目标平台：'+(p.platform||'待填写'),'项目范围：'+p.description,'使用工具：'+p.tools,'','## 最终作品目标',focus?.[0]||t.deliverable,'核心证据：'+(focus?.[1]||t.deliverable),'展示方式：'+(focus?.[2]||t.project.acceptance),'参考验收：'+t.project.acceptance,'','## 作品集说明',p.summary||'待补充：问题、方案、个人贡献、测试结果与迭代。','','## 项目成果'];
- for(const row of rows){const a=p.artifacts?.[row.code];if(!a)continue;const dir=gcl47Folder(row),item={title:a.title||row.it.output,source:a.source||'',notes:a.notes||'',version:a.version||p.version,course:row.it.theme,stage:gcl47StageNames[row.s],review:a.reviewed?'学生自检': '制作记录',files:[],folder:dir};
+ for(const row of rows){const a=p.artifacts?.[row.code];if(!a)continue;const dir=gcl47Folder(row),item={title:a.title||row.it.output,source:a.source||'',notes:a.notes||'',version:a.version||p.version,course:row.it.theme,stage:gcl47StageNames[row.s],review:a.reviewed?'学生自检': '制作记录',featured:!!a.featured,files:[],folder:dir};
  readme.push('- '+gcl47StageNames[row.s]+' / '+row.it.output+'：'+(a.source||'见目录内记录'));
  for(let j=0;j<(a.files||[]).length;j++){const f=a.files[j];let payload;try{payload=await gcl47DBRequest('readonly',s=>s.get(f.id))}catch{}if(payload?.blob){let name=String(j+1).padStart(2,'0')+'-'+gcl47Safe(f.name);files.push([dir+'/'+name,new Uint8Array(await payload.blob.arrayBuffer())]);item.files.push(name)}else missing.push(f.name+'（'+row.it.output+'）')}
  if(a.native&&Object.keys(a.native).length)files.push([dir+'/站内制作记录.json',JSON.stringify(a.native,null,2)]);
  files.push([dir+'/成果说明.md',['# '+item.title,'课时：'+item.course,'版本：'+item.version,'文件或链接：'+item.source,'','## 制作与测试记录',item.notes,'','验收：'+item.review].join('\n')]);included.push(item)
  }
- if(missing.length)readme.push('','## 未随包导出的附件',...missing.map(x=>'- '+x));
+ const selected=included.filter(x=>x.featured);if(selected.length)readme.push('','## 招聘展示精选',...selected.map(x=>'- '+x.title+'（'+x.folder+'）'));if(missing.length)readme.push('','## 未随包导出的附件',...missing.map(x=>'- '+x));
  readme.push('','本包仅包含用户在本机登记与选取的成果；外部大型工程的源文件需另行整理。');
- files.unshift(['README.md',readme.join('\n')],['作品清单.json',JSON.stringify({project:{title:p.title,role:p.role,version:p.version,scope:p.description,tools:p.tools,platform:p.platform,summary:p.summary},artifacts:included,missing},null,2)]);
+ files.unshift(['README.md',readme.join('\n')],['作品清单.json',JSON.stringify({project:{title:p.title,role:p.role,version:p.version,scope:p.description,tools:p.tools,platform:p.platform,summary:p.summary},artifacts:included,showcase:included.filter(x=>x.featured).map(x=>x.title),missing},null,2)]);
  const zip=gcl47Zip(files);v40Download(zip,gcl47Safe(p.title)+'-'+gcl47Safe(p.version)+'-作品项目.zip');return {included:included.length,missing:missing.length}
 }

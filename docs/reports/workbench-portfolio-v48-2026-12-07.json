@@ -1,0 +1,812 @@
+{
+  "release": "V48",
+  "date": "2026-12-07",
+  "scope": "13个专项阶段，52个课时任务；28岗位项目看板共用；使用手册、课程通用文案与互动操作提示调整",
+  "stages": [
+    {
+      "id": "lab-017",
+      "role": "系统策划",
+      "lesson": 1,
+      "title": "从整体体验定义系统目标",
+      "checks": 4,
+      "rows": 4,
+      "artifact": false
+    },
+    {
+      "id": "lab-017",
+      "role": "系统策划",
+      "lesson": 2,
+      "title": "拆解产品层级与系统边界",
+      "checks": 5,
+      "rows": 9,
+      "artifact": false
+    },
+    {
+      "id": "lab-017",
+      "role": "系统策划",
+      "lesson": 3,
+      "title": "玩家需求和心智模型",
+      "checks": 4,
+      "rows": 6,
+      "artifact": false
+    },
+    {
+      "id": "lab-017",
+      "role": "系统策划",
+      "lesson": 4,
+      "title": "确定最小范围和可验证成功标准",
+      "checks": 5,
+      "rows": 7,
+      "artifact": false
+    },
+    {
+      "id": "lab-019",
+      "role": "系统策划",
+      "lesson": 1,
+      "title": "对象、属性、行为与关系",
+      "checks": 4,
+      "rows": 5,
+      "artifact": false
+    },
+    {
+      "id": "lab-019",
+      "role": "系统策划",
+      "lesson": 2,
+      "title": "来源、库存、消耗、转换与判定",
+      "checks": 5,
+      "rows": 8,
+      "artifact": false
+    },
+    {
+      "id": "lab-019",
+      "role": "系统策划",
+      "lesson": 3,
+      "title": "规则决策表与状态迁移",
+      "checks": 5,
+      "rows": 9,
+      "artifact": false
+    },
+    {
+      "id": "lab-019",
+      "role": "系统策划",
+      "lesson": 4,
+      "title": "局部规则、复合变化及异常",
+      "checks": 5,
+      "rows": 5,
+      "artifact": false
+    },
+    {
+      "id": "lab-026",
+      "role": "数值策划",
+      "lesson": 1,
+      "title": "定义属性层级、攻防关系和数据单位",
+      "checks": 4,
+      "rows": 3,
+      "artifact": false
+    },
+    {
+      "id": "lab-026",
+      "role": "数值策划",
+      "lesson": 2,
+      "title": "从目标时间反推经验与等级曲线",
+      "checks": 4,
+      "rows": 12,
+      "artifact": false
+    },
+    {
+      "id": "lab-026",
+      "role": "数值策划",
+      "lesson": 3,
+      "title": "比较线性、幂和分段的属性成长",
+      "checks": 4,
+      "rows": 12,
+      "artifact": false
+    },
+    {
+      "id": "lab-026",
+      "role": "数值策划",
+      "lesson": 4,
+      "title": "分配总属性预算、校验等级档位",
+      "checks": 4,
+      "rows": 12,
+      "artifact": false
+    },
+    {
+      "id": "lab-028",
+      "role": "数值策划",
+      "lesson": 1,
+      "title": "量化职业职责与技能预算",
+      "checks": 4,
+      "rows": 2,
+      "artifact": false
+    },
+    {
+      "id": "lab-028",
+      "role": "数值策划",
+      "lesson": 2,
+      "title": "搭建装备、强化、随机属性的子模型",
+      "checks": 4,
+      "rows": 6,
+      "artifact": false
+    },
+    {
+      "id": "lab-028",
+      "role": "数值策划",
+      "lesson": 3,
+      "title": "基于成长标杆生成敌人强度和PVE难度",
+      "checks": 4,
+      "rows": 3,
+      "artifact": false
+    },
+    {
+      "id": "lab-028",
+      "role": "数值策划",
+      "lesson": 4,
+      "title": "构建对局矩阵、相克与敏感性分析",
+      "checks": 5,
+      "rows": 4,
+      "artifact": false
+    },
+    {
+      "id": "lab-043",
+      "role": "关卡策划",
+      "lesson": 1,
+      "title": "提炼玩法动词与目标",
+      "checks": 5,
+      "rows": 4,
+      "artifact": false
+    },
+    {
+      "id": "lab-043",
+      "role": "关卡策划",
+      "lesson": 2,
+      "title": "研究品类和空间类型",
+      "checks": 4,
+      "rows": 4,
+      "artifact": false
+    },
+    {
+      "id": "lab-043",
+      "role": "关卡策划",
+      "lesson": 3,
+      "title": "定义关卡节奏节点",
+      "checks": 4,
+      "rows": 3,
+      "artifact": false
+    },
+    {
+      "id": "lab-043",
+      "role": "关卡策划",
+      "lesson": 4,
+      "title": "搭建机制试验场",
+      "checks": 4,
+      "rows": 3,
+      "artifact": false
+    },
+    {
+      "id": "lab-045",
+      "role": "关卡策划",
+      "lesson": 1,
+      "title": "建立角色尺度基准",
+      "checks": 4,
+      "rows": 3,
+      "artifact": false
+    },
+    {
+      "id": "lab-045",
+      "role": "关卡策划",
+      "lesson": 2,
+      "title": "测量门距跳距和掩体",
+      "checks": 5,
+      "rows": 3,
+      "artifact": false
+    },
+    {
+      "id": "lab-045",
+      "role": "关卡策划",
+      "lesson": 3,
+      "title": "搭建地面墙体与高度",
+      "checks": 4,
+      "rows": 4,
+      "artifact": false
+    },
+    {
+      "id": "lab-045",
+      "role": "关卡策划",
+      "lesson": 4,
+      "title": "进入游戏实测动线",
+      "checks": 4,
+      "rows": 4,
+      "artifact": false
+    },
+    {
+      "id": "lab-083",
+      "role": "角色原画",
+      "lesson": 1,
+      "title": "收集文化和风格参考",
+      "checks": 4,
+      "rows": 3,
+      "artifact": false
+    },
+    {
+      "id": "lab-083",
+      "role": "角色原画",
+      "lesson": 2,
+      "title": "明确角色身份",
+      "checks": 4,
+      "rows": 4,
+      "artifact": false
+    },
+    {
+      "id": "lab-083",
+      "role": "角色原画",
+      "lesson": 3,
+      "title": "提炼三种视觉关键词",
+      "checks": 4,
+      "rows": 4,
+      "artifact": false
+    },
+    {
+      "id": "lab-083",
+      "role": "角色原画",
+      "lesson": 4,
+      "title": "分析参考可用性",
+      "checks": 4,
+      "rows": 3,
+      "artifact": false
+    },
+    {
+      "id": "lab-105",
+      "role": "3D角色",
+      "lesson": 1,
+      "title": "建立大形",
+      "checks": 4,
+      "rows": 4,
+      "artifact": true
+    },
+    {
+      "id": "lab-105",
+      "role": "3D角色",
+      "lesson": 2,
+      "title": "细化五官与肌肉",
+      "checks": 3,
+      "rows": 4,
+      "artifact": true
+    },
+    {
+      "id": "lab-105",
+      "role": "3D角色",
+      "lesson": 3,
+      "title": "制作衣褶与装备",
+      "checks": 3,
+      "rows": 3,
+      "artifact": true
+    },
+    {
+      "id": "lab-105",
+      "role": "3D角色",
+      "lesson": 4,
+      "title": "校验剪影",
+      "checks": 3,
+      "rows": 3,
+      "artifact": true
+    },
+    {
+      "id": "lab-117",
+      "role": "3D场景/道具",
+      "lesson": 1,
+      "title": "塑造高模",
+      "checks": 3,
+      "rows": 3,
+      "artifact": true
+    },
+    {
+      "id": "lab-117",
+      "role": "3D场景/道具",
+      "lesson": 2,
+      "title": "建立低模",
+      "checks": 3,
+      "rows": 3,
+      "artifact": true
+    },
+    {
+      "id": "lab-117",
+      "role": "3D场景/道具",
+      "lesson": 3,
+      "title": "制作硬边倒角",
+      "checks": 4,
+      "rows": 3,
+      "artifact": true
+    },
+    {
+      "id": "lab-117",
+      "role": "3D场景/道具",
+      "lesson": 4,
+      "title": "检查面数",
+      "checks": 4,
+      "rows": 3,
+      "artifact": true
+    },
+    {
+      "id": "lab-159",
+      "role": "动画",
+      "lesson": 1,
+      "title": "导入动作",
+      "checks": 4,
+      "rows": 1,
+      "artifact": false
+    },
+    {
+      "id": "lab-159",
+      "role": "动画",
+      "lesson": 2,
+      "title": "设置状态机",
+      "checks": 4,
+      "rows": 5,
+      "artifact": false
+    },
+    {
+      "id": "lab-159",
+      "role": "动画",
+      "lesson": 3,
+      "title": "制作Blend Space",
+      "checks": 3,
+      "rows": 3,
+      "artifact": false
+    },
+    {
+      "id": "lab-159",
+      "role": "动画",
+      "lesson": 4,
+      "title": "修正突变",
+      "checks": 4,
+      "rows": 12,
+      "artifact": false
+    },
+    {
+      "id": "lab-177",
+      "role": "游戏UI/UX",
+      "lesson": 1,
+      "title": "选择色彩与字体",
+      "checks": 5,
+      "rows": 5,
+      "artifact": false
+    },
+    {
+      "id": "lab-177",
+      "role": "游戏UI/UX",
+      "lesson": 2,
+      "title": "设计图标与层级",
+      "checks": 4,
+      "rows": 4,
+      "artifact": false
+    },
+    {
+      "id": "lab-177",
+      "role": "游戏UI/UX",
+      "lesson": 3,
+      "title": "规范间距与栅格",
+      "checks": 4,
+      "rows": 4,
+      "artifact": false
+    },
+    {
+      "id": "lab-177",
+      "role": "游戏UI/UX",
+      "lesson": 4,
+      "title": "测试对比可读性",
+      "checks": 5,
+      "rows": 4,
+      "artifact": false
+    },
+    {
+      "id": "lab-193",
+      "role": "客户端开发",
+      "lesson": 1,
+      "title": "建立工程与版本库",
+      "checks": 4,
+      "rows": 1,
+      "artifact": false
+    },
+    {
+      "id": "lab-193",
+      "role": "客户端开发",
+      "lesson": 2,
+      "title": "变量类型与控制流",
+      "checks": 4,
+      "rows": 3,
+      "artifact": true
+    },
+    {
+      "id": "lab-193",
+      "role": "客户端开发",
+      "lesson": 3,
+      "title": "函数和数组",
+      "checks": 4,
+      "rows": 4,
+      "artifact": true
+    },
+    {
+      "id": "lab-193",
+      "role": "客户端开发",
+      "lesson": 4,
+      "title": "编译调试",
+      "checks": 4,
+      "rows": 2,
+      "artifact": false
+    },
+    {
+      "id": "lab-269",
+      "role": "项目管理",
+      "lesson": 1,
+      "title": "确定角色责任",
+      "checks": 4,
+      "rows": 3,
+      "artifact": false
+    },
+    {
+      "id": "lab-269",
+      "role": "项目管理",
+      "lesson": 2,
+      "title": "设计例会与同步",
+      "checks": 4,
+      "rows": 6,
+      "artifact": false
+    },
+    {
+      "id": "lab-269",
+      "role": "项目管理",
+      "lesson": 3,
+      "title": "处理跨组依赖",
+      "checks": 4,
+      "rows": 3,
+      "artifact": false
+    },
+    {
+      "id": "lab-269",
+      "role": "项目管理",
+      "lesson": 4,
+      "title": "编制决策记录",
+      "checks": 4,
+      "rows": 6,
+      "artifact": false
+    }
+  ],
+  "upstream": [
+    {
+      "id": "lab-018",
+      "source": "lab-017",
+      "configured": true
+    },
+    {
+      "id": "lab-027",
+      "source": "lab-026",
+      "configured": true
+    },
+    {
+      "id": "lab-044",
+      "source": "lab-043",
+      "configured": true
+    }
+  ],
+  "localBrowser": {
+    "results": [
+      {
+        "id": "lab-017",
+        "lesson": 1,
+        "checks": 4,
+        "mobile": false
+      },
+      {
+        "id": "lab-017",
+        "lesson": 2,
+        "checks": 5,
+        "mobile": false
+      },
+      {
+        "id": "lab-017",
+        "lesson": 3,
+        "checks": 4,
+        "mobile": false
+      },
+      {
+        "id": "lab-017",
+        "lesson": 4,
+        "checks": 5,
+        "mobile": false
+      },
+      {
+        "id": "lab-019",
+        "lesson": 1,
+        "checks": 4,
+        "mobile": false
+      },
+      {
+        "id": "lab-019",
+        "lesson": 2,
+        "checks": 5,
+        "mobile": false
+      },
+      {
+        "id": "lab-019",
+        "lesson": 3,
+        "checks": 5,
+        "mobile": false
+      },
+      {
+        "id": "lab-019",
+        "lesson": 4,
+        "checks": 5,
+        "mobile": false
+      },
+      {
+        "id": "lab-026",
+        "lesson": 1,
+        "checks": 4,
+        "mobile": false
+      },
+      {
+        "id": "lab-026",
+        "lesson": 2,
+        "checks": 4,
+        "mobile": false
+      },
+      {
+        "id": "lab-026",
+        "lesson": 3,
+        "checks": 4,
+        "mobile": false
+      },
+      {
+        "id": "lab-026",
+        "lesson": 4,
+        "checks": 4,
+        "mobile": false
+      },
+      {
+        "id": "lab-028",
+        "lesson": 1,
+        "checks": 4,
+        "mobile": false
+      },
+      {
+        "id": "lab-028",
+        "lesson": 2,
+        "checks": 4,
+        "mobile": false
+      },
+      {
+        "id": "lab-028",
+        "lesson": 3,
+        "checks": 4,
+        "mobile": false
+      },
+      {
+        "id": "lab-028",
+        "lesson": 4,
+        "checks": 5,
+        "mobile": false
+      },
+      {
+        "id": "lab-043",
+        "lesson": 1,
+        "checks": 5,
+        "mobile": false
+      },
+      {
+        "id": "lab-043",
+        "lesson": 2,
+        "checks": 4,
+        "mobile": false
+      },
+      {
+        "id": "lab-043",
+        "lesson": 3,
+        "checks": 4,
+        "mobile": false
+      },
+      {
+        "id": "lab-043",
+        "lesson": 4,
+        "checks": 4,
+        "mobile": false
+      },
+      {
+        "id": "lab-045",
+        "lesson": 1,
+        "checks": 4,
+        "mobile": false
+      },
+      {
+        "id": "lab-045",
+        "lesson": 2,
+        "checks": 5,
+        "mobile": false
+      },
+      {
+        "id": "lab-045",
+        "lesson": 3,
+        "checks": 4,
+        "mobile": false
+      },
+      {
+        "id": "lab-045",
+        "lesson": 4,
+        "checks": 4,
+        "mobile": true
+      },
+      {
+        "id": "lab-083",
+        "lesson": 1,
+        "checks": 4,
+        "mobile": false
+      },
+      {
+        "id": "lab-083",
+        "lesson": 2,
+        "checks": 4,
+        "mobile": false
+      },
+      {
+        "id": "lab-083",
+        "lesson": 3,
+        "checks": 4,
+        "mobile": false
+      },
+      {
+        "id": "lab-083",
+        "lesson": 4,
+        "checks": 4,
+        "mobile": false
+      },
+      {
+        "id": "lab-105",
+        "lesson": 1,
+        "checks": 4,
+        "mobile": false
+      },
+      {
+        "id": "lab-105",
+        "lesson": 2,
+        "checks": 3,
+        "mobile": false
+      },
+      {
+        "id": "lab-105",
+        "lesson": 3,
+        "checks": 3,
+        "mobile": false
+      },
+      {
+        "id": "lab-105",
+        "lesson": 4,
+        "checks": 3,
+        "mobile": false
+      },
+      {
+        "id": "lab-117",
+        "lesson": 1,
+        "checks": 3,
+        "mobile": false
+      },
+      {
+        "id": "lab-117",
+        "lesson": 2,
+        "checks": 3,
+        "mobile": false
+      },
+      {
+        "id": "lab-117",
+        "lesson": 3,
+        "checks": 4,
+        "mobile": false
+      },
+      {
+        "id": "lab-117",
+        "lesson": 4,
+        "checks": 4,
+        "mobile": false
+      },
+      {
+        "id": "lab-159",
+        "lesson": 1,
+        "checks": 4,
+        "mobile": false
+      },
+      {
+        "id": "lab-159",
+        "lesson": 2,
+        "checks": 4,
+        "mobile": false
+      },
+      {
+        "id": "lab-159",
+        "lesson": 3,
+        "checks": 3,
+        "mobile": false
+      },
+      {
+        "id": "lab-159",
+        "lesson": 4,
+        "checks": 4,
+        "mobile": false
+      },
+      {
+        "id": "lab-177",
+        "lesson": 1,
+        "checks": 5,
+        "mobile": false
+      },
+      {
+        "id": "lab-177",
+        "lesson": 2,
+        "checks": 4,
+        "mobile": true
+      },
+      {
+        "id": "lab-177",
+        "lesson": 3,
+        "checks": 4,
+        "mobile": false
+      },
+      {
+        "id": "lab-177",
+        "lesson": 4,
+        "checks": 5,
+        "mobile": false
+      },
+      {
+        "id": "lab-193",
+        "lesson": 1,
+        "checks": 4,
+        "mobile": false
+      },
+      {
+        "id": "lab-193",
+        "lesson": 2,
+        "checks": 4,
+        "mobile": false
+      },
+      {
+        "id": "lab-193",
+        "lesson": 3,
+        "checks": 4,
+        "mobile": false
+      },
+      {
+        "id": "lab-193",
+        "lesson": 4,
+        "checks": 4,
+        "mobile": false
+      },
+      {
+        "id": "lab-269",
+        "lesson": 1,
+        "checks": 4,
+        "mobile": false
+      },
+      {
+        "id": "lab-269",
+        "lesson": 2,
+        "checks": 4,
+        "mobile": false
+      },
+      {
+        "id": "lab-269",
+        "lesson": 3,
+        "checks": 4,
+        "mobile": false
+      },
+      {
+        "id": "lab-269",
+        "lesson": 4,
+        "checks": 4,
+        "mobile": false
+      }
+    ],
+    "portfolio": true,
+    "manual": true,
+    "mobile": true
+  },
+  "scopeNote": "已重做13阶段，不代表全部旧互动教材完成重做；保留游戏感及打击感运行代码。"
+}
