@@ -51,7 +51,7 @@ const manualTopics28=[
       ],
       [
         "动手验证",
-        "打开本课互动实验，先按原始条件运行一次，再修改相关参数。观察结果，写下为什么这样改；实验通过并不等于正式项目已完成。",
+        "打开本课互动实验，先阅读课堂起点和观察材料。可运行的小样先按原始条件试一次；专业实操任务先准备自己的源件或课堂样件，在指定软件中完成后记录实际证据。观察结果，写下为什么这样改；实验通过并不等于正式项目已完成。",
         "#courses",
         "打开互动与课堂"
       ],
@@ -267,6 +267,7 @@ const manualTopics28=[
 function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['interview/mock','模拟题库与就业实战']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="manual-home-actions"><a class="btn" href="#manual/start">第一次使用：查看手册 ↗</a><a class="btn btn-secondary" href="#courses">进入课程中心</a></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
 function manualVersions28(){
  let extra=[
+  ['V51','2026-12-07','逐岗位逐课审核，明确课堂起始材料、实际操作、验收与前后成果；保留匹配的互动，错配的主任务改为专业制作记录。',[['审查报告','reports/lesson-clarity-v51-2026-12-07.json'],["基础课审查清单","reports/lesson-clarity-v51-foundations.csv"],["策划岗位专项审查清单","reports/lesson-clarity-v51-studioDesign.csv"],["美术与音视频岗位专项审查清单","reports/lesson-clarity-v51-studioArt.csv"],["程序、QA、运营数据与项目管理专项审查清单","reports/lesson-clarity-v51-studioTechnical.csv"],["就业实战审查清单","reports/lesson-clarity-v51-practice.csv"]]],
   ['V50','2026-12-07','最小玩法动词课：补充可玩观察样例、实际行为日志及动词分类；先试玩，再从输入和状态变化提炼。',[]],
   ['V49','2026-12-07','合并战斗与玩法策划教学方向，定制60课时专项路线及同一作品；保留真实招聘原称，迁移原课程链接和本机学习资料。',[['合并与测试记录','reports/role-merge-v49-2026-12-07.json']]],
   ['V48','2026-12-07','作品项目看板重排；新增13个专项阶段、52个岗位任务，部分前后阶段可读取项目数据；更新学生与教师使用说明。',[['课程及项目验收','reports/workbench-portfolio-v48-2026-12-07.json']]],
