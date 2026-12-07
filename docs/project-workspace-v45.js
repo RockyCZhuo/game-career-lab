@@ -28,7 +28,7 @@ v38MountProject=function(root,t,target){
   checks.forEach(c=>c.onchange=()=>{gclSave(key,{rubric:checks.map(x=>x.checked)});invalidate()});
   field.oninput=()=>{gclSave(key,{evidence:field.value});invalidate()};
   root.querySelector('[data-gcl45-save]').onclick=()=>{const ok=checks.every(x=>x.checked)&&!!field.value.trim();gclSave(key,{reviewed:ok,evidence:field.value});status.textContent=ok?'任务自检已保存，可进入下一任务。':'请核对全部验收项并填写可检查的作品证据。';refresh()};
-  const artifacts=task.querySelector('.gcl45-artifacts');if(!artifacts.querySelector('[data-v40-template],[data-v40-flow]'))artifacts.remove();v40BindTemplate(task);v40BindFlow(task);
+  const artifacts=task.querySelector('.gcl45-artifacts');if(!artifacts.querySelector('[data-v40-template],[data-v40-flow]'))artifacts.remove();v40BindTemplate(task);v40BindFlow(task);if(typeof gcl47MountTask==='function')gcl47MountTask(task,t,3,mi,li);
   root.querySelectorAll('[data-gcl45-phase]').forEach(b=>b.onclick=()=>show(+b.dataset.gcl45Phase,0,true));root.querySelectorAll('[data-gcl45-select]').forEach(b=>b.onclick=()=>show(mi,+b.dataset.gcl45Select,true));
   root.querySelector('[data-gcl45-prev]').onclick=()=>li?show(mi,li-1,true):mi&&show(mi-1,ms[mi-1].items.length-1,true);
   root.querySelector('[data-gcl45-next]').onclick=()=>li+1<m.items.length?show(mi,li+1,true):mi+1<ms.length&&show(mi+1,0,true);

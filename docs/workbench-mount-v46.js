@@ -47,7 +47,7 @@ function gcl46Mount(id,i){
   if(action==='reset'){if(!confirm('恢复本阶段示范将清除四课共享的当前项目与保存记录。建议先导出，确认恢复？'))return;s=gcl46Seed(id);gcl46Store(s);note.value='';ui.message='已恢复原始示范。';render();return}
   gcl46Act(s,i,ui,action,arg);render()
  };
- function handleField(e){let x=e.target,k=x.dataset.gcl46Field||x.dataset.gcl46Text||x.dataset.gcl46Select;if(!k)return;if(x.type==='number'&&x.value==='')return;gcl46SetField(s,i,ui,k,x.value,x);message.textContent='参数已更新；需要时重新运行检查。';renderChecks()}
+ function handleField(e){let x=e.target,k=x.dataset.gcl46Field||x.dataset.gcl46Text||x.dataset.gcl46Select;if(!k)return;if(x.type==='number'&&x.value==='')return;gcl46SetField(s,i,ui,k,x.value,x);message.textContent='参数已更新；需要时重新运行检查。';if(k.startsWith('edgeKind:'))render();else renderChecks()}
  body.oninput=e=>{if(e.target.matches('input[data-gcl46-field],input[data-gcl46-text]'))handleField(e)};
  body.onchange=e=>{if(e.target.matches('select[data-gcl46-select]'))handleField(e)};
  note.oninput=()=>{s.notes[i]=note.value;gcl46Store(s);renderChecks()};

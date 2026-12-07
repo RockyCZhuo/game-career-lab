@@ -12,7 +12,7 @@ const gcl46Catalog={
   ['攻击时间与TTK','继承伤害与概率参数，将战斗数值转成时间。','输入攻击间隔、每几次攻击触发技能、技能倍率和生命值；运行时间线。','显示实际命中、伤害与时间；有击杀或未击杀记录，并解释近似期望。','战斗时序与TTK计算表']]},
  'lab-044':{name:'关卡拓扑与走图工作台',role:'关卡策划',index:1,kind:'level',tasks:[
   ['绘制节点与连接','在纸面布局中连接玩家入口、目标和中间节点。','选择画笔类型并点击方格新增节点；在连接模式先点起点再点终点。','入口至目标存在连通路径，所有创建的路径节点可到达，无重复连接。','拓扑图'],
-  ['主路、支路与回环','在上节拓扑上区分必经路线、可选分支与回环。','选择连线种类后连接两个节点；点击已有边可删除，再建立更多路线。','主路连接入口到目标，至少一条支路及一条真实回环，能解释备用路径。','布局草图'],
+  ['主路、支路与回环','主路是从入口到目标的连续路线；支路提供额外探索；回环把已经连通的两个位置再连接，使玩家可以绕行并重新接回原路线。','先连通主路，再添加一个支路节点。选择「连接」，把连线类型切换为支路，从主路连接到新节点；再切换为回环，连接新节点与主路另一处。','主路连通、至少一条支路、至少一条标记为回环且确实形成闭合路径的连接。只画一条回环线而没有另一条路径，不算回环。','布局草图'],
   ['地标与视线','使用同一布局测试玩家在不同位置能否看见地标。','选择“地标”“观察点”“遮挡”工具，点击网格；运行视线检查。','至少2个观察点，1个地标，包含有遮挡及可见的对照。','视线分析图'],
   ['迷路及阻塞检查','使用两版布局进行真实走图并比较。','点击开始走图，点击相邻节点移动；结束/保留A，编辑布局，重走并保留B。','两轮均到达目标，布局确有修改且保留步数、回退、阻塞和解释。','备选布局']]
  }
@@ -57,10 +57,18 @@ function gcl46Ttk(v){let seed=v.seed>>>0;const rand=()=>{seed=(Math.imul(seed,16
  for(let i=1;i<=250&&remaining>0;i++){const hit=rand()<v.hit,crit=hit&&rand()<v.crit,skill=i%v.skillEvery===0,d=hit?Math.max(0,v.attack*v.coef*(skill?v.skillMult:1)*(1-v.ratio))*(crit?v.mult:1):0;remaining=Math.max(0,remaining-d);if(hit)hitCount++;if(crit)critCount++;rows.push([i,gcl46Fmt(i*v.interval),skill?'技能':'普通',hit?(crit?'暴击':'命中'):'未命中',gcl46Fmt(d),gcl46Fmt(remaining)])}
  const meanDamage=v.attack*v.coef*(1-v.ratio)*v.hit*(1-v.crit+v.crit*v.mult)*(1+(v.skillMult-1)/v.skillEvery);return {rows,hitCount,critCount,done:remaining<=0,ttk:remaining<=0?gcl46Fmt(rows.length*v.interval):null,expected:meanDamage>0?gcl46Fmt(v.hp*v.interval/meanDamage):null}
 }
+function gcl47Path(nodes,edges,start,goal,exclude=null,filter=()=>true){
+ const by=new Set(nodes.map(n=>n.id)),queue=[start],parent=new Map([[start,null]]);if(!by.has(start)||!by.has(goal))return [];
+ for(let i=0;i<queue.length;i++){let v=queue[i];if(v===goal)break;for(const e of edges){if(e===exclude||!filter(e))continue;let n=e.from===v?e.to:e.to===v?e.from:null;if(n!==null&&by.has(n)&&!parent.has(n)){parent.set(n,v);queue.push(n)}}}
+ if(!parent.has(goal))return [];let p=[];for(let n=goal;n!==null;n=parent.get(n))p.unshift(n);return p
+}
+function gcl47LoopInfo(s){
+ return s.edges.map((e,index)=>({e,index})).filter(x=>x.e.type==='loop').map(({e,index})=>{let path=gcl47Path(s.nodes,s.edges,e.from,e.to,e,x=>[x.from,x.to].sort().join('|')!==[e.from,e.to].sort().join('|'));return {index,from:e.from,to:e.to,path,valid:path.length>=3}})
+}
 function gcl46LevelCheck(s){
  let entry=s.nodes.find(n=>n.type==='entry'),goal=s.nodes.find(n=>n.type==='goal'),one=s.nodes.filter(n=>n.type==='entry').length===1&&s.nodes.filter(n=>n.type==='goal').length===1;
  let connected=!!entry&&!!goal&&gcl46Bfs(s.nodes,s.edges,entry.id).has(goal.id),all=!!entry&&gcl46Bfs(s.nodes,s.edges,entry.id).size===s.nodes.length,main=!!entry&&!!goal&&gcl46Bfs(s.nodes,s.edges,entry.id,false,e=>e.type==='main').has(goal.id);
- let branch=s.edges.some(e=>e.type==='branch'),loop=s.edges.some(e=>e.type==='loop'&&gcl46Bfs(s.nodes,s.edges,e.from,false,x=>x!==e).has(e.to)),unique=new Set(s.edges.map(e=>[e.from,e.to].sort().join('|'))).size===s.edges.length;
+ let branch=s.edges.some(e=>e.type==='branch'),loop=gcl47LoopInfo(s).some(x=>x.valid),unique=new Set(s.edges.map(e=>[e.from,e.to].sort().join('|'))).size===s.edges.length;
  return {one,connected,all,main,branch,loop,unique}
 }
 function gcl46Los(a,b,walls){let x0=a.x,y0=a.y,x1=b.x,y1=b.y,dx=Math.abs(x1-x0),sx=x0<x1?1:-1,dy=-Math.abs(y1-y0),sy=y0<y1?1:-1,err=dx+dy;while(true){if((x0!==a.x||y0!==a.y)&&(x0!==b.x||y0!==b.y)&&walls.some(w=>w.x===x0&&w.y===y0))return false;if(x0===x1&&y0===y1)break;let e=2*err;if(e>=dy){err+=dy;x0+=sx}if(e<=dx){err+=dx;y0+=sy}}return true}
@@ -81,7 +89,7 @@ function gcl46Checks(s,i){
  }else{
  let r=gcl46LevelCheck(s);
  if(i===0)c=[yes('只有一个入口与目标',r.one),yes('入口到目标连通',r.connected),yes('所有路径节点可达',r.all),yes('连接没有重复',r.unique),yes('进行了当前布局检查',s.layoutRun?.sig===gcl46LevelSig(s))];
- if(i===1)c=[yes('主路连续抵达目标',r.main),yes('存在支路',r.branch),yes('回环连接确有另一条路径',r.loop),yes('连接/节点无重复且可达',r.unique&&r.all),yes('已检查当前布局',s.layoutRun?.sig===gcl46LevelSig(s)),yes('说明路线选择',note)];
+ if(i===1)c=[yes('主路连续抵达目标',r.main),yes('至少一条连接类型设为「支路」',r.branch,'支路应连接主路和可选节点。'),yes('至少一条「回环」连线真正闭合',r.loop,r.loop?'已经可以绕行（见上方闭环路径）。':'回环两端还须存在另一条由至少两条连接组成的路径。仅换颜色不算。'),yes('连接/节点无重复且可达',r.unique&&r.all),yes('已检查当前布局',s.layoutRun?.sig===gcl46LevelSig(s)),yes('说明路线选择',note)];
  if(i===2){let a=s.sightRun?.rows||[];c=[yes('至少两个观察点与一个地标',s.viewpoints.length>=2&&s.landmarks.length>=1),yes('有可见和遮挡对照',a.some(x=>x[2]==='可见')&&a.some(x=>x[2]==='受阻')),yes('已检查当前版本',s.sightRun?.sig===gcl46LevelSig(s)),yes('说明地标引导效果',note)]}
  if(i===3){let a=s.trials.A,b=s.trials.B;c=[yes('A版真实走图到达目标',a?.done),yes('B版真实走图到达目标',b?.done),yes('A/B布局不同',a&&b&&a.sig!==b.sig),yes('解释步数、回退、阻挡差异',note)]}
  }

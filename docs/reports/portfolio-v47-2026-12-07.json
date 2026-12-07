@@ -1,0 +1,223 @@
+{
+  "version": "V47",
+  "date": "2026-12-07",
+  "scope": "关卡回环说明及岗位作品项目工作流",
+  "roles": [
+    {
+      "role": "系统策划",
+      "count": 80,
+      "unique": 80,
+      "hasPortfolio": true
+    },
+    {
+      "role": "数值策划",
+      "count": 80,
+      "unique": 80,
+      "hasPortfolio": true
+    },
+    {
+      "role": "战斗策划",
+      "count": 96,
+      "unique": 96,
+      "hasPortfolio": true
+    },
+    {
+      "role": "关卡策划",
+      "count": 96,
+      "unique": 96,
+      "hasPortfolio": true
+    },
+    {
+      "role": "玩法策划",
+      "count": 80,
+      "unique": 80,
+      "hasPortfolio": true
+    },
+    {
+      "role": "任务策划",
+      "count": 72,
+      "unique": 72,
+      "hasPortfolio": true
+    },
+    {
+      "role": "剧情/文案策划",
+      "count": 72,
+      "unique": 72,
+      "hasPortfolio": true
+    },
+    {
+      "role": "技术策划",
+      "count": 96,
+      "unique": 96,
+      "hasPortfolio": true
+    },
+    {
+      "role": "角色原画",
+      "count": 96,
+      "unique": 96,
+      "hasPortfolio": true
+    },
+    {
+      "role": "场景原画",
+      "count": 96,
+      "unique": 96,
+      "hasPortfolio": true
+    },
+    {
+      "role": "3D角色",
+      "count": 104,
+      "unique": 104,
+      "hasPortfolio": true
+    },
+    {
+      "role": "3D场景/道具",
+      "count": 96,
+      "unique": 96,
+      "hasPortfolio": true
+    },
+    {
+      "role": "地编",
+      "count": 96,
+      "unique": 96,
+      "hasPortfolio": true
+    },
+    {
+      "role": "灯光",
+      "count": 80,
+      "unique": 80,
+      "hasPortfolio": true
+    },
+    {
+      "role": "绑定",
+      "count": 96,
+      "unique": 96,
+      "hasPortfolio": true
+    },
+    {
+      "role": "动画",
+      "count": 96,
+      "unique": 96,
+      "hasPortfolio": true
+    },
+    {
+      "role": "特效",
+      "count": 96,
+      "unique": 96,
+      "hasPortfolio": true
+    },
+    {
+      "role": "游戏UI/UX",
+      "count": 80,
+      "unique": 80,
+      "hasPortfolio": true
+    },
+    {
+      "role": "技术美术",
+      "count": 104,
+      "unique": 104,
+      "hasPortfolio": true
+    },
+    {
+      "role": "客户端开发",
+      "count": 104,
+      "unique": 104,
+      "hasPortfolio": true
+    },
+    {
+      "role": "服务端开发",
+      "count": 104,
+      "unique": 104,
+      "hasPortfolio": true
+    },
+    {
+      "role": "引擎/工具开发",
+      "count": 104,
+      "unique": 104,
+      "hasPortfolio": true
+    },
+    {
+      "role": "QA测试",
+      "count": 72,
+      "unique": 72,
+      "hasPortfolio": true
+    },
+    {
+      "role": "游戏音频",
+      "count": 80,
+      "unique": 80,
+      "hasPortfolio": true
+    },
+    {
+      "role": "CG/过场动画",
+      "count": 96,
+      "unique": 96,
+      "hasPortfolio": true
+    },
+    {
+      "role": "游戏数据分析",
+      "count": 80,
+      "unique": 80,
+      "hasPortfolio": true
+    },
+    {
+      "role": "运营/发行",
+      "count": 72,
+      "unique": 72,
+      "hasPortfolio": true
+    },
+    {
+      "role": "项目管理",
+      "count": 72,
+      "unique": 72,
+      "hasPortfolio": true
+    }
+  ],
+  "roleLessonMappings": 2496,
+  "loopChecks": [
+    {
+      "label": "open labeled loop",
+      "valid": false
+    },
+    {
+      "label": "closed loop",
+      "valid": true,
+      "path": [
+        4,
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "browserChecks": {
+    "openLoopRejected": true,
+    "closedLoopShown": true,
+    "roleProjectPersisted": true,
+    "previousArtifact": true,
+    "capstoneSameProject": true,
+    "zipEntries": [
+      "README.md",
+      "作品清单.json",
+      "03-岗位专项/02-纸面布局和流程/01-拓扑图/01-关卡拓扑-课堂成果.txt",
+      "03-岗位专项/02-纸面布局和流程/01-拓扑图/02-关卡拓扑-课堂成果.txt",
+      "03-岗位专项/02-纸面布局和流程/01-拓扑图/03-关卡拓扑-课堂成果.txt",
+      "03-岗位专项/02-纸面布局和流程/01-拓扑图/成果说明.md",
+      "04-项目整合/01-命题和验收规划/01-原创命题简报/成果说明.md"
+    ],
+    "attachmentBytesVerified": true,
+    "roleIsolation": true,
+    "mobile": true
+  },
+  "features": [
+    "主路/支路/回环示意与实际闭环路径判定",
+    "修改已存在连线的类型",
+    "28个岗位独立项目目标、题目、版本及作品展示方向",
+    "课程成果前后继承、作业自检加入项目、就业实战同项目",
+    "真实源文件本机附件、README与项目目录ZIP导出"
+  ],
+  "limits": [
+    "共享基础课阅读和旧自检状态保持原样；项目作品记录按岗位单独保存。",
+    "选取的文件在当前浏览器IndexedDB保存，项目ZIP可打包实际附件；未选取的大型工程仅记录位置或链接。",
+    "项目工作流覆盖全部课时，但尚未逐项重做剩余旧互动教材或自动生成完整引擎工程。"
+  ]
+}

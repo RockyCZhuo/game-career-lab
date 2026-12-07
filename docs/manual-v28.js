@@ -48,6 +48,7 @@ const manualTopics28=[
 function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['interview/mock','模拟题库与就业实战']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="manual-home-actions"><a class="btn" href="#manual/start">第一次使用：查看手册 ↗</a><a class="btn btn-secondary" href="#courses">进入课程中心</a></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
 function manualVersions28(){
  let extra=[
+  ['V47','2026-12-07','28岗位作品项目：选定同一个原创项目，逐课积累成果，链接前序材料、保存实际附件，按岗位导出ZIP及作品说明。关卡纸面布局课增加主路、支路、回环示例及真实路径检查。',[['验收记录','reports/portfolio-v47-2026-12-07.json']]],
   ['V46','2026-12-07','第一批互动重做样板：系统循环、战斗数值结算、关卡拓扑三个阶段，12个独立课时任务；前后课共享项目、可编辑成果及作业证据。保留游戏感和打击感。',[['首批验收记录','reports/workbench-v46-2026-12-07.json']]],
   ['V45','2026-12-07','就业实战项目改为单任务学习工作区；阶段进度、前序材料、验收清单、实践证据与作品清单，关联 CRA 和学习记录。',[['互动及项目验收','reports/activity-project-v45-2026-12-07.json']]],
   ['V44','2026-12-07','按课时推荐主要互动，辅助活动折叠；非保留实验增加 A/B 实际状态对照、结论和实践作业衔接，游戏感与打击感运行代码不变。',[]],
