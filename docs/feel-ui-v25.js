@@ -6,7 +6,7 @@ const gfSafeSave=(m,a)=>{try{localStorage.setItem(gfStoreKey(m),JSON.stringify(a
 function gfEntry(mode,desc=''){let x=gfLessonMeta[mode];return '<section class="gf-course-entry"><div class="gf-live-label">◉ LIVE GAME · 实时交互案例</div><h4>'+esc(x.title)+'</h4><p>'+esc(desc||x.intro)+'</p><a class="btn gf-live-link" href="#feel/'+mode+'">直接游玩并切换变量 ↗</a><p class="career-source">实际键盘/触屏操控 · A/B 对照 · 原创教学场景 · 不改变原有课时及交付要求。</p></section>'}
 const gfPreviousLesson=v8LessonHtml;
 v8LessonHtml=function(it,m,t,stage){let h=gfPreviousLesson(it,m,t,stage);if(stage==='公共基础'&&m.name==='设计基础'&&['拆解玩家体验和动机','评估选择反馈及挑战'].includes(it.theme))return h.replace('<h4>课堂构成</h4>',gfEntry('move')+'<h4>课堂构成</h4>');
- if(stage==='岗位专项'&&t?.name==='战斗策划'&&['战斗体验拆解','3C设计','动作与状态','打击反馈'].includes(m.name))return h.replace('<h4>课堂构成</h4>',gfEntry(m.name==='3C设计'?'move':'impact',m.name==='打击反馈'?'以轻击、重击、空挥、命中和击破为固定动作事件，独立切换13项反馈；先测试纯判定，再逐一添加，提交反馈规格与A/B证据。':'体验实际操控与打击时序，并将观察用于本课设计决策。')+'<h4>课堂构成</h4>');return h};
+ if(stage==='岗位专项'&&['战斗策划','战斗与玩法策划'].includes(t?.name)&&['战斗体验拆解','3C设计','动作与状态','打击反馈'].includes(m.name))return h.replace('<h4>课堂构成</h4>',gfEntry(m.name==='3C设计'?'move':'impact',m.name==='打击反馈'?'以轻击、重击、空挥、命中和击破为固定动作事件，独立切换13项反馈；先测试纯判定，再逐一添加，提交反馈规格与A/B证据。':'体验实际操控与打击时序，并将观察用于本课设计决策。')+'<h4>课堂构成</h4>');return h};
 const gfPreviousCc=ccClassroomInit;
 ccClassroomInit=function(pref){gfPreviousCc(pref);let el=document.querySelector('#cc-lab');if(el&&['05','08'].includes(pref.split('/')[0]))el.insertAdjacentHTML('beforebegin',gfEntry('move'));else if(!pref){let e=document.querySelector('.cc-overview');if(e)e.insertAdjacentHTML('afterend',gfEntry('move'))}};
 const gfPreviousLab=slLabInit;

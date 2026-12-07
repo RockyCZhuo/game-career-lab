@@ -2,3 +2,5 @@
 @media(max-width:650px){.gcl48-wb-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.gcl48-wb-chain,.gcl48-visual-preview,.gcl48-two{grid-template-columns:1fr}.gcl48-workbench,.gcl48-wb-controls,.gcl48-wb-check{padding:8px}.gcl48-workbench button{font-size:.78rem;padding:7px 8px}}
 
 .v38-activity-frame{scroll-margin-top:94px}
+
+.gcl49-grid{display:grid;grid-template-columns:repeat(3,minmax(42px,105px));gap:8px;margin:12px 0}.gcl49-grid>div{min-height:65px;border:1px solid #5b7589;display:grid;place-items:center;border-radius:6px;background:#213749;color:#dceefa}.gcl49-grid .wall{background:#17212c;color:#7c97aa}.gcl49-grid .goal{border-color:#f8ac65}.gcl49-grid .resource{border-color:#8ac8a6}.gcl49-grid .player{background:#f8ac65;color:#1c2634}

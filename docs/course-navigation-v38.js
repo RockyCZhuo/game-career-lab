@@ -4,7 +4,7 @@ const v38Stages=['公共基础课','专业方向基础','岗位专项'];
 const v38StageKeys=['公共基础','专业基础','岗位专项'];
 const v38IsEmbed=()=>/(?:^|[?&])embed=course(?:&|$)/.test(location.search||'');
 const v38Role=()=>cV2.tracks[v5SelectedTrack]||cV2.tracks[0];
-const v38RoleBy=name=>cV2.tracks.find(t=>t.name===name)||cV2.tracks.find(t=>t.group===name);
+const v38RoleBy=name=>(['战斗策划','玩法策划'].includes(name)?cV2.tracks.find(t=>t.name==='战斗与玩法策划'):null)||cV2.tracks.find(t=>t.name===name)||cV2.tracks.find(t=>t.group===name);
 const v38Modules=(t,s)=>s===0?cV2.common:s===1?cV2.foundation[t.group]:s===2?t.modules:v5ProjectModules(t);
 const v38CourseHref=(role,s,m=null,l=null,lab='')=>'#courses/'+encodeURIComponent(role)+(m===null?'~stage~'+s:'~study~'+s+'~'+m+'~'+l+(lab?'~lab~'+encodeURIComponent(lab.replace(/^#/,'')):'')); 
 const v38ProjectHref=(role,m=null,l=null)=>'#interview/mock/'+encodeURIComponent(role)+'/project'+(m===null?'':'/'+m+'/'+l);

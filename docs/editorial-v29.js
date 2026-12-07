@@ -111,7 +111,7 @@ function ed29SampleRows(type,it,m,t,stage,p){
    return rows;
  }
  if(name==='状态与事件表'){
-  if(role==='战斗策划'||role==='动画'||role==='特效')return [['ATT-01','Ready；攻击输入且资源充足','进入准备；12帧','Windup'],['ATT-02','第12–15帧；目标处于有效盒','检测命中；触发音效/特效','Active'],['ATT-03','有效窗结束；16帧恢复','按取消条件接续或退回','Recovery → Ready']];
+  if(['战斗策划','战斗与玩法策划'].includes(role)||role==='动画'||role==='特效')return [['ATT-01','Ready；攻击输入且资源充足','进入准备；12帧','Windup'],['ATT-02','第12–15帧；目标处于有效盒','检测命中；触发音效/特效','Active'],['ATT-03','有效窗结束；16帧恢复','按取消条件接续或退回','Recovery → Ready']];
   if(role==='任务策划'||role==='剧情/文案策划')return [['Q-01','未接取；与NPC对话','写任务ID，显示目标','Accepted'],['Q-02','已接取；满足条件A/B','更新完成事实，开启领奖','Completed'],['Q-03','Completed；领取且未发放','原子写奖励与已领标记','Rewarded']];
   if(role==='服务端开发'||role==='客户端开发')return [['MSG-01','合法 requestId / session','校验身份与字段','Accepted'],['MSG-02','首次 requestId','执行业务；写入结果','Committed'],['MSG-03','相同 requestId 重放','返回既有结果；不重复执行','Committed']];
   return rows;

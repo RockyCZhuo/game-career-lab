@@ -39,7 +39,7 @@ const manualTopics28=[
     "steps": [
       [
         "选定目标岗位",
-        "进入课程中心，先选择岗位。左侧目录默认展开，点课时即可切换；随时可以收起目录。只需要完成所选方向的专业基础与专项课。",
+        "进入课程中心，先选择岗位。左侧目录默认展开，点课时即可切换；随时可以收起目录。只需要完成所选方向的专业基础与专项课。原战斗策划和玩法策划已采用同一教学方向；求职时仍按真实岗位标题筛选。",
         "#courses",
         "进入课程中心"
       ],
@@ -267,6 +267,7 @@ const manualTopics28=[
 function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['interview/mock','模拟题库与就业实战']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="manual-home-actions"><a class="btn" href="#manual/start">第一次使用：查看手册 ↗</a><a class="btn btn-secondary" href="#courses">进入课程中心</a></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
 function manualVersions28(){
  let extra=[
+  ['V49','2026-12-07','合并战斗与玩法策划教学方向，定制60课时专项路线及同一作品；保留真实招聘原称，迁移原课程链接和本机学习资料。',[['合并与测试记录','reports/role-merge-v49-2026-12-07.json']]],
   ['V48','2026-12-07','作品项目看板重排；新增13个专项阶段、52个岗位任务，部分前后阶段可读取项目数据；更新学生与教师使用说明。',[['课程及项目验收','reports/workbench-portfolio-v48-2026-12-07.json']]],
   ['V47','2026-12-07','28岗位作品项目：选定同一个原创项目，逐课积累成果，链接前序材料、保存实际附件，按岗位导出ZIP及作品说明。关卡纸面布局课增加主路、支路、回环示例及真实路径检查。',[['验收记录','reports/portfolio-v47-2026-12-07.json']]],
   ['V46','2026-12-07','第一批互动重做样板：系统循环、战斗数值结算、关卡拓扑三个阶段，12个独立课时任务；前后课共享项目、可编辑成果及作业证据。保留游戏感和打击感。',[['首批验收记录','reports/workbench-v46-2026-12-07.json']]],
