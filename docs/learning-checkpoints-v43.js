@@ -34,9 +34,4 @@ gclBindDashboard=function(t){
   wrapper.querySelector('[data-gcl43-portfolio-export]').onclick=()=>{const lines=['# '+t.name+' · 作品证据','',t.project.brief,''];for(const x of rows){let r=gclRecord(x.key);if(r.evidence?.trim())lines.push('## '+x.it.output,'课时：'+x.it.theme,'状态：'+gclStateLabel(x.key),'',r.evidence,'')};for(let [mi,m] of v38Modules(t,2).entries()){const r=gcl43StageRecord(t,mi);if(r.evidence?.trim())lines.push('## 阶段：'+m.name,r.evidence,'')};v40Download(new Blob([lines.join('\n')],{type:'text/markdown;charset=utf-8'}),'GCL-'+t.name+'-作品证据.md')};
  }
 };
-// Classroom guidance is opt-in and does not repeat the student lecture.
-const gcl43MountBase=v40MountLecture;
-v40MountLecture=function(main,t,s,mi,li,lab=''){
- const lesson=gcl43MountBase(main,t,s,mi,li,lab),m=v38Modules(t,s)[mi],it=m.items[li],p=v8Plan(it,m,s===0?null:t,v38StageKeys[s]);
- const teacher=document.createElement('details');teacher.className='gcl43-teacher';teacher.innerHTML='<summary>教师备课</summary><ol>'+p.agenda.map(x=>'<li><strong>'+esc(x.title)+' · '+x.minutes+'分钟</strong><p>'+esc(gclPlain(x.body))+'</p></li>').join('')+'</ol><small>用于教师组织课堂，不计入学生的学习记录。</small>';lesson.querySelector('.gcl-notes').before(teacher);return lesson
-}
+// V55: teaching material now appears as student-readable 课堂展开 in the knowledge pane.
