@@ -48,6 +48,8 @@ const manualTopics28=[
 function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['interview/mock','模拟题库与就业实战']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="manual-home-actions"><a class="btn" href="#manual/start">第一次使用：查看手册 ↗</a><a class="btn btn-secondary" href="#courses">进入课程中心</a></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
 function manualVersions28(){
  let extra=[
+  ['V45','2026-12-07','就业实战项目改为单任务学习工作区；阶段进度、前序材料、验收清单、实践证据与作品清单，关联 CRA 和学习记录。',[['互动及项目验收','reports/activity-project-v45-2026-12-07.json']]],
+  ['V44','2026-12-07','按课时推荐主要互动，辅助活动折叠；非保留实验增加 A/B 实际状态对照、结论和实践作业衔接，游戏感与打击感运行代码不变。',[]],
   ['V43','2026-12-07','学习记录新增错题复习、专项阶段自检、作品证据归集及下载；教师备课默认折叠。',[]],
   ['V42','2026-12-07','课程分为知识讲解、互动实验、实践作业、参考资料；阅读和实作自检分开；支持继续学习、搜索、收藏、笔记及本机记录导入导出。CRA显示课程学习证据。符号○未开始、◐学习中、✓已阅读、★完成实作自检。',[['课时重构和验收','reports/course-workspace-v42-2026-12-07.json']]],
   ['V41','2026-12-07','移除真实参考图、外部参考图及官方操作截图的站内展示，保留原始资料、书籍定位及原创教学示意、流程图、公式和文档预览。',[]],

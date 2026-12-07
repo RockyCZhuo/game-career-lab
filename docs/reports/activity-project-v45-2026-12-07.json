@@ -1,0 +1,91 @@
+{
+  "version": "V44–V45",
+  "date": "2026-12-07",
+  "audit": {
+    "lessonCount": 1112,
+    "projectTasks": 576,
+    "protectedPrimary": 3,
+    "livePrimary": 116,
+    "structurePrimary": 970,
+    "gddPrimary": 4,
+    "publicPrimary": 19,
+    "projectTemplates": 372,
+    "projectFlows": 436,
+    "errors": []
+  },
+  "features": [
+    "课时推荐活动与可折叠辅助活动",
+    "按题型整理操作、反馈、验收和复测要求",
+    "课堂 A/B 实际状态记录与实践作业衔接",
+    "保留游戏感和打击感运行代码",
+    "学生学习记录与 CRA 后续行动",
+    "就业实战单任务工作区、阶段导航、证据与自检",
+    "作品证据下载"
+  ],
+  "protected": {
+    "impact": "17项反馈全开，3次连续攻击和命中回归正常",
+    "motion": "角色连续运动回归正常"
+  },
+  "browserChecks": [
+    {
+      "name": "common-comparison",
+      "w": 1440,
+      "scroll": 1425
+    },
+    {
+      "name": "gdd-workshop",
+      "w": 1440,
+      "scroll": 1425
+    },
+    {
+      "name": "system-lab",
+      "w": 1440,
+      "scroll": 1425
+    },
+    {
+      "name": "mobile-activity",
+      "w": 390,
+      "scroll": 390
+    },
+    {
+      "name": "preserved-motion",
+      "w": 1440,
+      "scroll": 1425
+    },
+    {
+      "name": "project-task",
+      "w": 1440,
+      "scroll": 1425
+    },
+    {
+      "name": "mobile-project",
+      "w": 390,
+      "scroll": 390
+    },
+    {
+      "name": "learning-records",
+      "w": 1440,
+      "scroll": 1425
+    },
+    {
+      "name": "specialty-comparison",
+      "w": 1440,
+      "scroll": 1425
+    },
+    {
+      "name": "foundation-model",
+      "w": 1440,
+      "scroll": 1425
+    },
+    {
+      "name": "cra-evidence",
+      "w": 1440,
+      "scroll": 1425
+    }
+  ],
+  "limits": [
+    "同一浏览器保存，无上传作品或教师评分后端",
+    "实时和结构化结果为课堂教学模拟，实际作品仍须核验",
+    "课时程序审查不等同于全部活动人工逐项通关"
+  ]
+}

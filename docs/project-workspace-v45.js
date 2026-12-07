@@ -1,0 +1,55 @@
+/* V45: focused employment project milestones with evidence and portfolio linkage. */
+function gcl45ProjectRows(t){return v38Modules(t,3).flatMap((m,mi)=>m.items.map((it,li)=>({s:3,mi,li,it,m,key:v40LessonKey(t,3,mi,li),href:v38ProjectHref(t.name,mi,li)})))}
+function gcl45Record(t,mi,li){return gclRecord(v40LessonKey(t,3,mi,li))}
+function gcl45Verified(t,mi,li){let r=gcl45Record(t,mi,li);return !!(r.reviewed&&r.evidence?.trim())}
+function gcl45PhaseComplete(t,mi){return v38Modules(t,3)[mi].items.every((_,li)=>gcl45Verified(t,mi,li))}
+function gcl45TaskHtml(t,m,mi,li){
+ const it=m.items[li],p=v8Plan(it,m,t,'就业实战'),topic=gclTopic(it,m,t,'就业实战',p),key=v40LessonKey(t,3,mi,li),r=gclRecord(key),prev=li?m.items[li-1]:mi?v38Modules(t,3)[mi-1].items.at(-1):null;
+ const rubric=gclPlain(p.criterion).replace(/^完成「[^」]+」[；;，。]?/,'').split(/[；;。]/).filter(Boolean);
+ return '<article class="gcl45-task" id="gcl45-task-'+mi+'-'+li+'" data-gcl45-task="'+li+'"><div class="gcl45-task-header"><div><small>任务 '+(li+1)+'</small><h3>'+esc(it.theme)+'</h3></div><span data-gcl45-state>'+ (gcl45Verified(t,mi,li)?'★ 实作自检完成':r.visited?'◐ 进行中':'○ 待开始')+'</span></div><p><b>交付：</b>'+esc(it.output)+'</p>'+(prev?'<p><b>前序材料：</b>'+esc(prev.output)+'</p>':'')+'<h4>制作任务</h4>'+gclList(p.work)+'<h4>专业操作</h4>'+gclParas(p.v14?.demonstration||p.feature)+'<p><b>工具：</b>'+esc(m.software||t.tools)+'</p><details><summary>教学依据与方法</summary>'+gclParas(p.v14?.concept||p.intro)+gclSourceRows(it,m,t,'就业实战',p,topic)+'</details><h4>验收项</h4>'+rubric.map((x,i)=>'<label class="gcl-check"><input type="checkbox" data-gcl45-check="'+i+'" '+(r.rubric?.[i]?'checked':'')+'><span>'+esc(x)+'</span></label>').join('')+'<details><summary>提交格式与记录要求</summary>'+gclParas(p.format)+gclParas(p.evidence)+'</details><details class="gcl45-artifacts"><summary>编辑并下载项目模板</summary>'+v40TemplateHtml(it,m,t,'就业实战',p,key)+v40FlowHtml(it,m,t,'就业实战',p,topic,key)+'</details><label>我的项目证据<textarea data-gcl45-evidence rows="3" placeholder="项目源文件、版本、测试结果及链接">'+esc(r.evidence||'')+'</textarea></label><button type="button" data-gcl45-save>保存任务验收</button><p data-gcl45-status role="status">'+(r.reviewed?'已保存学生自评验收。':'完成所列要求，记录实际证据，再保存验收。')+'</p></article>'
+}
+function gcl45ProjectHtml(t,mi,li){
+ const ms=v38Modules(t,3),m=ms[mi],done=ms.filter((_,i)=>gcl45PhaseComplete(t,i)).length,total=gcl45ProjectRows(t),count=total.filter(x=>gclStatus(x.key)==='★').length;
+ const input=mi?ms[mi-1].items.map(x=>x.output).join('、'):'岗位需求、目标及原有技能作品';
+ const project=t.project,stageDone=gcl45PhaseComplete(t,mi);
+ return '<section class="gcl45-project block"><div class="gcl45-project-title"><div><span class="eyebrow">就业实战项目</span><h2>'+esc(t.name)+' · '+esc(project.brief)+'</h2></div><strong>'+done+'/'+ms.length+' 阶段 · '+count+'/'+total.length+' 任务自检</strong></div><p>'+esc(project.scope)+'</p><details><summary>最终交付与验收标准</summary><p>'+esc(t.deliverable)+'</p>'+gclList(project.acceptance)+'</details><div class="gcl45-links"><a href="'+esc(v38CourseHref(t.name,2))+'">回岗位专项课程 ↗</a><button class="secondary" data-gcl45-demo>练习本岗模拟Demo</button><button class="secondary" data-gcl45-export>导出项目证据清单</button></div><div class="gcl45-project-grid"><nav class="gcl45-phase-nav" aria-label="项目阶段">'+ms.map((x,i)=>'<button class="secondary" data-gcl45-phase="'+i+'" aria-current="'+(i===mi?'step':'false')+'"><b>'+(i+1)+' · '+esc(x.name)+'</b><small>'+(gcl45PhaseComplete(t,i)?'★ 已验收（自评）':x.items.filter((_,j)=>gcl45Verified(t,i,j)).length+'/'+x.items.length+' 任务')+'</small></button>').join('')+'</nav><div class="gcl45-phase-content"><h2>'+esc(m.name)+'</h2><p><b>输入：</b>'+esc(input)+'</p><p><b>本阶段交付：</b>'+esc(m.items.map(x=>x.output).join('、'))+'</p><div class="gcl45-subnav">'+m.items.map((x,j)=>'<button type="button" class="secondary" data-gcl45-select="'+j+'" aria-current="'+(li===j?'step':'false')+'">'+(gcl45Verified(t,mi,j)?'★ ':'')+(j+1)+' '+esc(x.theme)+'</button>').join('')+'</div>'+gcl45TaskHtml(t,m,mi,li)+'<div class="gcl45-project-footer"><button class="secondary" data-gcl45-prev '+(!mi&&!li?'disabled':'')+'>← 上一任务</button><span data-gcl45-phase-status>'+(stageDone?'本阶段所有任务已自检。':'阶段进度：'+m.items.filter((_,i)=>gcl45Verified(t,mi,i)).length+'/'+m.items.length)+'</span><button data-gcl45-next '+(mi===ms.length-1&&li===m.items.length-1?'disabled':'')+'>下一任务 →</button></div></div></div></section>'
+}
+function gcl45ProjectExport(t){
+ const rows=gcl45ProjectRows(t),data={format:'GCL-就业实战作品证据',role:t.name,project:t.project,stages:v38Modules(t,3).map((m,i)=>({stage:m.name,selfReviewed:gcl45PhaseComplete(t,i),tasks:rows.filter(x=>x.mi===i).map(x=>({theme:x.it.theme,output:x.it.output,record:gclRecord(x.key)}))}))};
+ v40Download(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}),'GCL-'+v40FileName(t.name)+'-项目证据.json')
+}
+v38MountProject=function(root,t,target){
+ const ms=v38Modules(t,3),recent=gclLearning.projectLast?.[t.name],desired=Array.isArray(target)?target:root.dataset.role===t.name?[Number(root.dataset.mi)||0,Number(root.dataset.li)||0]:recent?[recent.mi,recent.li]:[0,0];
+ function show(a,b,scroll=false){
+  const mi=Math.max(0,Math.min(ms.length-1,Number(a)||0)),li=Math.max(0,Math.min(ms[mi].items.length-1,Number(b)||0)),m=ms[mi],key=v40LessonKey(t,3,mi,li);
+  root.dataset.role=t.name;root.dataset.mi=mi;root.dataset.li=li;gclSave(key,{visited:true,title:m.items[li].theme,role:t.name,s:3,mi,li});gclLearning.projectLast ||= {};gclLearning.projectLast[t.name]={mi,li};gclStore();root.innerHTML=gcl45ProjectHtml(t,mi,li);
+  const checks=[...root.querySelectorAll('[data-gcl45-check]')],field=root.querySelector('[data-gcl45-evidence]'),task=root.querySelector('[data-gcl45-task]'),status=root.querySelector('[data-gcl45-status]'),refresh=()=>{root.querySelector('[data-gcl45-state]').textContent=gcl45Verified(t,mi,li)?'★ 实作自检完成':'◐ 进行中';const done=m.items.filter((_,i)=>gcl45Verified(t,mi,i)).length;root.querySelector('[data-gcl45-phase-status]').textContent='阶段进度：'+done+'/'+m.items.length;root.querySelector('.gcl45-phase-nav [aria-current=step] small').textContent=(done===m.items.length?'★ 已验收（自评）':done+'/'+m.items.length+' 任务');const full=gcl45ProjectRows(t),count=full.filter(x=>gclStatus(x.key)==='★').length;root.querySelector('.gcl45-project-title strong').textContent=ms.filter((_,i)=>gcl45PhaseComplete(t,i)).length+'/'+ms.length+' 阶段 · '+count+'/'+full.length+' 任务自检'};
+  function invalidate(){if(gclRecord(key).reviewed){gclSave(key,{reviewed:false});status.textContent='内容有修改，请重新核对验收。';refresh()}}
+  checks.forEach(c=>c.onchange=()=>{gclSave(key,{rubric:checks.map(x=>x.checked)});invalidate()});
+  field.oninput=()=>{gclSave(key,{evidence:field.value});invalidate()};
+  root.querySelector('[data-gcl45-save]').onclick=()=>{const ok=checks.every(x=>x.checked)&&!!field.value.trim();gclSave(key,{reviewed:ok,evidence:field.value});status.textContent=ok?'任务自检已保存，可进入下一任务。':'请核对全部验收项并填写可检查的作品证据。';refresh()};
+  const artifacts=task.querySelector('.gcl45-artifacts');if(!artifacts.querySelector('[data-v40-template],[data-v40-flow]'))artifacts.remove();v40BindTemplate(task);v40BindFlow(task);
+  root.querySelectorAll('[data-gcl45-phase]').forEach(b=>b.onclick=()=>show(+b.dataset.gcl45Phase,0,true));root.querySelectorAll('[data-gcl45-select]').forEach(b=>b.onclick=()=>show(mi,+b.dataset.gcl45Select,true));
+  root.querySelector('[data-gcl45-prev]').onclick=()=>li?show(mi,li-1,true):mi&&show(mi-1,ms[mi-1].items.length-1,true);
+  root.querySelector('[data-gcl45-next]').onclick=()=>li+1<m.items.length?show(mi,li+1,true):mi+1<ms.length&&show(mi+1,0,true);
+  root.querySelector('[data-gcl45-export]').onclick=()=>gcl45ProjectExport(t);
+  root.querySelector('[data-gcl45-demo]').onclick=()=>{const type=$('#v31-mock-type');type.value='模拟Demo';$('#v31-mock-search').value='';$('#v32-mock-level').value='';$('#v32-mock-status').value='';type.dispatchEvent(new Event('change'));$('#v31-mock-results').scrollIntoView({block:'start'})};
+  if(scroll){history.replaceState(null,'',v38ProjectHref(t.name,mi,li));task.scrollIntoView({block:'start'})}
+ }
+ show(desired[0],desired[1],!!target)
+};
+// Learning record: aggregate activity evidence without equating it with a professional result.
+const gcl45DashboardBase=gclBindDashboard;
+gclBindDashboard=function(t){gcl45DashboardBase(t);const base=$('#gcl-my-learning').onclick;$('#gcl-my-learning').onclick=()=>{base();const host=$('#gcl-tools'),rows=gclRouteRows(t),saved=rows.flatMap(x=>Object.entries(gclRecord(x.key).activities||{}).filter(([,v])=>v.saved).map(([route,v])=>({x,route,v})));const area=document.createElement('details');area.className='gcl45-summary';area.innerHTML='<summary>互动实验记录 · '+saved.length+'</summary>'+(saved.length?saved.map(({x,route,v})=>'<article><h4><a href="'+esc(v38CourseHref(t.name,x.s,x.mi,x.li,route))+'">'+esc(x.it.theme)+' · '+esc(v38ActivityLabel(route))+'</a></h4><p>'+esc(v.note||'')+'</p></article>').join(''):'<p>完成课堂 A/B 或复测后，记录会出现在这里。</p>');host.append(area);
+ const project=document.createElement('details');project.className='gcl45-summary';const all=gcl45ProjectRows(t),evidence=all.filter(x=>gclRecord(x.key).evidence?.trim());project.innerHTML='<summary>就业实战项目 · '+all.filter(x=>gclStatus(x.key)==='★').length+'/'+all.length+' 任务自检</summary><p><a href="'+esc(v38ProjectHref(t.name))+'">进入本岗完整项目 →</a></p>'+(evidence.length?evidence.map(x=>'<article><h4><a href="'+esc(x.href)+'">'+esc(x.it.output)+'</a></h4><p>'+esc(gclRecord(x.key).evidence)+'</p></article>').join(''):'<p>完成就业实战项目任务后，可在这里查看作品证据。</p>')+'<button data-gcl45-export-summary class="secondary">下载项目证据清单</button>';host.append(project);project.querySelector('button').onclick=()=>gcl45ProjectExport(t);
+ }};
+/* Evidence-based next actions keep self-assessment separate from recorded course practice. */
+const gcl45CraBase=v7CraInit;
+v7CraInit=function(pref){
+ gcl45CraBase(pref);const select=$('#cra-role'),target=$('#cra-target');
+ function draw(){const t=cV2.tracks[+select.value];if(!t)return;const rows=gclRouteRows(t),project=gcl45ProjectRows(t),review=rows.filter(x=>{const r=gclRecord(x.key);return r.quizCorrect===false||r.answer&&!r.recalled}).slice(0,4),records=rows.flatMap(x=>Object.values(gclRecord(x.key).activities||{})).filter(v=>v.saved),next=project.find(x=>gclStatus(x.key)!=='★');
+ let el=$('#gcl45-cra-progress');if(!el){el=document.createElement('details');el.id='gcl45-cra-progress';el.className='gcl45-summary';target.after(el)}
+ el.innerHTML='<summary>根据学习记录安排下一步</summary><p>互动记录 '+records.length+' 项 · 就业实战自检 '+project.filter(x=>gclStatus(x.key)==='★').length+'/'+project.length+'</p>'+(review.length?'<h4>优先复习</h4><ul>'+review.map(x=>'<li><a href="'+esc(v38CourseHref(t.name,x.s,x.mi,x.li))+'">'+esc(x.it.theme)+'</a></li>').join('')+'</ul>':'<p>暂无待复习的客观题或自测。</p>')+(next?'<h4>就业实战下一项</h4><p><a href="'+esc(next.href)+'">'+esc(next.it.theme)+'</a> · '+esc(next.it.output)+'</p>':'<p>已完成本项目任务自检。整理最终作品及实际评审反馈。</p>')+'<small>学习活动记录与个人自检仅作学习建议，不替代 CRA 自评或教师审核。</small>'
+ }
+ draw();select.addEventListener('change',draw)
+};
