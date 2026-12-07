@@ -5,7 +5,7 @@ const v14Sources={
   SC:['Jesse Schell《游戏设计艺术》第3版','第2、5、8、12–17、19–23、28章：机制、平衡、界面、叙事、空间与测试；用户PDF',''],
   L:['Richard Lemarchand《妙趣横生的游戏制作之旅》','第4、10、18–20、23–27章：原型、垂直切片、宏观方案、试玩、里程碑；用户EPUB',''],
   P:['Heather Maxwell Chandler《游戏制作的本质》第3版；Dan Irish · The Game Producers Handbook','Chandler 制作阶段与验收；Irish 第7、8、11章及附录E（工具与资产、协作、质量、里程碑）；用户PDF；结合GameRes项目管理实例','https://www.gameres.com/905925.html'],
-  V:['Michael Beardwood · Fundamental Level Design and Analysis A to B','第1、6–7章机制矩阵和空间气泡图；配合 The Level Design Book 布局与白盒','https://book.leveldesignbook.com/process/layout'],
+  V:['Michael Beardwood · Fundamental Level Design and Analysis A to B','第1、6–7章玩法机制规则对照表和空间气泡图；配合 The Level Design Book 布局与白盒','https://book.leveldesignbook.com/process/layout'],
   LB:['The Level Design Book · Blockout','用粗略空间验证尺度、视线、动线和玩法，先验证再美术','https://book.leveldesignbook.com/process/blockout'],
   LP:['The Level Design Book · Playtesting','早期反复试玩，观察具体路线、理解和实际行为','https://book.leveldesignbook.com/process/blockout/playtesting'],
   LW:['The Level Design Book · Wayfinding','地标、行进空间、视线和玩家主动判断','https://book.leveldesignbook.com/process/blockout/wayfinding'],
