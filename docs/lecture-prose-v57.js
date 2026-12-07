@@ -63,11 +63,11 @@ function gcl57Opening(t,s,mi,li,m,prior,domain,note){
 }
 function gcl55ClassroomHtml(it,m,t,s,mi,li,p){
  const key=v40LessonKey(t,s,mi,li),note=gcl55Expanded[key];if(!note)return '';
- const primary=gcl57Domain(it,m,t,s,p),refs=gcl57References(it,m,t,s,p);
- const prior=gcl57Prior(t,s,mi,li,m),next=gcl57Next(t,s,mi,li,m),extra=gcl57StudentExamples[key]||gcl55ExtraExample(key);
+ const primary=gcl57Domain(it,m,t,s,p),refs=typeof gcl58RefsForKey==='function'?gcl58RefsForKey(key,it,m,t,s,p):gcl57References(it,m,t,s,p);
+ const prior=gcl57Prior(t,s,mi,li,m),next=gcl57Next(t,s,mi,li,m),extra=(typeof gcl58Examples!=='undefined'&&gcl58Examples[key])||gcl57StudentExamples[key]||gcl55ExtraExample(key);
  let body=gcl57Opening(t,s,mi,li,m,prior,primary,note)+'<p class="gcl57-core">'+esc(note)+'</p>';
  // Original source stays in the relevant explanation, with its own note and exact locator.
- if(refs.length){body+=gcl57Citation(refs[0],1);if(refs.length>1&&gcl57Distinct(refs[0].comment,refs[1].comment))body+=gcl57Citation(refs[1],2)}
+ if(refs.length){body+=gcl57Citation(refs[0],1);if(refs[0].reading)body+='<p class="gcl58-reading">建议继续阅读：'+esc(refs[0].reading)+'。 <a href="#resources/books-all" class="gcl58-books-link">课外自学书库 ↗</a></p>';if(refs.length>1&&gcl57Distinct(refs[0].comment,refs[1].comment))body+=gcl57Citation(refs[1],2)}
  if(extra&&gcl57Distinct(extra,note))body+='<p class="gcl57-worked">'+esc(gcl57End(extra))+'</p>';
  else {
   let c=p.v14?.case||'',demo=p.v14?.demonstration||p.v18?.operation||'';
@@ -77,7 +77,7 @@ function gcl55ClassroomHtml(it,m,t,s,mi,li,p){
    body+='<p class="gcl57-worked">在课堂示例「'+esc(c.replace(/^原创「(.*)」(.*)$/,'原创《$1》$2').replace(/「/g,'《').replace(/」/g,'》'))+'」中，可以'+esc(gcl57End(demo.replace(/^可以/,"")))+'</p>';
   } else if(demo&&gcl57Distinct(demo,note))body+='<p class="gcl57-worked">试着把刚才的判断用到具体操作中：'+esc(gcl57End(demo))+'</p>';
  }
- let criteria=gcl57UsefulCriterion(p,primary,note,extra);
+ let criteria=(typeof gcl58Checks!=='undefined'&&gcl58Checks[key])?[gcl58Checks[key]]:gcl57UsefulCriterion(p,primary,note,extra);
  // Read the real expected artifact, not another copy of the classroom timetable.
  let work=String(p.work||'').trim();
  let brief=work.replace(new RegExp('^'+it.output.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'[：:]\\s*'),'');

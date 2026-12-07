@@ -267,6 +267,7 @@ const manualTopics28=[
 function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['interview/mock','模拟题库与就业实战']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="manual-home-actions"><a class="btn" href="#manual/start">第一次使用：查看手册 ↗</a><a class="btn btn-secondary" href="#courses">进入课程中心</a></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
 function manualVersions28(){
  let extra=[
+  ["V58","2026-12-08","第二轮学生阅读复查：重写泛化的验收条件，补充真实工作情境和对照片段；研读《游戏机制：高级游戏设计技术》《游戏设计入门：理解玩家思维》，补充课时、书库、术语与游戏案例。",[["二次复查及两本新增书籍教研归档","reports/lecture-book-review-v58-2026-12-08.json"]]],
   ["V57","2026-12-08","课堂展开改为连贯讲义，承接相邻课时、引用书籍与网络原文短段并解释其应用；补充示例、产出与检验条件，以学生阅读视角复查并修正。",[["讲义来源与复查归档","reports/lecture-prose-v57-2026-12-08.json"]]],
   ['V56','2026-12-08','职业路径第04–06步整合为大型项目正式制作的并行迭代循环：内容、程序持续集成与QA/数据同时推进，标明双向反馈与发布门槛。',[]],
   ['V55','2026-12-08','将教师教案写成课堂展开讲义，放在重点概念后；突出游戏类型选择框，为每款样本增加官方缩略图；职业路径底部增加纵向研发进程图。',[['课堂展开和游戏图源归档','reports/lesson-expansion-v55-2026-12-08.json']]],

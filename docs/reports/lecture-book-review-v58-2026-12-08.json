@@ -1,0 +1,186 @@
+{
+  "version": "V58",
+  "date": "2026-12-08",
+  "title": "第二轮课堂讲义复查及新书转化",
+  "reviewedUniqueLessons": 1100,
+  "individualCheckRewrites": 96,
+  "lessonSpecificExpandedExamples": 93,
+  "bookLinkedLessons": 78,
+  "referenceTabCoverage": 78,
+  "bookRecords": [
+    {
+      "title": "《游戏机制：高级游戏设计技术》",
+      "author": "Ernest Adams、Joris Dormans（石曦 译）",
+      "source": "用户书目 · 已研读｜ISBN 978-7-115-34049-8",
+      "roles": [
+        "系统策划",
+        "数值策划",
+        "战斗与玩法策划",
+        "关卡策划",
+        "任务策划",
+        "技术策划",
+        "游戏UI/UX",
+        "QA测试",
+        "游戏数据分析",
+        "项目管理"
+      ]
+    },
+    {
+      "title": "《游戏设计入门：理解玩家思维》",
+      "author": "Zack Hiwiller（扎克·海维勒，孙懿 译）",
+      "source": "用户书目 · 已研读｜ISBN 978-7-115-54455-1",
+      "roles": [
+        "系统策划",
+        "数值策划",
+        "战斗与玩法策划",
+        "关卡策划",
+        "任务策划",
+        "剧情/文案策划",
+        "技术策划",
+        "游戏UI/UX",
+        "QA测试",
+        "游戏数据分析",
+        "运营/发行",
+        "项目管理"
+      ]
+    }
+  ],
+  "bookReadings": [
+    {
+      "title": "《游戏机制：高级游戏设计技术》",
+      "epubSections": 23,
+      "chapterTopics": [
+        "规则与机制、聚焦原型",
+        "突现与渐进",
+        "复杂系统",
+        "内部经济、Machinations、通路及反馈",
+        "设计模式、模型平衡、经济构建",
+        "关卡、技能学习与锁钥",
+        "机制的表达意义"
+      ]
+    },
+    {
+      "title": "《游戏设计入门：理解玩家思维》",
+      "pdfPages": 486,
+      "chapterTopics": [
+        "问题陈述与范围",
+        "纸面原型和游戏测试",
+        "决策、随机、目标",
+        "机制动态美学、背景与动机",
+        "规则、平衡、反馈、谜题",
+        "策略比较与边际决策",
+        "认知负荷、学习、注意力、记忆",
+        "GDD、概率、表格、蒙特卡罗模拟、产品指标"
+      ]
+    }
+  ],
+  "sourceCount": 97,
+  "newVerifiedBookExcerpts": 18,
+  "newWebSourcePages": 13,
+  "reviewedGlossaryTerms": 18,
+  "gameRecordsWithNewEvidence": 14,
+  "gameEvidence": [
+    {
+      "id": 517,
+      "key": "MECH",
+      "title": "Sid Meier's Civilization",
+      "ok": true
+    },
+    {
+      "id": 752,
+      "key": "MECH",
+      "title": "Civilization（系列）",
+      "ok": true
+    },
+    {
+      "id": 589,
+      "key": "MECH",
+      "title": "The Legend of Zelda（系列）",
+      "ok": true
+    },
+    {
+      "id": 608,
+      "key": "MECH",
+      "title": "Pac-Man",
+      "ok": true
+    },
+    {
+      "id": 2270,
+      "key": "MECH",
+      "title": "Monopoly",
+      "ok": true
+    },
+    {
+      "id": 2270,
+      "key": "HI",
+      "title": "Monopoly",
+      "ok": true
+    },
+    {
+      "id": 834,
+      "key": "MECH",
+      "title": "Spore",
+      "ok": true
+    },
+    {
+      "id": 447,
+      "key": "HI",
+      "title": "SimCity（系列）",
+      "ok": true
+    },
+    {
+      "id": 53,
+      "key": "HI",
+      "title": "League of Legends（英雄联盟）",
+      "ok": true
+    },
+    {
+      "id": 681,
+      "key": "HI",
+      "title": "Halo（系列）",
+      "ok": true
+    },
+    {
+      "id": 677,
+      "key": "MECH",
+      "title": "StarCraft",
+      "ok": true
+    },
+    {
+      "id": 227,
+      "key": "MECH",
+      "title": "Risk",
+      "ok": true
+    },
+    {
+      "id": 2665,
+      "key": "MECH",
+      "title": "Caesar III（凯撒大帝III）",
+      "ok": true
+    },
+    {
+      "id": 2666,
+      "key": "HI",
+      "title": "Mario Kart 64（马里奥赛车64）",
+      "ok": true
+    },
+    {
+      "id": 2667,
+      "key": "HI",
+      "title": "Minesweeper（扫雷）",
+      "ok": true
+    }
+  ],
+  "bookPrivacy": "仅公开合法书目信息、短引、章节定位和课程原创教学说明，不提供原始文件或个人水印。",
+  "notes": [
+    "全量渲染审核无缺失；逐个核对原先最泛化的96条验收标准；针对短讲义补充93个教学示例；两本书的78个课程映射有原文引导和参考资料入口。",
+    "书内历史案例以阅读定位为准，实际产品状态不冒充当期招聘或官方内部数据。"
+  ],
+  "errors": [],
+  "coverage": {
+    "book+web": 82,
+    "book": 543,
+    "web": 435,
+    "web+book": 40
+  }
+}
