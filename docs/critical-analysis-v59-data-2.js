@@ -1,40 +1,82 @@
 Object.assign(gcl59Analyses,{
-"2|系统策划|2|1":{
-game:"Astroneer",title:"Why Soil Is Not Just Another Currency: Resource Conversion in Astroneer",titleZh:"土壤不只是另一种货币：《异星探险家》的资源转换",scope:"System Era Softworks, Astroneer; documented resource/module behavior from game wiki, linked developer talk for context.",
-sources:[["Official Astroneer Wiki, Soil Centrifuge","https://astroneer.wiki.gg/wiki/Soil_Centrifuge"],["Official Astroneer Wiki, Crafting","https://astroneer.wiki.gg/wiki/Crafting"],["Official Astroneer Wiki, Smelting Furnace","https://astroneer.wiki.gg/wiki/Furnace"],["GDC, Mining Your Own Design: Crafting the Crafting System in Astroneer (further viewing)","https://www.youtube.com/watch?v=oCwQtZcLrVs"],["Adams & Dormans, Game Mechanics, Advanced Game Design, Ch. 4–5",""]],
-en:[
-"The resource system of Astroneer is especially informative for system designers because not all objects that can be collected are useful in the same way. Soil, refined materials, research bytes and power are connected through distinct rules. The official game wiki documents the Soil Centrifuge as a module that extracts selected resources from soil, and the Smelting Furnace as a module that refines material [1, 3]. Treating all of them as a single currency would conceal the actual design. The game's value lies partly in making conversion processes shape what the player can do next.",
-"One documented pathway begins with soil collected through the terrain tool and stored in a suitable container. The centrifuge can turn soil into a permitted resource; clay obtained in this manner can be refined into ceramic in the furnace [1, 3]. This sequence illustrates three different operations. Obtaining soil brings material into the player's inventory or storage boundary. Retaining it changes a stock. Processing it removes an input and produces an output of a different type. Ceramic does not exist as a separate stock merely because soil has been collected. It is the result of an available process under specific conditions.",
-"Progression creates a second influence. The crafting guide describes printers, early research and the unlocking of modules including the furnace [2]. This means that a player's material stock alone cannot explain whether a desired conversion is available. Access to a module is a state condition. A system diagram needs both an arrow for the movement of materials and a distinct relationship indicating whether the relevant process is unlocked or usable. Drawing a single arrow from bytes to ceramic would misrepresent an enabling condition as a transfer of material. This distinction is precisely what Adams and Dormans' resource modeling vocabulary helps make explicit [5].",
-"The interaction of these elements gives the player a decision about which capability to establish next. A useful resource is not always the one with the largest quantity: its value depends on the currently available processing chain and the next desired production goal. The crafting guide describes exploration and additional resources as necessary to expand the base [2]. Collection, storage and transformation consequently become parts of an evolving production network rather than isolated rewards. This is an interpretation of the documented relationships, not a claim that all players follow the same progression order.",
-"There is a limit to an abstract flow chart. It can reveal a missing material or unavailable conversion, but it cannot by itself describe how pleasant terrain manipulation feels, how often a player chooses to explore, or how much attention base organization requires. The official wiki is also a maintained secondary resource describing a particular state of the game; numerical rates and availability should be checked against the version under study. A designer should avoid presenting a guessed recipe, time or internal implementation as evidence.",
-"The task for a student is therefore to draw distinct sources, stores, converters and enabling conditions, then run a small original model with one missing input and one unavailable process. Astroneer demonstrates that resource semantics, not merely the existence of a growing inventory, create the meaningful dependencies of a crafting system."
-],
-zh:[
-"《异星探险家》的资源系统对系统策划很有启发，因为可采集对象并非以相同方式发挥作用。土壤、精炼材料、研究字节和电力通过不同规则相连。游戏官方 Wiki 记载，土壤离心机从土壤获得指定资源，熔炉则精炼材料。[1][3] 将这些对象全部当成一种货币，会掩盖真实设计。游戏的一部分价值在于资源转换过程决定玩家接下来能够做什么。",
-"一条有文献依据的生产关系从地形工具采集土壤、存入适当容器开始。离心机可将土壤转为允许获得的资源；由此获得的黏土又能经过熔炉成为陶瓷。[1][3] 这里包含三种不同操作：采集土壤使材料进入个人库存或存储边界；保存它改变存量；加工时则移除输入并产生新的资源类型。仅仅采集了土壤并不会使陶瓷作为独立存量自动出现，陶瓷来自满足特定条件的可用加工过程。",
-"成长进程带来第二类影响。制作攻略说明了打印机、前期研究以及熔炉等模块的解锁。[2] 因此，单看玩家持有材料不能判断所需的转换是否可用，模块的可用性是一种状态条件。系统图既需要表示材料转移的箭头，也需要另外表示相关加工是否已解锁或可用。直接从研究字节画一条流向陶瓷的线，就会把开启条件误写成材料转移。这正是 Adams 与 Dormans 的资源建模词汇有助于明确的区别。[5]",
-"这些要素的组合让玩家需要决定先建立哪种能力。最有用的资源并不总是拥有数量最多的资源，其价值取决于当前加工链和下一项生产目标。制作攻略说明，探索与获得额外资源是扩展基地的必要环节。[2] 因此采集、存储和转换成为持续演进的生产网络，而非孤立奖励。这里是对已记录关系的解释，并不是说所有玩家都采用相同的成长顺序。",
-"抽象的流程图也有局限。它能揭示缺少的材料或不可用的转换，却不能独自解释地形操作有多愉快、玩家多久选择探索一次，或者组织基地需要投入多少注意力。官方 Wiki 也是持续维护的二手资料，描述特定时期的游戏状态；具体速率及可用条件应与研究版本核对。策划不可将猜测的配方、耗时或内部实现当成证据。",
-"学生的任务因此是分别画出来源、存储、转换器和开启条件，在原创小模型中检验缺少一种输入以及转换过程不可用的情况。《异星探险家》表明，使制作系统产生有意义依赖的是资源的具体语义，而不只是不断增长的库存。"
-]},
-"2|关卡策划|5|1":{
-game:"The Legend of Zelda: A Link to the Past",title:"The Locked Door as a Promise: Progression and Player Agency in A Link to the Past",titleZh:"作为承诺的锁门：《塞尔达传说：众神的三角力量》中的渐进与能动性",scope:"Nintendo (1991) dungeon design, book close reading of recurring locked-door/inaccessible-space design; not a claim about all individual dungeons.",
-sources:[["Fernández-Vara (2024), Introduction to Game Analysis, 3rd ed., p. 203 (PDF p. 222)",""],["Adams & Dormans, Game Mechanics, Advanced Game Design, ch. 11.1, lock-and-key mechanisms; Zelda series",""],["Zelda Universe, Chapter 2: Eastern Palace walkthrough (community documentation)","https://zeldauniverse.net/guides/a-link-to-the-past/walkthrough/chapter-2-eastern-palace/"]],
-en:[
-"The Legend of Zelda: A Link to the Past (Nintendo, 1991) makes a locked door more than a barrier to movement. Fernández-Vara's discussion of its dungeon design describes players encountering locked doors or observing areas across inaccessible gaps before finding a way to enter them [1]. The visible obstacle can establish an intermediate goal without a separate mission list. My argument is that the lock-and-key structure creates a productive tension: the designer constrains which states can be reached, while the space gives players a reason to discover how the constraint can be resolved.",
-"The Eastern Palace provides a concrete example: the walkthrough describes acquiring the Big Key, using it on the northern locked door, and returning to the Hub Room to open the large chest [3]. These two interactions give the acquired key multiple contextual meanings. In the example described by Fernández-Vara, seeing an inaccessible location tells the player that reaching it is a possible future task, even though its solution is not yet evident [1]. The same space consequently has two meanings at different times. Initially it identifies a limitation; after obtaining the required condition, it becomes a route. The designer has authored a state dependency, while the player experiences the discovery of a new connection.",
-"Adams and Dormans discuss small keys and important dungeon keys in the Zelda series when explaining progression mechanisms [2]. Their distinction between locations and target states is valuable here. An acquired object is not the same thing as the room it opens, and possession of an object is not automatically equivalent to opening every barrier. A level design document can therefore represent the relevant state separately from the spatial node: where the condition can be acquired, which connection it affects, and what the new reachable set becomes. The map alone cannot show whether the prerequisite is obtainable.",
-"This relationship also changes the function of revisiting a space. If a player has already observed the inaccessible area, returning with an appropriate condition can convert previously acquired spatial knowledge into useful action. A locked object acts as a reminder of an unfinished problem. That does not prove that every revisit is enjoyable; its contribution depends on the player noticing the route, retaining its relevance, and being able to recognize the new condition as applicable. A long compulsory return with no new understanding could merely impose extra execution cost.",
-"One should be careful about the scope of the argument. The two sources describe a recurring design structure, not every exact instance of a dungeon or every player's route. They do not establish measured navigation times or an internal Nintendo production process. A student examining a particular dungeon should record the relevant map, the first time the barrier is visible, the condition obtained, and the subsequent route. If the condition can only be obtained by passing through the door it unlocks, the diagram has identified a deadlock rather than an intended challenge.",
-"A lock is therefore best understood as a relationship between a perceptible promise and a reachable state. The value of the design is not simply delaying progress. It makes the player form a possible goal and later interpret the same space using acquired knowledge or capability. For a level designer, that is why a gate dependency graph must be verified through actual navigation and not treated as a decorative layer over a map."
-],
-zh:[
-"《塞尔达传说：众神的三角力量》（Nintendo，1991）让锁门不只是一种阻挡移动的障碍。Fernández-Vara 在分析其地牢设计时，描述玩家会先遇到锁住的门或看到隔着鸿沟暂时不可达的区域，然后寻找进入方式。[1] 被看见的障碍无需另设任务清单即可成为中间目标。本文认为，锁钥结构建立了一种有益的矛盾：设计师限制可达状态，空间则让玩家有理由自主发现解除限制的方法。",
-"东方宫殿提供一处具体例子：攻略记载，取得大钥匙后，可以用它打开北面的锁门，再回到枢纽房间打开大型宝箱。[3] 两项互动让取得的钥匙具有多种情境意义。在 Fernández-Vara 描述的例子中，看见不可达地点使玩家知道那里是将来可能完成的任务，即使解法尚不清楚。[1] 因此同一空间在不同时间具有两种意义：起初它表达限制，获得必要条件之后则成为一段路线。设计师编写了状态依赖，玩家体验到的却是发现新连接。",
-"Adams 与 Dormans 在讲述渐进机制时，讨论《塞尔达传说》系列中的小钥匙与重要地牢钥匙。[2] 他们区分地点和目标状态的思路很有用。获得对象不等同于它打开的房间，而持有对象也不意味着自动打开所有障碍。关卡文档应分别表示状态与空间节点：获得条件的位置、受影响的连接以及新的可达区域。只有平面图无法说明前置条件本身是否可达。",
-"这种关系改变了重访空间的作用。如果玩家早已看见不可达区域，获得适当条件之后返回，就会将先前获取的空间知识转化成有效行动。锁定对象成为未完成问题的提醒。但这并不证明每一次重访都令人愉快。其价值取决于玩家是否注意到路线、记住其意义，以及能否认出新取得的条件适用于此处。长距离强制返回若没有带来新理解，可能只是额外执行成本。",
-"论点需要限定范围。两项资料描述的是反复出现的设计结构，而非地牢中每一处具体实例或每位玩家的路线。它们并未提供实测导航时间或任天堂内部制作流程。学生研究特定地牢时，应记录地图、首次看见障碍的时间、取得的条件与后续路线。如果只有经过某扇门才能得到打开它的钥匙，图中出现的是死锁，而不是有意设计的挑战。",
-"锁因此应被理解为可感知承诺与可达状态之间的关系。设计价值不只是延缓进展，更是让玩家形成一个可能的目标，随后通过获得的知识或能力重新解释同一空间。对关卡策划而言，门锁依赖图必须通过实际导航验证，不能只作为平面图上的装饰。"
-]}
+  "2|系统策划|2|1": {
+    "game": "Astroneer",
+    "title": "A Handful of Soil: How Astroneer Gives Materials Different Lives",
+    "titleZh": "一捧土壤的不同用途：《异星探险家》的资源转换链",
+    "scope": "System Era Softworks, Astroneer; documented resource/module behavior from game wiki, linked developer talk for context.",
+    "sources": [
+      [
+        "Official Astroneer Wiki, Soil Centrifuge",
+        "https://astroneer.wiki.gg/wiki/Soil_Centrifuge"
+      ],
+      [
+        "Official Astroneer Wiki, Crafting",
+        "https://astroneer.wiki.gg/wiki/Crafting"
+      ],
+      [
+        "Official Astroneer Wiki, Smelting Furnace",
+        "https://astroneer.wiki.gg/wiki/Furnace"
+      ],
+      [
+        "GDC, Mining Your Own Design: Crafting the Crafting System in Astroneer (further viewing)",
+        "https://www.youtube.com/watch?v=oCwQtZcLrVs"
+      ],
+      [
+        "Adams & Dormans, Game Mechanics, Advanced Game Design, Ch. 4–5",
+        ""
+      ]
+    ],
+    "en": [
+      "A handful of soil in Astroneer can eventually become ceramic. That is quite a different proposition from collecting ceramic directly. According to the game's wiki, the terrain tool collects soil, the Soil Centrifuge extracts selected materials from it, and clay can subsequently be refined in the Smelting Furnace [1, 3]. What makes this example especially interesting is the interval between acquiring a resource and being able to use it. The things the player owns, the machinery available to them, and the things they hope to make do not form a single inventory of interchangeable valuables.",
+      "Follow clay through this short chain. Soil has to be collected and held somewhere before it can be processed. Using the centrifuge removes one kind of material and makes another available; using the furnace changes clay into ceramic. Even if two players eventually obtain the same quantity of ceramic, one may already possess the necessary equipment while the other still has to establish it. The raw resource is consequently valuable for what might be done with it, not just for the space it occupies in storage.",
+      "The crafting guide adds a further complication. It describes printers, the early research process and the unlocking of modules including the furnace [2]. Research bytes are relevant to the production chain, although they are not a second physical ingredient in a piece of ceramic. They can determine whether the player has access to a particular conversion at all. This is where the distinction made by Adams and Dormans between resource transfers and state relationships becomes useful [5]. If the resource diagram shows all of these relationships with the same arrow, it loses the very property that makes the system interesting.",
+      "What happens when a player already has enough clay but has not obtained the means to refine it? Collecting more clay does little to resolve that particular difficulty. Research or access to the appropriate processing module becomes more important. Conversely, once the equipment is available, obtaining the missing input takes precedence. The relative importance of these activities changes during play. A system built from a small number of clearly differentiated processes can therefore give the player new reasons to explore without having to dictate a universal order for every expedition.",
+      "A resource model has its shortcomings. It may make a bottleneck apparent, but it says little about the pleasure of modifying the terrain or the effort of arranging a workspace. Exact processing rates and recipes also belong to the version being examined; the community pages should not be mistaken for permanent rules or a view into the game's implementation.",
+      "Astroneer's crafting makes sense because the materials have different histories and possible futures. The distinction between a source, a stock, a conversion and a prerequisite is more than tidy diagramming. It allows us to explain why picking up a seemingly mundane material can matter much later, when another part of the base has become available."
+    ],
+    "zh": [
+      "在《异星探险家》中，一捧土壤最终可以变成陶瓷。这与直接捡到陶瓷是两回事。游戏 Wiki 记载，地形工具可以收集土壤，土壤离心机从中提取特定材料，获得的黏土随后还可以在熔炉中精炼。[1][3] 这套设计尤其值得分析的是，资源从被取得到真正可用，中间还隔着一段过程。玩家拥有的物品、可以操作的机器，以及想要制作的东西，并不是一批能够互相替换的贵重物品。",
+      "沿这条短短的生产链追踪黏土。土壤必须先被采集、存放，才能进一步处理。离心机移除一类材料，提供另一类材料；熔炉则把黏土变成陶瓷。即使两名玩家最终取得同样数量的陶瓷，其中一人可能早已有相应设备，另一人却仍需建设。原材料的价值因而来自今后可能的用途，而不只是它占据了多少库存。",
+      "制作攻略又提供了另一层关系。攻略介绍打印机、早期研究，以及熔炉等模块的解锁过程。[2] 研究字节与生产链密切相关，却不是一块陶瓷所包含的另一种物理原料；它可能决定玩家能否使用某项转换能力。这时，Adams 与 Dormans 对资源转移和状态关系的区分就很有用。[5] 如果图中用一模一样的箭头表示以上所有关系，反而会遗漏这套系统真正有趣的地方。",
+      "当玩家已经拥有足够的黏土，却没有能将其精炼的设备，会怎样？继续收集黏土对解决当前困难帮助很小，研究或者取得相应模块才更重要。设备就绪之后，情况又倒转过来，补充原料成为眼下的任务。不同活动的重要程度随进程改变。因此，仅凭几种明确区分的生产过程，系统就能给玩家新的探索理由，而不必规定每趟旅行都遵循统一顺序。",
+      "当然，资源模型也有缺陷。它可以指出某处瓶颈，却无法解释改变地形的乐趣，也很难体现布置工作区所需的精力。加工速率和配方同样与具体游戏版本有关；社区页面中的资料不能被视为永远不变的规则，更不能等同于游戏内部实现。",
+      "《异星探险家》的制作机制之所以成立，在于材料具有不同的来历与可能的用途。区分来源、存量、转换和前置条件，并非单纯为了画一张整洁的图，而是为了说明：一件眼下平平无奇的材料，为什么会因为基地其他部分的发展，在之后的某个时刻突然变得重要。"
+    ]
+  },
+  "2|关卡策划|5|1": {
+    "game": "The Legend of Zelda: A Link to the Past",
+    "title": "Coming Back with the Big Key: The Geography of Progress in A Link to the Past",
+    "titleZh": "带着大钥匙重新返回：《众神的三角力量》中的进度与空间",
+    "scope": "Nintendo (1991) dungeon design, book close reading of recurring locked-door/inaccessible-space design; not a claim about all individual dungeons.",
+    "sources": [
+      [
+        "Fernández-Vara (2024), Introduction to Game Analysis, 3rd ed., p. 203 (PDF p. 222)",
+        ""
+      ],
+      [
+        "Adams & Dormans, Game Mechanics, Advanced Game Design, ch. 11.1, lock-and-key mechanisms; Zelda series",
+        ""
+      ],
+      [
+        "Zelda Universe, Chapter 2: Eastern Palace walkthrough (community documentation)",
+        "https://zeldauniverse.net/guides/a-link-to-the-past/walkthrough/chapter-2-eastern-palace/"
+      ]
+    ],
+    "en": [
+      "Some doors in The Legend of Zelda: A Link to the Past (Nintendo, 1991) are interesting precisely because Link cannot open them when he first arrives. Fernández-Vara describes the game's dungeons as places in which the player sees inaccessible areas and is prompted to discover how to reach them [1]. Unlike a simple barrier that hides the way ahead, such a door or visible gap can suggest a destination. I want to examine what this does to the player's relationship with a space, using the Eastern Palace's Big Key as a particularly clear example.",
+      "The Eastern Palace walkthrough describes obtaining the Big Key, unlocking the northern door, and returning to the Hub Room to open the large chest containing the dungeon's treasure [3]. The key matters in two different encounters with the dungeon. One concerns a passage; the other concerns a chest. A map of the rooms on their own could represent the respective locations, but it would tell us very little about what becomes possible once Link obtains the key. This is why a locked connection needs to be understood as a condition, rather than simply a wall drawn in the wrong place.",
+      "There is also a memory involved in progressing through these rooms. An inaccessible object that was encountered earlier is now worth reconsidering. What changed in the meantime was not the entire layout, but Link's state and the player's understanding of the place. Adams and Dormans discuss the Zelda series in their account of lock-and-key mechanisms, distinguishing the progress of the game state from mere geographical distance [2]. That distinction explains why returning to an earlier room can nevertheless constitute advancement.",
+      "A locked door is therefore rather like an unfinished thought. It can tell the player that there is still something worth investigating; the key offers a reason to return. The effect would be quite different if the player had seen no earlier indication that a particular object was inaccessible. Such a connection does not require every door to remain visible, and the Eastern Palace example should not be taken to mean that every return trip is equally rewarding. A long walk back through rooms that have nothing new to offer can amount to wasted time, particularly when the relevant object is difficult to remember.",
+      "The distinction matters when looking for a problem in a dungeon layout. If the route to a required condition itself depends on that condition, the issue is not that players have failed to explore cleverly enough; the necessary state may be unreachable. Conversely, a reachable key does not guarantee that players will recognize the appropriate door. The two problems call for different evidence: one can be detected from dependencies, the other needs observation of actual navigation.",
+      "The Eastern Palace illustrates how a dungeon can be tightly authored and still invite discovery. Finding a key changes the significance of places the player has already visited. An effective map of such a level must describe both the geography and the sequence of knowledge or abilities through which that geography is understood."
+    ],
+    "zh": [
+      "在《塞尔达传说：众神的三角力量》（Nintendo，1991）中，有些门之所以有趣，恰恰是因为林克第一次走到那里时打不开。Fernández-Vara 描述过本作地牢中的一种设计：玩家先看见暂时无法进入的地方，再想办法抵达那里。[1] 这样的门或者看得见却跨不过去的鸿沟，不仅是遮挡前路的障碍，还暗示了一个目的地。东方宫殿的大钥匙，特别适合说明这种设计怎样改变玩家与空间的关系。",
+      "东方宫殿的攻略记录了取得大钥匙、开启北面锁门，再回到枢纽房间打开装有地牢宝物的大型宝箱等环节。[3] 同一把钥匙在这里涉及两种互动：一处是通路，一处是宝箱。只画房间的平面图或许能标明各自的位置，却说明不了得到钥匙以后，林克又可以做什么。因此，锁门需要被理解为带有条件的连接，而非单纯画在通路上的一堵墙。",
+      "在这些房间间推进，同样涉及记忆。先前无法使用的对象，现在值得重新考虑。发生改变的不是整个布局，而是林克的状态以及玩家对场所的理解。Adams 与 Dormans 在讨论《塞尔达传说》系列的锁钥机制时，区分了游戏状态的进展和单纯的地理距离。[2] 这一点解释了为什么回到先前的房间，仍然可能意味着向前推进。",
+      "锁着的门就像一个尚未解决的念头。它告诉玩家还有东西值得调查；钥匙则给出了回来的理由。如果此前看不出某一对象暂时不可访问，体验就会有所不同。这种关系不要求每扇门永远留在视野中，东方宫殿的例子也不意味着每一次返回都会让人感到满足。尤其当目标物件难以记住时，长途折返陈旧房间可能只是耗费时间。",
+      "这个区别对于诊断地牢布局很重要。如果取得必要条件的路线本身就依赖该条件，问题不在于玩家探索得不够聪明，而在于所需状态可能根本不可达。反过来，钥匙可达也不意味着玩家会辨认出适合的门。两类问题需要不同证据：前者可以从依赖关系中发现，后者则须观察实际导航。",
+      "东方宫殿展示了怎样在预设得相当严密的地牢中，仍然给玩家留下发现的机会。取得钥匙改变了先前到访地点的意义。一张有效的关卡图不仅要说明地理关系，还要说明玩家通过怎样的知识或能力序列，逐步理解这些空间。"
+    ]
+  }
 });

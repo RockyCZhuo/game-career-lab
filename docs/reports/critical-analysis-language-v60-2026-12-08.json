@@ -1,0 +1,156 @@
+{
+  "version": "V60",
+  "date": "2026-12-08",
+  "title": "首批批判性游戏分析双语语言修订",
+  "revisedArticles": 12,
+  "englishWords": {
+    "min": 462,
+    "max": 504
+  },
+  "coverage": {
+    "total": 1100,
+    "completed": 12,
+    "pending": 1088
+  },
+  "editorialApproach": [
+    "以实际场景、操作或明确现象开始，不套用统一开场",
+    "用具体对象、动作与因果关系推进论点；段落长短随论证变化",
+    "减少空泛形容词、机械转折与重复的课堂结论；中文按中文表达习惯独立润色",
+    "保留原文已核实的游戏事实、证据编号及来源；个人观点不冒充亲测"
+  ],
+  "articles": [
+    {
+      "key": "0|shared|1|0",
+      "game": "Portal",
+      "oldTitle": "Learning to Want the Exit: How Portal Creates Motivation Before Explaining Its Rules",
+      "title": "A Door Worth Opening: Curiosity in Portal's First Two Chambers",
+      "titleZh": "一扇值得打开的门：《传送门》开场如何唤起好奇心",
+      "words": 500,
+      "paragraphs": 6,
+      "sources": 3,
+      "sourcesPreserved": true
+    },
+    {
+      "key": "0|shared|1|1",
+      "game": "Subnautica",
+      "oldTitle": "From Swimming to Exploring: What Counts as a Gameplay Verb in Subnautica?",
+      "title": "What Does the Diver Actually Do? The Verbs Behind Subnautica's Exploration",
+      "titleZh": "潜水员究竟在做什么？《深海迷航》探索体验背后的玩法动词",
+      "words": 492,
+      "paragraphs": 6,
+      "sources": 3,
+      "sourcesPreserved": true
+    },
+    {
+      "key": "2|系统策划|2|1",
+      "game": "Astroneer",
+      "oldTitle": "Why Soil Is Not Just Another Currency: Resource Conversion in Astroneer",
+      "title": "A Handful of Soil: How Astroneer Gives Materials Different Lives",
+      "titleZh": "一捧土壤的不同用途：《异星探险家》的资源转换链",
+      "words": 481,
+      "paragraphs": 6,
+      "sources": 5,
+      "sourcesPreserved": true
+    },
+    {
+      "key": "2|关卡策划|5|1",
+      "game": "The Legend of Zelda: A Link to the Past",
+      "oldTitle": "The Locked Door as a Promise: Progression and Player Agency in A Link to the Past",
+      "title": "Coming Back with the Big Key: The Geography of Progress in A Link to the Past",
+      "titleZh": "带着大钥匙重新返回：《众神的三角力量》中的进度与空间",
+      "words": 504,
+      "paragraphs": 6,
+      "sources": 3,
+      "sourcesPreserved": true
+    },
+    {
+      "key": "1|策划|0|1",
+      "game": "Patrick's Parabox",
+      "oldTitle": "Where Is Inside? State, Representation and Recursion in Patrick’s Parabox",
+      "title": "A Box You Can Walk Into: Rethinking Puzzle States in Patrick’s Parabox",
+      "titleZh": "可以走进去的箱子：《Patrick's Parabox》如何重新定义谜题状态",
+      "words": 462,
+      "paragraphs": 5,
+      "sources": 4,
+      "sourcesPreserved": true
+    },
+    {
+      "key": "2|游戏UI/UX|4|3",
+      "game": "God of War Ragnarök",
+      "oldTitle": "Readability Is a Player-Controlled Relationship: Accessibility in God of War Ragnarök",
+      "title": "Against the Background: Designing Readable Information in God of War Ragnarök",
+      "titleZh": "让信息从背景中显现：《战神：诸神黄昏》的可读性设计",
+      "words": 497,
+      "paragraphs": 6,
+      "sources": 3,
+      "sourcesPreserved": true
+    },
+    {
+      "key": "2|关卡策划|5|0",
+      "game": "Celeste",
+      "oldTitle": "A Falling Bridge That Teaches: The Dash as a Learning Objective in Celeste",
+      "title": "Just Before the Fall: What Celeste’s Bridge Teaches",
+      "titleZh": "坠落之前：《蔚蓝》的桥梁究竟教会了什么",
+      "words": 463,
+      "paragraphs": 6,
+      "sources": 4,
+      "sourcesPreserved": true
+    },
+    {
+      "key": "0|shared|1|2",
+      "game": "Into the Breach",
+      "oldTitle": "A Rule Is Not a Button: Forecasts and Constraints in Into the Breach",
+      "title": "A Future You Can See: Rules and Consequences in Into the Breach",
+      "titleZh": "看得见的未来：《陷阵之志》的规则与结果如何相连",
+      "words": 481,
+      "paragraphs": 6,
+      "sources": 3,
+      "sourcesPreserved": true
+    },
+    {
+      "key": "1|音频|0|0",
+      "game": "Unpacking",
+      "oldTitle": "Hearing the Surface: Why Foley in Unpacking Makes an Ordinary Object Legible",
+      "title": "The Sound of Putting Something Down: Foley in Unpacking",
+      "titleZh": "把东西放下的那一声：《Unpacking》的拟音与亲密感",
+      "words": 493,
+      "paragraphs": 6,
+      "sources": 4,
+      "sourcesPreserved": true
+    },
+    {
+      "key": "1|运营数据|0|2",
+      "game": "Slay the Spire",
+      "oldTitle": "A Card Is Not a Player: Designing the Denominator in Slay the Spire",
+      "title": "Two Picks Out of How Many? Reading Card Metrics in Slay the Spire",
+      "titleZh": "选了两次，究竟有多少次机会？《杀戮尖塔》的数据口径",
+      "words": 501,
+      "paragraphs": 6,
+      "sources": 3,
+      "sourcesPreserved": true
+    },
+    {
+      "key": "2|场景原画|5|2",
+      "game": "Journey",
+      "oldTitle": "A Mountain That Remains a Goal: Depth and Visual Hierarchy in Journey",
+      "title": "The Hill and the Mountain: Painting a Path Through Journey",
+      "titleZh": "山丘之后的远山：《风之旅人》如何用构图指引旅程",
+      "words": 486,
+      "paragraphs": 5,
+      "sources": 4,
+      "sourcesPreserved": true
+    },
+    {
+      "key": "2|系统策划|1|3",
+      "game": "Oxygen Not Included",
+      "oldTitle": "When an Output Becomes a Condition: Interdependent Feedback in Oxygen Not Included",
+      "title": "A Byproduct with a Future: Feedback in Oxygen Not Included",
+      "titleZh": "副产物的未来：《缺氧》里的资源与反馈关系",
+      "words": 503,
+      "paragraphs": 6,
+      "sources": 3,
+      "sourcesPreserved": true
+    }
+  ],
+  "renderingErrors": []
+}

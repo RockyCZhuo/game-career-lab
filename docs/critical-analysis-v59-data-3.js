@@ -1,40 +1,76 @@
 Object.assign(gcl59Analyses,{
-"1|策划|0|1":{
-game:"Patrick's Parabox",title:"Where Is Inside? State, Representation and Recursion in Patrick’s Parabox",titleZh:"哪里是内部？《Patrick's Parabox》中的状态、表征与递归",scope:"Patrick Traynor (2022), documented box nesting mechanic; not a specification of the game's internal engine.",
-sources:[["Patrick Traynor, Patrick’s Parabox official website","https://www.patricksparabox.com/"],["Patrick Traynor, official Steam page","https://store.steampowered.com/app/1260520/Patricks_Parabox/"],["GDC, System-Centric Puzzle Design in Patrick’s Parabox — developer presentation (further viewing)","https://www.youtube.com/watch?v=HAvS-RwkjdA"],["Wikipedia, Patrick's Parabox (secondary description of box entry/exit and goals)","https://en.wikipedia.org/wiki/Patrick%27s_Parabox"]],
-en:[
-"Patrick's Parabox (Patrick Traynor, 2022) complicates an ordinary box pushing puzzle by making a box both a movable object and a space that can contain other objects. The official site describes recursive containment, and the documented mechanics include moving boxes into and out of other boxes and completing levels by arranging them in goal positions [1, 2, 4]. This makes the game a useful test of state diagrams: if a designer records every action as a simple change in screen coordinates, some of the most important changes in the puzzle will disappear from the specification.",
-"In a conventional tile puzzle, it may be sufficient to identify the current location of one player and several boxes. In Patrick's Parabox, a location also has a containment context. A player can enter the interior of a suitable box; a box may itself be moved into another box [4]. Two arrangements that appear similar when described only as row and column numbers can therefore be fundamentally different if their locations belong to different spaces. The state must identify which container a coordinate refers to, how objects are related and which transition has occurred. The command is not identical to the resulting relation.",
-"Representation makes this distinction approachable. The developer advertises the system through visibly nested spaces [1]. A box remains recognizable as an object on one scale while its interior is a manipulable puzzle space at another. This formal element allows the player to examine containment relationships that would otherwise remain abstract. If the interface displayed only a flat list of coordinates, the same underlying transition could be valid but difficult to reason about. The game invites players to learn a new rule by seeing and manipulating its representation rather than relying on a purely verbal definition.",
-"The official description additionally identifies cases involving self containment and infinity [1]. These examples reveal a limitation of a naive state graph: a diagram that assumes every spatial relationship has a unique enclosing level will not capture all of the design. The designer must define how the abstraction handles exceptional relationships rather than automatically treating them as errors. In a classroom model, self containment can be marked as a distinct designed behavior; it need not be implemented in order to explain why a simple hierarchy fails. That is different from claiming knowledge of the commercial game's actual data structures.",
-"An important limit to this analysis is that the visible relationships do not establish the exact sequence of validation, rendering or recursion used by the implementation. The GDC talk offers a relevant developer source for deeper investigation [3], but its existence alone does not prove a particular algorithm. The public evidence also does not tell us every player's degree of comprehension. A student should therefore separate the observed transition, their proposed abstract specification and any unverified implementation assumptions.",
-"Patrick's Parabox demonstrates that a state diagram is an explanation of changing relationships, not a collection of screens or commands. In a small original analogue, students can draw two boxes, indicate which space contains each object, and record a legal and an illegal transition. The resulting specification is useful only if it makes those different outcomes explicit and enables another reader to predict what will happen."
-],
-zh:[
-"《Patrick's Parabox》（Patrick Traynor，2022）让普通推箱谜题复杂起来，因为箱子既能被移动，又可以成为包含其他对象的空间。官网描述递归容纳关系，已记录的机制包括把箱子推入或推出其他箱子，以及通过使箱子处于目标位置完成关卡。[1][2][4] 因而它适合检验状态图：若策划只将每个操作记录成屏幕坐标的变化，谜题最重要的一部分变化就会从规格中消失。",
-"在传统格子谜题中，记录玩家和若干箱子的当前位置或许足够。但在本作中，位置还具有所属容器这一语境。玩家可以进入适当箱子的内部，箱子本身也可以被移动到另一个箱子中。[4] 因此，单用行列坐标描述时看似相似的两个布局，如果其位置属于不同空间，就可能完全不同。状态需要指明坐标属于哪个容器、对象如何关联以及发生了什么变化。输入指令并不等同于最终关系。",
-"表征使这种区别易于接触。开发者使用可见的嵌套空间展示系统。[1] 在一个尺度上箱子仍是可识别的对象，在另一个尺度上它的内部则成为可操作谜题空间。这项形式要素让玩家能够观察原本抽象的容纳关系。如果界面只能显示扁平的坐标列表，同样的状态转换虽仍合法，却较难推理。游戏让人通过观察与操纵表征学习新规则，而不是依赖纯文字定义。",
-"官方描述还指出存在自我包含和无穷情况。[1] 这些例子揭示简单状态图的局限：假设每种空间关系都具有唯一上层容器的图，无法解释全部设计。策划必须定义异常关系如何在抽象模型中表达，而非自动把它们视为错误。课堂模型可以将自我包含标为特定设计行为，不必真正实现也能说明简单层级为什么不够。这与声称知道商业游戏实际数据结构不同。",
-"需要注意，玩家可见关系不能证明实现时的验证、渲染或递归顺序。GDC 讲座为进一步研究提供相关开发者来源，[3] 但存在讲座本身并不能证明某种算法。公开证据也不能告诉我们每位玩家理解的程度。学生应分开记录观察到的转换、提出的抽象规格以及未经验证的实现假设。",
-"本作表明状态图是在解释变化中的关系，而不是一组屏幕或指令。学生可以在原创小模型中画两个方框，指明每个对象所属空间，记录一次合法和一次不合法的转换。只有明确表达不同结果、让另一位阅读者能够预测发生什么，这份规格才有用。"
-]},
-"2|游戏UI/UX|4|3":{
-game:"God of War Ragnarök",title:"Readability Is a Player-Controlled Relationship: Accessibility in God of War Ragnarök",titleZh:"可读性是一种由玩家控制的关系：《战神：诸神黄昏》的无障碍设计",scope:"Santa Monica Studio (2022), documented UI text, icon and High Contrast controls; analysis of official documentation, no actual usability measurements.",
-sources:[["PlayStation, God of War Ragnarök accessibility options (UI text size, icon size, High Contrast HUD, High Contrast Display)","https://www.playstation.com/en-us/games/god-of-war-ragnarok/accessibility/"],["Santa Monica Studio, God of War Ragnarök Accessibility Features (2022 announcement)","https://sms.playstation.com/stories/god-of-war-ragnarok-accessibility-features"],["GDC, God of War Ragnarök: Building the UI for a AAA Sequel (further viewing)","https://www.youtube.com/watch?v=C5gfkeFXDq8"]],
-en:[
-"God of War Ragnarök (Santa Monica Studio, 2022) makes an important statement about interface design through its accessibility settings: readability is not an intrinsic property of a single polished screen. It depends on the information being conveyed, the background behind it and the conditions under which someone reads it. The official accessibility documentation provides concrete evidence through independently adjustable text and icon sizes, contrasting interface backgrounds, and category based world highlighting [1]. These settings suggest that accessibility belongs in the interface's functional architecture rather than being a purely cosmetic adjustment.",
-"Consider the distinction between UI Text Size and Icon Size. The official feature description lists multiple text sizes and a separate setting for icons such as prompts and map elements [1, 2]. A player may need to enlarge text to read a menu from a distance without requiring every symbolic indicator to become equally large. Conversely, the player may recognize words but have difficulty identifying small contextual prompts in the game world. By separating the controls, the interface acknowledges that these elements have different informational roles. A single scale for the entire screen could unnecessarily occupy space while failing to solve a specific problem.",
-"Contrast exposes another relationship. High Contrast HUD provides a darker backing for interface elements, while High Contrast Display can assign colors to world categories including interactable objects, traversal markings and the background [1]. These are not the same intervention. The first changes the immediate relation between overlay content and its surrounding image; the second changes how certain categories in the rendered world can be distinguished. The official studio announcement also explains that background saturation can be reduced [2]. The design thus recognizes that information is distributed across both the overlay and the playable space.",
-"These choices alter the relationship between aesthetic representation and action. A visually elaborate environment can contain important information at the same time as incidental detail. The ability to differentiate categories may make actionable objects easier for some players to identify without requiring everyone to experience the same representation. It is also significant that the settings are configurable: the official documentation notes that the high contrast display has presets and individual category controls [1]. Readability becomes something a player can adapt rather than a fixed judgment made solely by the artist.",
-"However, configurable display options are not proof of universal success. Increasing font size can place pressure on layout, and an individually chosen palette may not reliably distinguish all important states. The official descriptions qualify some adjustments by their applicability and document that certain display modes behave differently in menus and cinematics [1, 2]. A proper accessibility review must inspect actual tasks at the largest supported size, against varying backgrounds, and with different input methods. The developer documentation establishes the features, not their measured effectiveness for every user.",
-"For the lesson, Ragnarök offers an actionable analytical distinction: test text, symbolic indicators and world affordances against the visual conditions in which each is used. A prototype should preserve the semantic meaning of an action when its presentation changes. This is more demanding than increasing contrast on one mockup, because it requires visual design, interface layout and game state information to work together."
-],
-zh:[
-"《战神：诸神黄昏》（Santa Monica Studio，2022）借助无障碍设置传达了一项重要的界面设计判断：可读性不属于某一张精致画面的固有属性，而取决于信息、背景和人们阅读它的条件。官方无障碍说明提供了具体证据，包括可独立调节的文字与图标尺寸、对比背景和按类别标示游戏世界对象的功能。[1] 它们提示无障碍是界面功能架构的一部分，而非单纯的外观调整。",
-"首先看 UI Text Size 与 Icon Size 的差异。官方说明列出多种字号，以及对操作提示、地图元素等图标的独立设置。[1][2] 玩家可能需要放大菜单文字以便在较远处阅读，却无需让每个符号都同样变大；也可能能认清文字，但难以发现游戏空间中的小型情境提示。将两者分开控制，承认了它们承担不同的信息职责。如果全屏只能统一缩放，有时会占用过多空间，却没有解决特定问题。",
-"对比进一步揭示另一种关系。High Contrast HUD 给界面元素加上较深背景，而 High Contrast Display 可以为包括互动对象、通行标识和背景在内的世界类别分配颜色。[1] 两种干预并不相同：前者改变叠加内容与周围画面的关系，后者改变渲染世界中特定类别的辨认方式。工作室公告还说明背景饱和度可降低。[2] 设计承认了信息同时分布于叠加界面和可游玩空间中。",
-"这些选项改变了美术表征与行动的关系。一个视觉丰富的环境既包含重要信息，也含有非关键细节。区分类别的能力可能让部分玩家更容易辨认可操作对象，又无需所有玩家看到相同表征。可配置性同样重要：官方说明高对比显示既有预设，也可独立调整类别。[1] 可读性变成玩家可以适配的关系，而不再只是美术师独自作出的固定判断。",
-"但可配置显示不能证明所有用户都得到了理想结果。增大字号可能给布局带来压力，个人选择的配色也不一定可靠区分所有关键状态。官方说明针对适用范围作了限定，并记录某些模式在菜单或过场中的不同表现。[1][2] 因此严谨的无障碍复查需要在支持的最大字号、不同背景与输入方式下完成实际任务。开发者文档证明功能存在，并不提供每位用户的实测效果。",
-"对本课而言，《诸神黄昏》给出了可以落实的分析区别：分别在其使用情境中检验文字、符号指示和世界中的操作机会。原型应让行动的语义在呈现方式改变时仍可辨认。这比在一张设计稿中提高对比度更进一步，因为视觉设计、界面布局和游戏状态信息必须同时发挥作用。"
-]}
+  "1|策划|0|1": {
+    "game": "Patrick's Parabox",
+    "title": "A Box You Can Walk Into: Rethinking Puzzle States in Patrick’s Parabox",
+    "titleZh": "可以走进去的箱子：《Patrick's Parabox》如何重新定义谜题状态",
+    "scope": "Patrick Traynor (2022), documented box nesting mechanic; not a specification of the game's internal engine.",
+    "sources": [
+      [
+        "Patrick Traynor, Patrick’s Parabox official website",
+        "https://www.patricksparabox.com/"
+      ],
+      [
+        "Patrick Traynor, official Steam page",
+        "https://store.steampowered.com/app/1260520/Patricks_Parabox/"
+      ],
+      [
+        "GDC, System-Centric Puzzle Design in Patrick’s Parabox — developer presentation (further viewing)",
+        "https://www.youtube.com/watch?v=HAvS-RwkjdA"
+      ],
+      [
+        "Wikipedia, Patrick's Parabox (secondary description of box entry/exit and goals)",
+        "https://en.wikipedia.org/wiki/Patrick%27s_Parabox"
+      ]
+    ],
+    "en": [
+      "A box has a wonderfully unremarkable role in a traditional pushing puzzle. It occupies a square, obstructs the way and must eventually be moved somewhere else. Patrick's Parabox (Patrick Traynor, 2022) keeps these familiar objects but makes a rather mischievous addition: a box can also be a place. Boxes can be moved into and out of one another, and the player can enter their interiors [1, 4]. The consequences of this small departure are considerable. It becomes difficult to explain the game using the ordinary vocabulary of a character moving across a flat arrangement of tiles.",
+      "Take the idea of a position. If someone describes an object as standing at a particular row and column, that description works only when the relevant board is understood. In Patrick's Parabox, the board may itself be contained in a box. Moving the box can change where its interior is situated in relation to the rest of the puzzle. The player may remain in the same square inside it, even as its relationship with the enclosing space changes. This thought experiment follows from the advertised nesting mechanic [1, 2]; it is not intended as a reconstruction of a particular numbered level. A description of the state would need to account for the object and the space to which its coordinates belong.",
+      "Fortunately, the game does not expect the player to contemplate a table of such coordinates. The recursive arrangement is visible. On one scale a box can be moved as a piece; at another scale its contents become a space worth examining. The player can use the representation to reason about the puzzle, rather than learning all its rules through abstract explanation.",
+      "That visual solution becomes especially important when the design introduces a box that contains itself, one of the possibilities described on the official site [1]. A simple family tree of containers would be convenient for describing boxes within larger boxes, but it would make self-containment look like an error. Here it is something the player is expressly invited to investigate. One can understand the significance of that exception without knowing how the developer happens to represent the relationship in code. The latter would require evidence about the implementation, not just an ingenious looking puzzle on the screen.",
+      "Patrick's Parabox is in part a game about changing one's mind about the things one sees. An obstacle that appeared to occupy a single square may turn out to be a whole space in which a problem can be solved. The challenge for a designer drawing its states is to preserve that duality: a perfectly tidy diagram showing only the permitted directions of movement would miss the source of the game's fascination. It is the changing relationship between objects, rather than the novelty of a pushing command, that deserves to be explained."
+    ],
+    "zh": [
+      "在传统推箱谜题中，箱子扮演着极其普通的角色：它占据一个格子，挡住通路，最终要被推到其他地方。《Patrick's Parabox》（Patrick Traynor，2022）保留了这种熟悉的物件，却加入了一个颇为顽皮的设定——箱子本身也可以是一个地方。箱子能被推入或推出其他箱子，玩家也能进入里面。[1][4] 这样一个微小的变动产生了相当深远的后果。用传统棋盘上角色走格子的语言，已经很难完整解释这款游戏。",
+      "拿“位置”来说。某物位于第几行、第几列，只有在大家知道它属于哪块棋盘时才有意义。在本作中，棋盘本身可能就位于箱子里。移动这个箱子，会改变其内部与外部谜题空间的关系；玩家有可能仍在箱内同一个格子，却与外层空间形成了新的关系。这个思想实验依据的是公开介绍的嵌套机制，[1][2] 而非对某个编号关卡的复原。描述状态时，需要同时说明对象，以及坐标属于哪个空间。",
+      "好在游戏并不指望玩家盯着一张这样的坐标表思考。递归关系是可以看得见的：在一个尺度上，箱子是能够移动的棋子；换一个尺度，它的内部就成了值得探索的空间。玩家可以借助可见的表征推理，不必通过抽象说明学习所有规则。",
+      "当设计引入自身包含自身的箱子时，这种表征变得格外重要。官网明确将自我包含列为可以探索的一种可能性。[1] 传统的容器树状图很方便表示大箱套小箱的关系，却会把自我包含视为错误。这里它偏偏是玩家受邀研究的内容。不需要知道开发者究竟如何用代码表示这项关系，也可以理解例外的意义；若要研究具体实现，还需要独立的实现依据，而不能只凭画面推测。",
+      "《Patrick's Parabox》在某种程度上是一款让人不断改变对眼前事物的看法的游戏。原本只占一个格子的障碍，可能变成可以解谜的整个空间。策划绘制状态图时，应当保留这种双重身份：一张只表示允许移动方向的整洁图表，反而遗漏了游戏迷人的根源。真正值得解释的，是对象之间不断改变的关系，而不是推箱指令有多少新奇之处。"
+    ]
+  },
+  "2|游戏UI/UX|4|3": {
+    "game": "God of War Ragnarök",
+    "title": "Against the Background: Designing Readable Information in God of War Ragnarök",
+    "titleZh": "让信息从背景中显现：《战神：诸神黄昏》的可读性设计",
+    "scope": "Santa Monica Studio (2022), documented UI text, icon and High Contrast controls; analysis of official documentation, no actual usability measurements.",
+    "sources": [
+      [
+        "PlayStation, God of War Ragnarök accessibility options (UI text size, icon size, High Contrast HUD, High Contrast Display)",
+        "https://www.playstation.com/en-us/games/god-of-war-ragnarok/accessibility/"
+      ],
+      [
+        "Santa Monica Studio, God of War Ragnarök Accessibility Features (2022 announcement)",
+        "https://sms.playstation.com/stories/god-of-war-ragnarok-accessibility-features"
+      ],
+      [
+        "GDC, God of War Ragnarök: Building the UI for a AAA Sequel (further viewing)",
+        "https://www.youtube.com/watch?v=C5gfkeFXDq8"
+      ]
+    ],
+    "en": [
+      "One of the most revealing aspects of the accessibility menu in God of War Ragnarök (Santa Monica Studio, 2022) is that it allows the player to enlarge text without necessarily enlarging icons. Sony's published feature list specifies independent controls for these elements [1, 2]. The distinction seems small, yet it challenges the idea that readability can be settled once and for all when an interface mockup is approved. Someone who plays from the other side of a room may have rather different difficulties from the designer sitting directly in front of a monitor.",
+      "Words and symbols also do different jobs. An enlarged menu label may make several similar options easier to distinguish. A map icon or an interaction prompt, by contrast, has to be found among other elements before it can be read. The icon control in Ragnarök applies to such things as prompts and map elements [1]. Enlarging every visible object to solve a problem with text would use space unnecessarily. Increasing a few prompt symbols may help someone who has no difficulty reading the menu. A separate option expresses a distinction between these two activities that a global scale adjustment would overlook.",
+      "The game's contrast settings make an even sharper distinction. High Contrast HUD gives interface elements a darker backing. High Contrast Display allows the player to highlight categories of objects in the world, including interactable items and traversal markings, and to alter the contrast of the surroundings [1, 2]. The first option addresses interference immediately behind an overlay. The second addresses the difficulty of picking an important object out of the environment itself. A player searching for a marked ledge does not encounter quite the same visual problem as someone trying to read a line of text over a busy image.",
+      "These options have implications beyond the accessibility menu. The vibrant, richly detailed world is part of the game's visual identity, and it need not look identical for every player in order for the underlying activity to remain recognizable. A highlighting palette lets different visual properties acquire importance depending on the player's requirements. In that sense, the relevant design achievement is not the selection of one ideal colour combination, but the separation of visual distinctions that carry information from the presentation of the world as a whole.",
+      "There are limits to what the documentation can establish. The studio qualifies some settings by their applicability, and certain visual modes behave differently in menus and cinematics [1, 2]. Larger text can occupy more space; a chosen palette may not suit every background. A beautifully readable example image is therefore no substitute for inspecting the actual screens and important actions at the available sizes and settings.",
+      "What Ragnarök brings into focus is the difference between an appealing picture and a legible game. A readable interface must continue doing its job when a player's circumstances change. Its strongest visual effects are those that help information survive the environment in which it appears, rather than demanding that the player adapt to every detail of that environment."
+    ],
+    "zh": [
+      "《战神：诸神黄昏》（Santa Monica Studio，2022）的无障碍设置中，有一点很值得留意：玩家放大文字时，并不一定要同时放大图标。索尼公布的功能清单为二者分别提供了设置。[1][2] 区别看起来不大，却动摇了一个常见想法——只要一张界面设计稿得到认可，其可读性就算确定了。坐在房间另一头玩游戏的人，可能与正对显示器的设计师遇到完全不同的问题。",
+      "文字和符号承担的职责也不同。放大菜单中的词语，能使几个相似选项更容易区分；地图图标或者互动提示首先要从其他元素中被发现，然后才能被读懂。《诸神黄昏》的图标尺寸设置可以作用于操作提示和地图元素等对象。[1] 为解决文字问题而放大所有可见内容，会占据不必要的空间；只增大一些提示符号，反倒可能帮助那些阅读文字毫无困难的玩家。独立设置体现了统一缩放无法顾及的区别。",
+      "游戏的对比度设置进一步说明了这种差异。High Contrast HUD 为界面元素增加深色衬底；High Contrast Display 则允许玩家突出显示游戏世界中的互动对象、通行标记等类别，并调整周围环境的对比关系。[1][2] 前者处理叠加界面背后的干扰，后者处理在环境本身中挑出重要对象的困难。寻找可通行标记的玩家，与在复杂画面上阅读一行文字的人，面临的并不是同一种视觉问题。",
+      "这些设置的意义并不限于无障碍菜单。鲜艳而细致的世界是本作美术风格的一部分，但并不需要每位玩家看到完全相同的画面，才能理解同一种行动。高对比调色可以让不同视觉属性根据玩家需要获得不同优先级。这样看来，设计的价值不在于选出唯一理想的配色，而在于将传递信息的视觉区别与整个世界的表现方式适当分离。",
+      "官方说明能够证明的内容仍然有限。工作室对部分设置的适用条件作了限定，有些显示模式在菜单与过场中还具有不同表现。[1][2] 更大的文字会占用更多空间，玩家选定的配色也未必适合每种背景。一张清晰漂亮的示例图，代替不了在实际界面、尺寸和设置中检验重要操作。",
+      "《诸神黄昏》让我们看清了漂亮画面与易读游戏的区别。当玩家的使用条件改变时，易读界面仍然能够发挥作用。真正有价值的视觉效果，应当帮助关键信息从其出现的环境中被辨认，而不是要求玩家自己去适应环境里的每一种细节。"
+    ]
+  }
 });

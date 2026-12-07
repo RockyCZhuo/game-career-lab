@@ -1,40 +1,76 @@
 Object.assign(gcl59Analyses,{
-"2|场景原画|5|2":{
-game:"Journey",title:"A Mountain That Remains a Goal: Depth and Visual Hierarchy in Journey",titleZh:"始终作为目标的山峰：《风之旅人》中的远景层次与视觉焦点",scope:"thatgamecompany (2012), opening desert composition; direct developer lecture slide and art director interview.",
-sources:[["Richard Lemarchand, Designing for Attention, Not Immersion, GDC 2012, slide 79 (Journey opening composition)","https://media.gdcvault.com/gdc2012/slides/Design%20Track/Lemarchand_Richard_Design_Attention_Not_Immersion.pdf#page=79"],["Computer Graphics World, Mysterious Journey (interview with art director Matt Nava)","https://www.cgw.com/Publications/CGW/2012/Volume-35-Issue-4-June-July-2012/Mysterious-Journey.aspx"],["GDC Vault, Matt Nava, The Art of Journey (art direction presentation)","https://www.gdcvault.com/play/1017799/The-Art-of"],["The Guardian, Journey and the art of emotional game design","https://www.theguardian.com/technology/gamesblog/2012/nov/21/journey-emotional-game-design"]],
-en:[
-"In Journey (thatgamecompany, 2012), the landscape is not simply a backdrop to a character's movement. It communicates which part of a large space matters at a given moment. Richard Lemarchand's GDC presentation identifies a carefully arranged opening in which a hill attracts attention first, followed by a camera change that presents the mountain as a distant goal [1]. This is a productive case for environment concept art: visual hierarchy across depth must serve both composition and the player's changing need for information. A distant object can retain priority even when most of the visible detail is closer.",
-"The opening scene establishes difference in scale through the small robed figure and large dune forms. In the presentation's image, the landscape provides a continuous spatial field, but the hill and distant mountain are distinguishable features [1]. Nearby marks and the nearer rise give the player a short term direction. The mountain occupies a different scale of intention: it is not simply the next surface to cross. It indicates a destination beyond immediately visible travel. If every layer of the landscape had equivalent detail and emphasis, the two spatial scales could compete for attention.",
-"The camera reveal is a second formal element. The account of Journey's emotional design also notes that the view rises to present the mountain [4]. The visual importance of the distant feature therefore arises through a sequence rather than a single frame. The player moves through a local landscape before seeing the wider direction emphasized by composition. The change in viewpoint turns an environment image into an event of discovery. A concept artist working with level designers needs to consider at what point a silhouette becomes visible and what is intentionally withheld beforehand.",
-"Art direction reinforces that arrangement. Matt Nava discusses Journey's approach to visual representation and emotional cues in the production interview [2], and his GDC talk provides art direction context [3]. The distant mountain can function as a stable visual motif while surfaces and local objects change. The large forms and relative restraint of incidental detail make this relationship readable. This is an interpretation of published images and accounts, not an assertion that every individual texture, material or lighting decision was made solely to guide navigation.",
-"There is a meaningful limit to this reading. A visually emphasized landmark does not guarantee that all players interpret it as an immediate goal, and available paths, camera controls and player curiosity also affect navigation. A composition that directs attention successfully in the opening may not serve an area whose purpose is free exploration. The presentation documents a particular sequence; it does not supply a measured comparison of alternative landscape paintings. A student should not convert this example into a universal rule that farther objects must always be simpler or less contrasting.",
-"Journey shows how depth hierarchy can organize time as well as space. For a scene concept assignment, the foreground should support the next meaningful activity while the distant landmark expresses a longer horizon of intention. Test both from the actual intended camera. The strongest composition is not necessarily the most detailed image, but one whose relationships remain understandable as the player moves."
-],
-zh:[
-"《风之旅人》（thatgamecompany，2012）的景观不仅是角色移动的背景，还传达大空间在某一时刻哪处重要。Richard Lemarchand 的 GDC 演讲指出，开场先让山丘吸引注意，随后改变相机以呈现远处山峰作为长期目标。[1] 这是场景原画值得分析的例子：纵深中的视觉层次必须同时服务构图与玩家不断变化的信息需求。即使多数可见细节处于近处，遥远对象也可以保留优先级。",
-"开场用渺小袍装角色和巨大沙丘建立尺度差异。演讲中的图像显示，景观形成连续空间，但山丘和远处山峰是可辨认的特征。[1] 近处标记与较近的隆起给出短期方向，山峰则承担另一种尺度的意图：它不是下一块要穿过的表面，而是超出眼前路线的目的地。如果各层景观具有相同细节量与强调程度，两种空间尺度可能互相争夺注意力。",
-"相机揭示是另一项形式要素。《风之旅人》情感设计的报道也提到视角升起以呈现山峰。[4] 因而远景特征的视觉重要性来自一段过程，而非一帧画面。玩家先穿过局部景观，再通过构图看见受到强调的远方方向。视角变化将环境画面变成发现事件。与关卡策划协作的原画师，需要考虑剪影在什么时候出现，以及此前有意隐藏了哪些信息。",
-"艺术指导加强这种安排。Matt Nava 在制作访谈中讨论本作的视觉表征与情感线索，[2] 其 GDC 演讲也提供美术方向的语境。[3] 远山可作为稳定视觉母题，而地表与局部物体不断改变。大形与相对节制的非关键信息令这种关系可阅读。这里是对公开图像与资料的解释，并非声称每项纹理、材质或灯光决定都只为了导航。",
-"这种阅读也存在重要边界。视觉强调的地标并不能保证所有玩家都将它理解为即时目标；可用路线、相机控制和好奇心均会影响导航。开场有效的注意力引导不一定适合以自由探索为目的的区域。演讲记录特定序列，并未提供不同景观图的对照实测。因此不能把这个例子变成远处物体必须简单或低对比的普遍规律。",
-"《风之旅人》说明纵深层次既组织空间，也组织时间。场景概念作业中，前景要支持下一项有意义的行动，而远景地标表达更长远的意图；使用实际预定镜头检验两者。最有效的构图不一定拥有最多细节，而是在玩家移动时仍能理解其关系。"
-]},
-"2|系统策划|1|3":{
-game:"Oxygen Not Included",title:"When an Output Becomes a Condition: Interdependent Feedback in Oxygen Not Included",titleZh:"当产出成为条件：《缺氧》中的相互依赖与反馈",scope:"Klei Entertainment (2019), virtual colony simulation, Electrolyzer and power/resource relationships; official overview and community mechanic documentation. Analysis concerns game rules, not real-world engineering.",
-sources:[["Klei, Oxygen Not Included official Steam description","https://store.steampowered.com/app/457140/Oxygen_Not_Included/"],["Oxygen Not Included Wiki, Electrolyzer (secondary documentation of the simulated machine)","https://oxygennotincluded.wiki.gg/wiki/Electrolyzer"],["Adams & Dormans, Game Mechanics, Advanced Game Design, ch. 3 and ch. 6",""]],
-en:[
-"Oxygen Not Included (Klei Entertainment, 2019) is interesting not simply because it contains many resources, but because output from one system can change the conditions under which another system functions. The official game description highlights oxygen supply, heat, resource allocation, and pipe and power simulations [1]. The virtual Electrolyzer is a concrete example of these interdependencies: community documentation describes a game object that consumes water and electricity and outputs oxygen and hydrogen [2]. The central argument is that a feedback relationship should be defined by how state changes return to affect a prior process, not by whether the first result appears beneficial.",
-"The simulated machine represents a conversion rather than an unconditional source. Its presence alone does not guarantee a continued oxygen supply; it depends on the availability of input and power. In a resource diagram, consumed water, produced oxygen and produced hydrogen are separate quantities. The apparent success of adding another production object can therefore be limited by the capacity of other parts of the colony. This is a systems design distinction: each element has a local function, but the outcome the player cares about depends on relationships across several elements.",
-"Hydrogen is particularly useful to the analysis because the wiki also describes its relationship to a separate power generating game object [2]. A byproduct can thus participate in a system that provides a condition for further operation. This is not a claim that the combination guarantees unlimited energy or that a particular configuration is optimal. It is a distinction between a material flow and an influence on operation. If an output contributes to power availability, that change can affect the same conversion process later. A loop becomes visible only when those relationships are connected.",
-"The feedback is not necessarily reinforcing under every condition. Available water can diminish, electricity can have other demands, and the official description emphasizes environmental constraints and the colony's continuing resource needs [1]. A capacity or shortage can limit or interrupt an apparent reinforcing relationship. This is why Adams and Dormans' distinction between feedback structures and delays is important [3]. A snapshot showing a larger oxygen stock says little about the future trajectory unless the model also describes the conditions under which production continues and the rate at which resources are used.",
-"The interpretation has a clear boundary: the community page describes the behavior of game objects, not Klei's source code, actual industrial equipment or measured player preferences. A novice may focus on a single immediate shortage; an experienced player may recognize a dependency pattern sooner. The documents do not establish that either group experiences the same degree of discovery. Nor should a student assume that adding more interacting resources always creates better depth. Connections that players cannot observe or understand may instead obscure causes.",
-"For the classroom, draw the virtual colony relationship as a resource conversion plus state influences, and compare a simplified model with and without a limiting input. Keep the model deliberately abstract and label any hypothetical values. Oxygen Not Included illustrates how an emergent design problem can arise from the interaction of ordinary local rules without requiring a separately authored problem for every possible state."
-],
-zh:[
-"《缺氧》（Klei Entertainment，2019）的有趣之处不只在资源数量，而在一个系统的产出能改变另一系统的运行条件。官网介绍氧气供应、热量、资源分配、管道及电力模拟。[1] 游戏中的虚拟电解器就是具体例子：社区资料描述它消耗水和电力，输出氧气与氢气。[2] 本文认为，反馈关系应由状态变化如何返回影响原过程来定义，而不是看最初结果是否有益。",
-"该模拟机器表达的是资源转换，不是无条件来源。仅仅拥有它并不保证氧气持续供应，而取决于输入和电力是否可用。资源关系图中消耗的水、产出的氧气和氢气都是不同数量。增加一个生产对象的表面成功，可能受到殖民地其他部分容量限制。这是系统设计的重要区别：每个元素具有局部功能，但玩家关心的结果依赖多个元素之间的关系。",
-"氢气尤其适合分析，因为 Wiki 还描述它与另一种产生电力的游戏对象的关系。[2] 副产物因此可能进入提供进一步运行条件的系统。这并不是说组合能够保证无限能源，或某种配置一定最优，而是区分物质流与对运行的影响。如果产出影响电力可用性，该变化随后可能影响同一转换过程。只有将这些关系连接起来，循环才变得可见。",
-"反馈并不在所有条件下都表现为强化。可用水可能减少，电力有其他需求，官方说明强调环境限制及殖民地不断发生的资源需求。[1] 容量或资源不足可以限制甚至中断看起来强化的关系。因此 Adams 与 Dormans 对反馈结构与延迟的区分很重要。[3] 一张氧气存量较高的快照，若不说明何时持续生产与资源消耗速率，就几乎不能解释未来轨迹。",
-"阐释具有明确边界：社区页面描述游戏对象行为，而非 Klei 的源代码、现实工业设备或玩家偏好实测。新手可能只关注一次即时短缺，经验丰富者可能更早辨认依赖模式；资料不能证明两组具有同样发现体验。也不能假定增加互相作用的资源就总能制造深度。若玩家无法观察或理解某些连接，反而可能更难定位原因。",
-"课堂应将虚拟殖民地关系画成资源转换和状态影响，并比较具有及不具有某项限制输入的简化模型。保持模型抽象，注明假设值。《缺氧》说明一个突现设计问题可以由普通局部规则之间的互动产生，而无需每种可能状态都有一项预先编写的问题。"
-]}
+  "2|场景原画|5|2": {
+    "game": "Journey",
+    "title": "The Hill and the Mountain: Painting a Path Through Journey",
+    "titleZh": "山丘之后的远山：《风之旅人》如何用构图指引旅程",
+    "scope": "thatgamecompany (2012), opening desert composition; direct developer lecture slide and art director interview.",
+    "sources": [
+      [
+        "Richard Lemarchand, Designing for Attention, Not Immersion, GDC 2012, slide 79 (Journey opening composition)",
+        "https://media.gdcvault.com/gdc2012/slides/Design%20Track/Lemarchand_Richard_Design_Attention_Not_Immersion.pdf#page=79"
+      ],
+      [
+        "Computer Graphics World, Mysterious Journey (interview with art director Matt Nava)",
+        "https://www.cgw.com/Publications/CGW/2012/Volume-35-Issue-4-June-July-2012/Mysterious-Journey.aspx"
+      ],
+      [
+        "GDC Vault, Matt Nava, The Art of Journey (art direction presentation)",
+        "https://www.gdcvault.com/play/1017799/The-Art-of"
+      ],
+      [
+        "The Guardian, Journey and the art of emotional game design",
+        "https://www.theguardian.com/technology/gamesblog/2012/nov/21/journey-emotional-game-design"
+      ]
+    ],
+    "en": [
+      "A mountain in the distance does not have to be the most detailed object in a picture to be the most important. In Journey (thatgamecompany, 2012), the mountain that the character will eventually travel towards is considerably larger in significance than in screen space. But its prominence is carefully staged. In a presentation at GDC 2012, Richard Lemarchand describes the game's opening as a sequence in which the player is initially directed towards a hill; a change in camera position then brings the mountain into prominence as a distant objective [1]. The landscape offers somewhere nearby to go and, a little later, somewhere far away to aspire to.",
+      "The illustration in Lemarchand's talk is particularly worth examining. A small robed figure occupies an expanse of bright sand. Dunes roll towards the horizon, and nearby figures or marks supply detail on a much more immediate scale [1]. The nearer hill is legible as part of the terrain through which the player can actually move. The mountain answers a question of quite a different magnitude. It gives the journey a direction that persists beyond the current slope. A composition with equal emphasis on every layer would struggle to preserve this difference.",
+      "The far landmark becomes still more significant when the image itself changes. An account of Journey's design describes the camera rising to reveal the mountain [4]. That is a temporal decision as much as a pictorial one. Instead of beginning with the complete destination as a static image, the game first asks players to move through a relatively local landscape. The much larger form then appears in a meaningful relation to where they have just been. For an environment concept artist, the scene is a reminder that the moment at which a far silhouette becomes visible can be just as important as its shape.",
+      "This arrangement fits an art direction concerned with communicating experience through visual and emotional cues, a concern discussed by art director Matt Nava in a production interview [2]. The role of the mountain differs from that of individual marks in the sand or the contours of a nearer dune. Its identity must remain recognizable as other parts of the image change. This is not an argument that every distant object in a game needs to dominate the composition. It is an argument for giving emphasis according to what an object means in the journey, rather than according to its distance alone.",
+      "A landmark cannot ensure that everybody will go towards it. A player may prefer to explore the local scene, and a painting is only part of the information available when moving through a level. The published example does not offer a controlled experiment with alternative compositions. Even so, it reveals a useful quality of Journey: one can read the landscape as a succession of intentions. The nearby hill and the far mountain are not competing focal points, but parts of a gradually unfolding sense of direction."
+    ],
+    "zh": [
+      "远处的山无需成为画面中刻画最细致的对象，也可以是最重要的对象。在《风之旅人》（thatgamecompany，2012）中，角色终将前往的山峰，在画面里所占的面积与它在旅程中的重要性并不相称。然而，远山的出现经过了仔细安排。Richard Lemarchand 在2012年的 GDC 演讲中描述了开场的顺序：先让玩家关注一座山丘，随后通过相机位置的改变，让远处山峰显现为长远目标。[1] 景观先给出了一个近处可以抵达的地方，再慢慢呈现一个远处令人向往的地方。",
+      "Lemarchand 演讲里的画面很值得细看。小小的袍装角色置身于大片明亮的沙地，连绵沙丘一直延伸到地平线，近处身影与标记则在更小的尺度上提供细节。[1] 近处山丘是一段可以实际穿行的地形，容易理解；远山回答的是一个完全不同尺度的问题。它给旅程提供了超越眼前坡道的方向。在每一景深层次都受到同等视觉强调的构图里，两种方向很难保持如此清晰的区别。",
+      "当画面发生变化时，远方地标的意义进一步加强。关于本作设计的报道提到，相机抬起，揭示了山峰。[4] 这不仅是一项构图决定，也是一项时间上的决定。游戏没有一开始就用一张静态图将完整目的地交给玩家，而是先让玩家在较小的范围内行进，之后才让巨大的山形与刚刚经过的地方建立联系。对场景原画师来说，远方剪影在什么时候被看见，有时和它究竟是什么形状一样重要。",
+      "这符合艺术指导 Matt Nava 在制作访谈中谈到的，通过视觉和情感线索传达体验的创作取向。[2] 山峰的作用有别于沙地上的局部标记和近处沙丘轮廓；画面其他部分不断改变的时候，它的身份仍应容易辨认。这并不是说游戏里每个远处物件都要成为构图主角，而是说视觉强调应当取决于它在旅程中的意义，不能仅由距离决定。",
+      "一个地标不能保证所有人都往那个方向走。有的玩家也许更愿意探索附近环境，原画也只是关卡实际行进信息的一部分。公开案例没有对多种构图进行实测对照。但它仍揭示了《风之旅人》的一个有意思的特征：景观可以被读作一系列先后出现的意图。近处山丘与远方山峰并非相互争夺注意力的两个焦点，而是一个逐渐展开的方向感的两部分。"
+    ]
+  },
+  "2|系统策划|1|3": {
+    "game": "Oxygen Not Included",
+    "title": "A Byproduct with a Future: Feedback in Oxygen Not Included",
+    "titleZh": "副产物的未来：《缺氧》里的资源与反馈关系",
+    "scope": "Klei Entertainment (2019), virtual colony simulation, Electrolyzer and power/resource relationships; official overview and community mechanic documentation. Analysis concerns game rules, not real-world engineering.",
+    "sources": [
+      [
+        "Klei, Oxygen Not Included official Steam description",
+        "https://store.steampowered.com/app/457140/Oxygen_Not_Included/"
+      ],
+      [
+        "Oxygen Not Included Wiki, Electrolyzer (secondary documentation of the simulated machine)",
+        "https://oxygennotincluded.wiki.gg/wiki/Electrolyzer"
+      ],
+      [
+        "Adams & Dormans, Game Mechanics, Advanced Game Design, ch. 3 and ch. 6",
+        ""
+      ]
+    ],
+    "en": [
+      "An interesting predicament in a colony simulation is that solving one shortage may reveal another. Oxygen Not Included (Klei Entertainment, 2019) explicitly builds its fictional colony around several interacting needs and simulations, including oxygen, resource allocation, heat, and power [1]. The game's Electrolyzer provides a particularly compact example of this arrangement. According to the community documentation, this virtual object uses water and electricity and produces oxygen and hydrogen [2]. It would be tempting to regard it simply as an answer to an oxygen shortage. Yet one of its outputs also has a relationship with another system, which makes the consequences of adding the object more complicated than an increase in a single resource.",
+      "Consider what happens in the resource model when oxygen production is represented as a box with an upward arrow. Such a diagram leaves out the conditions that determine whether the virtual machine can continue working. It also leaves out the second output. Water, oxygen and hydrogen have different roles, and the availability of electricity affects the process. A colony can possess a means of producing a resource without having the means to sustain that production. The tension arises because the player has to think about what the rest of the colony can support, rather than simply the desired output of one device.",
+      "Hydrogen makes the example more revealing. The wiki describes a separate fictional game object which uses it in the power system [2]. Something that appears incidental to the initial problem now has a possible influence on a condition of production. This is the point at which the system becomes interesting from the perspective of feedback. Adams and Dormans' discussion distinguishes a transfer of resources from the influence of a changing system state [3]. The oxygen stock might increase directly, while another change affects the circumstances in which that increase can continue. The two effects are related but are not the same quantity.",
+      "There is nothing inherently self-sustaining about the relationship. The official description stresses the finite needs and environmental demands of the simulated colony [1]. An apparently promising output may have little value when another input is unavailable. A favourable snapshot of the colony can therefore conceal a developing shortage. For a systems designer, this is a good reason to examine several periods of change, rather than assuming a momentarily satisfactory result reveals the behaviour of the entire model.",
+      "The published information establishes relationships between game objects, not a universal optimal layout or evidence concerning actual players' reactions. A player might enjoy the gradual discovery of connections; another may find the same dependencies hard to follow. Adding more of them will not necessarily make the experience richer, especially if the causes of a change are difficult to identify.",
+      "What the game illustrates so well is that the significance of a resource does not always end at the point of production. It can matter again later, in another part of the system. The interest of the simulated colony lies partly in how those relationships give the player a changing set of problems to understand."
+    ],
+    "zh": [
+      "模拟殖民地游戏有一个很有意思的困境：刚解决一种短缺，另一种短缺可能就显现出来。《缺氧》（Klei Entertainment，2019）的虚构殖民地建立在彼此联系的多项需求和模拟上，包括氧气、资源分配、热量以及电力。[1] 游戏里的电解器是一个结构相对紧凑的例子。根据社区资料，这个虚拟对象使用水和电力，产生氧气和氢气。[2] 很容易只把它看成氧气不足时的答案。然而，其中一项产出还与其他系统有关系，因此增加这个对象所带来的变化，远比一种资源的增加复杂。",
+      "假如资源模型用一个方框加上指向上方的箭头表示产氧，会遗漏哪些事情？图中没有说明决定虚拟机器能否持续运行的条件，也没有表示第二种产出。水、氧气、氢气的作用各异，电力可用性又会影响过程。殖民地拥有生产某种资源的途径，并不意味着有能力持续生产。这里的矛盾在于，玩家不得不考虑整个殖民地能够支撑什么，而不能只关注单个设备理想中的产出。",
+      "氢气让这个例子更值得研究。Wiki 还介绍了电力系统中可以使用它的另一种游戏对象。[2] 原本看起来与初始问题关系不大的产出，如今可能影响生产条件。从反馈的角度看，系统在这里变得有趣。Adams 与 Dormans 将资源转移和系统状态变化产生的影响区别开来。[3] 一方面氧气存量可以直接增加，另一方面不同的状态变化会影响这种增加能否持续。两种影响有关联，却不是同一个数值。",
+      "这种关系也不一定能够自行维持。官方介绍强调，模拟殖民地面临有限资源和持续的环境需求。[1] 另一种输入不可用时，看似很有前景的产出也可能难以发挥作用。殖民地眼下一切正常的快照，反而可能掩盖正在积累的短缺。对于系统策划，这正是需要观察连续若干阶段变化的理由，不能因为某个时刻的结果令人满意，就认为了解了整个模型如何运行。",
+      "公开信息说明的是游戏对象之间的联系，并没有证明存在唯一最优的安排，也不代表真实玩家的实测反应。有人可能喜欢逐渐发现这些联系，有人则可能觉得众多依赖难以理解。增加更多关联不一定能让体验变得丰富，尤其当玩家很难弄清变化究竟来自哪里时。",
+      "《缺氧》很好地展示了一个现象：资源的意义并不总在产出的一刻结束。在往后的某个时间，它还可能在系统的另一处发挥作用。模拟殖民地的趣味，部分正来自这些关系不断给玩家带来新的、需要理解的问题。"
+    ]
+  }
 });

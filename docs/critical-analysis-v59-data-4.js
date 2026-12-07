@@ -1,40 +1,78 @@
 Object.assign(gcl59Analyses,{
-"2|关卡策划|5|0":{
-game:"Celeste",title:"A Falling Bridge That Teaches: The Dash as a Learning Objective in Celeste",titleZh:"会教学的坍塌桥梁：《蔚蓝》把冲刺变成明确的学习目标",scope:"Maddy Makes Games (2018), base game's Prologue; scene-based reading from documented walkthrough and independent analysis.",
-sources:[["Celeste, official Steam product page","https://store.steampowered.com/app/504230/Celeste/"],["Celeste Wiki, Prologue (community walkthrough)","https://celestegame.fandom.com/wiki/Prologue"],["Point'n Think, Celeste: The philosophy of game design, a study of the prologue","https://www.pointnthink.fr/en/celeste-philosophy/"],["GDC, Level Design Workshop: Designing Celeste (further viewing)","https://www.youtube.com/watch?v=4RlpMhBKNr0"]],
-en:[
-"The opening of Celeste (Maddy Makes Games, 2018) teaches a movement mechanic by making it answer a problem that the level has created. The Prologue introduces basic platforming before the collapsing bridge sequence, where a blue bird teaches Madeline to dash [2, 3]. This scene is valuable for a level designer because it suggests that a teaching objective is not simply a command the player must memorize. It is a relationship between an unfamiliar action, a recognizable need for that action and a feedback condition demonstrating that learning can be applied.",
-"The early sequence establishes what the player can accomplish with familiar movement. The documented Prologue presents opportunities to move, jump and climb before Madeline attempts to cross a bridge [2, 3]. These earlier encounters give the player a baseline for understanding movement across the world. At the bridge, the surface collapses and the usual relationship between jumping and landing becomes insufficient for the scripted situation. The bird's instruction arrives when there is a meaningful reason to learn a different action. This ordering connects a previously learned capability with the need for a new one.",
-"Space and the instructional interruption work together. The collapsing bridge is not a menu telling the player that dashing may be useful somewhere in the future. It places the character in a visibly changing situation; the bird's prompt allows the player to associate a new control with movement through the air and reaching solid ground [2, 3]. The tutorial therefore combines explicit instruction with a contextual challenge. Were the prompt given in a static room before the player had encountered any movement problem, it could still communicate the controls but would lose much of this immediate causal context.",
-"The sequence also shows why a teaching condition must be distinguished from an assessment of mastery. Successfully following the prompted action is evidence that a player can execute it in that arranged situation. It does not establish that the player can independently choose a dash direction, judge distances, or combine the action with later mechanics. Subsequent level design can test application under changed conditions. A designer who equates tutorial completion with understanding risks introducing the next challenge before the relevant skill has been learned.",
-"There are limits to what the documented scene can demonstrate. Some players already recognize the action platformer convention of an aerial dash; others may have difficulty with a direction and button combination even after reading the prompt. The bridge sequence does not provide measurements of their learning. Nor should its specific staged intervention be copied into every genre. Its usefulness depends on a clear visual problem and an appropriate moment to introduce the action.",
-"For a classroom level brief, the implication is precise: specify what the player knows before the encounter, the new action, the condition that makes it useful, and a later opportunity to apply it without the original prompt. Celeste's bridge makes the learning objective visible through a particular event rather than describing it as an isolated control exercise."
-],
-zh:[
-"《蔚蓝》（Maddy Makes Games，2018）的开头通过让移动机制解决关卡制造的问题来教学。序章先引入基本平台跳跃操作，随后在桥梁坍塌时由蓝鸟教麦德琳冲刺。[2][3] 这对关卡策划尤有价值，因为教学目标不只是玩家必须记忆的按钮指令，而是陌生行动、对该行动的明显需求及证明学会的反馈条件之间的关系。",
-"前面的场景先建立玩家利用熟悉移动方式能够完成什么。已有资料记载，麦德琳在尝试跨桥之前经历了移动、跳跃与攀爬的学习机会。[2][3] 这些体验提供理解该世界移动规律的基础。到了桥上，表面坍塌，通常的跳跃与落地关系不足以处理这段预设情境。蓝鸟的提示此时出现，学习新行动有了明确理由。顺序把已学会的能力与新能力的必要性联系起来。",
-"空间和插入的教学提示相互协作。坍塌桥梁不是一个告诉玩家“将来冲刺可能有用”的菜单。它把角色置于可见的变化情境中；蓝鸟的提示让玩家将新输入与空中移动、抵达坚实地面相联系。[2][3] 教学于是结合明示指令和情境挑战。如果在玩家遇到任何移动问题之前，就在静止房间里给出提示，按键仍能被说明，却会失去这种即时因果语境。",
-"这个过程也说明教学条件与掌握程度的评定必须分开。成功按照提示行动，是玩家能在该预设情境执行操作的证据，却不证明他能独立选择冲刺方向、判断距离或者将动作与后续机制结合。后续关卡可以在变化条件下检验应用能力。若设计者把完成教学等同于理解，可能在技能尚未学会时就引入下一项挑战。",
-"资料所述场景能够证明的范围有限。一些玩家已熟悉动作平台游戏的空中冲刺惯例，另一些即使读了提示，也可能难以完成方向和按键组合。桥梁片段不包含这些玩家的学习数据，也不应把具体的预设教学干预机械复制到所有品类。其价值依赖可辨认的视觉问题和适合引入行动的时机。",
-"在课堂关卡简报里，应明确进入遭遇前玩家已知道什么、需要学习什么新行动、使行动有用的条件，及之后无需原提示的应用机会。《蔚蓝》的桥梁让教学目标通过一个特定事件变得可见，而不是将它写成孤立的操作练习。"
-]},
-"0|shared|1|2":{
-game:"Into the Breach",title:"A Rule Is Not a Button: Forecasts and Constraints in Into the Breach",titleZh:"规则不等于按钮：《陷阵之志》中的预告、约束与状态",scope:"Subset Games (2018), documented fictional grid-puzzle mechanics; official product information and design interpretation.",
-sources:[["Subset Games, Into the Breach — official game overview","https://subsetgames.com/itb.html"],["Subset Games, Into the Breach on Steam","https://store.steampowered.com/app/590380/Into_the_Breach/"],["Subset Games, GDC 2019 Into the Breach Design Postmortem, slide 37 (design dependency diagram)","https://media.gdcvault.com/gdc2019/presentations/Into%20the%20Breach%20Postmortem%20Final.pdf#page=37"]],
-en:[
-"Into the Breach (Subset Games, 2018) is useful for studying the difference between a mechanic and a rule because it makes future events unusually visible. The developer's official overview explains that hostile actions are announced before resolution and that civilian structures supply power [1]. The game is a fictional, grid based strategy puzzle, but its core design lesson is more general: an explicit rule can produce intelligible consequences without automatically making the player's decision simple. Visible predictions and constrained actions allow the player to reason about several affected objects at once.",
-"The announced event is not itself a player action. It describes a pending change to the game state. Before that change resolves, the player can issue available game commands to the objects they control. The effect of a command depends on the current positions, valid targets and prior state. A useful distinction for a design specification is therefore the intended outcome, the player's command, the conditions under which it is legal, and the actual outcome after the fictional turn has resolved. If we say only that a player can move a piece, we have not described how that action participates in the game.",
-"The importance of power providing structures offers an additional relationship [1]. Grid objects are not interchangeable: the consequences of an event depend partly on whether a relevant object occupies a threatened location. A player's interpretation of a turn thus involves more than the target of a single input. The interface presents prospective events while the rules assign significance to the objects affected. The developers’ 2019 postmortem explicitly connects advance warnings to a single screen interface and to the power grid failure condition [3]. Forecast and state consequence are therefore linked in the published design rationale, not merely in this essay’s interpretation. The same button may be used in each, but what makes it worth selecting changes.",
-"The clarity of the forecast also changes what counts as a mistake. When the current plan is visible, an unwanted consequence can be examined against what was known before the decision. That does not establish that every player correctly understood the display; it establishes that the design makes at least some relevant information available before rather than after resolution. The game therefore supplies a concrete example of the difference between procedural correctness and understandable feedback. A technically valid result may still surprise someone who did not correctly read the indicated state.",
-"The interpretation has limits. Announced events do not mean that all future boards or outcomes are known to the player. The official description describes generated challenges, and the consequences of a particular turn cannot be generalized to every situation [1, 2]. A novice also may not recognize the importance of the indicated objects. Designing predictable rules is not the same as removing uncertainty, nor does it eliminate the work of teaching players how to read them.",
-"In class, the corresponding rule table should use a harmless original token puzzle with a pending event, a permitted action, an initially valid state and a resolved result. Students can then change one condition and test that the outcome is both consistent and explained. Into the Breach shows why specification must connect rules, player actions and feedback through time rather than describe controls separately from the state they change."
-],
-zh:[
-"《陷阵之志》（Subset Games，2018）适合研究机制与规则的差别，因为它让即将发生的事件不同寻常地可见。开发者官方简介解释，敌方行动在结算前会预告，民用建筑提供电力。[1] 这是一款虚构的网格策略游戏，但其设计启示更普遍：明确的规则可以产生可理解的结果，却不必让选择变得简单。可见预告和受限行动使玩家需要同时考虑多个对象。",
-"预告事件本身并非玩家行动，而是将要发生的状态变化。变化结算之前，玩家可以向控制的游戏对象发出可用指令。指令效果取决于当前对象位置、合法目标以及初始状态。设计规格应区分意图、玩家指令、行动成立的条件以及虚拟回合结算后的实际结果。如果只说玩家能够移动棋子，就仍未解释这个行动怎样参与游戏机制。",
-"民用建筑提供电力这一规则带来另一层关系。[1] 网格对象并非可以互换：一个预告事件的后果部分取决于处在相关位置的是什么对象。因此，玩家解读一个回合不仅要看单个输入的目标。界面表示未来事件，而规则规定被影响对象的重要性。开发者2019年的复盘明确将预告与单屏界面及电网失败条件连接起来。[3] 因此预告与状态结果的联系不仅是本文的解释，也出现在公开设计复盘中。按钮可能完全相同，值得选择它的理由却改变了。",
-"预告的清晰程度也改变了失误意味着什么。当前计划可见时，玩家能将不希望发生的结果与选择前已知的信息对照。这并不能证明每位玩家都正确理解显示内容，只说明设计至少在结算之前提供了部分相关信息。游戏由此给出程序结果正确与反馈易懂之间的具体区别。技术上正确的结果仍可能让未准确理解指示状态的玩家意外。",
-"这种阐释存在边界。预告并不意味着玩家知道所有未来局面和结果。官方说明中包含生成式挑战，一个回合的后果不能推广到全部情形。[1][2] 新手也可能尚未认识到被指示对象的重要性。设计可预测的规则不等于去除不确定性，也不免除教玩家如何解读规则的工作。",
-"课堂中的规则表可以用无害的原创代币谜题建立一个待结算事件、允许的行动、合法初始状态和结算结果。随后改变一个条件，检查结果是否一致且可解释。《陷阵之志》说明规格必须将规则、行动和反馈沿时间连接起来，而非将操控与它改变的状态分开描述。"
-]}
+  "2|关卡策划|5|0": {
+    "game": "Celeste",
+    "title": "Just Before the Fall: What Celeste’s Bridge Teaches",
+    "titleZh": "坠落之前：《蔚蓝》的桥梁究竟教会了什么",
+    "scope": "Maddy Makes Games (2018), base game's Prologue; scene-based reading from documented walkthrough and independent analysis.",
+    "sources": [
+      [
+        "Celeste, official Steam product page",
+        "https://store.steampowered.com/app/504230/Celeste/"
+      ],
+      [
+        "Celeste Wiki, Prologue (community walkthrough)",
+        "https://celestegame.fandom.com/wiki/Prologue"
+      ],
+      [
+        "Point'n Think, Celeste: The philosophy of game design, a study of the prologue",
+        "https://www.pointnthink.fr/en/celeste-philosophy/"
+      ],
+      [
+        "GDC, Level Design Workshop: Designing Celeste (further viewing)",
+        "https://www.youtube.com/watch?v=4RlpMhBKNr0"
+      ]
+    ],
+    "en": [
+      "Had the blue bird appeared at the very beginning of Celeste (Maddy Makes Games, 2018) to tell Madeline which button makes her dash, it would have taught the controls. Instead, the bird waits until a bridge crumbles beneath her. By that point the Prologue has already introduced movement, jumping and climbing; the dash becomes relevant to a problem that Madeline faces in the middle of the scene [2, 3]. There is a difference between telling a player how to do something and arranging a situation in which they understand why they ought to learn to do it.",
+      "Seen in isolation, the collapse is an alarming change to the geometry of a platforming level. A surface that supported the character no longer does so. Seen in the context of the earlier rooms, however, it has a quite specific teaching purpose. The player has been getting used to actions that allow Madeline to negotiate obstacles. The bridge interrupts that familiar relationship between movement and a reachable surface. What would ordinarily be a failure becomes the occasion to introduce her new capability.",
+      "The blue bird's prompt is important because the game does not leave this particular discovery entirely to chance. The walkthrough and independent discussion both describe the bird teaching the dash during the fall [2, 3]. The prompt is a short interruption in an unfolding event, rather than a lengthy sequence of instructions presented before the journey begins. Its vocabulary is connected immediately to what is visible on the screen: Madeline needs to move through the air and reach a ledge. The success of the prompted movement brings the two together.",
+      "It would be easy to misunderstand the achievement of this scene. Reaching the other side of the bridge shows that the player was able to perform the prompted move in that particular situation. It says very little about their ability to recognize an appropriate moment to dash, to judge distances on their own, or to combine the action with something yet to be learned. A later room in which the player has to select the move independently would answer a different question. The teaching encounter and the opportunity to verify what was learned should therefore not be confused.",
+      "Nor is the staged rescue likely to have exactly the same effect upon everyone. An experienced platformer player may already anticipate an aerial movement ability. A newcomer may find the combination of direction and button difficult. The available sources describe the scene, not the learning outcomes of those two groups.",
+      "What makes the bridge memorable is not simply the spectacle of its collapse. The tutorial arrives at a moment when a new action has a reason to exist. Celeste demonstrates how a level can give an instruction meaning through its physical arrangement, without assuming that the instruction itself constitutes mastery."
+    ],
+    "zh": [
+      "假如《蔚蓝》（Maddy Makes Games，2018）的蓝鸟一开始就出现，告诉麦德琳按什么键冲刺，它的确教会了玩家按键操作。但蓝鸟偏偏等到脚下桥梁坍塌时才给出提示。此前，序章已经让玩家接触移动、跳跃和攀爬；冲刺则是在一个正面临的具体问题中变得必要。[2][3] 告知玩家如何做一件事，与安排情境让他们理解为什么值得学会这件事，存在细微却重要的差别。",
+      "单独看桥梁坍塌，这是平台游戏中一次令人紧张的几何变化：原本支撑角色的表面不再可靠。联系先前房间来看，它还有非常明确的教学作用。玩家刚刚开始习惯帮助麦德琳跨越障碍的那些行动，桥梁打断了熟悉的移动与可达地面之间的关系。原本意味着失败的一刻，变成了引入新能力的契机。",
+      "蓝鸟的提示很重要，因为游戏并没有把这次发现完全交给偶然。攻略和独立分析均描述了蓝鸟在坠落时教授冲刺的过程。[2][3] 提示是正在发生的事件中的短暂停顿，而不是旅程开始前的一长串操作说明。提示与屏幕上可见的情况直接相连：麦德琳需要在空中移动，并到达坚实地面。成功完成提示动作，将两者联系起来。",
+      "这个场景的成就很容易被误解。抵达桥的另一侧，说明玩家可以在特定条件下完成提示给出的动作，却远不能说明他能否独立判断冲刺时机、估计距离，或者把动作与还未学过的机制组合。随后安排一个必须由玩家自主选择冲刺的房间，回答的将是另一个问题。教学情境与检验学会程度的机会，不应被当成一回事。",
+      "这场预设的救援也不太可能对每个人产生完全相同的效果。熟悉平台游戏的人也许早已预料到空中移动能力，新玩家则可能在按键与方向组合上遇到困难。现有来源描述的是场景的设计，并未提供这两类人的学习结果。",
+      "桥梁让人印象深刻的原因，不只是坍塌的场面，而在于教程出现时，新行动恰好有了存在的理由。《蔚蓝》展示了关卡怎样通过空间安排赋予指令以意义，同时也提醒我们，不要把接受了一项指令直接视为掌握了新技能。"
+    ]
+  },
+  "0|shared|1|2": {
+    "game": "Into the Breach",
+    "title": "A Future You Can See: Rules and Consequences in Into the Breach",
+    "titleZh": "看得见的未来：《陷阵之志》的规则与结果如何相连",
+    "scope": "Subset Games (2018), documented fictional grid-puzzle mechanics; official product information and design interpretation.",
+    "sources": [
+      [
+        "Subset Games, Into the Breach — official game overview",
+        "https://subsetgames.com/itb.html"
+      ],
+      [
+        "Subset Games, Into the Breach on Steam",
+        "https://store.steampowered.com/app/590380/Into_the_Breach/"
+      ],
+      [
+        "Subset Games, GDC 2019 Into the Breach Design Postmortem, slide 37 (design dependency diagram)",
+        "https://media.gdcvault.com/gdc2019/presentations/Into%20the%20Breach%20Postmortem%20Final.pdf#page=37"
+      ]
+    ],
+    "en": [
+      "An announced event in Into the Breach (Subset Games, 2018) has an unusual status. The player can see that something is supposed to happen, although it has not happened yet. The official description makes this feature of the turn-based grid game explicit; it also states that civilian buildings supply power [1]. These two facts are worth reading together. An interesting rule is not necessarily one that surprises the player, but one that gives a visible situation consequences the player has reason to understand.",
+      "There are several layers to the experience of reading the board. A player can identify a current arrangement of objects, see a future event indicated, and select a permitted command before that event is resolved. The displayed command, the condition under which the game accepts it and the outcome of the turn are three different things. A designer who writes only that a piece can be moved leaves out much of the puzzle. In particular, the player needs some way of interpreting what the changed arrangement will mean when the game advances.",
+      "The significance of the buildings makes this especially apparent. A grid square containing a power-providing structure has a significance that an empty square does not. The announced event and the rule giving the structure its value are both necessary to explain what is at stake in a turn. The developers' 2019 design postmortem traces a connection from advance telegraphing to the single-screen interface and the game's failure and completion conditions [3]. It is an illuminating piece of production evidence: a rule conceived on its own has consequences for how a situation is represented and for what constitutes the end of it.",
+      "I find this relationship more interesting than the claim that the game removes uncertainty. Even in an understandable arrangement, a player must recognize which information matters and decide how to interpret it. The next board may differ substantially from the current one, and the game describes its challenges as generated [1, 2]. Making part of the future visible has not made the entire future known. There is room for the player to be mistaken, sometimes because they have misunderstood the presentation rather than the rules themselves.",
+      "This also suggests a distinction when examining bad feedback. A result may be entirely consistent with the simulation and nevertheless be difficult for someone to anticipate from the screen. Establishing whether the rule was applied correctly would not, on its own, establish that the relevant information was communicated. Testing the two questions separately is particularly valuable in a design in which several objects acquire meaning from their relationships.",
+      "The coherence of Into the Breach comes partly from this attention to the interval between an announced event and its outcome. It illustrates why a game rule cannot adequately be recorded as a button in a control scheme. A meaningful specification describes the conditions and changes that give the command a reason to be used."
+    ],
+    "zh": [
+      "在《陷阵之志》（Subset Games，2018）中，一项已经预告的事件具有特殊地位。玩家知道某件事将要发生，但它此刻尚未发生。官方介绍明确说明了这款回合制网格游戏的预告机制，同时指出民用建筑提供电力。[1] 这两个事实值得放在一起看。好的规则不一定要出乎玩家意料，也可以通过让可见情境产生值得理解的后果，令玩家产生兴趣。",
+      "阅读棋盘的体验有几个层次。玩家能辨认当前对象布局，看到被提示的未来事件，并在其结算之前选择允许的指令。界面中的指令、游戏接受该指令的条件以及回合结束时的结果，其实是三件事。策划若只写某个棋子能够移动，就遗漏了谜题的大部分内容。玩家特别需要理解，布局改变后，随着游戏继续推进究竟意味着什么。",
+      "建筑的重要性使这个问题格外明显。一个包含供电建筑的格子，与空白格子的意义显然不同。预告事件与赋予建筑价值的规则，都不可缺少，否则无法解释一个回合涉及什么。开发者2019年的设计复盘，将提前预告与单屏界面、游戏失败及完成条件联系起来。[3] 这是一项颇有启发的研发证据：一条独立构思的规则，也会影响情境如何呈现，以及什么构成情境的结束。",
+      "这种联系比宣称游戏消除了不确定性更值得讨论。即使布局是能够理解的，玩家仍需要分辨重要信息并作出判断。下一个局面可能与当前局面明显不同，官方还介绍了生成式挑战。[1][2] 让未来的一部分可见，并没有让整个未来都变得已知。玩家仍然可能判断错误，其中有些错误来自对表征的误解，而非对规则的误解。",
+      "这也给分析不良反馈提供了一个区别。某个结果可能完全符合模拟规律，却难以从画面预料。确认规则执行无误，并不能证明相关信息得到了有效传达。在一款许多对象的意义来自相互关系的游戏中，将这两个问题分开测试尤其有价值。",
+      "《陷阵之志》的连贯性，部分来自它对于事件预告与结果之间这段时间的重视。它说明为什么不能将游戏规则简化为操作配置中的一个按钮。有意义的设计规格，需要说明使得这个指令值得被采用的那些条件与变化。"
+    ]
+  }
 });

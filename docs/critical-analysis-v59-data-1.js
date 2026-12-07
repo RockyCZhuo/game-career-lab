@@ -1,42 +1,75 @@
-/* V59: commissioned original critical game analyses. Each essay is an independent
- * close reading, not a record of an unperformed first-person playtest. */
+/* Original bilingual close readings, revised in V60; facts and references preserved. */
 const gcl59Analyses={
-"0|shared|1|0":{
-game:"Portal",title:"Learning to Want the Exit: How Portal Creates Motivation Before Explaining Its Rules",titleZh:"先让玩家想要抵达出口：《传送门》如何在解释规则之前建立动机",scope:"Valve (2007), Test Chambers 00–01; documentary close reading, not a recorded first-person playtest.",
-sources:[["Fernández-Vara (2024), Introduction to Game Analysis, 3rd ed., p. 204 (PDF p. 223)",""],["Prima Games, Portal Guide: Chambers 00–01","https://primagames.com/eguides/portal-eguide/walkthrough/test-chambers/chambers-00-01"],["Thonky, Test Chamber 00 and cube/button sequence","https://www.thonky.com/portal-walkthrough/test-chamber-00"]],
-en:[
-"In Portal (Valve, 2007), the first two test chambers do not merely explain a novel mechanic. They create a reason for the player to care how it works. Chell awakens as a test subject, and the immediate problem is to reach an exit. The game turns an initially straightforward motivation, leaving a room, into the desire to understand an unfamiliar spatial rule. This distinction matters to design: an experience goal is not an instruction to use a portal, but the condition under which discovering what a portal does becomes valuable.",
-"In Test Chamber 00, a portal connects the starting enclosure to the testing space. The walkthrough documents a weighted cube, a large floor button and a door leading toward the exit [2, 3]. The cube can remain on the button when Chell moves away. Here the player encounters two relationships: a portal changes which spaces are connected, while the button changes the accessibility of another space. The exit provides a reason to experiment with both. A tutorial that announced these relationships as definitions without the inaccessible exit would provide information, but not necessarily give the player a problem worth solving.",
-"Chamber 01 recombines the same objects. The fixed orange portal is paired with a blue portal that changes location, so access to the cube, button and exit becomes a problem of observing when a connection is available [1, 2]. The player must relate what is visible through the portal to a desired next action. The floor button remains understandable from the preceding chamber. Instead of increasing difficulty by adding an unrelated control, the sequence asks the player to revise an existing mental model: an opening may connect to a different place later.",
-"The fictional setting reinforces this structure. Chell is being tested, and the rooms organize the activity as a series of experiments [1]. The institutional voice and the physical boundaries tell the player that completing one task will permit the next. Progress is consequently both a spatial result and a narrative event. It is reasonable to interpret this alignment as a way of sustaining curiosity, because a successful action creates another question about the same underlying system. It would be an overstatement, however, to say that the narrative alone causes curiosity.",
-"There is a limitation to this approach. A player who has mastered the series may already know how to interpret the cube and changing connection; the early rooms then provide confirmation rather than discovery. Conversely, a player unfamiliar with first person controls may struggle to execute an action whose rule they understand. Neither possibility contradicts the documented sequence, but both prevent a universal claim about motivation. A classroom test could separate the time spent understanding the puzzle from the time spent performing the required input, using neutral observations rather than assuming hesitation means confusion.",
-"The central achievement of these chambers is the relationship between goal, action and evolving understanding. They show why a design brief should describe what the player has reason to investigate, not simply list features or emotions. A useful prototype of an experience goal must therefore contain a recognizable problem, an affordance, feedback, and a subsequent opportunity to apply what was discovered. Without that relation, even an unusual mechanic risks remaining an impressive demonstration rather than a motivating experience."
-],
-zh:[
-"《传送门》（Valve，2007）的前两个测试房不只是介绍一种新机制，更让玩家有理由去理解它。切尔以实验对象的身份醒来，当下最直接的问题是抵达出口。游戏把离开房间这一简单动机转化为理解陌生空间规则的愿望。对策划而言，体验目标不是要求玩家使用传送门，而是建立一种情境，使发现传送门的功能本身具有价值。",
-"在测试房00中，传送门将起始封闭空间与测试区域连接。攻略明确记录了配重方块、地面大型按钮以及通向出口的门。[2][3] 当切尔离开按钮后，方块仍可压住它。玩家在这里接触两种关系：传送门改变空间的连接方式，按钮改变另一处空间是否可进入。出口为两项实验提供了原因。若教学直接宣告这两条定义，却没有一个暂时不可抵达的出口，玩家可能获得知识，但未必觉得有必要解决问题。",
-"测试房01将同样的对象重新组合。固定的橙色传送门与不断改变位置的蓝色传送门配对，因此方块、按钮和出口的可达性取决于连接何时出现。[1][2] 玩家必须把传送门内所见景象与下一步打算采取的行动联系起来。此前学习的地面按钮仍然成立。设计没有通过加入毫不相干的操作提高难度，而是要求玩家修订已有的心智模型：同一个入口随后可能连到另一个地点。",
-"虚构世界进一步加强了这种结构。切尔正在接受测试，房间把行动组织成连续实验。[1] 制度化的声音与物理边界共同说明，完成当前任务才能进入下一项。进展既是空间结果，也是叙事事件。因此可以合理解释：成功操作引出对同一系统的新问题，有助于维持好奇心。但不能夸大为叙事单独导致了所有好奇体验。",
-"这种设计亦有局限。已经熟悉系列的玩家可能早就理解方块与变化连接，此时前期房间提供的是确认而非发现；不熟悉第一人称控制的玩家则可能理解规则却难以完成操作。这两种情况都不否定已经记录的设计顺序，却阻止我们把动机结论推广至所有玩家。课堂测试可以区分理解谜题所耗时间与完成输入所耗时间，用中立观察代替将所有停顿理解为困惑。",
-"这些测试房最重要的成就在于目标、行动与理解逐步变化的关系。它提示策划简报应描述玩家为何要探究，而非只列功能和情绪词。有效的体验目标原型需要包含可辨认的问题、可操作机会、明确反馈以及进一步应用发现的情境。缺少这种关系，即便机制独特，也可能只是令人印象深刻的技术演示，而未形成持续动机。"
-]},
-"0|shared|1|1":{
-game:"Subnautica",title:"From Swimming to Exploring: What Counts as a Gameplay Verb in Subnautica?",titleZh:"从游泳到探索：《深海迷航》中的玩法动词究竟是什么？",scope:"Unknown Worlds Entertainment (2018), original Subnautica's early survival/exploration loop; official product description.",
-sources:[["Unknown Worlds, Subnautica (original game), official Steam description","https://store.steampowered.com/app/264710/Subnautica/"],["GDC, The Design of Subnautica (developer talk; further viewing)","https://www.youtube.com/watch?v=7R-x9NSBS2Y"],["Subnautica Wiki, High Capacity O₂ Tank (original game; community item documentation)","https://subnautica.fandom.com/wiki/High_Capacity_O%E2%82%82_Tank_%28Subnautica%29"]],
-en:[
-"Subnautica (Unknown Worlds Entertainment, 2018) is often described as a game about exploration, but exploration is not a sufficiently precise verb for a designer trying to model its rules. The original game's developer description specifies swimming through underwater environments while managing oxygen, gathering materials, constructing equipment and developing habitats [1]. The important design achievement is that several small actions collectively make exploration meaningful. Distinguishing those actions from the overall activity explains why the loop can generate new goals without requiring a separate quest for every discovery.",
-"Consider the relationship between movement and oxygen. Traversing the underwater environment changes the player's position while spending an opportunity to remain beneath the surface. Oxygen is a constrained condition, not an action. A deeper or more distant destination therefore changes the significance of the same movement input: reaching it uses time also needed for returning to a place where oxygen can be replenished. The player's goal might be approaching an unfamiliar area, while the verbs that make the goal possible are moving, looking, collecting, and returning. Naming discovery itself as an input would hide those dependencies.",
-"Collecting and crafting then extend the relationship. The developer describes the acquisition of ocean resources and their conversion into equipment, habitat components and vehicles, enabling access to more distant environments containing rarer materials [1]. A concrete case is the High Capacity O₂ Tank: it is made from the preceding tank and materials at the Fabricator, and its increased oxygen capacity is available when equipped [3]. Gathering changes inventory; crafting changes available equipment; equipping changes a capacity. These are separable state changes, even when the player experiences them as one continuous expedition. In a mechanics matrix, each needs its own input, relevant precondition, state result and observable feedback. A piece of equipment is an object involved in the actions, not a verb.",
-"A particularly important connection is the base. The official description identifies habitats as places to store materials, keep vehicles and restore oxygen [1]. This turns returning from an interruption into a productive part of the loop. An expedition produces resources that can support the next expedition, and the location of a habitat can alter the relationship between travel and safety. Without that return structure, collecting and swimming would remain possible activities but would have a weaker shared purpose. The environment gives the actions opportunities; resource rules give those opportunities consequences.",
-"One should not infer from these mechanics that every player seeks deeper locations, or that a single dominant loop explains every moment of the game. Some players may primarily enjoy building and arranging a habitat; others may spend time observing the world. The official description also includes a mystery that may orient exploration [1]. These motives operate at a different scale from the immediate verbs. A useful analysis should acknowledge them without confusing the broad activity, a player's personal intention and the particular input that alters the simulation.",
-"For the lesson, the practical implication is to start with documented actions rather than inventing a list of impressive design terms. In a small original underwater themed prototype, a student could define movement, collection, construction and return, then remove one of their consequences and observe whether the shared goal remains. Subnautica demonstrates how the same modest set of verbs can acquire changing meanings when space, resource limits and progression interact."
-],
-zh:[
-"《深海迷航》（Unknown Worlds Entertainment，2018）常被称为探索游戏，但对于要建立规则模型的策划来说，“探索”不是足够准确的动词。原版游戏官方说明列出水下移动、氧气管理、采集材料、制作装备和建造栖息地。[1] 它重要的设计成就在于多个微观行动共同使探索有意义。区分这些行动与整体活动，就能解释为什么循环无需为每次发现单独配置任务，也能产生新目标。",
-"考察移动和氧气的关系。穿行水下改变玩家位置，同时消耗能够继续停留水下的机会。氧气是受限条件，不是行动。更深、更远的目的地因此改变相同移动输入的意义：抵达它消耗的时间，也是返回补充氧气所需要的时间。玩家的目标可能是接近陌生区域，真正使目标成立的动词却是移动、观察、采集与返回。把“发现”本身当成输入，会掩盖这些依赖关系。",
-"采集和制作进一步扩展了这种关联。开发者说明玩家获得海洋资源，把它们转化为装备、栖息地部件及载具，从而能够访问包含稀有材料的远方区域。[1] 例如高容量氧气瓶在制造器中使用原有氧气瓶和材料制作，装备之后才带来更大的氧气容量。[3] 采集改变库存，制作改变可用装备，装备则改变容量。即使玩家将它们感受为连续探险，这些仍是可以分别识别的状态变化。在机制矩阵中，分别记录输入、前置条件、状态结果与可观察反馈。装备是参与行动的对象，不是动词。",
-"基地是其中尤其重要的连接点。官方说明将栖息地描述为储存材料、停放载具与恢复氧气的地点。[1] 因此返回不再只是中断，而是循环的生产性环节。一次探险获得的资源可以支持下一次探险；基地位置也会改变旅行与安全的关系。缺少返回结构，采集与游泳仍能成立，却会失去部分共同目的。环境为行动提供机会，资源规则赋予机会以结果。",
-"不能由上述机制推断每个玩家都以探索更深处为目标，也不能用一个主循环解释游戏的全部内容。一些玩家可能主要享受建造与布置基地，另一些人更关注观察海洋世界。官方说明还介绍了可能引导探索的谜团。[1] 这些动机与即时动词处于不同尺度。分析应承认它们存在，而不混淆广义活动、个人意图与实际改变模拟状态的输入。",
-"对本课来说，实践要从有证据的操作入手，不是先发明一串华丽的设计术语。学生可以在原创水下主题小原型中定义移动、采集、制作和返回，然后移除其中一个结果，观察共同目标是否仍成立。《深海迷航》说明，同一组朴素动词可以在空间、资源限制和成长的相互作用中获得变化的意义。"
-]}
+  "0|shared|1|0": {
+    "game": "Portal",
+    "title": "A Door Worth Opening: Curiosity in Portal's First Two Chambers",
+    "titleZh": "一扇值得打开的门：《传送门》开场如何唤起好奇心",
+    "scope": "Valve (2007), Test Chambers 00–01; documentary close reading, not a recorded first-person playtest.",
+    "sources": [
+      [
+        "Fernández-Vara (2024), Introduction to Game Analysis, 3rd ed., p. 204 (PDF p. 223)",
+        ""
+      ],
+      [
+        "Prima Games, Portal Guide: Chambers 00–01",
+        "https://primagames.com/eguides/portal-eguide/walkthrough/test-chambers/chambers-00-01"
+      ],
+      [
+        "Thonky, Test Chamber 00 and cube/button sequence",
+        "https://www.thonky.com/portal-walkthrough/test-chamber-00"
+      ]
+    ],
+    "en": [
+      "Chell has a modest ambition at the beginning of Portal (Valve, 2007): she wants to get out of a room. In Test Chamber 00, a portal takes her out of the enclosure in which she begins the experiment. Further along, a locked exit and an oversized floor button give her a rather different problem: how can she reach the door while keeping the button depressed? A weighted cube supplies the answer [2, 3]. The ingenuity of the opening lies in the fact that the player has a reason to investigate each new object long before mastering the portal gun.",
+      "The cube is a particularly economical piece of instruction. Chell can stand on the button, but she still needs to leave it. An object that seemed like a piece of laboratory equipment now has a purpose. Leaving the cube behind demonstrates that the rule applies to something other than the protagonist. The door remains accessible while Chell proceeds, giving the experiment a clear, visible consequence. No lengthy account of the game's physical rules would be quite as persuasive as watching a useful passage become accessible because of an object the player has moved.",
+      "Test Chamber 01 exploits this newly acquired knowledge. The orange portal stays put, while its blue counterpart appears in different locations. Chell must retrieve the familiar cube and put it on the familiar button, but the route between them is no longer fixed [1, 2]. Much of the puzzle consists of waiting, looking through the opening and recognizing the right destination. Portal has taken a task of carrying an object across a room and made it an exercise in thinking about connections. Knowing how a button works is still useful; it simply does not settle the new question of how to get there.",
+      "There is a nice coincidence between the story and the structure of these rooms. Chell is a test subject, and the player, too, is figuring out what will happen when something is tried. An elevator promises another experiment after the current one is solved. The deliberately restricted spaces suit this premise remarkably well: rather than presenting a whole laboratory full of unexplained equipment, they allow small discoveries to acquire significance.",
+      "Of course, these chambers are likely to mean different things to different people. Someone familiar with Portal may see the moving blue opening as an obvious exercise and spend little time considering it. Someone struggling with first-person controls might understand the cube puzzle but still take a long time to finish. Completion time alone would make these very different experiences hard to distinguish. The less familiar player's curiosity depends in part on being able to act upon what they have learned.",
+      "The remarkable thing about the beginning of Portal is how little it needs to promise beyond the next door. The player's desire to leave supplies a motive; the changing chamber supplies a reason to learn. By the time the second experiment is over, the rules have acquired a significance that a list of controls could never give them."
+    ],
+    "zh": [
+      "《传送门》（Valve，2007）开场时，切尔的愿望并不复杂：她只想离开房间。在测试房00里，传送门先让她离开实验舱。再往前走，锁住的出口和巨大的地面按钮提出了另一个问题：怎样才能在松开按钮之后仍然通过那扇门？答案是一块配重方块。[2][3] 这段开场的巧妙之处在于，玩家尚未掌握传送门枪，就已经有了研究这些陌生物件的理由。",
+      "方块本身就是一项极为简练的教学。切尔可以站在按钮上，却不可能一直站在那里。原本看似普通的实验室设备突然有了用途：把方块留在按钮上，证明这条规则同样适用于玩家以外的物体。切尔走开之后，门依然可以通过。与其长篇解释游戏世界的规则，不如让玩家亲眼看到自己移动的物体打开了一条有用的通路。",
+      "测试房01随即利用了这项刚学会的知识。橙色传送门留在原处，与之配对的蓝色传送门却不断出现在不同地点。切尔仍然要取得熟悉的方块，将它放上熟悉的按钮，只是二者之间的路线不再固定。[1][2] 解谜过程很大程度上在于等待、透过门观察、辨认合适的目的地。游戏把搬运物体这件小事变成了理解空间连接的练习。知道按钮的用途依然有帮助，却解决不了怎样抵达按钮的新问题。",
+      "这里的故事与房间结构恰好相互吻合。切尔是实验对象，玩家也在通过尝试摸索系统的规律。完成一项实验，电梯便将她送往下一项。刻意限制的空间很适合这样的叙事：设计没有一开始就抛出满屋陌生设备，而是让每一次小小的发现都有分量。",
+      "当然，两个房间对不同玩家的意义不尽相同。熟悉《传送门》的人可能立刻明白蓝色开口的用意，并不需要仔细琢磨。另一些玩家即使理解方块谜题，也可能因为不熟悉第一人称操作而迟迟无法完成。只用通关耗时衡量学习效果，便很难区分这两类体验。新手能否保持好奇心，部分取决于他能否顺利实践刚学到的知识。",
+      "《传送门》的开头几乎不需要许诺任何宏大的目标，下一扇门就已经足够。离开房间的愿望提供动机，不断变化的实验空间提供学习理由。结束第二项实验时，那些规则已获得实际意义，而这恰恰是一张按键表无法带给玩家的东西。"
+    ]
+  },
+  "0|shared|1|1": {
+    "game": "Subnautica",
+    "title": "What Does the Diver Actually Do? The Verbs Behind Subnautica's Exploration",
+    "titleZh": "潜水员究竟在做什么？《深海迷航》探索体验背后的玩法动词",
+    "scope": "Unknown Worlds Entertainment (2018), original Subnautica's early survival/exploration loop; official product description.",
+    "sources": [
+      [
+        "Unknown Worlds, Subnautica (original game), official Steam description",
+        "https://store.steampowered.com/app/264710/Subnautica/"
+      ],
+      [
+        "GDC, The Design of Subnautica (developer talk; further viewing)",
+        "https://www.youtube.com/watch?v=7R-x9NSBS2Y"
+      ],
+      [
+        "Subnautica Wiki, High Capacity O₂ Tank (original game; community item documentation)",
+        "https://subnautica.fandom.com/wiki/High_Capacity_O%E2%82%82_Tank_%28Subnautica%29"
+      ]
+    ],
+    "en": [
+      "Making a better oxygen tank in Subnautica (Unknown Worlds Entertainment, 2018) changes the meaning of an ordinary swim. A place that previously seemed too distant might become worth visiting. The route itself has not necessarily changed; the diver's circumstances have. This is one reason I find the description of Subnautica as an exploration game insufficient for analysing its design. Exploration names an experience, whereas swimming, collecting, fabricating and equipping equipment are the actions by which the player brings that experience about. The distinction is especially revealing in the case of the High Capacity O₂ Tank.",
+      "In the original game, the official description places oxygen management alongside travel through underwater environments [1]. Swimming takes the character somewhere, but every trip also has a duration. A return to breathable surroundings therefore matters as much as reaching the intended destination. The relationship gives an ordinary directional input a purpose. Looking closer at a distant object, stopping to collect a material or going back can all become meaningful choices because the time available under water is limited. The oxygen supply is a rule and a changing quantity, not another action the player performs.",
+      "Consider the tank upgrade itself. According to the community's item documentation, the High Capacity O₂ Tank is fabricated using an earlier tank and materials, and the greater oxygen capacity is obtained when the finished equipment is equipped [3]. There are at least three events worth distinguishing here. Acquiring the ingredients changes the player's inventory. Fabrication produces an item. Equipping that item changes a property of the character. The fact that these events follow one another gives a designer a way to describe the system precisely, without using the broad word upgrade to cover every change.",
+      "This modest sequence helps explain the ambition of the larger game. The developer describes materials collected in the ocean becoming equipment and habitats, with further exploration bringing access to different resources [1]. Habitats also offer places to store possessions and replenish oxygen. Returning with the materials for an improvement is consequently not the end of the adventure; it can make the next departure more enticing. The same few actions keep acquiring new purposes as the player's capabilities and surroundings change.",
+      "Yet exploration is not reducible to this economic cycle. The official description also points to mysteries of the alien setting [1]. Someone may linger over an unfamiliar part of the ocean without particular interest in producing equipment; someone else may derive greater satisfaction from arranging a habitat. The verbs are still useful to an analyst, but the player's reason for using them cannot be inferred entirely from the quantities in an inventory.",
+      "A particularly useful quality of Subnautica is the way it gives familiar actions changing significance. A swim may be a trip home, a search for materials or an excursion into unfamiliar territory. What differs is the context and the consequence, not necessarily the command. The game's exploration emerges from these relationships, rather than being a single impressive action called explore."
+    ],
+    "zh": [
+      "在《深海迷航》（Unknown Worlds Entertainment，2018）里，制作一个性能更好的氧气瓶，就可能改变平常一次游泳的意义。先前觉得太远的地方，现在或许值得一去。路线并没有改变，改变的是潜水员自身的条件。因此，只把本作称为探索游戏，并不足以说明其设计。探索是体验；游泳、采集、制造、穿戴装备，才是玩家用来实现这种体验的具体行动。高容量氧气瓶尤其能说明两者的区别。",
+      "原版游戏的官方介绍将氧气管理与水下旅行放在一起。[1] 游泳改变角色的位置，而每一趟旅行也要花费时间。返回可以呼吸的地方，与抵达目的地同样重要。正是这种关系，让普通的方向输入有了目的。是否靠近某个物体仔细观察，是否停下来采集材料，是否开始返程，都会因为能够留在水下的时间有限而成为有意义的决定。氧气供应是规则和不断变化的量，并不是玩家执行的另一种操作。",
+      "再看氧气瓶升级本身。根据社区物品资料，高容量氧气瓶需要在制造器中使用此前的氧气瓶及其他材料制作，成品装备之后才会提供更大的氧气容量。[3] 这里至少有三件事需要分别记录：取得原料改变库存，制造操作产生装备，穿戴装备则改变角色属性。它们虽然接续发生，策划却不能简单地用“升级”一个词代替所有变化。",
+      "这样一个小小的过程，有助于理解游戏更大的设计意图。开发者介绍了怎样将海洋中的材料转化成设备和栖息地，又怎样在进一步的探索中接触其他资源。[1] 栖息地同时承担存放物品与恢复氧气的功能。带着改进装备所需的材料回来，不是冒险的终点，反而使下一次出发更加值得期待。随着角色能力和环境改变，有限的几项行动不断获得新的目的。",
+      "不过，探索并不能完全归结为这套经济循环。官方介绍还提及异星环境中的一系列谜团。[1] 有人可能愿意在陌生海域停留很久，并不急于制作装备；另一些人则更享受布置栖息地。对分析者而言，动词仍有价值，但不能只根据库存中的数字，推断玩家使用这些动词的全部原因。",
+      "《深海迷航》很值得借鉴的一点，是它让熟悉行动的意义不断发生变化。一次游泳可能意味着返家、寻找材料，也可能意味着前往陌生地域。发生变化的是情境与后果，而不一定是指令。探索体验由这些关系产生，而非某个名叫“探索”的独立操作。"
+    ]
+  }
 };
