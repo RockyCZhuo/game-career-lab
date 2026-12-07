@@ -1,0 +1,52 @@
+{
+  "version": "V42",
+  "date": "2026-12-07",
+  "scope": "课程中心重构与学习记录",
+  "lessonCount": 1112,
+  "renderErrors": 0,
+  "meanKnowledgePaneCharacters": 481.1753597122302,
+  "formulaLessons": 248,
+  "templateLessons": 447,
+  "flowLessons": 309,
+  "browser": [
+    {
+      "name": "knowledge",
+      "w": 1440,
+      "scroll": 1425
+    },
+    {
+      "name": "exercise",
+      "w": 1440,
+      "scroll": 1425
+    },
+    {
+      "name": "assignment",
+      "w": 1440,
+      "scroll": 1425
+    },
+    {
+      "name": "mobile",
+      "w": 390,
+      "scroll": 390
+    },
+    {
+      "name": "references",
+      "w": 390,
+      "scroll": 390
+    }
+  ],
+  "features": [
+    "四标签课时",
+    "课时精确教学笔记、角色限制主题匹配",
+    "课时收藏及笔记、续学、课时检索与分页",
+    "本地学习记录导出与导入",
+    "实践自检与证据记载",
+    "岗位学习地图与项目阶段",
+    "CRA按学习证据推荐课时"
+  ],
+  "limits": [
+    "浏览器本地自检不是教师正式评分",
+    "不上传作品文件，无账号及云同步",
+    "全课时程序生成审查不等同于人工逐句校阅"
+  ]
+}
