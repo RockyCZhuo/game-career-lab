@@ -87,12 +87,12 @@ function v38OpenFrame(panel,route){
  const frame=document.createElement('iframe');frame.className='v38-activity-frame';frame.title=label;frame.allow='fullscreen';frame.setAttribute('allowfullscreen','');frame.src=v38FrameURL(route);host.replaceChildren(frame);
 }
 function v38EmbedLessons(root){
- for(const lesson of root.querySelectorAll('details.lesson')){
+ for(const lesson of root.querySelectorAll('details.lesson,.v40-lesson')){
   let as=[...lesson.querySelectorAll('a[href^="#"]')],routes=v38Prioritize(as.map(x=>x.getAttribute('href')).filter(v38ActivityRoute));
   if(!routes.length)continue;
   const panel=document.createElement('section');panel.className='v38-activity-panel';panel.innerHTML='<div class="v38-activity-heading"><span>● 互动学习</span><h4>本课互动教材</h4></div><div class="v38-activity-tabs" role="tablist">'+routes.map(h=>'<button type="button" role="tab" aria-selected="false" data-v38-activity="'+esc(h)+'">'+esc(v38ActivityLabel(h))+'</button>').join('')+'</div><div class="v38-activity-host"><p>选择上方练习，直接在当前课时内操作。</p></div>';
   const old=[...lesson.querySelectorAll('.cc-inline,.sl-inline,.gf-course-entry,.gd-course-entry')],heading=[...lesson.querySelectorAll('h4')].find(h=>h.textContent.trim()==='课堂构成');
-  if(heading)heading.before(panel);else lesson.appendChild(panel);
+  const slot=lesson.querySelector('.v40-interactivity-destination');if(slot)slot.appendChild(panel);else if(heading)heading.before(panel);else lesson.appendChild(panel);
   old.forEach(x=>x.remove());
   // Inline related-activity links remaining in reading or video sections open the same embedded activity.
   for(const a of as){if(!a.isConnected)continue;let h=a.getAttribute('href');if(v38ActivityRoute(h)){a.removeAttribute('target');a.addEventListener('click',e=>{e.preventDefault();const chosen=routes.includes(h)?h:routes.find(r=>r.startsWith(h+'/'))||routes.find(r=>r.startsWith('#labs/lab-033/'))||routes[0];v38OpenFrame(panel,chosen);panel.scrollIntoView({block:'start'})})}else if(/^#(?:classroom|realtime|courses\/activities)(?:$|\/)/.test(h)){a.remove()}}

@@ -1,0 +1,43 @@
+{
+  "version": "V40",
+  "date": "2026-12-07",
+  "scope": "公共基础课、专业方向基础、28岗位专项Studio的单课时讲义与产出工具；既有就业实战项目和求职模拟题保留。",
+  "audit": {
+    "lessons": 1112,
+    "sourceShortQuotes": 647,
+    "templates": 447,
+    "flowEditors": 309,
+    "formulaLessons": 280,
+    "topicVariants": 36,
+    "activityRoutes": 3033
+  },
+  "courseDesign": [
+    "课时说明：原有逐课时案例、知识讲义、重要性、上下游与已收录岗位JD参照、书籍及行业原文导读。",
+    "重点概念：整合课题、工具、操作和交付关联术语；关系示意、适用公式、可变输入与计算器。",
+    "课堂构成：案例、具体软件、操作步骤、每课执行安排、互动说明、实作和验证。",
+    "实践产出：提交要求、验收、针对文本/表格产出的可编辑Word或Excel模板、针对关系/流程产出的可编辑节点与箭头、Draw.io和SVG导出。",
+    "按目录只渲染当前选中课时；阅读状态由学生标记，浏览器本地保存。"
+  ],
+  "bookPolicy": "书籍原文只采用已核对的短摘录并注明章节或页码；无适合原文短引时保留基于相关章节和已调研文章的教学转述及来源。未公开转载整本或长篇商业书材料。",
+  "sources": [
+    "Tracy Fullerton, Game Design Workshop 5th ed.",
+    "Richard Lemarchand《妙趣横生的游戏制作之旅》",
+    "Dan Irish, The Game Producers Handbook",
+    "Michael Dawson, Beginning C++ Through Game Programming",
+    "Sanjay Madhav, Game Programming Algorithms and Techniques",
+    "Greg Penninck、Stuart Butler, Mastering Technical Art in Unreal Engine",
+    "袁兆阳《游戏数值百宝书》",
+    "李宇《游戏设计的底层逻辑》",
+    "大野功二《游戏设计的236个技巧》",
+    "李世钦《游戏UI设计原则与实例指导手册》",
+    "黎湘艳、叶洋《游戏数据分析实战》",
+    "https://www.gameres.com/904506.html",
+    "https://book.leveldesignbook.com/process/blockout",
+    "https://www.gameres.com/899728.html"
+  ],
+  "verification": [
+    "1112条课程逐项渲染，检查四章节、来源、术语和对应互动说明。",
+    "浏览器实际验证单课渲染、阅读标记、真实游戏嵌入、GDD、动态公式及可编辑图/文档下载、手机布局。",
+    "生成DOCX、XLSX和Draw.io XML；Word与Excel实际打开测试文档，Word导出预览检查；流程图文件XML解析成功。"
+  ]
+}
