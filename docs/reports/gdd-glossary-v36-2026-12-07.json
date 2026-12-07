@@ -1,0 +1,61 @@
+{
+  "version": "V36",
+  "date": "2026-12-07",
+  "purpose": "GDD课堂增加可编辑Word实时文档预览和下载；按实际研发岗位、协作交接和验收规范扩充全站词典。",
+  "word": {
+    "format": "真实Office Open XML (.docx)，浏览器本地生成；无第三方上传",
+    "modes": [
+      "One Page GDD",
+      "Full GDD",
+      "Feature Spec",
+      "全部GDD与评审证据包",
+      "空白模板"
+    ],
+    "preview": "A4版式示意，实时同步草稿，实际分页由Word决定；一页GDD采用紧凑版式；内容长时可自然分页。",
+    "test": "Word实际打开样本并完成PDF导出，紧凑一页及空白模板均1页；完整GDD及功能详细设计3页，评审证据包6页（课堂测试数据）。字段包含中英文标签、非ASCII文字、换行和XML保留字符。"
+  },
+  "glossary": {
+    "prior": 594,
+    "new": 137,
+    "total": 731,
+    "categories": {
+      "策划与玩法": 20,
+      "程序与架构": 26,
+      "美术与资产": 21,
+      "项目管理": 16,
+      "跨岗对接": 15,
+      "研发工作流": 21,
+      "规范与标准": 18
+    },
+    "lessonTitlesIndexed": 1688,
+    "method": "对照原有词条，按中文规范名称去重；新词含中英、别名、定义、具体开发实例、书籍章节或可点击官方资料。重分类部分旧词；保留原有全站搜索与40条分页。",
+    "standards": "区分开放标准、引擎建议及项目内部约定，示例参数不冒充强制标准。"
+  },
+  "reviewedBooks": [
+    "Game Design Workshop 5th ed.：形式/戏剧元素、原型与试玩、设计沟通",
+    "《妙趣横生的游戏制作之旅》：原型、宏观设计、全面制作与阶段评审",
+    "The Game Producers Handbook：排期、风险和里程碑验收",
+    "Game Programming Algorithms and Techniques：游戏循环、数学、AI与网络",
+    "Beginning C++ Through Game Programming：类、引用、指针和对象",
+    "《游戏设计的底层逻辑》：系统化玩法设计",
+    "《游戏设计的236个技巧》：动作、镜头、空间定向",
+    "《游戏编剧与设计指南》：叙事、角色、电影语言",
+    "《游戏造梦师游戏场景开发与设计》：场景与资产"
+  ],
+  "onlineSources": [
+    "https://www.gameres.com/904506.html",
+    "https://book.leveldesignbook.com/process/blockout",
+    "https://book.leveldesignbook.com/process/blockout/metrics",
+    "https://book.leveldesignbook.com/process/env-art",
+    "https://scrumguides.org/scrum-guide.html",
+    "https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell",
+    "https://dev.epicgames.com/documentation/unreal-engine/fbx-import-options-reference-in-unreal-engine",
+    "https://dev.epicgames.com/documentation/unreal-engine/animation-notifies-in-unreal-engine",
+    "https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/importing_3d_scenes/import_configuration.html",
+    "https://docs.unity.com/en-us/unity-production-pipeline/overview",
+    "https://www.khronos.org/gltf/",
+    "https://learn.microsoft.com/en-us/xbox/accessibility/guidelines",
+    "https://www.youtube.com/watch?v=yorTG9at90g"
+  ],
+  "status": "本地OpenXML、Word实际打开/导出、词典索引以及Chrome桌面/移动端浏览器验证通过。包含实际下载、草稿持久化、测试结果和评审同步、七类搜索及每页40条分页。"
+}
