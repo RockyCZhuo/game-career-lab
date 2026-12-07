@@ -1,0 +1,512 @@
+{
+  "version": "V57",
+  "date": "2026-12-08",
+  "title": "课堂展开讲义与学生阅读复查",
+  "reviewMethod": [
+    "核对1,100个不重复课时的讲义位置、来源、相邻课链接与成果",
+    "选取不同岗位及最短讲义，修正来源领域错配、样本量歧义、上下文跳跃和缺少具体判据",
+    "来自本地书籍的短引逐项在已提取正文中核对；网络引用链接到原作者文档或文章；引用与中文教研说明分开"
+  ],
+  "uniqueLessons": 1100,
+  "errors": [],
+  "sourceCoverage": {
+    "book+web": 99,
+    "book": 528,
+    "web": 429,
+    "web+book": 44
+  },
+  "actualSources": 68,
+  "corpus": {
+    "bookExcerpts": 33,
+    "webExcerpts": 38,
+    "bookMismatch": 0
+  },
+  "lessonSpecificRevisions": 23,
+  "sources": [
+    {
+      "id": "Fullerton-38-0",
+      "kind": "book",
+      "title": "Game Design Workshop（Tracy Fullerton）",
+      "locator": "PDF 文件第 38 页",
+      "uses": 52
+    },
+    {
+      "id": "Fullerton-53-1",
+      "kind": "book",
+      "title": "Game Design Workshop（Tracy Fullerton）",
+      "locator": "PDF 文件第 53 页",
+      "uses": 11
+    },
+    {
+      "id": "Fullerton-36-2",
+      "kind": "book",
+      "title": "Game Design Workshop（Tracy Fullerton）",
+      "locator": "PDF 文件第 36 页",
+      "uses": 10
+    },
+    {
+      "id": "Beardwood-92-3",
+      "kind": "book",
+      "title": "Fundamental Level Design and Analysis A to B",
+      "locator": "PDF 文件第 92 页",
+      "uses": 42
+    },
+    {
+      "id": "Beardwood-126-4",
+      "kind": "book",
+      "title": "Fundamental Level Design and Analysis A to B",
+      "locator": "PDF 文件第 126 页",
+      "uses": 13
+    },
+    {
+      "id": "Beardwood-28-5",
+      "kind": "book",
+      "title": "Fundamental Level Design and Analysis A to B",
+      "locator": "PDF 文件第 28 页",
+      "uses": 17
+    },
+    {
+      "id": "salmond-21-6",
+      "kind": "book",
+      "title": "Video Game Level Design（Michael Salmond）",
+      "locator": "PDF 文件第 21 页",
+      "uses": 13
+    },
+    {
+      "id": "salmond-28-7",
+      "kind": "book",
+      "title": "Video Game Level Design（Michael Salmond）",
+      "locator": "PDF 文件第 28 页",
+      "uses": 12
+    },
+    {
+      "id": "Lemarchand-22-8",
+      "kind": "book",
+      "title": "《妙趣横生的游戏制作之旅》",
+      "locator": "EPUB 正文段 22 · chapter9_0002.xhtml",
+      "uses": 16
+    },
+    {
+      "id": "Irish-48-9",
+      "kind": "book",
+      "title": "The Game Producer’s Handbook",
+      "locator": "PDF 文件第 48 页",
+      "uses": 9
+    },
+    {
+      "id": "Irish-23-10",
+      "kind": "book",
+      "title": "The Game Producer’s Handbook",
+      "locator": "PDF 文件第 23 页",
+      "uses": 23
+    },
+    {
+      "id": "Dawson-266-11",
+      "kind": "book",
+      "title": "Beginning C++ Through Game Programming",
+      "locator": "PDF 文件第 266 页",
+      "uses": 51
+    },
+    {
+      "id": "Madhav-214-12",
+      "kind": "book",
+      "title": "Game Programming Algorithms and Techniques",
+      "locator": "PDF 文件第 214 页",
+      "uses": 38
+    },
+    {
+      "id": "Penninck-33-13",
+      "kind": "book",
+      "title": "Mastering Technical Art in Unreal Engine: Materials and VFX",
+      "locator": "PDF 文件第 33 页",
+      "uses": 53
+    },
+    {
+      "id": "Penninck-35-14",
+      "kind": "book",
+      "title": "Mastering Technical Art in Unreal Engine: Materials and VFX",
+      "locator": "PDF 文件第 35 页",
+      "uses": 21
+    },
+    {
+      "id": "Balance-64-15",
+      "kind": "book",
+      "title": "《平衡掌控者：游戏数值经济设计》",
+      "locator": "PDF 文件第 64 页",
+      "uses": 15
+    },
+    {
+      "id": "Balance-64-16",
+      "kind": "book",
+      "title": "《平衡掌控者：游戏数值经济设计》",
+      "locator": "PDF 文件第 64 页",
+      "uses": 4
+    },
+    {
+      "id": "Numerical-24-17",
+      "kind": "book",
+      "title": "《游戏数值百宝书》",
+      "locator": "PDF 文件第 24 页",
+      "uses": 12
+    },
+    {
+      "id": "experience-26-18",
+      "kind": "book",
+      "title": "《体验引擎：游戏设计全景探秘》",
+      "locator": "PDF 文件第 26 页",
+      "uses": 25
+    },
+    {
+      "id": "experience-30-19",
+      "kind": "book",
+      "title": "《体验引擎：游戏设计全景探秘》",
+      "locator": "PDF 文件第 30 页",
+      "uses": 14
+    },
+    {
+      "id": "logic-6-20",
+      "kind": "book",
+      "title": "《游戏设计的底层逻辑》",
+      "locator": "EPUB 正文段 6 · Section0001_0014.xhtml",
+      "uses": 9
+    },
+    {
+      "id": "logic-3-21",
+      "kind": "book",
+      "title": "《游戏设计的底层逻辑》",
+      "locator": "EPUB 正文段 3 · Section0001_0010.xhtml",
+      "uses": 4
+    },
+    {
+      "id": "concept-21-22",
+      "kind": "book",
+      "title": "《灵感创作原点：3A游戏角色概念设计技巧》",
+      "locator": "PDF 文件第 21 页",
+      "uses": 44
+    },
+    {
+      "id": "concept-105-23",
+      "kind": "book",
+      "title": "《灵感创作原点：3A游戏角色概念设计技巧》",
+      "locator": "PDF 文件第 105 页",
+      "uses": 19
+    },
+    {
+      "id": "concept-55-24",
+      "kind": "book",
+      "title": "《灵感创作原点：3A游戏角色概念设计技巧》",
+      "locator": "PDF 文件第 55 页",
+      "uses": 17
+    },
+    {
+      "id": "ui-principles-22-25",
+      "kind": "book",
+      "title": "《游戏UI设计原则与实例指导手册（第2版）》",
+      "locator": "EPUB 正文段 22 · Section0001_0007.xhtml",
+      "uses": 22
+    },
+    {
+      "id": "ui-principles-23-26",
+      "kind": "book",
+      "title": "《游戏UI设计原则与实例指导手册（第2版）》",
+      "locator": "EPUB 正文段 23 · Section0001_0023.xhtml",
+      "uses": 6
+    },
+    {
+      "id": "DataArt-21-27",
+      "kind": "book",
+      "title": "《游戏数据分析的艺术》",
+      "locator": "PDF 文件第 21 页",
+      "uses": 49
+    },
+    {
+      "id": "DataPractice-22-28",
+      "kind": "book",
+      "title": "《游戏数据分析实战》",
+      "locator": "PDF 文件第 22 页",
+      "uses": 4
+    },
+    {
+      "id": "NarrativeCraft-21-29",
+      "kind": "book",
+      "title": "Narrative Design: The Craft of Writing for Games",
+      "locator": "PDF 文件第 21 页",
+      "uses": 31
+    },
+    {
+      "id": "Numerical-78-31",
+      "kind": "book",
+      "title": "《游戏数值百宝书》",
+      "locator": "PDF 文件第 78 页",
+      "uses": 14
+    },
+    {
+      "id": "Numerical-130-32",
+      "kind": "book",
+      "title": "《游戏数值百宝书》",
+      "locator": "PDF 文件第 130 页",
+      "uses": 1
+    },
+    {
+      "id": "level-metrics",
+      "kind": "web",
+      "title": "The Level Design Book：Metrics",
+      "url": "https://book.leveldesignbook.com/process/blockout/metrics",
+      "uses": 6
+    },
+    {
+      "id": "level-blockout",
+      "kind": "web",
+      "title": "The Level Design Book：Blockout",
+      "url": "https://book.leveldesignbook.com/process/blockout",
+      "uses": 14
+    },
+    {
+      "id": "level-layout",
+      "kind": "web",
+      "title": "The Level Design Book：Layout",
+      "url": "https://book.leveldesignbook.com/process/layout",
+      "uses": 9
+    },
+    {
+      "id": "level-playtest",
+      "kind": "web",
+      "title": "The Level Design Book：Playtesting",
+      "url": "https://book.leveldesignbook.com/process/blockout/playtesting",
+      "uses": 37
+    },
+    {
+      "id": "system-gdd",
+      "kind": "web",
+      "title": "GameRes：《如何写好游戏系统策划案？》",
+      "url": "https://www.gameres.com/904506.html",
+      "uses": 21
+    },
+    {
+      "id": "production",
+      "kind": "web",
+      "title": "GameRes：《常规游戏项目开发流程》",
+      "url": "https://www.gameres.com/465624.html",
+      "uses": 16
+    },
+    {
+      "id": "rig",
+      "kind": "web",
+      "title": "GameRes：《建立下个时代的高清游戏美术资源生产管线（五）：绑定篇》",
+      "url": "https://www.gameres.com/899728.html",
+      "uses": 22
+    },
+    {
+      "id": "roughness",
+      "kind": "web",
+      "title": "Unreal Engine：Physically Based Materials",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/physically-based-materials-in-unreal-engine",
+      "uses": 11
+    },
+    {
+      "id": "material-instance",
+      "kind": "web",
+      "title": "Unreal Engine：Create Materials and Material Instances",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/artist-03-create-materials-and-material-instances?lang=en-US",
+      "uses": 16
+    },
+    {
+      "id": "niagara",
+      "kind": "web",
+      "title": "Unreal Engine：Overview of Niagara Effects",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/overview-of-niagara-effects-for-unreal-engine?lang=en-US",
+      "uses": 19
+    },
+    {
+      "id": "node",
+      "kind": "web",
+      "title": "Godot：Node",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_node.html",
+      "uses": 17
+    },
+    {
+      "id": "anim-notify",
+      "kind": "web",
+      "title": "Unreal Engine：Animation Notifies",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/animation-notifies-in-unreal-engine",
+      "uses": 26
+    },
+    {
+      "id": "anim-state",
+      "kind": "web",
+      "title": "Unreal Engine：State Machines",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/state-machines-in-unreal-engine",
+      "uses": 8
+    },
+    {
+      "id": "anim-blueprint",
+      "kind": "web",
+      "title": "Unreal Engine：Animation Blueprints",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/animation-blueprints-in-unreal-engine",
+      "uses": 24
+    },
+    {
+      "id": "anim-montage",
+      "kind": "web",
+      "title": "Unreal Engine：Animation Montages",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/animation-montage-in-unreal-engine",
+      "uses": 21
+    },
+    {
+      "id": "xag-ui",
+      "kind": "web",
+      "title": "Microsoft：Xbox Accessibility Guideline 112",
+      "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/112",
+      "uses": 7
+    },
+    {
+      "id": "xag-context",
+      "kind": "web",
+      "title": "Microsoft：Xbox Accessibility Guideline 114",
+      "url": "https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/114",
+      "uses": 11
+    },
+    {
+      "id": "prefab",
+      "kind": "web",
+      "title": "Unity Manual：Prefabs",
+      "url": "https://docs.unity3d.com/es/current/Manual/Prefabs.html",
+      "uses": 25
+    },
+    {
+      "id": "uv",
+      "kind": "web",
+      "title": "Blender Manual：UV Unwrapping Introduction",
+      "url": "https://docs.blender.org/manual/en/latest/modeling/meshes/uv/unwrapping/introduction.html?highlight=island",
+      "uses": 37
+    },
+    {
+      "id": "profiler",
+      "kind": "web",
+      "title": "Unity 6 Manual：Navigating the Profiler window",
+      "url": "https://docs.unity3d.com/cn/6000.0/Manual/profiler-window-navigating.html",
+      "uses": 28
+    },
+    {
+      "id": "net",
+      "kind": "web",
+      "title": "Godot：High-level multiplayer",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/networking/high_level_multiplayer.html",
+      "uses": 33
+    },
+    {
+      "id": "wwise-event",
+      "kind": "web",
+      "title": "Audiokinetic：The Wwise Project",
+      "url": "https://www.audiokinetic.com/download/documents/WwiseProjectAdventure_en.pdf#page=34",
+      "uses": 29
+    },
+    {
+      "id": "wwise-bank",
+      "kind": "web",
+      "title": "Audiokinetic：The Wwise Approach",
+      "url": "https://www.audiokinetic.com/download/documents/TheWwiseApproach.pdf#page=5",
+      "uses": 4
+    },
+    {
+      "id": "xag-audio",
+      "kind": "web",
+      "title": "Microsoft：Xbox Accessibility Guideline 104",
+      "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/104",
+      "uses": 3
+    },
+    {
+      "id": "directional",
+      "kind": "web",
+      "title": "Unreal Engine：Directional Lights",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/directional-lights-in-unreal-engine",
+      "uses": 14
+    },
+    {
+      "id": "exposure",
+      "kind": "web",
+      "title": "Unreal Engine：Auto Exposure",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/auto-exposure-in-unreal-engine?lang=en-US",
+      "uses": 13
+    },
+    {
+      "id": "light-language",
+      "kind": "web",
+      "title": "Unreal Engine：Light a Scene",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/artist-02-light-a-scene?lang=en-US",
+      "uses": 19
+    },
+    {
+      "id": "random-seed",
+      "kind": "web",
+      "title": "Python 3.12：Notes on Reproducibility",
+      "url": "https://docs.python.org/3.12/library/random.html#notes-on-reproducibility",
+      "uses": 3
+    },
+    {
+      "id": "qa-automation",
+      "kind": "web",
+      "title": "Unreal Engine：Automation Test Framework",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/automation-test-framework-in-unreal-engine?lang=de",
+      "uses": 26
+    },
+    {
+      "id": "audio-position",
+      "kind": "web",
+      "title": "Godot 4.5：AudioStreamPlayer3D",
+      "url": "https://docs.godotengine.org/en/4.5/classes/class_audiostreamplayer3d.html",
+      "uses": 5
+    },
+    {
+      "id": "animation-tree",
+      "kind": "web",
+      "title": "Godot：Using AnimationTree",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/animation/animation_tree.html",
+      "uses": 4
+    },
+    {
+      "id": "git-snapshot",
+      "kind": "web",
+      "title": "Pro Git：What is Git?",
+      "url": "https://git-scm.com/book/en/v2/Getting-Started-What-is-Git?=1",
+      "uses": 11
+    },
+    {
+      "id": "mesh-loops",
+      "kind": "web",
+      "title": "Blender 4.5 LTS：Mesh Structure",
+      "url": "https://docs.blender.org/manual/uk/4.5/modeling/meshes/structure.html",
+      "uses": 17
+    },
+    {
+      "id": "slicer",
+      "kind": "web",
+      "title": "Microsoft Power BI：Overview of slicers",
+      "url": "https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-slicers?tabs=powerbi-desktop",
+      "uses": 9
+    },
+    {
+      "id": "transaction",
+      "kind": "web",
+      "title": "PostgreSQL 13.23 Documentation：Transactions",
+      "url": "https://www.postgresql.org/files/documentation/pdf/13/postgresql-13-A4.pdf#page=56",
+      "uses": 6
+    },
+    {
+      "id": "bone-naming",
+      "kind": "web",
+      "title": "Blender Manual：Bone Naming",
+      "url": "https://docs.blender.org/manual/en/3.0/animation/armatures/bones/editing/naming.html",
+      "uses": 1
+    }
+  ],
+  "reviewExamples": [
+    "数值策划：固定随机种子和实际试验数",
+    "绑定：批量命名冲突、肩部形变",
+    "游戏数据分析：导入日志、看板过滤口径、可复现流程与业务洞察",
+    "QA测试：最小复现与重复确认",
+    "场景原画：三维草图、明度与远景层次",
+    "动画：走跑接触帧与前后对照",
+    "项目管理：风险、取舍及汇报"
+  ]
+}
