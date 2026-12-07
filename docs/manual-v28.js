@@ -267,6 +267,7 @@ const manualTopics28=[
 function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['interview/mock','模拟题库与就业实战']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="manual-home-actions"><a class="btn" href="#manual/start">第一次使用：查看手册 ↗</a><a class="btn btn-secondary" href="#courses">进入课程中心</a></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
 function manualVersions28(){
  let extra=[
+  ['V56','2026-12-08','职业路径第04–06步整合为大型项目正式制作的并行迭代循环：内容、程序持续集成与QA/数据同时推进，标明双向反馈与发布门槛。',[]],
   ['V55','2026-12-08','将教师教案写成课堂展开讲义，放在重点概念后；突出游戏类型选择框，为每款样本增加官方缩略图；职业路径底部增加纵向研发进程图。',[['课堂展开和游戏图源归档','reports/lesson-expansion-v55-2026-12-08.json']]],
   ['V54','2026-12-07','将案例与操作说明放入互动实验页，安排在起始材料之后、实验或实操任务之前；知识讲解保留真实游戏案例、公式和概念。',[]],
   ['V53','2026-12-07','知识讲解逐概念增加真实游戏案例，优先采用 GDC 开发者演讲；明确观察问题、原始视频与官方配图来源。',[['知识案例与图片来源归档','reports/lesson-cases-v53-2026-12-07.json']]],
