@@ -76,7 +76,7 @@ function gcl51SourceHtml(x,kind='source'){
  '<details '+(live?'':'open')+'><summary>'+(live?'课后实际制作的起始材料（需要自己准备）':'没有前课成果时：课堂起始材料')+'</summary><p>'+esc(starter.input)+'</p><p><b>准备：</b>'+esc(starter.prepare)+'</p><p class="gcl51-muted">上述自制对象和数值用于课堂；需要实际软件文件或音视频时，由你按说明制作或选取已授权素材，不是网站已提供的完整工程。</p></details>'+gcl51SampleHtml(x.id)+
  (x.s===0&&[0,1].includes(x.mi*4+x.li)?gcl51JdCards(x.t):'')+'</section>'
 }
-function gcl51TaskBrief(x){return '<div class="gcl51-taskbrief"><h4>这一步怎么做</h4><p><b>本课观察／示范：</b> '+esc(x.p.v14?.demonstration||x.p.feature||x.it.theme)+'</p><p><b>工具功能：</b> '+esc(x.p.feature||x.m.software||x.t.tools)+'</p><p><b>你实际要完成：</b> '+esc(x.p.work||x.it.output)+'</p><p><b>判断：</b> '+esc(gcl51Rubric(x))+'</p><p><b>交付：</b> '+esc(x.it.output)+(x.following?'。下一课使用：<a href="'+esc(x.nextHref)+'">'+esc(x.following.theme)+' ↗</a>':'。将成果登记到作品项目。')+'</p></div>'}
+function gcl51TaskBrief(x){return '<div class="gcl51-taskbrief"><h4>这一步怎么做</h4><p><b>你实际要完成：</b> '+esc(x.p.work||x.it.output)+'</p><p><b>判断：</b> '+esc(gcl51Rubric(x))+'</p><p><b>交付：</b> '+esc(x.it.output)+(x.following?'。下一课使用：<a href="'+esc(x.nextHref)+'">'+esc(x.following.theme)+' ↗</a>':'。将成果登记到作品项目。')+'</p></div>'}
 function gcl51PracticeLinks(x){let n=x.s===0?x.mi*4+x.li+1:0;
  if(n===3||n===4)return '<a class="btn" href="#cra/'+encodeURIComponent(x.t.name)+'">打开本岗CRA评估</a>';
  if(n===21||n===22)return '<button class="secondary" data-gcl51-open-project>打开我的作品项目</button>';
@@ -112,12 +112,12 @@ v40MountLecture=function(main,t,s,mi,li,lab=''){
  if(knowledge){const p=document.createElement('p');p.className='gcl51-knowledge-note';p.innerHTML='<b>本课从哪里开始：</b> '+(x.status==='worksheet'?esc(x.starter.input):'先用互动页中实际显示的样例。课后专业制作的起始材料：'+esc(x.starter.input))+' <button class="secondary" data-gcl51-material-jump>查看操作材料与步骤 →</button>';const first=knowledge.querySelector('h3');if(first)first.after(p);else knowledge.prepend(p);p.querySelector('button').onclick=()=>{if(innerWidth<1000)v39SetCatalog(false);lesson.querySelector('[data-gcl-tab="1"]')?.click()}}
  if(x.status==='worksheet'){
   const oldPanel=pane.querySelector('.v38-activity-panel'),dest=pane.querySelector('.v38-activity-destination');let archive=null;if(oldPanel&&gcl51ArchiveEligible.has(x.id)){archive=document.createElement('details');archive.className='gcl51-optional';archive.innerHTML='<summary>本阶段的补充概念示范（不是本课作业）</summary><p class="gcl51-muted">这项小样只能帮助观察阶段中的某个概念；不使用它代替上面的本课实际制作与验收。</p>';archive.append(oldPanel)}else oldPanel?.remove();dest?.remove();
-  const host=document.createElement('div');host.className='gcl51-workbook-slot';source.after(host);gcl51MountWorkbook(host,x,lesson);if(archive)host.after(archive);
+  const host=document.createElement('div');host.className='gcl51-workbook-slot';(pane.querySelector('.gcl-operation-guide')||source).after(host);gcl51MountWorkbook(host,x,lesson);if(archive)host.after(archive);
   // Removed mismatched old games from the required class. Deep-linked archived routes still resolve to this class.
   for(const a of lesson.querySelectorAll('a[href^="#"]'))if(v38ActivityRoute(a.getAttribute('href'))&&!gcl44Protected(a.getAttribute('href'))){a.replaceWith(document.createTextNode(a.textContent.replace(/↗/g,'')))}
   if(lab)lesson.querySelector('[data-gcl-tab="1"]')?.click();
  }else{
-  let guide=pane.querySelector('.v40-lab-guide');if(guide){const note=document.createElement('p');note.className='gcl51-native-note';note.innerHTML='<b>本课只观察／执行：</b> '+esc(x.p.v14?.demonstration||x.p.feature)+'。<br><b>课堂记录：</b> '+esc(x.it.output)+'；正式作业另按以下条件核对：'+esc(gcl51Rubric(x));guide.after(note)}
+  let guide=pane.querySelector('.v40-lab-guide');if(guide){const note=document.createElement('p');note.className='gcl51-native-note';note.innerHTML='<b>课堂记录：</b> '+esc(x.it.output)+'；正式作业另按以下条件核对：'+esc(gcl51Rubric(x));guide.after(note)}
  }
  return lesson
 };
