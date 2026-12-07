@@ -48,6 +48,7 @@ const manualTopics28=[
 function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['interview/mock','模拟题库与就业实战']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="manual-home-actions"><a class="btn" href="#manual/start">第一次使用：查看手册 ↗</a><a class="btn btn-secondary" href="#courses">进入课程中心</a></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
 function manualVersions28(){
  let extra=[
+  ['V41','2026-12-07','移除真实参考图、外部参考图及官方操作截图的站内展示，保留原始资料、书籍定位及原创教学示意、流程图、公式和文档预览。',[]],
   ['V40','2026-12-07','课程页面改为单课时讲义；四个核心章节、书籍/文章短引、术语解释、公式可复算、交互说明、可编辑Word/Excel模板、流程图编辑与阅读标记。',[['课时重构及验收记录','reports/lecture-upgrade-v40-2026-12-07.json']]],
   ['V39','2026-12-07','课程目录改为左侧固定可收起面板，默认展开；收起时保留边缘入口并释放课程正文空间。切换岗位和阶段保留手动状态。',[]],
   ['V38','2026-12-07','课程中心改为三个课程区块、突出目标岗位筛选、左侧完整课程目录；互动教材嵌入课时；就业实战统一归入模拟题库。',[['课程重构与验收','reports/course-restructure-v38-2026-12-07.json']]],
