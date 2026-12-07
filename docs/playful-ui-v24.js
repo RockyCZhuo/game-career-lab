@@ -14,7 +14,7 @@ v8LessonHtml=function(it,m,t,stage){
  const html=pgOldLesson(it,m,t,stage);if(stage!=='岗位专项'||!t)return html;
  const r=slRecords.find(r=>r.scope===stage&&r.role===t.name&&r.module===m.name),g=r&&pgRecordMap.get(r.id);if(!g)return html;
  const ix=m.items.indexOf(it)+1;
- const panel='<section class="sl-inline pg-lesson-entry"><div class="eyebrow">PLAYABLE STUDIO · 阶段任务</div><h4>'+esc(g.game)+'</h4><p>'+esc(g.play)+'</p><p><b>课时目标：</b>'+esc(it.theme)+'；<b>实际产出：</b>'+esc(it.output)+'</p><a class="btn" href="#labs/'+r.id+'/'+ix+'">进入可操作训练 ↗</a> <a class="btn btn-secondary" href="#labs/'+r.id+'/'+ix+'/model">补充参数/交付实验 ↗</a> <a class="btn btn-secondary" href="#courses/activities">互动教材总览 ↗</a><p class="career-source">先操作模拟 → 检查结果 → 修订 → 导出证据 → 回指定软件完成真实作品。</p></section>';
+ const panel='<section class="sl-inline pg-lesson-entry"><div class="eyebrow">PLAYABLE STUDIO · 阶段任务</div><h4>'+esc(g.game)+'</h4><p>'+esc(g.play)+'</p><p><b>课时目标：</b>'+esc(it.theme)+'；<b>实际产出：</b>'+esc(it.output)+'</p><a class="btn" href="#labs/'+r.id+'/'+ix+'">进入可操作训练 ↗</a> <a class="btn btn-secondary" href="#labs/'+r.id+'/'+ix+'/model">补充参数/交付实验 ↗</a> <a class="btn btn-secondary" href="#courses/activities">互动教材总览 ↗</a></section>';
  return html.replace(/<section class="sl-inline">[\s\S]*?<\/section>/,panel);
 };
 v19CourseVersions.unshift(['V24','岗位专项全部256阶段升级为实际可操作的教学任务；32类交互机制，课时直达、结果反馈、可保存课堂记录与JSON证据，原模型保留。','reports/playful-studio-v24-2026-12-05.json']);

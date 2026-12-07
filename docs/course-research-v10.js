@@ -28,11 +28,11 @@ function v10CourseResources(it,m,t,stage,used){
  if(!list.length)return '';
  const figures=list.filter(x=>x.type==='figure'&&!used.has('v10:'+x.row.id));figures.forEach(x=>used.add('v10:'+x.row.id));
  const others=list.filter(x=>x.type!=='figure');
- return '<section class="v10-research-section"><div class="eyebrow">RESEARCH TO PRACTICE</div><h4>研发资料、书籍导读与技术图例</h4><p class="career-source">为本课产出选取的阅读和观察对象；练习嵌入现有课堂或课外延伸，不额外增加标准课时。</p><div class="v10-ref-grid">'+others.map(x=>x.type==='article'?v10ArticleCard(x.row,x.practice):v10BookCard(x.row,x.practice)).join('')+figures.map(x=>v10FigureCard(x.row)).join('')+'</div></section>';
+ return '<section class="v10-research-section"><div class="eyebrow">RESEARCH TO PRACTICE</div><h4>研发资料、书籍导读与技术图例</h4><div class="v10-ref-grid">'+others.map(x=>x.type==='article'?v10ArticleCard(x.row,x.practice):v10BookCard(x.row,x.practice)).join('')+figures.map(x=>v10FigureCard(x.row)).join('')+'</div></section>';
 }
 function v10RoleResearch(t){
  const list=[...v10RoleMap.values()].flat().filter(x=>x.role===t.name),articles=new Set(list.filter(x=>x.type==='article').map(x=>x.row.id)),books=new Set(list.filter(x=>x.type==='book').map(x=>x.row.id)),figures=new Set(list.filter(x=>x.type==='figure').map(x=>x.row.id));
- return '<details class="block v10-role-research"><summary>岗位研发资料索引 · '+articles.size+' 篇行业资料 · '+books.size+' 项原书图表 · '+figures.size+' 张工具图例</summary><p>按课堂先后排列。进入对应岗位专项模块并展开具体课时即可查阅完整导读、训练产出与来源。</p><div class="v10-index-list">'+t.modules.map((m,mi)=>{const refs=list.filter(x=>x.module===mi+1);return refs.length?'<details><summary>'+esc(m.name)+' · '+refs.length+' 项</summary><ul>'+refs.map(x=>'<li><b>第'+(mi*4+x.lesson)+'课时 · '+esc(m.items[x.lesson-1].theme)+'</b>：'+esc(x.row.title)+' '+(x.type==='book'?'<span class="career-source">'+esc(x.row.locator)+'</span>':v10SafeLink(x.row.url||x.row.page,'来源'))+'</li>').join('')+'</ul></details>':''}).join('')+'</div></details>';
+ return '<details class="block v10-role-research"><summary>岗位研发资料索引 · '+articles.size+' 篇行业资料 · '+books.size+' 项原书图表 · '+figures.size+' 张工具图例</summary><div class="v10-index-list">'+t.modules.map((m,mi)=>{const refs=list.filter(x=>x.module===mi+1);return refs.length?'<details><summary>'+esc(m.name)+' · '+refs.length+' 项</summary><ul>'+refs.map(x=>'<li><b>第'+(mi*4+x.lesson)+'课时 · '+esc(m.items[x.lesson-1].theme)+'</b>：'+esc(x.row.title)+' '+(x.type==='book'?'<span class="career-source">'+esc(x.row.locator)+'</span>':v10SafeLink(x.row.url||x.row.page,'来源'))+'</li>').join('')+'</ul></details>':''}).join('')+'</div></details>';
 }
 const v10PrevResearchPanel=v8CourseResearchPanel;
 v8CourseResearchPanel=function(t){return v10PrevResearchPanel(t)+v10RoleResearch(t)};

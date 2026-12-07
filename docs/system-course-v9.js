@@ -79,7 +79,7 @@ v8CourseResearchPanel=function(t){return v9PreviousCoursePanel(t)+(t.name==='系
 const v9PreviousPlan=v8Plan;
 v8Plan=function(it,m,t,stage){let p=v9PreviousPlan(it,m,t,stage);if(t?.name==='系统策划'&&stage==='岗位专项'){let mod=systemV9Modules.find(x=>x.name===m.name),row=mod?.items[m.items.indexOf(it)];if(row){p.intro=row[4]+' '+p.intro;p.bookReading=row[5]}}return p};
 const v9PreviousLessonHtml=v8LessonHtml;
-v8LessonHtml=function(it,m,t,stage){let h=v9PreviousLessonHtml(it,m,t,stage);if(t?.name==='系统策划'&&stage==='岗位专项'){let mod=systemV9Modules.find(x=>x.name===m.name),row=mod?.items[m.items.indexOf(it)];if(row)h+='<div class="course-reading"><b>本课PDF阅读定位：</b> '+esc(row[5])+'<p class="career-source">对应原书观点的教研应用；课时任务和例子为本站原创。</p></div>'}return h};
+v8LessonHtml=function(it,m,t,stage){let h=v9PreviousLessonHtml(it,m,t,stage);if(t?.name==='系统策划'&&stage==='岗位专项'){let mod=systemV9Modules.find(x=>x.name===m.name),row=mod?.items[m.items.indexOf(it)];if(row)h+='<div class="course-reading"><b>本课PDF阅读定位：</b> '+esc(row[5])+'</div>'}return h};
 
 
 const systemV9StudyLinks={

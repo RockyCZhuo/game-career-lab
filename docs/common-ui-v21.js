@@ -13,7 +13,7 @@ v8LessonHtml=function(it,m,t,stage){let base=ccPreviousLesson(it,m,t,stage);if(s
  return base+'<section class="cc-assignment"><h4>教师课前准备</h4><p>'+esc(l.prep)+'</p><h4>课后作业与验收</h4><p>'+esc(l.homework)+'</p><ol>'+l.rubric.map(r=>'<li>'+esc(r)+'</li>').join('')+'</ol><h4>原书阅读定位（原创转化作业）</h4>'+ccReading(l)+'</section>'+ccSiteGuide(l)
 };
 const ccPreviousModules=v5Modules;
-v5Modules=function(ms,t,stage){return (stage==='公共基础'?'<section class="block cc-course-callout"><div class="eyebrow">PLAYCENTRIC CLASSROOM</div><h3>公共基础互动教室</h3><p>六个4小时模块，一套贯穿式原创雾港项目。每节课均有具体的60分钟安排、同伴练习、可运行活动和原书导读。教师可投屏操作，学生可独立完成作业。</p><div class="cc-module-tiny">'+ccModules.map((m,i)=>'<a href="#classroom/'+ccLessons[i*4].id+'"><small>第 '+m[1]+' 课</small><b>'+esc(m[0])+'</b></a>').join('')+'</div><a class="btn" href="#classroom">打开互动教室 ↗</a></section>':'')+ccPreviousModules(ms,t,stage)};
+v5Modules=function(ms,t,stage){return (stage==='公共基础'?'<section class="block cc-course-callout"><div class="eyebrow">PLAYCENTRIC CLASSROOM</div><h3>公共基础互动教室</h3><div class="cc-module-tiny">'+ccModules.map((m,i)=>'<a href="#classroom/'+ccLessons[i*4].id+'"><small>第 '+m[1]+' 课</small><b>'+esc(m[0])+'</b></a>').join('')+'</div><a class="btn" href="#classroom">打开互动教室 ↗</a></section>':'')+ccPreviousModules(ms,t,stage)};
 v19CourseVersions.unshift(['V21','公共基础24课时教学安排、原创交互小游戏/课堂活动、书籍转化作业、验收和本站学习教程。','reports/public-foundation-v21-2026-12-04.json']);
 function ccStorageKey(l){return 'gcl-classroom-v21:'+l.id}
 function ccLoad(l){try{const raw=JSON.parse(localStorage.getItem(ccStorageKey(l))||'null');if(raw&&raw.fields&&Array.isArray(raw.log))return raw}catch{}return ccInit(l.lab)}
