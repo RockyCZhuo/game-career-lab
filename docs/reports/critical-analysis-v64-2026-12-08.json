@@ -1,0 +1,542 @@
+{
+  "version": "V64",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "completed": 61,
+  "remaining": 365,
+  "excluded": 674,
+  "focus": "数值策划专项选定24课时全部完成。本批17篇。历史版本规则注明版本，课堂理论计算标为假想，不混写成实测、现实操作或购买建议。",
+  "newArticles": [
+    {
+      "key": "2|数值策划|2|1",
+      "role": "数值策划",
+      "theme": "比较减法和比例减伤公式及极端输入",
+      "game": "Slay the Spire",
+      "title": "A Shield Is Not a Percentage",
+      "titleZh": "五点格挡与四分之一减免，真的是同一回事吗？",
+      "englishWords": 449,
+      "sources": [
+        [
+          "Slay the Spire Wiki — Block",
+          "https://slay-the-spire.fandom.com/wiki/Block"
+        ],
+        [
+          "Slay the Spire Wiki — Defend (Ironclad)",
+          "https://slaythespire.wiki.gg/wiki/Defend_R"
+        ],
+        [
+          "Slay the Spire Wiki — Weak and other status effects",
+          "https://slaythespire.wiki.gg/wiki/Debuffs"
+        ]
+      ]
+    },
+    {
+      "key": "2|数值策划|2|2",
+      "role": "数值策划",
+      "theme": "设计命中/暴击独立判定与单次圆桌概率",
+      "game": "Pokémon",
+      "title": "First, Does It Count? Then, How Much?",
+      "titleZh": "先有结果，还是先讨论特殊结果？",
+      "englishWords": 482,
+      "sources": [
+        [
+          "Bulbapedia — Accuracy across generations",
+          "https://bulbapedia.bulbagarden.net/wiki/Accuracy"
+        ],
+        [
+          "Bulbapedia — Critical hit, generation-specific rates",
+          "https://bulbapedia.bulbagarden.net/wiki/Critical_hit"
+        ],
+        [
+          "Bulbapedia — Swift and exceptions to the accuracy check",
+          "https://bulbapedia.bulbagarden.net/wiki/Swift_%28move%29"
+        ]
+      ]
+    },
+    {
+      "key": "2|数值策划|2|3",
+      "role": "数值策划",
+      "theme": "建立攻击间隔、技能频率和战斗时长TTK",
+      "game": "League of Legends",
+      "title": "The Clock Behind an Action",
+      "titleZh": "一次技能动作背后的那只钟",
+      "englishWords": 455,
+      "sources": [
+        [
+          "Riot Games — Preseason 2021 Champion Class Item Goals",
+          "https://www.leagueoflegends.com/en-us/news/riot-games/preseason-2021-champion-class-item-goals/"
+        ],
+        [
+          "League of Legends Wiki — Attack speed as actions per second",
+          "https://wiki.leagueoflegends.com/en-us/Attack_speed"
+        ],
+        [
+          "League of Legends Wiki — Ability haste and cooldown",
+          "https://wiki.leagueoflegends.com/en-us/Ability_haste"
+        ]
+      ]
+    },
+    {
+      "key": "2|数值策划|3|0",
+      "role": "数值策划",
+      "theme": "量化职业职责与技能预算",
+      "game": "League of Legends",
+      "title": "Buying a Different Kind of Power",
+      "titleZh": "辅助角色所买到的，是另一种力量",
+      "englishWords": 461,
+      "sources": [
+        [
+          "Riot Games — /dev: 2024 Item Changes, support item changes",
+          "https://www.leagueoflegends.com/en-us/news/dev/dev-2024-item-changes/"
+        ],
+        [
+          "Riot Games — Patch 14.1 notes",
+          "https://www.leagueoflegends.com/en-gb/news/game-updates/patch-14-1-notes/"
+        ],
+        [
+          "Riot Games — Patch 14.4 notes",
+          "https://www.leagueoflegends.com/en-us/news/game-updates/patch-14-4-notes/"
+        ]
+      ]
+    },
+    {
+      "key": "2|数值策划|3|1",
+      "role": "数值策划",
+      "theme": "搭建装备、强化、随机属性的子模型",
+      "game": "Diablo III",
+      "title": "The One Property Myriam Can Change",
+      "titleZh": "秘士能改变的，只是其中一个词条",
+      "englishWords": 466,
+      "sources": [
+        [
+          "Blizzard — Reaper of Souls First Look: The Mystic",
+          "https://news.blizzard.com/en-gb/article/11337855/reaper-of-souls-first-look-the-mystic"
+        ],
+        [
+          "Diablo III official game guide — Mystic",
+          "https://us.diablo3.blizzard.com/en-gb/artisan/mystic/"
+        ],
+        [
+          "Blizzard — First Look: Patch 2.5.0 and Primal Ancients",
+          "https://news.blizzard.com/en-us/article/20597130/first-look-patch-2-5-0"
+        ]
+      ]
+    },
+    {
+      "key": "2|数值策划|3|2",
+      "role": "数值策划",
+      "theme": "基于成长标杆生成敌人强度和PVE难度",
+      "game": "Slay the Spire",
+      "title": "Difficulty Without Giving Every Opponent More Health",
+      "titleZh": "难度增加，不一定是让每个对手都有更长的血条",
+      "englishWords": 450,
+      "sources": [
+        [
+          "Slay the Spire Wiki — Ascension, original game",
+          "https://slaythespire.wiki.gg/wiki/Ascension"
+        ],
+        [
+          "Slay the Spire Wiki — cumulative Ascension mode",
+          "https://slay-the-spire.fandom.com/wiki/Ascension"
+        ],
+        [
+          "Anthony Giovannetti — Slay the Spire: Metrics Driven Design and Balance (GDC 2019)",
+          "https://www.gdcvault.com/play/1025731"
+        ]
+      ]
+    },
+    {
+      "key": "2|数值策划|3|3",
+      "role": "数值策划",
+      "theme": "构建对局矩阵、相克与敏感性分析",
+      "game": "Pokémon",
+      "title": "A Table That Is Intentionally Unequal",
+      "titleZh": "一张故意不平均的相克表",
+      "englishWords": 446,
+      "sources": [
+        [
+          "Bulbapedia — Type chart, Generation VI onward",
+          "https://bulbapedia.bulbagarden.net/wiki/Type/Type_chart"
+        ],
+        [
+          "Bulbapedia — Type and effectiveness",
+          "https://bulbapedia.bulbagarden.net/wiki/Type_effectiveness"
+        ],
+        [
+          "Bulbapedia — Generation VI type-chart changes",
+          "https://bulbapedia.bulbagarden.net/wiki/Gen_VI"
+        ]
+      ]
+    },
+    {
+      "key": "2|数值策划|4|1",
+      "role": "数值策划",
+      "theme": "设计货币层级、绑定与兑换的套利检查",
+      "game": "Guild Wars 2",
+      "title": "The Wallet Has Borders",
+      "titleZh": "钱包里的边界",
+      "englishWords": 445,
+      "sources": [
+        [
+          "ArenaNet Support — FAQ: In-Game Currency Wallet",
+          "https://help.guildwars2.com/hc/en-us/articles/230429967-FAQ-In-Game-Currency-Wallet"
+        ],
+        [
+          "Guild Wars 2 Wiki — Wallet and currencies",
+          "https://wiki.guildwars2.com/wiki/Wallet"
+        ],
+        [
+          "Guild Wars 2 Wiki — Account Bound",
+          "https://wiki.guildwars2.com/wiki/Account_Bound"
+        ],
+        [
+          "ArenaNet Support — account types and currency exchange restrictions",
+          "https://help.guildwars2.com/hc/en-us/articles/230165307-Guild-Wars-2-Account-Types-Free-Core-Expansions"
+        ]
+      ]
+    },
+    {
+      "key": "2|数值策划|4|2",
+      "role": "数值策划",
+      "theme": "建立相对价值锚与边际性价比",
+      "game": "Stardew Valley",
+      "title": "Twelve More Places in the Bag",
+      "titleZh": "同样十二格背包，为什么第二次更贵？",
+      "englishWords": 455,
+      "sources": [
+        [
+          "Stardew Valley Wiki — Inventory and backpack upgrades",
+          "https://stardewvalleywiki.com/Inventory"
+        ],
+        [
+          "Stardew Valley Wiki — Backpack and tool purchase information",
+          "https://stardewvalleywiki.com/Backpack"
+        ],
+        [
+          "Stardew Valley Wiki — Seed price catalogue",
+          "https://stardewvalleywiki.com/Seed"
+        ]
+      ]
+    },
+    {
+      "key": "2|数值策划|4|3",
+      "role": "数值策划",
+      "theme": "设计经济反馈、币量风险与回收方案",
+      "game": "Guild Wars 2",
+      "title": "The Gold That Does Not Reach the Seller",
+      "titleZh": "那些没有到达卖家的金币",
+      "englishWords": 472,
+      "sources": [
+        [
+          "ArenaNet Support — Missing Gold and Trading Post transactions",
+          "https://help.guildwars2.com/hc/en-us/articles/222384087-Missing-Gold"
+        ],
+        [
+          "Guild Wars 2 Wiki — Trading Post listing and exchange fees",
+          "https://wiki.guildwars2.com/wiki/Trading_Post"
+        ],
+        [
+          "John Smith — On the State of the Guild Wars 2 Economy",
+          "https://www.guildwars2.com/en-gb/news/john-smith-on-the-state-of-the-guild-wars-2-economy/"
+        ],
+        [
+          "ArenaNet — Introducing the New Trading Post",
+          "https://www.guildwars2.com/en/news/introducing-the-new-trading-post/"
+        ]
+      ]
+    },
+    {
+      "key": "2|数值策划|5|0",
+      "role": "数值策划",
+      "theme": "从养成目标反推消耗模型和价格曲线",
+      "game": "Animal Crossing: New Horizons",
+      "title": "A Bigger Room, and Another Promise to Pay",
+      "titleZh": "房间刚刚变大，下一笔债又来了",
+      "englishWords": 474,
+      "sources": [
+        [
+          "Nookipedia — Home loan and New Horizons upgrade table",
+          "https://nookipedia.com/wiki/Home_loan"
+        ],
+        [
+          "Nookipedia — Player house, room expansion",
+          "https://nookipedia.com/wiki/Player_house"
+        ],
+        [
+          "GameFAQs — Island Life, housing upgrades",
+          "https://gamefaqs.gamespot.com/switch/248082-animal-crossing-new-horizons/faqs/78225/island-life"
+        ]
+      ]
+    },
+    {
+      "key": "2|数值策划|5|1",
+      "role": "数值策划",
+      "theme": "设计一次性/重复玩法产出与掉落预算",
+      "game": "Hades",
+      "title": "A Reward Can Remember Having Been Received",
+      "titleZh": "有些奖励，应该记得自己曾经发过",
+      "englishWords": 461,
+      "sources": [
+        [
+          "Hades Wiki — Pact of Punishment and Bounties",
+          "https://hades.fandom.com/wiki/Pact_of_Punishment"
+        ],
+        [
+          "Hades Wiki — How to play guide, permanent resources",
+          "https://hades.fandom.com/wiki/How_to_play_guide_for_Hades"
+        ],
+        [
+          "Hades early access Patch 028 archive — historical bounty system",
+          "https://hades.fandom.com/wiki/Patch_028"
+        ]
+      ]
+    },
+    {
+      "key": "2|数值策划|5|3",
+      "role": "数值策划",
+      "theme": "设定运营活动、商业化与公平性护栏",
+      "game": "Fortnite",
+      "title": "A Costume Is a Reward, Not a Better Rulebook",
+      "titleZh": "时装可以是奖励，但不该是另一套规则",
+      "englishWords": 451,
+      "sources": [
+        [
+          "Epic Games Support — Do Fortnite outfits provide a gameplay advantage?",
+          "https://www.epicgames.com/help/c-34254770/c-33726977/a13997117"
+        ],
+        [
+          "Epic Games — Change to Item Exclusivity in Future Fortnite Battle Passes (2024)",
+          "https://www.fortnite.com/news/change-to-item-exclusivity-in-future-fortnite-battle-passes?lang=en-US"
+        ],
+        [
+          "Epic Games — Progress Your Fortnite Passes at the Same Time (2024)",
+          "https://www.fortnite.com/news/coming-soon-progress-your-fortnite-passes-by-playing-any-experience"
+        ]
+      ]
+    },
+    {
+      "key": "2|数值策划|6|0",
+      "role": "数值策划",
+      "theme": "构建随机掉落的权重、期望与方差",
+      "game": "Slay the Spire",
+      "title": "The Chest Is a Distribution, Not a Prize",
+      "titleZh": "宝箱并不是一个奖品，而是一组可能性",
+      "englishWords": 459,
+      "sources": [
+        [
+          "Slay the Spire Wiki — Mechanics, chest spawn and reward table",
+          "https://slaythespire.wiki.gg/wiki/Mechanics"
+        ],
+        [
+          "Slay the Spire Wiki — Relics and rarity",
+          "https://slaythespire.wiki.gg/wiki/Relics"
+        ],
+        [
+          "Mega Crit — Metrics Driven Design and Balance (GDC 2019)",
+          "https://www.gdcvault.com/play/1025731"
+        ]
+      ]
+    },
+    {
+      "key": "2|数值策划|6|1",
+      "role": "数值策划",
+      "theme": "建立有限保底状态、等待分布和公平边界",
+      "game": "Genshin Impact",
+      "title": "A Guarantee Needs a Name",
+      "titleZh": "“必得”的承诺，究竟承诺了什么？",
+      "englishWords": 467,
+      "sources": [
+        [
+          "HoYoverse Support — How does the Wish guarantee system work?",
+          "https://support.hoyoverse.com/hc/en-us/articles/50333940684953-How-does-the-Wish-guarantee-system-work"
+        ],
+        [
+          "HoYoverse — Chronicled Wish Rules & FAQ (2024)",
+          "https://genshin.hoyoverse.com/en/news/detail/122695"
+        ],
+        [
+          "Genshin Impact Wiki — Wish and differing event rules",
+          "https://genshin-impact.fandom.com/wiki/Wish"
+        ]
+      ]
+    },
+    {
+      "key": "2|数值策划|6|3",
+      "role": "数值策划",
+      "theme": "联动RPG行为、策略选择和资源日模拟",
+      "game": "Stardew Valley",
+      "title": "The Valley Runs on Days, Not Just Gold",
+      "titleZh": "山谷依靠一天一天运转，不只是金币",
+      "englishWords": 467,
+      "sources": [
+        [
+          "Stardew Valley Wiki — Day Cycle",
+          "https://stardewvalleywiki.com/Day_Cycle"
+        ],
+        [
+          "Stardew Valley Wiki — Parsnip, growth calendar",
+          "https://stardewvalleywiki.com/Parsnip"
+        ],
+        [
+          "Stardew Valley Wiki — Inventory and storage",
+          "https://stardewvalleywiki.com/Inventory"
+        ]
+      ]
+    },
+    {
+      "key": "2|数值策划|7|0",
+      "role": "数值策划",
+      "theme": "执行经济、成长和战斗的三重复盘",
+      "game": "Diablo III",
+      "title": "When One Reward Made the Rest of Sanctuary Feel Poor",
+      "titleZh": "当一种奖励让其他活动都显得不值",
+      "englishWords": 467,
+      "sources": [
+        [
+          "Blizzard — Patch 2.3.0 Now Live",
+          "https://news.blizzard.com/en-us/article/19859662/patch-2-3-0-now-live"
+        ],
+        [
+          "Blizzard — Patch 2.3.0 Preview: Adventure Mode",
+          "https://news.blizzard.com/en-gb/article/19842936/patch-2-3-0-preview-adventure-mode"
+        ],
+        [
+          "Blizzard — Patch 2.4.2 Now Live, developer comments",
+          "https://news.blizzard.com/en-gb/article/20210379/patch-2-4-2-now-live"
+        ],
+        [
+          "Blizzard — Patch 2.5.0 Now Live",
+          "https://news.blizzard.com/en-us/article/20635663/patch-2-5-0-now-live"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "0|shared": {
+      "completed": 4,
+      "pending": 0
+    },
+    "1|策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "2|系统策划": {
+      "completed": 22,
+      "pending": 0
+    },
+    "2|数值策划": {
+      "completed": 24,
+      "pending": 0
+    },
+    "2|关卡策划": {
+      "completed": 3,
+      "pending": 20
+    },
+    "2|任务策划": {
+      "completed": 1,
+      "pending": 16
+    },
+    "2|角色原画": {
+      "completed": 1,
+      "pending": 27
+    },
+    "2|场景原画": {
+      "completed": 1,
+      "pending": 29
+    },
+    "2|游戏UI/UX": {
+      "completed": 1,
+      "pending": 22
+    },
+    "1|音频": {
+      "completed": 1,
+      "pending": 1
+    },
+    "1|运营数据": {
+      "completed": 1,
+      "pending": 1
+    },
+    "2|战斗与玩法策划": {
+      "completed": 0,
+      "pending": 45
+    },
+    "2|剧情/文案策划": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|技术策划": {
+      "completed": 0,
+      "pending": 2
+    },
+    "1|美术": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|3D角色": {
+      "completed": 0,
+      "pending": 16
+    },
+    "2|3D场景/道具": {
+      "completed": 0,
+      "pending": 11
+    },
+    "2|地编": {
+      "completed": 0,
+      "pending": 23
+    },
+    "2|灯光": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|绑定": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|动画": {
+      "completed": 0,
+      "pending": 21
+    },
+    "2|特效": {
+      "completed": 0,
+      "pending": 18
+    },
+    "2|技术美术": {
+      "completed": 0,
+      "pending": 8
+    },
+    "2|客户端开发": {
+      "completed": 0,
+      "pending": 6
+    },
+    "2|服务端开发": {
+      "completed": 0,
+      "pending": 1
+    },
+    "2|游戏音频": {
+      "completed": 0,
+      "pending": 14
+    },
+    "1|CG": {
+      "completed": 0,
+      "pending": 5
+    },
+    "2|CG/过场动画": {
+      "completed": 0,
+      "pending": 24
+    },
+    "2|游戏数据分析": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|运营/发行": {
+      "completed": 0,
+      "pending": 8
+    }
+  },
+  "quality": {
+    "minEnglishWords": 445,
+    "maxEnglishWords": 482,
+    "fullBilingual": true,
+    "sourceReview": "官方更新公告、原游戏机制资料、GDC设计与数据研究；每篇至少三条，并明确局限。"
+  }
+}
