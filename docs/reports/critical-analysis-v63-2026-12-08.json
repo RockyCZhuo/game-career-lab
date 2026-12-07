@@ -1,0 +1,277 @@
+{
+  "version": "V63",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "completed": 44,
+  "remaining": 382,
+  "excluded": 674,
+  "focus": "数值策划第一批：资源流、属性与成长公式，以及结算顺序。明确区分历史版本数据、虚构课堂算例、实际玩家行为。",
+  "newArticles": [
+    {
+      "key": "2|数值策划|0|2",
+      "role": "数值策划",
+      "theme": "绘制数值模型依赖与资源流向",
+      "game": "Stardew Valley",
+      "title": "The Four Days Between Buying and Selling",
+      "titleZh": "买下一包种子与收获之间的四天",
+      "englishWords": 459,
+      "sources": [
+        [
+          "Stardew Valley Wiki — Parsnip",
+          "https://stardewvalleywiki.com/Parsnip"
+        ],
+        [
+          "Stardew Valley Wiki — Potato",
+          "https://stardewvalleywiki.com/Potato"
+        ],
+        [
+          "Stardew Valley Wiki — Seeds and purchase prices",
+          "https://stardewvalleywiki.com/Seed"
+        ]
+      ]
+    },
+    {
+      "key": "2|数值策划|1|0",
+      "role": "数值策划",
+      "theme": "定义属性层级、攻防关系和数据单位",
+      "game": "League of Legends",
+      "title": "Why Seventy Health Is Not Seventy Percent",
+      "titleZh": "为什么增加70点生命值不等于增加70%的生存时间",
+      "englishWords": 461,
+      "sources": [
+        [
+          "Riot Games — Quick Gameplay Thoughts, May 6 2022",
+          "https://www.leagueoflegends.com/en-us/news/dev/quick-gameplay-thoughts-5-6/"
+        ],
+        [
+          "Riot Games — Patch 12.10 Notes",
+          "https://www.leagueoflegends.com/en-us/news/game-updates/patch-12-10-notes/"
+        ],
+        [
+          "League of Legends Wiki — Champion statistics",
+          "https://wiki.leagueoflegends.com/en-us/Champion_statistics"
+        ]
+      ]
+    },
+    {
+      "key": "2|数值策划|1|1",
+      "role": "数值策划",
+      "theme": "从目标时间反推经验与等级曲线",
+      "game": "League of Legends",
+      "title": "The Distance Between Level One and Level Three",
+      "titleZh": "一级到三级之间，究竟隔着多远？",
+      "englishWords": 458,
+      "sources": [
+        [
+          "League of Legends Wiki — Champion experience and threshold table",
+          "https://wiki.leagueoflegends.com/en-us/Experience_%28champion%29"
+        ],
+        [
+          "League of Legends Wiki — Champion statistic and level growth",
+          "https://wiki.leagueoflegends.com/en-us/Champion_statistics"
+        ],
+        [
+          "Riot Games — Patch 12.10 notes (historical growth and champion stats)",
+          "https://www.leagueoflegends.com/en-us/news/game-updates/patch-12-10-notes/"
+        ]
+      ]
+    },
+    {
+      "key": "2|数值策划|1|2",
+      "role": "数值策划",
+      "theme": "比较线性、幂和分段的属性成长",
+      "game": "League of Legends",
+      "title": "Seventeen Steps of Unequal Length",
+      "titleZh": "十七级台阶，并不一样高",
+      "englishWords": 474,
+      "sources": [
+        [
+          "League of Legends Wiki — V4.20 growth-stat change",
+          "https://wiki.leagueoflegends.com/en-us/V4.20"
+        ],
+        [
+          "League of Legends Wiki — Champion statistics, growth by level",
+          "https://wiki.leagueoflegends.com/en-us/Champion_statistics"
+        ],
+        [
+          "Archived 4.20 champion patch notes — Nerfplz",
+          "https://www.nerfplz.com/2014/11/official-patch-420-notes-released.html"
+        ]
+      ]
+    },
+    {
+      "key": "2|数值策划|1|3",
+      "role": "数值策划",
+      "theme": "分配总属性预算、校验等级档位",
+      "game": "Pokémon",
+      "title": "The Same 525, Three Different Creatures",
+      "titleZh": "同样是525，为什么是三只不同的宝可梦",
+      "englishWords": 466,
+      "sources": [
+        [
+          "Bulbapedia — Eeveelutions, base-stat comparison",
+          "https://bulbapedia.bulbagarden.net/wiki/Eeveelutions"
+        ],
+        [
+          "Bulbapedia — Jolteon, generation-specific statistics",
+          "https://bulbapedia.bulbagarden.net/wiki/Jolteon_%28Pokemon%29"
+        ],
+        [
+          "Bulbapedia — Vaporeon, base stats",
+          "https://bulbapedia.bulbagarden.net/wiki/Vaporeon_%28Pokemon%29"
+        ]
+      ]
+    },
+    {
+      "key": "2|数值策划|2|0",
+      "role": "数值策划",
+      "theme": "绘制战斗、技能与伤害结算顺序",
+      "game": "Slay the Spire",
+      "title": "What Happens Before the Number Leaves the Card?",
+      "titleZh": "卡牌上的数字，在真正结算前经历了什么？",
+      "englishWords": 460,
+      "sources": [
+        [
+          "Slay the Spire Wiki — Combat Mechanics",
+          "https://slay-the-spire.fandom.com/wiki/Combat_Mechanics"
+        ],
+        [
+          "Slay the Spire Wiki — Strength and interaction with multiplicative effects",
+          "https://slaythespire.wiki.gg/wiki/Strength_Down"
+        ],
+        [
+          "Mega Crit — Metrics Driven Design and Balance (GDC 2019)",
+          "https://www.gdcvault.com/play/1025731"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "0|shared": {
+      "completed": 4,
+      "pending": 0
+    },
+    "1|策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "2|系统策划": {
+      "completed": 22,
+      "pending": 0
+    },
+    "2|数值策划": {
+      "completed": 7,
+      "pending": 17
+    },
+    "2|关卡策划": {
+      "completed": 3,
+      "pending": 20
+    },
+    "2|任务策划": {
+      "completed": 1,
+      "pending": 16
+    },
+    "2|角色原画": {
+      "completed": 1,
+      "pending": 27
+    },
+    "2|场景原画": {
+      "completed": 1,
+      "pending": 29
+    },
+    "2|游戏UI/UX": {
+      "completed": 1,
+      "pending": 22
+    },
+    "1|音频": {
+      "completed": 1,
+      "pending": 1
+    },
+    "1|运营数据": {
+      "completed": 1,
+      "pending": 1
+    },
+    "2|战斗与玩法策划": {
+      "completed": 0,
+      "pending": 45
+    },
+    "2|剧情/文案策划": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|技术策划": {
+      "completed": 0,
+      "pending": 2
+    },
+    "1|美术": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|3D角色": {
+      "completed": 0,
+      "pending": 16
+    },
+    "2|3D场景/道具": {
+      "completed": 0,
+      "pending": 11
+    },
+    "2|地编": {
+      "completed": 0,
+      "pending": 23
+    },
+    "2|灯光": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|绑定": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|动画": {
+      "completed": 0,
+      "pending": 21
+    },
+    "2|特效": {
+      "completed": 0,
+      "pending": 18
+    },
+    "2|技术美术": {
+      "completed": 0,
+      "pending": 8
+    },
+    "2|客户端开发": {
+      "completed": 0,
+      "pending": 6
+    },
+    "2|服务端开发": {
+      "completed": 0,
+      "pending": 1
+    },
+    "2|游戏音频": {
+      "completed": 0,
+      "pending": 14
+    },
+    "1|CG": {
+      "completed": 0,
+      "pending": 5
+    },
+    "2|CG/过场动画": {
+      "completed": 0,
+      "pending": 24
+    },
+    "2|游戏数据分析": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|运营/发行": {
+      "completed": 0,
+      "pending": 8
+    }
+  },
+  "quality": {
+    "minEnglishWords": 458,
+    "maxEnglishWords": 474,
+    "fullBilingual": true,
+    "sourceReview": "真实规则及可核对数值；不宣称本分析亲自实测。"
+  }
+}
