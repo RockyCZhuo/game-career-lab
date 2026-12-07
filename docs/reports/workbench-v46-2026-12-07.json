@@ -1,0 +1,352 @@
+{
+  "version": "V46",
+  "date": "2026-12-07",
+  "scope": "第一批整改样板（三个阶段，12个独立课时）",
+  "stages": [
+    {
+      "id": "lab-018",
+      "role": "系统策划",
+      "module": "循环结构与系统架构",
+      "tasks": 4
+    },
+    {
+      "id": "lab-027",
+      "role": "数值策划",
+      "module": "战斗流程、伤害框架与概率结算",
+      "tasks": 4
+    },
+    {
+      "id": "lab-044",
+      "role": "关卡策划",
+      "module": "纸面布局和流程",
+      "tasks": 4
+    }
+  ],
+  "tests": {
+    "tests": [
+      {
+        "id": "lab-018",
+        "lesson": 1,
+        "pass": false,
+        "expected": false,
+        "errors": [
+          "连线均有条件且不自连",
+          "完整回路，可再次进入行动",
+          "当前版本已运行走查"
+        ],
+        "valid": true
+      },
+      {
+        "id": "lab-018",
+        "lesson": 1,
+        "pass": true,
+        "expected": true,
+        "errors": [],
+        "valid": true
+      },
+      {
+        "id": "lab-018",
+        "lesson": 2,
+        "pass": true,
+        "expected": true,
+        "errors": [],
+        "valid": true
+      },
+      {
+        "id": "lab-018",
+        "lesson": 3,
+        "pass": true,
+        "expected": true,
+        "errors": [],
+        "valid": true
+      },
+      {
+        "id": "lab-018",
+        "lesson": 4,
+        "pass": true,
+        "expected": true,
+        "errors": [],
+        "valid": true
+      },
+      {
+        "id": "lab-027",
+        "lesson": 1,
+        "pass": false,
+        "expected": false,
+        "errors": [
+          "当前顺序符合本课堂明确的处理协议",
+          "普通用例已正确运行",
+          "未命中用例已正确运行",
+          "免疫用例已正确运行"
+        ],
+        "valid": true
+      },
+      {
+        "id": "lab-027",
+        "lesson": 1,
+        "pass": true,
+        "expected": true,
+        "errors": [],
+        "valid": true
+      },
+      {
+        "id": "lab-027",
+        "lesson": 2,
+        "pass": true,
+        "expected": true,
+        "errors": [],
+        "valid": true
+      },
+      {
+        "id": "lab-027",
+        "lesson": 3,
+        "pass": true,
+        "expected": true,
+        "errors": [],
+        "valid": true
+      },
+      {
+        "id": "lab-027",
+        "lesson": 4,
+        "pass": true,
+        "expected": true,
+        "errors": [],
+        "valid": true
+      },
+      {
+        "id": "lab-044",
+        "lesson": 1,
+        "pass": true,
+        "expected": true,
+        "errors": [],
+        "valid": true
+      },
+      {
+        "id": "lab-044",
+        "lesson": 2,
+        "pass": true,
+        "expected": true,
+        "errors": [],
+        "valid": true
+      },
+      {
+        "id": "lab-044",
+        "lesson": 3,
+        "pass": true,
+        "expected": true,
+        "errors": [],
+        "valid": true
+      },
+      {
+        "id": "lab-044",
+        "lesson": 4,
+        "pass": true,
+        "expected": true,
+        "errors": [],
+        "valid": true
+      }
+    ],
+    "links": [
+      {
+        "role": "系统策划",
+        "lesson": "玩家交互循环与核心循环",
+        "primary": "#labs/lab-018/1",
+        "count": 1
+      },
+      {
+        "role": "系统策划",
+        "lesson": "四种循环与不同时间尺度",
+        "primary": "#labs/lab-018/2",
+        "count": 1
+      },
+      {
+        "role": "系统策划",
+        "lesson": "引擎型、经济型与生态型循环",
+        "primary": "#labs/lab-018/3",
+        "count": 1
+      },
+      {
+        "role": "系统策划",
+        "lesson": "强化、平衡、延迟与涌现",
+        "primary": "#labs/lab-018/4",
+        "count": 1
+      },
+      {
+        "role": "数值策划",
+        "lesson": "绘制战斗、技能与伤害结算顺序",
+        "primary": "#labs/lab-027/1",
+        "count": 1
+      },
+      {
+        "role": "数值策划",
+        "lesson": "比较减法和比例减伤公式及极端输入",
+        "primary": "#labs/lab-027/2",
+        "count": 1
+      },
+      {
+        "role": "数值策划",
+        "lesson": "设计命中/暴击独立判定与单次圆桌概率",
+        "primary": "#labs/lab-027/3",
+        "count": 1
+      },
+      {
+        "role": "数值策划",
+        "lesson": "建立攻击间隔、技能频率和战斗时长TTK",
+        "primary": "#labs/lab-027/4",
+        "count": 1
+      },
+      {
+        "role": "关卡策划",
+        "lesson": "绘制节点与连接",
+        "primary": "#labs/lab-044/1",
+        "count": 1
+      },
+      {
+        "role": "关卡策划",
+        "lesson": "标记主路支路回环",
+        "primary": "#labs/lab-044/2",
+        "count": 1
+      },
+      {
+        "role": "关卡策划",
+        "lesson": "确定地标与视线",
+        "primary": "#labs/lab-044/3",
+        "count": 1
+      },
+      {
+        "role": "关卡策划",
+        "lesson": "检查迷路及阻塞",
+        "primary": "#labs/lab-044/4",
+        "count": 1
+      }
+    ],
+    "prob": [
+      844,
+      2340,
+      816
+    ],
+    "ttk": 3.2
+  },
+  "browserChecks": [
+    {
+      "id": "lab-018",
+      "lesson": 1,
+      "checks": 5,
+      "w": 1440,
+      "scroll": 1425,
+      "cw": 868,
+      "cs": 868
+    },
+    {
+      "id": "lab-018",
+      "lesson": 2,
+      "checks": 4,
+      "w": 1440,
+      "scroll": 1425,
+      "cw": 868,
+      "cs": 868
+    },
+    {
+      "id": "lab-018",
+      "lesson": 3,
+      "checks": 4,
+      "w": 1440,
+      "scroll": 1425,
+      "cw": 868,
+      "cs": 868
+    },
+    {
+      "id": "lab-018",
+      "lesson": 4,
+      "checks": 4,
+      "w": 1440,
+      "scroll": 1425,
+      "cw": 868,
+      "cs": 868
+    },
+    {
+      "id": "lab-027",
+      "lesson": 1,
+      "checks": 4,
+      "w": 1440,
+      "scroll": 1425,
+      "cw": 868,
+      "cs": 868
+    },
+    {
+      "id": "lab-027",
+      "lesson": 2,
+      "checks": 3,
+      "w": 1440,
+      "scroll": 1425,
+      "cw": 868,
+      "cs": 868
+    },
+    {
+      "id": "lab-027",
+      "lesson": 3,
+      "checks": 4,
+      "w": 390,
+      "scroll": 390,
+      "cw": 310,
+      "cs": 310
+    },
+    {
+      "id": "lab-027",
+      "lesson": 4,
+      "checks": 3,
+      "w": 1440,
+      "scroll": 1425,
+      "cw": 868,
+      "cs": 868
+    },
+    {
+      "id": "lab-044",
+      "lesson": 1,
+      "checks": 5,
+      "w": 1440,
+      "scroll": 1425,
+      "cw": 868,
+      "cs": 868
+    },
+    {
+      "id": "lab-044",
+      "lesson": 2,
+      "checks": 6,
+      "w": 1440,
+      "scroll": 1425,
+      "cw": 868,
+      "cs": 868
+    },
+    {
+      "id": "lab-044",
+      "lesson": 3,
+      "checks": 4,
+      "w": 1440,
+      "scroll": 1425,
+      "cw": 868,
+      "cs": 868
+    },
+    {
+      "id": "lab-044",
+      "lesson": 4,
+      "checks": 4,
+      "w": 390,
+      "scroll": 390,
+      "cw": 310,
+      "cs": 310
+    }
+  ],
+  "features": [
+    "课时专用操作及验收",
+    "同一阶段四课共享项目状态",
+    "实时反馈、前后课成果保存、作业记录写入",
+    "JSON项目及CSV/Draw.io成果导出",
+    "游戏感、打击感原运行代码保持不变"
+  ],
+  "limits": [
+    "本次只完成三个阶段样板，不代表299项互动审查整改全部完成。",
+    "目前每阶段可用示范数据启动，跨阶段文件接口还需后续重做相邻阶段。",
+    "学生任务自检不是专业软件完整产出验收或教师评分。"
+  ]
+}
