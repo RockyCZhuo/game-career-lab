@@ -47,3 +47,26 @@ body.v38-embed{min-height:0!important;background:#181e29!important;margin:0!impo
 .v38-project-bridge button{margin-top:8px}
 @media(min-width:1050px){.v32-exam-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(min-width:721px) and (max-width:1049px){.v32-exam-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* V39: left-side course drawer, independent of the right-side terminology drawer. */
+#app[data-page="courses"]{--v39-catalog-width:clamp(238px,21vw,300px)}
+#app[data-page="courses"] .v38-course-grid{display:block;min-width:0}
+#app[data-page="courses"] #v39-catalog-panel{position:fixed;top:89px;bottom:12px;left:10px;width:var(--v39-catalog-width);max-height:none;z-index:88;display:flex;flex-direction:column;border:1px solid #65768b;border-radius:13px;background:#181e28;box-shadow:10px 12px 32px #0006;overflow:hidden}
+#app[data-page="courses"] #v39-catalog-panel[hidden],#app[data-page="courses"] #v39-catalog-open[hidden]{display:none!important}
+#app[data-page="courses"] .v38-catalog-head{flex-shrink:0;align-items:center;padding:13px 10px 12px 14px;gap:7px}
+#v39-catalog-context{display:block;color:#afbed0;font-size:.78rem;line-height:1.4;margin-top:4px;overflow-wrap:anywhere}
+#app[data-page="courses"] #v38-catalog-toggle{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;padding:8px 10px;min-height:36px;font-size:.82rem;color:#ffcfaa;background:#362b24;border:1px solid #a87953;border-radius:7px}
+#app[data-page="courses"] #v38-catalog-toggle:hover{background:#63422d;color:#fff}
+#app[data-page="courses"] #v38-catalog-list{flex:1;min-height:0;max-height:none;padding:9px;overflow:auto;overscroll-behavior:contain}
+#v39-catalog-open{position:fixed;left:0;top:43%;z-index:87;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:11px 9px;border:1px solid #ffcf9d;border-left:0;border-radius:0 11px 11px 0;background:#ffb56e;color:#21170e;box-shadow:4px 4px 22px #0007;writing-mode:vertical-rl;letter-spacing:.06em;font-size:.9rem;font-weight:800}
+#v39-catalog-open span{writing-mode:horizontal-tb;font-size:.96rem;line-height:1.05}
+#v39-catalog-open:hover{background:#ffcc9b}
+#app[data-page="courses"].v39-catalog-expanded .v38-course-main{width:100%;min-width:0}
+@media(min-width:1000px){
+ #app[data-page="courses"].v39-catalog-expanded{width:calc(100% - var(--v39-catalog-width) - 26px);max-width:1440px;margin-left:calc(var(--v39-catalog-width) + 26px);margin-right:auto;padding-left:clamp(14px,2vw,30px);padding-right:clamp(16px,3vw,48px)}
+}
+@media(max-width:999px){
+ #app[data-page="courses"] #v39-catalog-panel{left:5px;top:82px;bottom:8px;width:min(330px,calc(100vw - 52px));box-shadow:12px 12px 35px #000a}
+ #v39-catalog-open{top:auto;bottom:96px;font-size:.8rem;padding:9px 7px}
+}
+/* Site-wide mobile nav rules hide the top menu, not this independent drawer. */
+#app[data-page="courses"] #v38-catalog-list:not([hidden]){display:block!important}

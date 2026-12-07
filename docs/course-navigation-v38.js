@@ -1,4 +1,5 @@
 /* V38: course navigator, in-lesson activities, and unified practice/project paths. */
+let v39CatalogExpanded=true;
 const v38Stages=['公共基础课','专业方向基础','岗位专项'];
 const v38StageKeys=['公共基础','专业基础','岗位专项'];
 const v38IsEmbed=()=>/(?:^|[?&])embed=course(?:&|$)/.test(location.search||'');
@@ -19,8 +20,16 @@ function v38RoleOptions(){
  return '<select id="v5-course-role" aria-label="选择目标岗位">'+groups.map(g=>'<optgroup label="'+esc(g)+'">'+cV2.tracks.map((t,i)=>t.group===g?'<option value="'+i+'">'+esc(t.name)+'</option>':'').join('')+'</optgroup>').join('')+'</select>';
 }
 v5Courses=function(){
- return title('就业课程中心','')+'<section class="v38-role-hero block" id="v38-role-hero"><div class="v38-role-kicker">YOUR CAREER PATH · 先选岗位</div><label for="v5-course-role" class="v38-role-label">选择目标岗位</label>'+v38RoleOptions()+'<div id="v5-course-path"></div></section><nav class="v38-stage-tabs" role="navigation" aria-label="课程区块">'+v38Stages.map((s,i)=>'<button type="button" data-course-v2="'+i+'">'+esc(s)+'</button>').join('')+'</nav><div class="v38-course-grid"><aside class="v38-catalog" aria-label="课程目录"><div class="v38-catalog-head"><h2>课程目录</h2><button id="v38-catalog-toggle" type="button" aria-expanded="true">收起目录</button></div><nav id="v38-catalog-list"></nav></aside><div class="v38-course-main" id="v5-courses"></div></div><div class="v38-course-research">'+v8AllResearch()+v6VisualIndex()+'</div>';
+ return title('就业课程中心','')+'<section class="v38-role-hero block" id="v38-role-hero"><div class="v38-role-kicker">YOUR CAREER PATH · 先选岗位</div><label for="v5-course-role" class="v38-role-label">选择目标岗位</label>'+v38RoleOptions()+'<div id="v5-course-path"></div></section><nav class="v38-stage-tabs" role="navigation" aria-label="课程区块">'+v38Stages.map((s,i)=>'<button type="button" data-course-v2="'+i+'">'+esc(s)+'</button>').join('')+'</nav><div class="v38-course-grid"><button id="v39-catalog-open" type="button" aria-controls="v39-catalog-panel" aria-expanded="true" aria-label="展开课程目录" hidden><span aria-hidden="true">☰</span>课程目录</button><aside id="v39-catalog-panel" class="v38-catalog" aria-label="课程目录"><div class="v38-catalog-head"><div><h2>课程目录</h2><small id="v39-catalog-context"></small></div><button id="v38-catalog-toggle" type="button" aria-controls="v39-catalog-panel" aria-expanded="true" aria-label="收起课程目录">‹ 收起</button></div><nav id="v38-catalog-list" aria-label="当前课程完整目录"></nav></aside><div class="v38-course-main" id="v5-courses"></div></div><div class="v38-course-research">'+v8AllResearch()+v6VisualIndex()+'</div>';
 };
+function v39SetCatalog(open,focus=false){
+ v39CatalogExpanded=!!open;const panel=$('#v39-catalog-panel'),rail=$('#v39-catalog-open'),list=$('#v38-catalog-list'),close=$('#v38-catalog-toggle'),app=$('#app');
+ if(!panel||!rail||!list||!close||!app)return;
+ panel.hidden=!open;list.hidden=!open;rail.hidden=open;app.classList.toggle('v39-catalog-expanded',!!open);
+ rail.setAttribute('aria-expanded',String(!!open));close.setAttribute('aria-expanded',String(!!open));
+ if(focus)(open?close:rail).focus({preventScroll:true});
+}
+if(typeof document.addEventListener==='function')document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#app')?.dataset.page==='courses'&&v39CatalogExpanded&&(!$('#v30-term-drawer')||$('#v30-term-drawer').hidden))v39SetCatalog(false,true)});
 function v38ModuleHTML(t,stage){
  const ms=v38Modules(t,stage),role=stage===0?(t.name==='数值策划'?t:null):t;
  let html=v5Modules(ms,role,v38StageKeys[stage]||'就业实战');
@@ -48,9 +57,9 @@ v5CourseInit=function(pref=''){
  $('#v5-course-path').innerHTML='<div class="v38-selected-role"><span>'+esc(t.group)+'</span><strong>'+esc(t.name)+'</strong></div><p><b>岗位产出：</b>'+esc(t.deliverable)+'</p><div class="v38-role-links"><a href="'+roleResourceHref(t.name)+'">课外自学 ↗</a><a href="#engines">引擎手册 ↗</a><a class="v38-project-link" href="'+esc(v38ProjectHref(t.name))+'">就业实战与模拟题库 ↗</a></div>'+v8CourseResearchPanel(t).replace(/<p class="course-reading">[\s\S]*?<\/p>/,'');
  document.querySelectorAll('[data-course-v2]').forEach(b=>{let on=+b.dataset.courseV2===stage;b.classList.toggle('secondary',!on);b.setAttribute('aria-current',on?'page':'false');b.onclick=()=>{location.hash=v38CourseHref(t.name,+b.dataset.courseV2)}});
  const head=stage===2?'<div class="v38-stage-head"><h2>'+esc(t.name)+' · '+v38Stages[stage]+'</h2><p><b>学习工具：</b>'+esc(t.tools)+'</p><p><b>参考书籍与方法：</b>'+esc(t.reading)+'</p></div>'+v5JobEvidence(t):'<div class="v38-stage-head"><h2>'+esc(stage===1?t.group+' · '+v38Stages[stage]:v38Stages[stage])+'</h2></div>';
- main.innerHTML=head+v38ModuleHTML(t,stage);v38MarkCourse(main);catalog.innerHTML=v38Catalog(t,stage);
- catalog.addEventListener('click',e=>{let a=e.target.closest('[data-v38-jump]');if(!a)return;e.preventDefault();let [mi,li]=a.dataset.v38Jump.split(':').map(Number);if(v38Jump(main,mi,li)){history.replaceState(null,'',a.getAttribute('href'));if(innerWidth<800){catalog.hidden=true;$('#v38-catalog-toggle').textContent='展开目录';$('#v38-catalog-toggle').setAttribute('aria-expanded','false')}}});
- const toggle=$('#v38-catalog-toggle');toggle.onclick=()=>{catalog.hidden=!catalog.hidden;toggle.textContent=catalog.hidden?'展开目录':'收起目录';toggle.setAttribute('aria-expanded',String(!catalog.hidden))};
+ main.innerHTML=head+v38ModuleHTML(t,stage);v38MarkCourse(main);catalog.innerHTML=v38Catalog(t,stage);$('#v39-catalog-context').textContent=stage===0?v38Stages[stage]:(stage===1?t.group:t.name)+' · '+v38Stages[stage];
+ catalog.addEventListener('click',e=>{let a=e.target.closest('[data-v38-jump]');if(!a)return;e.preventDefault();let [mi,li]=a.dataset.v38Jump.split(':').map(Number);if(v38Jump(main,mi,li)){history.replaceState(null,'',a.getAttribute('href'));if(innerWidth<1000)v39SetCatalog(false)}});
+ $('#v38-catalog-toggle').onclick=()=>v39SetCatalog(false,true);$('#v39-catalog-open').onclick=()=>v39SetCatalog(true,true);v39SetCatalog(v39CatalogExpanded);
  select.onchange=()=>{let role=cV2.tracks[+select.value];if(role)location.hash=v38CourseHref(role.name,stage)};
  if(p.module!==undefined)v38Jump(main,p.module,p.lesson,p.lab);
 };
