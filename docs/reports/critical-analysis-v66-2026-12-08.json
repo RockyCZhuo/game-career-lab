@@ -1,0 +1,415 @@
+{
+  "version": "V66",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "completed": 85,
+  "remaining": 341,
+  "excluded": 674,
+  "focus": "战斗与玩法策划第二批12篇：信息负担、核心机制、重置、移动与镜头、动作状态、技能定位和时空条件；以非暴力游戏系统或明确虚构运动为案例。",
+  "newArticles": [
+    {
+      "key": "2|战斗与玩法策划|3|2",
+      "role": "战斗与玩法策划",
+      "theme": "记录信息负担",
+      "game": "Overcooked! 2",
+      "title": "The Order Ticket Competes with the Kitchen",
+      "titleZh": "订单栏正在和厨房争夺注意力",
+      "englishWords": 420,
+      "sources": [
+        [
+          "Team17 Support — Level 6-6 order sequence requirement",
+          "https://support.team17.com/en/articles/319386-overcooked-2-all-you-can-eat-stuck-on-level-6-6"
+        ],
+        [
+          "Team17 — The A-Z of Overcooked! 2, ordered recipes and communication",
+          "https://www.team17.com/news/the-a-z-of-overcooked-2"
+        ],
+        [
+          "Team17 — Overcooked! 2 FAQ, practice mode",
+          "https://www.team17.com/news/overcooked-2-faq"
+        ]
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|4|1",
+      "role": "战斗与玩法策划",
+      "theme": "实现核心机制",
+      "game": "Gorogoa",
+      "title": "Before the Painting, the Window Must Work",
+      "titleZh": "在画出一张完整插画以前，先让窗框成立",
+      "englishWords": 438,
+      "sources": [
+        [
+          "Jason Roberts — Gorogoa: The Design of a Cosmic Acrostic (GDC 2018)",
+          "https://www.youtube.com/watch?v=rZrGoUhcSNo"
+        ],
+        [
+          "Jason Roberts — GDC presentation, example panel composition",
+          "https://media.gdcvault.com/gdc2018/presentations/Roberts_Jason_Gorogoa_design_of.pdf#page=31"
+        ],
+        [
+          "PC Gamer — Gorogoa review",
+          "https://www.pcgamer.com/goragoa-review/"
+        ]
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|4|2",
+      "role": "战斗与玩法策划",
+      "theme": "配置胜负与重置",
+      "game": "Celeste",
+      "title": "The Mountain Does Not Forget Every Step",
+      "titleZh": "这座山不会把每一步都忘掉",
+      "englishWords": 453,
+      "sources": [
+        [
+          "Celeste — official changelog, checkpoints and spawn points",
+          "https://www.celestegame.com/changelog.html"
+        ],
+        [
+          "PC Gamer — platformer discussion of Celeste's checkpoint system",
+          "https://www.pcgamer.com/best-platformers/"
+        ],
+        [
+          "HJEAS — analysis of Celeste, room completion and death mechanic",
+          "https://reference-global.com/download/article/10.30608/hjeas/2023/29/2/8.pdf#page=8"
+        ]
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|5|1",
+      "role": "战斗与玩法策划",
+      "theme": "角色移动和转向",
+      "game": "Marvel's Spider-Man",
+      "title": "A Turn Is Part of the Journey, Not an Interruption",
+      "titleZh": "转向并不是旅程的中断",
+      "englishWords": 447,
+      "sources": [
+        [
+          "Game Developer — Ryan Smith on the art of web-slinging design",
+          "https://www.gamedeveloper.com/design/don-t-mean-a-thing-if-you-ain-t-got-that-swing-in-i-spider-man-i-"
+        ],
+        [
+          "Insomniac Games — Concrete Jungle Gym: Building Traversal (GDC 2019)",
+          "https://gdcvault.com/play/1026422/Concrete-Jungle-Gym-Building-Traversal"
+        ],
+        [
+          "PlayStation Blog — Insomniac Interview: The Tech Behind Marvel's Spider-Man",
+          "https://blog.playstation.com/2018/09/06/insomniac-interview-the-tech-behind-marvels-spider-man/"
+        ]
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|5|2",
+      "role": "战斗与玩法策划",
+      "theme": "镜头随动与遮挡",
+      "game": "Marvel's Spider-Man",
+      "title": "The Camera Is Another Moving Character",
+      "titleZh": "镜头其实也是一个正在移动的角色",
+      "englishWords": 439,
+      "sources": [
+        [
+          "Insomniac Games — Concrete Jungle Gym: Building Traversal (GDC 2019)",
+          "https://www.youtube.com/watch?v=OEaGEaCUq3g"
+        ],
+        [
+          "Doug Sheahan — GDC slides, camera roll during turns",
+          "https://media.gdcvault.com/gdc2019/presentations/Sheahan_Doug_ConcreteJungleGym.pdf#page=182"
+        ],
+        [
+          "PlayStation Blog — Tech Behind Marvel's Spider-Man",
+          "https://blog.playstation.com/2018/09/06/insomniac-interview-the-tech-behind-marvels-spider-man/"
+        ]
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|5|3",
+      "role": "战斗与玩法策划",
+      "theme": "试玩移动手感",
+      "game": "A Short Hike",
+      "title": "The Pleasure of Getting Somewhere the Long Way Round",
+      "titleZh": "绕一段路，也是一种移动乐趣",
+      "englishWords": 436,
+      "sources": [
+        [
+          "Game Developer — Road to the IGF: Adam Robinson-Yu's A Short Hike",
+          "https://www.gamedeveloper.com/business/road-to-the-igf-adam-robinson-yu-s-i-a-short-hike-i-"
+        ],
+        [
+          "Adam Robinson-Yu — Crafting a Tiny Open World (GDC 2020)",
+          "https://www.youtube.com/watch?v=ZW8gWgpptI8"
+        ],
+        [
+          "Cole et al. — Beyond Satisfaction: Game Feel Design for Emotionally Impactful Experiences (FDG 2025)",
+          "https://gala.gre.ac.uk/id/eprint/51671/1/51671%20COLE_Beyond_Satisfaction_Game_Feel_Design_For_Emotionally_Impactful_Experiences_%28OA%29_2025.pdf#page=10"
+        ]
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|6|0",
+      "role": "战斗与玩法策划",
+      "theme": "绘制状态机",
+      "game": "Celeste",
+      "title": "Madeline Is Not Just a Position on the Screen",
+      "titleZh": "玛德琳不只是屏幕上的一个位置",
+      "englishWords": 431,
+      "sources": [
+        [
+          "Noel Berry — Celeste Player.cs, developer-published reference",
+          "https://github.com/NoelFB/Celeste/blob/master/Source/Player/Player.cs"
+        ],
+        [
+          "Celeste — official changelog, Dash and Normal states",
+          "https://www.celestegame.com/changelog.html"
+        ],
+        [
+          "Game Maker's Toolkit — Why Does Celeste Feel So Good to Play?",
+          "https://www.youtube.com/watch?v=yorTG9at90g"
+        ]
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|6|1",
+      "role": "战斗与玩法策划",
+      "theme": "设置前摇后摇",
+      "game": "Mario Kart 8 Deluxe",
+      "title": "The Spark Belongs to a Moment That Has Not Yet Arrived",
+      "titleZh": "火花说明的是一个尚未到来的时刻",
+      "englishWords": 447,
+      "sources": [
+        [
+          "Nintendo — Beginner Basics, Mini-Turbo and spark colours",
+          "https://www.nintendo.com/jp/ichikara/aabpa/index_en.html"
+        ],
+        [
+          "Nintendo — Mini-Turbo Tutorial (official video)",
+          "https://www.youtube.com/watch?v=yeju5WcQr8A"
+        ],
+        [
+          "Nintendo Life — Mario Kart 8 Deluxe drifting mechanics",
+          "https://www.nintendolife.com/guides/mario-kart-8-deluxe-drifting-guide-how-to-drift-slipstream-and-boost"
+        ]
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|6|2",
+      "role": "战斗与玩法策划",
+      "theme": "处理取消窗口",
+      "game": "Celeste",
+      "title": "When One Movement Is Allowed to Become Another",
+      "titleZh": "什么时候一种移动可以变成另一种？",
+      "englishWords": 427,
+      "sources": [
+        [
+          "Celeste — official changelog",
+          "https://www.celestegame.com/changelog.html"
+        ],
+        [
+          "Game Maker's Toolkit — Why Does Celeste Feel So Good to Play?",
+          "https://www.youtube.com/watch?v=yorTG9at90g"
+        ],
+        [
+          "GameSpot — Celeste developer explains game-feel allowances",
+          "https://www.gamespot.com/articles/celeste-dev-explains-how-they-made-their-game-feel/1100-6474775/"
+        ]
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|6|3",
+      "role": "战斗与玩法策划",
+      "theme": "测试打断和优先级",
+      "game": "Super Mario Odyssey",
+      "title": "The Hat Cannot Be in Two Hands at Once",
+      "titleZh": "同一顶帽子，不能同时做两件事",
+      "englishWords": 437,
+      "sources": [
+        [
+          "Nintendo — Mario and Cappy, official feature overview",
+          "https://supermario.nintendo.com/mario-cappy/"
+        ],
+        [
+          "Super Mario Wiki — Capture and single-player Cap Throw limitation",
+          "https://www.mariowiki.com/Capture"
+        ],
+        [
+          "Nintendo UK — Super Mario Odyssey",
+          "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html?pp=1"
+        ]
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|7|0",
+      "role": "战斗与玩法策划",
+      "theme": "设定技能角色定位",
+      "game": "Kirby and the Forgotten Land",
+      "title": "A New Ability Should Give the World a New Question",
+      "titleZh": "新能力应该让世界提出一个新问题",
+      "englishWords": 430,
+      "sources": [
+        [
+          "Nintendo — Ask the Developer, Kirby and the Forgotten Land, Part 1",
+          "https://www.nintendo.com/us/whatsnew/ask-the-developer-vol-4-kirby-and-the-forgotten-land-part-1/"
+        ],
+        [
+          "Nintendo — Copy Ability overview",
+          "https://www.nintendo.com/my/switch/arzg/copy/index.html"
+        ],
+        [
+          "Nintendo — Kirby and the Forgotten Land official product description",
+          "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Kirby-and-the-Forgotten-Land-2045110.html?nsuid=70010000046406"
+        ]
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|7|1",
+      "role": "战斗与玩法策划",
+      "theme": "配置范围与冷却",
+      "game": "Rocket League",
+      "title": "A Place That Will Become Useful Again",
+      "titleZh": "这个地点过一会儿又会有用",
+      "englishWords": 434,
+      "sources": [
+        [
+          "Psyonix — Rocket League Patch Notes v2.66",
+          "https://www.rocketleague.com/news/rocket-league-patch-notes-v2-66?lang=en"
+        ],
+        [
+          "Rocket League Wiki — Boost and boost pads",
+          "https://rocketleague.fandom.com/wiki/Boost"
+        ],
+        [
+          "RLBot documentation — Useful game values, boost-pad trigger dimensions",
+          "https://github-wiki-see.page/m/RLBot/RLBot/wiki/Useful-Game-Values"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "0|shared": {
+      "completed": 4,
+      "pending": 0
+    },
+    "1|策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "2|系统策划": {
+      "completed": 22,
+      "pending": 0
+    },
+    "2|数值策划": {
+      "completed": 24,
+      "pending": 0
+    },
+    "2|战斗与玩法策划": {
+      "completed": 24,
+      "pending": 21
+    },
+    "2|关卡策划": {
+      "completed": 3,
+      "pending": 20
+    },
+    "2|任务策划": {
+      "completed": 1,
+      "pending": 16
+    },
+    "2|角色原画": {
+      "completed": 1,
+      "pending": 27
+    },
+    "2|场景原画": {
+      "completed": 1,
+      "pending": 29
+    },
+    "2|游戏UI/UX": {
+      "completed": 1,
+      "pending": 22
+    },
+    "1|音频": {
+      "completed": 1,
+      "pending": 1
+    },
+    "1|运营数据": {
+      "completed": 1,
+      "pending": 1
+    },
+    "2|剧情/文案策划": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|技术策划": {
+      "completed": 0,
+      "pending": 2
+    },
+    "1|美术": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|3D角色": {
+      "completed": 0,
+      "pending": 16
+    },
+    "2|3D场景/道具": {
+      "completed": 0,
+      "pending": 11
+    },
+    "2|地编": {
+      "completed": 0,
+      "pending": 23
+    },
+    "2|灯光": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|绑定": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|动画": {
+      "completed": 0,
+      "pending": 21
+    },
+    "2|特效": {
+      "completed": 0,
+      "pending": 18
+    },
+    "2|技术美术": {
+      "completed": 0,
+      "pending": 8
+    },
+    "2|客户端开发": {
+      "completed": 0,
+      "pending": 6
+    },
+    "2|服务端开发": {
+      "completed": 0,
+      "pending": 1
+    },
+    "2|游戏音频": {
+      "completed": 0,
+      "pending": 14
+    },
+    "1|CG": {
+      "completed": 0,
+      "pending": 5
+    },
+    "2|CG/过场动画": {
+      "completed": 0,
+      "pending": 24
+    },
+    "2|游戏数据分析": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|运营/发行": {
+      "completed": 0,
+      "pending": 8
+    }
+  },
+  "quality": {
+    "minEnglishWords": 420,
+    "maxEnglishWords": 453,
+    "fullBilingual": true,
+    "sourceReview": "官方游戏、GDC、开发资料及可信的机制说明；以实际资料为依据，区别课时建议、原作事实与作者阐释。"
+  }
+}
