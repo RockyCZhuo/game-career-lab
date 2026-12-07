@@ -1,0 +1,269 @@
+{
+  "version": "V67",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "completed": 91,
+  "remaining": 335,
+  "excluded": 674,
+  "focus": "战斗与玩法策划：资源、反馈与数值定义",
+  "newArticles": [
+    {
+      "key": "2|战斗与玩法策划|7|2",
+      "role": "战斗与玩法策划",
+      "theme": "实现资源消费",
+      "game": "Slay the Spire",
+      "title": "A Blue Number That Belongs to This Turn Alone",
+      "titleZh": "这个数字只属于眼前的回合",
+      "englishWords": 431,
+      "sources": [
+        [
+          "Slay the Spire Wiki — Keywords, Energy and card costs",
+          "https://slaythespire.wiki.gg/wiki/Keywords"
+        ],
+        [
+          "Slay the Spire Wiki — Combat Mechanics",
+          "https://slay-the-spire.fandom.com/wiki/Combat_Mechanics"
+        ],
+        [
+          "Mega Crit — Slay the Spire official product page",
+          "https://store.steampowered.com/app/646570/Slay_the_Spire/"
+        ]
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|7|3",
+      "role": "战斗与玩法策划",
+      "theme": "验证技能释放与反馈",
+      "game": "Tetris Effect",
+      "title": "When Time Pauses, the Board Has to Explain Itself",
+      "titleZh": "时间暂停时，棋盘必须解释刚刚发生的事",
+      "englishWords": 426,
+      "sources": [
+        [
+          "Enhance — Tetris Effect: Connected official site, Zone description",
+          "https://www.tetriseffect.game/"
+        ],
+        [
+          "Enhance — About the Game",
+          "https://tetriseffect.game/connected/"
+        ],
+        [
+          "Tetris — official article on the Zone mechanic",
+          "https://tetris.com/news/tetris-effect-connected-is-now-available-on-ps5-and-playstation-vr2"
+        ]
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|8|0",
+      "role": "战斗与玩法策划",
+      "theme": "确定属性与公式",
+      "game": "Mario Kart 8 Deluxe",
+      "title": "Ten Coins and the Limits of a Number",
+      "titleZh": "十枚金币与一个数值的边界",
+      "englishWords": 478,
+      "sources": [
+        [
+          "Nintendo — Mario Kart 8 Deluxe official guide",
+          "https://www.nintendo.com/jp/ichikara/aabpa/index_en.html"
+        ],
+        [
+          "Super Mario Wiki — Mario Kart 8 Deluxe in-game statistics",
+          "https://www.mariowiki.com/Mario_Kart_8_Deluxe_in-game_statistics"
+        ]
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|8|1",
+      "role": "战斗与玩法策划",
+      "theme": "设定敌人血量与伤害",
+      "game": "Slay the Spire",
+      "title": "A Range Is Not a Difficulty Setting",
+      "titleZh": "一个区间并不等于难度",
+      "englishWords": 466,
+      "sources": [
+        [
+          "Slay the Spire Wiki — Ascension",
+          "https://slaythespire.wiki.gg/wiki/Ascension"
+        ],
+        [
+          "Slay the Spire Database — Jaw Worm (STS1)",
+          "https://slayspiredb.com/sts1/monsters/jawworm"
+        ],
+        [
+          "Mega Crit — official game page",
+          "https://store.steampowered.com/app/646570/Slay_the_Spire/"
+        ]
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|8|2",
+      "role": "战斗与玩法策划",
+      "theme": "比较击杀时长",
+      "game": "Tetris Effect: Connected",
+      "title": "Forty Lines, Many Kinds of Time",
+      "titleZh": "同样的四十行，不同的时间",
+      "englishWords": 466,
+      "sources": [
+        [
+          "Enhance — Beginner's Community Guide, Sprint mode",
+          "https://www.tetriseffect.game/beginners-community-guide/"
+        ],
+        [
+          "Enhance — About the Game, Basic Gameplay and Effect Modes",
+          "https://www.tetriseffect.game/connected/"
+        ]
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|8|3",
+      "role": "战斗与玩法策划",
+      "theme": "调整技能收益",
+      "game": "Slay the Spire",
+      "title": "What Exactly Was Added to Adrenaline?",
+      "titleZh": "肾上腺素的升级究竟增加了什么？",
+      "englishWords": 460,
+      "sources": [
+        [
+          "Slay the Spire Wiki — Adrenaline",
+          "https://slay-the-spire.fandom.com/wiki/Adrenaline"
+        ],
+        [
+          "Slay the Spire card reference — Adrenaline",
+          "https://slaythespire.gg/cards/silent/Adrenaline"
+        ],
+        [
+          "Mega Crit — GDC, Slay the Spire: Metrics Driven Design and Balance",
+          "https://www.gdcvault.com/play/1025731"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "0|shared": {
+      "completed": 4,
+      "pending": 0
+    },
+    "1|策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "2|系统策划": {
+      "completed": 22,
+      "pending": 0
+    },
+    "2|数值策划": {
+      "completed": 24,
+      "pending": 0
+    },
+    "2|战斗与玩法策划": {
+      "completed": 30,
+      "pending": 15
+    },
+    "2|关卡策划": {
+      "completed": 3,
+      "pending": 20
+    },
+    "2|任务策划": {
+      "completed": 1,
+      "pending": 16
+    },
+    "2|角色原画": {
+      "completed": 1,
+      "pending": 27
+    },
+    "2|场景原画": {
+      "completed": 1,
+      "pending": 29
+    },
+    "2|游戏UI/UX": {
+      "completed": 1,
+      "pending": 22
+    },
+    "1|音频": {
+      "completed": 1,
+      "pending": 1
+    },
+    "1|运营数据": {
+      "completed": 1,
+      "pending": 1
+    },
+    "2|剧情/文案策划": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|技术策划": {
+      "completed": 0,
+      "pending": 2
+    },
+    "1|美术": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|3D角色": {
+      "completed": 0,
+      "pending": 16
+    },
+    "2|3D场景/道具": {
+      "completed": 0,
+      "pending": 11
+    },
+    "2|地编": {
+      "completed": 0,
+      "pending": 23
+    },
+    "2|灯光": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|绑定": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|动画": {
+      "completed": 0,
+      "pending": 21
+    },
+    "2|特效": {
+      "completed": 0,
+      "pending": 18
+    },
+    "2|技术美术": {
+      "completed": 0,
+      "pending": 8
+    },
+    "2|客户端开发": {
+      "completed": 0,
+      "pending": 6
+    },
+    "2|服务端开发": {
+      "completed": 0,
+      "pending": 1
+    },
+    "2|游戏音频": {
+      "completed": 0,
+      "pending": 14
+    },
+    "1|CG": {
+      "completed": 0,
+      "pending": 5
+    },
+    "2|CG/过场动画": {
+      "completed": 0,
+      "pending": 24
+    },
+    "2|游戏数据分析": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|运营/发行": {
+      "completed": 0,
+      "pending": 8
+    }
+  },
+  "quality": {
+    "minEnglishWords": 426,
+    "maxEnglishWords": 478,
+    "fullBilingual": true,
+    "sourceReview": "官方游戏、GDC、开发资料及可信的机制说明；区别课时建议、原作事实与作者阐释。"
+  }
+}
