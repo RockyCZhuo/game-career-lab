@@ -1,0 +1,20 @@
+Object.assign(gcl82ArtFigures,{
+"2|动画|2|3":[{title:"第一场约会的对话拼图",source:"Ken Wong / Mountains · Wired 2018",url:"https://www.wired.com/story/florence-touch-mobile-game/",note:"研读正式游戏的对话拼图与采访：先观察碎片组成对话的时间需求，再研究碎片变少后交谈的顺畅感。不是对录音语速的测量。"},
+{title:"情绪先于谜题难度",source:"Ken Wong · GDC 2019",url:"https://media.gdcvault.com/gdc2019/presentations/Wong_Ken_Letting_Go_A.pdf",note:"原始复盘讲稿，查阅不同章节的触屏互动图；比较操作频率如何改变叙事节奏。"},
+{title:"对话动作背后的音乐与关系进展",source:"Mountains · Game Developer 2018",url:"https://www.gamedeveloper.com/audio/designing-i-florence-i-to-convey-the-ineffable-feeling-of-being-in-love",note:"对照正式版画面与创作者关于恋爱段落的访谈，辨认画面转换和交互之间的配合。"}],
+"2|动画|3|0":[{title:"面部情绪标注样本",source:"Romain Trachel · GDC 2022，PDF第15页",url:"https://media.gdcvault.com/GDC+2022/Speaker+Slides/EmotionDetectionExpressiveCharactersMarvelGotG_Trachel_Romain.pdf#page=15",note:"观察训练标注的情绪分类，区分分类输入与最终动画师赋予角色的意图。"},
+{title:"表情数据与生产曲线",source:"Romain Trachel · GDC 2022，PDF第18页",url:"https://media.gdcvault.com/GDC+2022/Speaker+Slides/EmotionDetectionExpressiveCharactersMarvelGotG_Trachel_Romain.pdf#page=18",note:"查阅情绪检测系统展示的时间变化；不是Simon Habib面部动画讲座的讲稿。"},
+{title:"面部动画制作演示",source:"Simon Habib · GDC Animation Summit 2022",url:"https://www.youtube.com/watch?v=6bOfLEVy5Qo",note:"对照实际角色面部表演与生产流程，区分信号识别、动画生成与人工调整。"}],
+"2|动画|3|1":[{title:"卡菈克的实体表演与权重",source:"Samantha Béart · DualShockers访谈",url:"https://www.dualshockers.com/actor-samantha-beart-interview/",note:"以演员对Laban动作分析的自述和角色图为依据，观察体态与动作的重量，非某个镜头的精确捕捉数据。"},
+{title:"表演捕捉现场",source:"Samantha Béart · Los Angeles Blade",url:"https://www.losangelesblade.com/2023/12/24/non-binary-actor-samantha-beart-on-baldurs-gate-3-more/",note:"参阅演员的现场记录；比较真人身体表达与最终角色的比例，不把宣传照片当作动画关键帧。"},
+{title:"角色表演幕后制作",source:"Larian Studios · 官方幕后视频",url:"https://www.youtube.com/watch?v=FvoGi0KWly0",note:"项目表演捕捉和制作记录，注意现场动作如何经过虚拟角色的演出处理。"}],
+"2|动画|3|2":[{title:"附加手势及动态视线",source:"Ryan M. James · GDC 2017，PDF第85页",url:"https://media.gdcvault.com/gdc2017/Presentations/James_Ryan_Realistic-Performances-In-Games.pdf#page=85",note:"观察对既有移动动作叠加表演及视线的制作思路。"},
+{title:"运行时表演的折中",source:"Ryan M. James · GDC 2017，PDF第86页",url:"https://media.gdcvault.com/gdc2017/Presentations/James_Ryan_Realistic-Performances-In-Games.pdf#page=86",note:"紧接前页的原始讲稿，比较自由移动与特定表演控制的代价。"},
+{title:"动态演出视频与角色示例",source:"Naughty Dog · GDC 2017",url:"https://www.youtube.com/watch?v=Q966gyPcnrc",note:"开发者演示，观察行进中对话与手势触发，注意与固定运镜演出不同。"}],
+"2|动画|3|3":[{title:"Mother's Knife：从冷色调进入温暖的悲伤",source:"Dori Arazi · PlayStation Blog 2018",url:"https://blog.playstation.com/2018/09/28/the-art-of-the-scene-cinematic-challenges-in-god-of-war/",note:"播放文中Mother's Knife片段，先观察Atreus的进入、构图及冷暖变化。"},
+{title:"Mother's Knife：父亲独处、照顾儿子的手",source:"Dori Arazi · PlayStation Blog 2018",url:"https://blog.playstation.com/2018/09/28/the-art-of-the-scene-cinematic-challenges-in-god-of-war/",note:"同一正式片段的另一段落；观察身体、空间与停顿怎样先传递脆弱，再恢复严厉。不是虚构的动画初版。"},
+{title:"连续镜头和人物情绪的制作挑战",source:"Dori Arazi · GDC 2019",url:"https://www.youtube.com/watch?v=z0-ddTqz0XE",note:"研读开发者对镜头与角色关系的叙述，区分最终表演与剪辑技术。"}],
+"2|动画|4|0":[{title:"营地待机动作的正式游戏汇编",source:"玩家记录 · Patch 6 2024",url:"https://www.youtube.com/watch?v=zBqbmQzNuFo",note:"用实际游戏画面比较不同角色如何独处；例如8:17起的Minsc。此视频是玩家记录，不是内部动画生产档案。"},
+{title:"Patch 6待机加入项与官方说明",source:"Larian Studios · 2024年2月",url:"https://baldursgate3.game/news/patch-6-now-live_108",note:"对照公开补丁中的营地动作新增项，核实Lae'zel、Jaheira与Minsc具体活动，非某个动作的初稿。"},
+{title:"Patch 7动画修订与此前版本",source:"Larian Studios · 2024年9月",url:"https://baldursgate3.game/news/patch-7-now-live_121/",note:"依据官方修订记录观察动作变体、角色匹配以及衔接错误的调整；对照Patch 6，勿假定每条有公开迭代原图。"}]
+});

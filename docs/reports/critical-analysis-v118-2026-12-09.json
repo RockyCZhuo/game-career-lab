@@ -1,0 +1,303 @@
+{
+  "version": "V118",
+  "date": "2026-12-09",
+  "eligible": 426,
+  "totalReviewed": 1100,
+  "completed": 309,
+  "remaining": 117,
+  "excluded": 674,
+  "newArticles": [
+    {
+      "key": "2|动画|2|3",
+      "role": "动画",
+      "theme": "检查节奏",
+      "game": "Florence",
+      "title": "The Conversation Has a Rhythm Even Without a Voice",
+      "titleZh": "没有声音的对话也有节奏",
+      "englishWords": 459,
+      "sources": [
+        [
+          "Ken Wong — Designing Florence to convey the feeling of being in love",
+          "https://www.gamedeveloper.com/audio/designing-i-florence-i-to-convey-the-ineffable-feeling-of-being-in-love"
+        ],
+        [
+          "Wired — Florence and the power of touch",
+          "https://www.wired.com/story/florence-touch-mobile-game/"
+        ],
+        [
+          "Ken Wong — Letting Go: A Florence Postmortem, GDC 2019",
+          "https://www.youtube.com/watch?v=MhI03UIT70c"
+        ],
+        [
+          "GDC slides — Letting Go",
+          "https://media.gdcvault.com/gdc2019/presentations/Wong_Ken_Letting_Go_A.pdf"
+        ]
+      ]
+    },
+    {
+      "key": "2|动画|3|0",
+      "role": "动画",
+      "theme": "分析情绪与意图",
+      "game": "Marvel's Guardians of the Galaxy",
+      "title": "Emotion Is Not a Label for an Intention",
+      "titleZh": "情绪标签不能代替人物意图",
+      "englishWords": 476,
+      "sources": [
+        [
+          "Simon Habib — Facial Animation Pipeline of Marvel's Guardians of the Galaxy, GDC 2022",
+          "https://www.youtube.com/watch?v=6bOfLEVy5Qo"
+        ],
+        [
+          "Romain Trachel — Emotion Detection for Expressive Characters, GDC 2022, separate session",
+          "https://media.gdcvault.com/GDC+2022/Speaker+Slides/EmotionDetectionExpressiveCharactersMarvelGotG_Trachel_Romain.pdf"
+        ],
+        [
+          "GDC Vault — Simon Habib's facial animation session",
+          "https://www.gdcvault.com/play/1027687/Animation-Summit-The-Facial-Animation"
+        ]
+      ]
+    },
+    {
+      "key": "2|动画|3|1",
+      "role": "动画",
+      "theme": "制作动作姿态",
+      "game": "Baldur's Gate 3",
+      "title": "Karlach's Weight Is Part of Her Voice",
+      "titleZh": "卡菈克的身体重量也是她的声音",
+      "englishWords": 455,
+      "sources": [
+        [
+          "Samantha Béart — interview on acting, Baldur's Gate 3 and other games",
+          "https://www.dualshockers.com/actor-samantha-beart-interview/"
+        ],
+        [
+          "GDC Side Quest — Samantha Béart on game performance",
+          "https://www.youtube.com/watch?v=5lNDq5yZKJE"
+        ],
+        [
+          "Larian's performance director Greg Lidstone — GDC 2024 report",
+          "https://www.gamedeveloper.com/art/building-baldur-s-gate-3-s-memorable-characters-was-all-about-forming-trust-in-performance-capture"
+        ]
+      ]
+    },
+    {
+      "key": "2|动画|3|2",
+      "role": "动画",
+      "theme": "处理视线和手势",
+      "game": "Uncharted 4: A Thief's End",
+      "title": "A Conversation That Walks With You",
+      "titleZh": "跟着玩家移动的对话",
+      "englishWords": 461,
+      "sources": [
+        [
+          "Ryan M. James — Realistic Performances in Games, GDC 2017",
+          "https://media.gdcvault.com/gdc2017/Presentations/James_Ryan_Realistic-Performances-In-Games.pdf"
+        ],
+        [
+          "GDC — Realistic Performances in Games official video",
+          "https://www.youtube.com/watch?v=Q966gyPcnrc"
+        ],
+        [
+          "Game Developer — Naughty Dog character performance pipeline",
+          "https://www.gamedeveloper.com/design/video-how-naughty-dog-gets-realistic-performances-out-of-animated-characters"
+        ]
+      ]
+    },
+    {
+      "key": "2|动画|3|3",
+      "role": "动画",
+      "theme": "修订节拍",
+      "game": "God of War",
+      "title": "When a Scene Changes Its Mind About a Father",
+      "titleZh": "一场戏怎样改变我们对父亲的判断",
+      "englishWords": 478,
+      "sources": [
+        [
+          "Dori Arazi — The Art of the Scene: Cinematic Challenges in God of War",
+          "https://blog.playstation.com/2018/09/28/the-art-of-the-scene-cinematic-challenges-in-god-of-war/"
+        ],
+        [
+          "Santa Monica Studio — Creating a Deeper Emotional Connection, GDC 2019",
+          "https://www.youtube.com/watch?v=z0-ddTqz0XE"
+        ],
+        [
+          "GDC Vault — cinematography session",
+          "https://gdcvault.com/play/1025986/Creating-a-Deeper-Emotional-Connection"
+        ]
+      ]
+    },
+    {
+      "key": "2|动画|4|0",
+      "role": "动画",
+      "theme": "制作待机",
+      "game": "Baldur's Gate 3",
+      "title": "An Idle Is What Characters Do With Their Own Time",
+      "titleZh": "待机是角色怎样度过自己的时间",
+      "englishWords": 466,
+      "sources": [
+        [
+          "Larian — Patch 6 Now Live, 2024",
+          "https://baldursgate3.game/news/patch-6-now-live_108"
+        ],
+        [
+          "Larian — Patch 7 Now Live, 2024",
+          "https://baldursgate3.game/news/patch-7-now-live_121/"
+        ],
+        [
+          "Camp Idle Animations All Companions, February 2024 gameplay reference",
+          "https://www.youtube.com/watch?v=zBqbmQzNuFo"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "系统策划": {
+      "completed": 28,
+      "remaining": 0
+    },
+    "数值策划": {
+      "completed": 24,
+      "remaining": 0
+    },
+    "战斗与玩法策划": {
+      "completed": 45,
+      "remaining": 0
+    },
+    "关卡策划": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "任务策划": {
+      "completed": 17,
+      "remaining": 0
+    },
+    "剧情/文案策划": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "技术策划": {
+      "completed": 2,
+      "remaining": 0
+    },
+    "角色原画": {
+      "completed": 31,
+      "remaining": 0
+    },
+    "场景原画": {
+      "completed": 30,
+      "remaining": 0
+    },
+    "3D角色": {
+      "completed": 16,
+      "remaining": 0
+    },
+    "3D场景/道具": {
+      "completed": 11,
+      "remaining": 0
+    },
+    "地编": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "灯光": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "绑定": {
+      "completed": 3,
+      "remaining": 0
+    },
+    "动画": {
+      "completed": 15,
+      "remaining": 6
+    },
+    "游戏UI/UX": {
+      "completed": 1,
+      "remaining": 22
+    },
+    "游戏音频": {
+      "completed": 1,
+      "remaining": 15
+    },
+    "游戏数据分析": {
+      "completed": 1,
+      "remaining": 4
+    },
+    "特效": {
+      "completed": 0,
+      "remaining": 18
+    },
+    "技术美术": {
+      "completed": 0,
+      "remaining": 8
+    },
+    "客户端开发": {
+      "completed": 0,
+      "remaining": 6
+    },
+    "服务端开发": {
+      "completed": 0,
+      "remaining": 1
+    },
+    "CG/过场动画": {
+      "completed": 0,
+      "remaining": 29
+    },
+    "运营/发行": {
+      "completed": 0,
+      "remaining": 8
+    }
+  },
+  "figures": {
+    "groups": 189,
+    "cards": 586,
+    "newGroups": 7,
+    "newCards": 21
+  },
+  "quality": {
+    "minEnglishWords": 455,
+    "maxEnglishWords": 478,
+    "fullBilingual": true,
+    "sourceReview": "逐课核实开发者访谈、官方更新与GDC资料；三份PDF HTTP 200；不同报告、玩家实录和原始开发材料分别标记。"
+  },
+  "slideReview": [
+    {
+      "video": "MhI03UIT70c",
+      "title": "Letting Go: A Florence Postmortem",
+      "file": "https://media.gdcvault.com/gdc2019/presentations/Wong_Ken_Letting_Go_A.pdf",
+      "http": 200,
+      "type": "application/pdf",
+      "result": "同会话，已映射"
+    },
+    {
+      "video": "Q966gyPcnrc",
+      "title": "Realistic Performances in Games",
+      "file": "https://media.gdcvault.com/gdc2017/Presentations/James_Ryan_Realistic-Performances-In-Games.pdf",
+      "http": 200,
+      "type": "application/pdf",
+      "result": "同会话，已映射"
+    },
+    {
+      "video": "6bOfLEVy5Qo",
+      "title": "The Facial Animation of Marvel's Guardians of the Galaxy",
+      "official": "https://www.gdcvault.com/play/1027687/Animation-Summit-The-Facial-Animation",
+      "result": "未确认同会话文件；不把另外一场报告映射到此视频"
+    },
+    {
+      "title": "Emotion Detection for Expressive Characters in Marvel's Guardians of the Galaxy",
+      "file": "https://media.gdcvault.com/GDC+2022/Speaker+Slides/EmotionDetectionExpressiveCharactersMarvelGotG_Trachel_Romain.pdf",
+      "http": 200,
+      "type": "application/pdf",
+      "result": "独立报告，已核验"
+    },
+    {
+      "video": "5lNDq5yZKJE",
+      "result": "GDC Side Quest演员访谈，未确认单独讲稿"
+    },
+    {
+      "video": "z0-ddTqz0XE",
+      "official": "https://gdcvault.com/play/1025986/Creating-a-Deeper-Emotional-Connection",
+      "result": "检索同会话，未确认公开讲稿"
+    }
+  ]
+}
