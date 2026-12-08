@@ -1,0 +1,251 @@
+{
+  "version": "V77",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "completed": 154,
+  "remaining": 272,
+  "excluded": 674,
+  "focus": "剧情/文案策划：人物语气、任务提示、三种对白、文本审校",
+  "newArticles": [
+    {
+      "key": "2|剧情/文案策划|2|0",
+      "role": "剧情/文案策划",
+      "theme": "建立人物语气表",
+      "game": "Hades",
+      "title": "A Family Resemblance, Not a Shared Voice",
+      "titleZh": "一家人，不是一种声音",
+      "englishWords": 469,
+      "sources": [
+        [
+          "Dille & Platten — The Ultimate Guide to Video Game Writing and Design",
+          "https://www.penguinrandomhouse.com/books/40941/the-ultimate-guide-to-video-game-writing-and-design-by-flint-dille-and-john-zuur-platten/"
+        ],
+        [
+          "Michael Breault — Narrative Design, p.86",
+          "https://www.routledge.com/Narrative-Design-The-Craft-of-Writing-for-Games/Breault/p/book/9780367191528"
+        ],
+        [
+          "GDC — Breathing Life into Greek Myth: The Dialogue of Hades",
+          "https://www.gdcvault.com/play/1026975/Breathing-Life-into-Greek-Myth"
+        ],
+        [
+          "Supergiant — Launch and post-launch notes",
+          "https://www.supergiantgames.com/blog/5/"
+        ],
+        [
+          "Greg Kasavin — Language and Early Access interview",
+          "https://seanzwrites.com/posts/supergiant-games-greg-kasavin-interview/"
+        ]
+      ]
+    },
+    {
+      "key": "2|剧情/文案策划|2|1",
+      "role": "剧情/文案策划",
+      "theme": "编写任务提示",
+      "game": "Firewatch（看火人）",
+      "title": "Instructions from the Other Side of the Radio",
+      "titleZh": "无线电另一端传来的任务",
+      "englishWords": 475,
+      "sources": [
+        [
+          "Dille & Platten — The Ultimate Guide to Video Game Writing and Design, Chinese edition p.37",
+          "https://www.penguinrandomhouse.com/books/40941/the-ultimate-guide-to-video-game-writing-and-design-by-flint-dille-and-john-zuur-platten/"
+        ],
+        [
+          "Campo Santo — Firewatch announcement",
+          "https://blog.playstation.com/2015/06/16/firewatch-makes-its-console-debut-on-ps4/"
+        ],
+        [
+          "TrueAchievements — Story walkthrough",
+          "https://www.trueachievements.com/game/firewatch/walkthrough/3"
+        ],
+        [
+          "James Laks — Firewatch narrative review, GDC 2018",
+          "https://media.gdcvault.com/gdc2018/GameNarrativeReview/Laks_GNR-James-Laks-Firewatch.pdf"
+        ]
+      ]
+    },
+    {
+      "key": "2|剧情/文案策划|2|2",
+      "role": "剧情/文案策划",
+      "theme": "编写三种对白",
+      "game": "Oxenfree",
+      "title": "The Line Alex Does Not Say",
+      "titleZh": "亚历克斯没有说出口的那句对白",
+      "englishWords": 476,
+      "sources": [
+        [
+          "Michael Breault — Narrative Design, p.86",
+          "https://www.routledge.com/Narrative-Design-The-Craft-of-Writing-for-Games/Breault/p/book/9780367191528"
+        ],
+        [
+          "Dille & Platten — The Ultimate Guide to Video Game Writing and Design",
+          "https://www.penguinrandomhouse.com/books/40941/the-ultimate-guide-to-video-game-writing-and-design-by-flint-dille-and-john-zuur-platten/"
+        ],
+        [
+          "MCV — Sean Krankel on the development of Oxenfree",
+          "https://mcvuk.com/business-news/i-thought-we-were-going-to-go-out-of-business-sean-krankel-on-the-development-of-oxenfree/"
+        ],
+        [
+          "TIME — Oxenfree review",
+          "https://time.com/4178013/review-oxenfree-wrestles-with-teenage-distress-and-devastation/"
+        ]
+      ]
+    },
+    {
+      "key": "2|剧情/文案策划|2|3",
+      "role": "剧情/文案策划",
+      "theme": "检查长度与歧义",
+      "game": "TUNIC",
+      "title": "When an Unreadable Instruction Is Not a Mistake",
+      "titleZh": "当读不懂的提示并非文字错误",
+      "englishWords": 479,
+      "sources": [
+        [
+          "Michael Breault — Narrative Design, p.86",
+          "https://www.routledge.com/Narrative-Design-The-Craft-of-Writing-for-Games/Breault/p/book/9780367191528"
+        ],
+        [
+          "Dille & Platten — The Ultimate Guide to Video Game Writing and Design, Chinese edition p.37",
+          "https://www.penguinrandomhouse.com/books/40941/the-ultimate-guide-to-video-game-writing-and-design-by-flint-dille-and-john-zuur-platten/"
+        ],
+        [
+          "Andrew Shouldice — The creation of Tunic's invaluable in-game manual",
+          "https://blog.playstation.com/2022/09/21/the-creation-of-tunics-invaluable-in-game-manual/"
+        ],
+        [
+          "PlayStation Blog — Tunic announcement",
+          "https://blog.playstation.com/2022/06/02/tunic-is-coming-to-ps5-and-ps4-on-september-27/"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "0|shared": {
+      "completed": 4,
+      "pending": 0
+    },
+    "1|策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "2|系统策划": {
+      "completed": 22,
+      "pending": 0
+    },
+    "2|数值策划": {
+      "completed": 24,
+      "pending": 0
+    },
+    "2|战斗与玩法策划": {
+      "completed": 45,
+      "pending": 0
+    },
+    "2|关卡策划": {
+      "completed": 23,
+      "pending": 0
+    },
+    "2|任务策划": {
+      "completed": 17,
+      "pending": 0
+    },
+    "2|剧情/文案策划": {
+      "completed": 12,
+      "pending": 7
+    },
+    "2|角色原画": {
+      "completed": 1,
+      "pending": 27
+    },
+    "2|场景原画": {
+      "completed": 1,
+      "pending": 29
+    },
+    "2|游戏UI/UX": {
+      "completed": 1,
+      "pending": 22
+    },
+    "1|音频": {
+      "completed": 1,
+      "pending": 1
+    },
+    "1|运营数据": {
+      "completed": 1,
+      "pending": 1
+    },
+    "2|技术策划": {
+      "completed": 0,
+      "pending": 2
+    },
+    "1|美术": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|3D角色": {
+      "completed": 0,
+      "pending": 16
+    },
+    "2|3D场景/道具": {
+      "completed": 0,
+      "pending": 11
+    },
+    "2|地编": {
+      "completed": 0,
+      "pending": 23
+    },
+    "2|灯光": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|绑定": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|动画": {
+      "completed": 0,
+      "pending": 21
+    },
+    "2|特效": {
+      "completed": 0,
+      "pending": 18
+    },
+    "2|技术美术": {
+      "completed": 0,
+      "pending": 8
+    },
+    "2|客户端开发": {
+      "completed": 0,
+      "pending": 6
+    },
+    "2|服务端开发": {
+      "completed": 0,
+      "pending": 1
+    },
+    "2|游戏音频": {
+      "completed": 0,
+      "pending": 14
+    },
+    "1|CG": {
+      "completed": 0,
+      "pending": 5
+    },
+    "2|CG/过场动画": {
+      "completed": 0,
+      "pending": 24
+    },
+    "2|游戏数据分析": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|运营/发行": {
+      "completed": 0,
+      "pending": 8
+    }
+  },
+  "quality": {
+    "minEnglishWords": 469,
+    "maxEnglishWords": 479,
+    "fullBilingual": true,
+    "sourceReview": "核读 Dille & Platten 中译版第37、50页和 Breault 印刷页86；开发者公开访谈、更新记录、GDC 演讲及首日攻略交叉验证。"
+  }
+}
