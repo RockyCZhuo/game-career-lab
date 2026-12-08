@@ -1,0 +1,21 @@
+{
+  "version": "V82",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "completed": 166,
+  "remaining": 260,
+  "excluded": 674,
+  "focus": "美术基础分析图像研读三课时",
+  "newArticles": [],
+  "visualEvidence": {
+    "lessonCount": 3,
+    "figureCount": 17,
+    "openImages": 4,
+    "originalSourceLinks": 13,
+    "rights": "仅对开放馆藏图像直接嵌入；游戏艺术家作品和GDC幻灯片链接原始来源，不复制或匿名托管。"
+  },
+  "quality": {
+    "staticErrors": 0,
+    "sourceReview": "馆藏明确公共领域或无已知出版限制。游戏图像来源已核对原作者作品集、官方网站、GDC原始幻灯片。"
+  }
+}
