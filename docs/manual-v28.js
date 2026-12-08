@@ -267,6 +267,7 @@ const manualTopics28=[
 function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['interview/mock','模拟题库与就业实战']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="manual-home-actions"><a class="btn" href="#manual/start">第一次使用：查看手册 ↗</a><a class="btn btn-secondary" href="#courses">进入课程中心</a></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
 function manualVersions28(){
  let extra=[
+  ["V76","2026-12-08","新增6篇剧情/文案策划分析：关系与派系、世界一致性、主题、叙事节拍、玩家行动、环境叙事。",[["剧情文案策划第二批归档","reports/critical-analysis-v76-2026-12-08.json"]]],
   ["V75","2026-12-08","CRA、求职真题、相关公共课程与术语词典新增 SWOT 和 STAR / STAR-L 方法；新增剧情文案策划2篇书库分析。",[["版本归档","reports/critical-analysis-v75-2026-12-08.json"]]],
   ["V74","2026-12-08","完成任务策划剩余10篇，逐篇从书籍论点出发，以真实游戏及开发资料检验。",[["任务策划分析第三批归档","reports/critical-analysis-v74-2026-12-08.json"]]],
   ["V73","2026-12-08","引入书库理论命题与真实游戏细读，新增任务策划状态与解锁2篇，注明理论所在章节和游戏来源。",[["书库论点与案例研究示范","reports/critical-analysis-v73-2026-12-08.json"]]],

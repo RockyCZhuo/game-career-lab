@@ -1,0 +1,301 @@
+{
+  "version": "V76",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "completed": 150,
+  "remaining": 276,
+  "excluded": 674,
+  "focus": "剧情/文案策划：关系、世界一致性、主题、叙事节拍、玩家行动与环境叙事",
+  "newArticles": [
+    {
+      "key": "2|剧情/文案策划|0|2",
+      "role": "剧情/文案策划",
+      "theme": "规划关系和派系",
+      "game": "Myst",
+      "title": "Two Brothers, and the Space Between Their Stories",
+      "titleZh": "两个兄弟，以及两种说法之间的空白",
+      "englishWords": 462,
+      "sources": [
+        [
+          "Tracy Fullerton — Game Design Workshop, fifth edition, Ch.4, Premise",
+          "https://www.routledge.com/Game-Design-Workshop/Fullerton/p/book/9781032607016"
+        ],
+        [
+          "Rand and Robyn Miller — Creating the Story of Myst",
+          "https://www.youtube.com/watch?v=uhbEgS4qaKE"
+        ],
+        [
+          "WIRED — Guerrillas in the Myst, 1994 developer interview",
+          "https://www.wired.com/1994/08/myst/"
+        ],
+        [
+          "MobyGames — Myst (1993), game description",
+          "https://www.mobygames.com/game/1223/myst/"
+        ]
+      ]
+    },
+    {
+      "key": "2|剧情/文案策划|0|3",
+      "role": "剧情/文案策划",
+      "theme": "检查设定一致性",
+      "game": "The Legend of Zelda: Majora's Mask",
+      "title": "A World That Starts Again Without Forgetting Everything",
+      "titleZh": "重新开始的世界，却并没有忘记一切",
+      "englishWords": 467,
+      "sources": [
+        [
+          "Ernest Adams and Joris Dormans — Game Mechanics, §2.3.2",
+          "https://www.informit.com/store/game-mechanics-advanced-game-design-9780132946704"
+        ],
+        [
+          "Flint Dille and John Zuur Platten — The Ultimate Guide to Video Game Writing and Design",
+          "https://www.penguinrandomhouse.com/books/40941/the-ultimate-guide-to-video-game-writing-and-design-by-flint-dille-and-john-zuur-platten/"
+        ],
+        [
+          "Nintendo — Majora's Mask 3D digital manual, Flow of Time",
+          "https://csassets.nintendo.com/noaext/image/private/t_KA_PDF/manual-3DS-the-legend-of-zelda-majoras-mask-3d-en?_a=DATC1RAAZAA0"
+        ],
+        [
+          "Nintendo — Iwata Asks, Majora's Mask 3D",
+          "https://www.nintendo.com/en-gb/Iwata-Asks/Iwata-Asks-The-Legend-of-Zelda-Majora-s-Mask-3D/The-Legend-of-Zelda-Majora-s-Mask-3D/1-Make-it-in-a-Year/1-Make-it-in-a-Year-959667.html"
+        ]
+      ]
+    },
+    {
+      "key": "2|剧情/文案策划|1|0",
+      "role": "剧情/文案策划",
+      "theme": "确定主题与叙事目标",
+      "game": "Journey",
+      "title": "Friendship Without a Speech About Friendship",
+      "titleZh": "不靠一段关于友谊的演说来表达友谊",
+      "englishWords": 451,
+      "sources": [
+        [
+          "Richard Lemarchand — A Playful Production Process, Chapter 16",
+          "https://mitpress.mit.edu/9780262045513/a-playful-production-process/"
+        ],
+        [
+          "Game Developer — GDC 2012: How Journey was designed to facilitate friendship",
+          "https://www.gamedeveloper.com/audio/gdc-2012-how-i-journey-i-was-designed-to-facilitate-friendship"
+        ],
+        [
+          "PlayStation Blog — Jenova Chen explains Journey",
+          "https://blog.playstation.com/2011/01/11/jenova-chen-explains-journey-social-relevance-and-artistic-inspirations/"
+        ]
+      ]
+    },
+    {
+      "key": "2|剧情/文案策划|1|1",
+      "role": "剧情/文案策划",
+      "theme": "拆解起承转合",
+      "game": "Unpacking",
+      "title": "The Return to a Room Can Be the Turning Point",
+      "titleZh": "回到旧房间，也可以成为故事转折",
+      "englishWords": 468,
+      "sources": [
+        [
+          "Tracy Fullerton — Game Design Workshop, fifth edition, Designer Perspective: Wren Brier, p.409",
+          "https://www.routledge.com/Game-Design-Workshop/Fullerton/p/book/9781032607016"
+        ],
+        [
+          "Richard Lemarchand — A Playful Production Process, Chapter 16",
+          "https://mitpress.mit.edu/9780262045513/a-playful-production-process/"
+        ],
+        [
+          "Game Developer — How the developers of Unpacking told a story with 1,000 items",
+          "https://www.gamedeveloper.com/marketing/unpacking-a-narrative-through-1-000-household-items"
+        ],
+        [
+          "GamesRadar — The making of Unpacking, Witch Beam interview",
+          "https://www.gamesradar.com/the-making-of-unpacking-developer-witch-beam-on-bringing-the-moving-indie-hit-to-life/"
+        ]
+      ]
+    },
+    {
+      "key": "2|剧情/文案策划|1|2",
+      "role": "剧情/文案策划",
+      "theme": "嵌入玩家行动",
+      "game": "Brothers: A Tale of Two Sons",
+      "title": "Two Hands, One Relationship",
+      "titleZh": "两只手所表达的一段关系",
+      "englishWords": 443,
+      "sources": [
+        [
+          "Michael Breault — Narrative Design, Chapter 3",
+          "https://www.routledge.com/Narrative-Design-The-Craft-of-Writing-for-Games/Breault/p/book/9780367191528"
+        ],
+        [
+          "Flint Dille and John Zuur Platten — The Ultimate Guide to Video Game Writing and Design",
+          "https://www.penguinrandomhouse.com/books/40941/the-ultimate-guide-to-video-game-writing-and-design-by-flint-dille-and-john-zuur-platten/"
+        ],
+        [
+          "Epic Games — Starbreeze Studios Weaves Epic Story with Brothers: A Tale of Two Sons",
+          "https://www.unrealengine.com/blog/brothers-a-tale-of-two-sons?lang=en-US"
+        ],
+        [
+          "The Ringer — Josef Fares interview on Brothers and co-op",
+          "https://www.theringer.com/2021/04/22/video-games/josef-fares-it-takes-two-interview-co-op-gaming"
+        ]
+      ]
+    },
+    {
+      "key": "2|剧情/文案策划|1|3",
+      "role": "剧情/文案策划",
+      "theme": "构造环境叙事",
+      "game": "Gone Home",
+      "title": "The House Knows More Than the Person Who Enters It",
+      "titleZh": "房子知道的事情，比刚进门的人更多",
+      "englishWords": 472,
+      "sources": [
+        [
+          "Tracy Fullerton — Game Design Workshop, 5th edition, Chapter 3",
+          "https://www.routledge.com/Game-Design-Workshop/Fullerton/p/book/9781032607016"
+        ],
+        [
+          "Clara Fernández-Vara — Introduction to Game Analysis, third edition",
+          "https://www.routledge.com/link/link/p/book/9781032318349"
+        ],
+        [
+          "Fullbright — Gone Home, official product description",
+          "https://store.steampowered.com/app/232430/Gone_Home/"
+        ],
+        [
+          "GDC — The Level Design of Gone Home, Steve Gaynor and Kate Craig",
+          "https://gdcvault.com/browse/gdc-15/play/1022112"
+        ],
+        [
+          "Game Developer — Road to the IGF: Gone Home, developer interview",
+          "https://www.gamedeveloper.com/design/road-to-the-igf-the-fullbright-company-s-i-gone-home-i-"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "0|shared": {
+      "completed": 4,
+      "pending": 0
+    },
+    "1|策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "2|系统策划": {
+      "completed": 22,
+      "pending": 0
+    },
+    "2|数值策划": {
+      "completed": 24,
+      "pending": 0
+    },
+    "2|战斗与玩法策划": {
+      "completed": 45,
+      "pending": 0
+    },
+    "2|关卡策划": {
+      "completed": 23,
+      "pending": 0
+    },
+    "2|任务策划": {
+      "completed": 17,
+      "pending": 0
+    },
+    "2|剧情/文案策划": {
+      "completed": 8,
+      "pending": 11
+    },
+    "2|角色原画": {
+      "completed": 1,
+      "pending": 27
+    },
+    "2|场景原画": {
+      "completed": 1,
+      "pending": 29
+    },
+    "2|游戏UI/UX": {
+      "completed": 1,
+      "pending": 22
+    },
+    "1|音频": {
+      "completed": 1,
+      "pending": 1
+    },
+    "1|运营数据": {
+      "completed": 1,
+      "pending": 1
+    },
+    "2|技术策划": {
+      "completed": 0,
+      "pending": 2
+    },
+    "1|美术": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|3D角色": {
+      "completed": 0,
+      "pending": 16
+    },
+    "2|3D场景/道具": {
+      "completed": 0,
+      "pending": 11
+    },
+    "2|地编": {
+      "completed": 0,
+      "pending": 23
+    },
+    "2|灯光": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|绑定": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|动画": {
+      "completed": 0,
+      "pending": 21
+    },
+    "2|特效": {
+      "completed": 0,
+      "pending": 18
+    },
+    "2|技术美术": {
+      "completed": 0,
+      "pending": 8
+    },
+    "2|客户端开发": {
+      "completed": 0,
+      "pending": 6
+    },
+    "2|服务端开发": {
+      "completed": 0,
+      "pending": 1
+    },
+    "2|游戏音频": {
+      "completed": 0,
+      "pending": 14
+    },
+    "1|CG": {
+      "completed": 0,
+      "pending": 5
+    },
+    "2|CG/过场动画": {
+      "completed": 0,
+      "pending": 24
+    },
+    "2|游戏数据分析": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|运营/发行": {
+      "completed": 0,
+      "pending": 8
+    }
+  },
+  "quality": {
+    "minEnglishWords": 443,
+    "maxEnglishWords": 472,
+    "fullBilingual": true,
+    "sourceReview": "实际查阅 Fullerton 第4章 pp.111–112、Wren Brier 设计者观点 p.409、游戏目标第3章；Lemarchand 第16章；Fernández-Vara p.197；Adams/Dormans、Breault、Dille/Platten 对应段落。核验开发者采访、GDC 与 Nintendo 手册版本。"
+  }
+}
