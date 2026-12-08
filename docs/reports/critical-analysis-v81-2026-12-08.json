@@ -1,0 +1,216 @@
+{
+  "version": "V81",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "completed": 166,
+  "remaining": 260,
+  "excluded": 674,
+  "focus": "美术方向专业基础课：视觉调研、构图体块、色彩光影",
+  "newArticles": [
+    {
+      "key": "1|美术|0|0",
+      "role": "角色原画",
+      "theme": "建立视觉方向与参考来源",
+      "game": "Hogwarts Legacy",
+      "title": "Costume Research Is Not a Catalogue of Pretty Clothes",
+      "titleZh": "服饰调研不是一册好看的衣服",
+      "englishWords": 469,
+      "sources": [
+        [
+          "逸之 — 灵感创作原点：3A游戏角色概念设计技巧，第一章",
+          "https://www.phei.com.cn/module/goods/wssd_content.jsp?bookid=65196"
+        ],
+        [
+          "Ben Simonsen — Hogwarts Legacy Character & Costume Designs",
+          "https://bensimonsen.artstation.com/projects/39w5PA"
+        ],
+        [
+          "Wizarding World — Hogwarts Legacy character creator showcase",
+          "https://www.harrypotter.com/news/hogwarts-legacy-showcase-reveals-more-features-and-character-creator"
+        ],
+        [
+          "Wizarding World — Exploring the Art and Making of Hogwarts Legacy",
+          "https://www.harrypotter.com/news/exploring-the-art-and-making-of-hogwarts-legacy"
+        ]
+      ]
+    },
+    {
+      "key": "1|美术|0|1",
+      "role": "角色原画",
+      "theme": "练习构图与体块",
+      "game": "Firewatch",
+      "title": "A Forest Composed of Three or Four Big Decisions",
+      "titleZh": "森林画面背后的几次大块面取舍",
+      "englishWords": 478,
+      "sources": [
+        [
+          "逸之 — 灵感创作原点：3A游戏角色概念设计技巧，第三章",
+          "https://www.phei.com.cn/module/goods/wssd_content.jsp?bookid=65196"
+        ],
+        [
+          "Jane Ng — The Art of Firewatch, GDC China 2015 slides",
+          "https://media.gdcvault.com/gdcchina15/slides/Ng_Jane_Art%20of%20Firewatch_EN.pdf"
+        ],
+        [
+          "Jane Ng — The Art of Firewatch, GDC video",
+          "https://www.youtube.com/watch?v=SdxQ3HlhTE8"
+        ],
+        [
+          "MCV — The Art and Soul of Visual Design",
+          "https://mcvuk.com/development-news/the-art-and-soul-of-visual-design/"
+        ]
+      ]
+    },
+    {
+      "key": "1|美术|0|2",
+      "role": "角色原画",
+      "theme": "分析色彩光影",
+      "game": "Ratchet and Clank: Rift Apart",
+      "title": "A Blue Light That Had to Mean Something",
+      "titleZh": "一盏必须发挥作用的蓝灯",
+      "englishWords": 477,
+      "sources": [
+        [
+          "逸之 — 灵感创作原点：3A游戏角色概念设计技巧，印刷页46、99–100",
+          "https://www.phei.com.cn/module/goods/wssd_content.jsp?bookid=65196"
+        ],
+        [
+          "Anna Roan & Brian Mullen — Recalibrating Our Limits: Lighting on Ratchet and Clank: Rift Apart, slides",
+          "https://media.gdcvault.com/GDC%2B2022/Speaker%2BSlides/RecalibratingOurLimits_Mullen_Brian.pdf"
+        ],
+        [
+          "GDC 2022 — Lighting on Ratchet and Clank: Rift Apart",
+          "https://www.youtube.com/watch?v=geErfczxwjc"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "0|shared": {
+      "completed": 4,
+      "pending": 0
+    },
+    "1|策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "2|系统策划": {
+      "completed": 22,
+      "pending": 0
+    },
+    "2|数值策划": {
+      "completed": 24,
+      "pending": 0
+    },
+    "2|战斗与玩法策划": {
+      "completed": 45,
+      "pending": 0
+    },
+    "2|关卡策划": {
+      "completed": 23,
+      "pending": 0
+    },
+    "2|任务策划": {
+      "completed": 17,
+      "pending": 0
+    },
+    "2|剧情/文案策划": {
+      "completed": 19,
+      "pending": 0
+    },
+    "2|技术策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "1|美术": {
+      "completed": 3,
+      "pending": 0
+    },
+    "2|角色原画": {
+      "completed": 1,
+      "pending": 27
+    },
+    "2|场景原画": {
+      "completed": 1,
+      "pending": 29
+    },
+    "2|游戏UI/UX": {
+      "completed": 1,
+      "pending": 22
+    },
+    "1|音频": {
+      "completed": 1,
+      "pending": 1
+    },
+    "1|运营数据": {
+      "completed": 1,
+      "pending": 1
+    },
+    "2|3D角色": {
+      "completed": 0,
+      "pending": 16
+    },
+    "2|3D场景/道具": {
+      "completed": 0,
+      "pending": 11
+    },
+    "2|地编": {
+      "completed": 0,
+      "pending": 23
+    },
+    "2|灯光": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|绑定": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|动画": {
+      "completed": 0,
+      "pending": 21
+    },
+    "2|特效": {
+      "completed": 0,
+      "pending": 18
+    },
+    "2|技术美术": {
+      "completed": 0,
+      "pending": 8
+    },
+    "2|客户端开发": {
+      "completed": 0,
+      "pending": 6
+    },
+    "2|服务端开发": {
+      "completed": 0,
+      "pending": 1
+    },
+    "2|游戏音频": {
+      "completed": 0,
+      "pending": 14
+    },
+    "1|CG": {
+      "completed": 0,
+      "pending": 5
+    },
+    "2|CG/过场动画": {
+      "completed": 0,
+      "pending": 24
+    },
+    "2|游戏数据分析": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|运营/发行": {
+      "completed": 0,
+      "pending": 8
+    }
+  },
+  "quality": {
+    "minEnglishWords": 469,
+    "maxEnglishWords": 478,
+    "fullBilingual": true,
+    "sourceReview": "核读逸之《灵感创作原点》印刷页2–6、10、37、41、46、99–100；GDC 原始幻灯片与开发团队公开作品集、官方展示核验。霍格沃茨项目是原书实例，其他两款为独立对照。"
+  }
+}
