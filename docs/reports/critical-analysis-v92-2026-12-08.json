@@ -1,0 +1,218 @@
+{
+  "version": "V92",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "completed": 189,
+  "remaining": 237,
+  "excluded": 674,
+  "focus": "角色原画的光影小稿及灰阶验证；系统策划的系统边界、玩家心智模型及制作循环",
+  "newArticles": [
+    {
+      "key": "2|角色原画|6|2",
+      "role": "角色原画",
+      "theme": "绘制光影小稿",
+      "game": "GRIS",
+      "title": "The Figure Inside the Watercolour",
+      "titleZh": "水彩里的那个小人：《GRIS》的明暗小稿该画谁",
+      "englishWords": 524,
+      "sources": [
+        [
+          "逸之，《灵感创作原点：3A游戏角色概念设计技巧》，第115、156、192–195页",
+          "https://www.phei.com.cn/module/goods/wssd_content.jsp?bookid=65196"
+        ],
+        [
+          "Nomada Studio, GRIS 游戏官网与图集",
+          "https://nomada.studio/gris-game/"
+        ],
+        [
+          "Adrian Cuevas、Marco Albano 接受 Marie Dealessandri 采访（MCV/DEVELOP，2018）",
+          "https://mcvuk.com/development-news/50-shades-of-gris-how-nomada-studio-created-a-game-that-evolves-visually-not-only-mechanically/"
+        ],
+        [
+          "Nomada Studio 开发访谈（Gamereactor，2018）",
+          "https://www.gamereactor.es/que-significa-gris-entrevista-a-nomada-studio/"
+        ]
+      ]
+    },
+    {
+      "key": "2|角色原画|6|3",
+      "role": "角色原画",
+      "theme": "验证灰阶可读性",
+      "game": "INSIDE",
+      "title": "A Dark Figure Need Not Be a Black Hole",
+      "titleZh": "深色角色不等于一团黑：《INSIDE》的灰阶可读性",
+      "englishWords": 511,
+      "sources": [
+        [
+          "逸之，《灵感创作原点：3A游戏角色概念设计技巧》，第114–115、189页",
+          "https://www.phei.com.cn/module/goods/wssd_content.jsp?bookid=65196"
+        ],
+        [
+          "Marek Bogdan, The Lighting of INSIDE, Playdead, 2016",
+          "https://blog.playdead.com/articles/the_lighting_of_inside/lighting_of_inside.html"
+        ],
+        [
+          "Playdead，《INSIDE》研发演讲归档",
+          "https://blog.playdead.com/articles/inside_presentations/inside_publications.html"
+        ],
+        [
+          "Playdead, INSIDE 官方游戏资料",
+          "https://playdead.com/games/inside/"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "0|shared": {
+      "completed": 4,
+      "pending": 0
+    },
+    "1|策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "2|系统策划": {
+      "completed": 22,
+      "pending": 0
+    },
+    "2|数值策划": {
+      "completed": 24,
+      "pending": 0
+    },
+    "2|战斗与玩法策划": {
+      "completed": 45,
+      "pending": 0
+    },
+    "2|关卡策划": {
+      "completed": 23,
+      "pending": 0
+    },
+    "2|任务策划": {
+      "completed": 17,
+      "pending": 0
+    },
+    "2|剧情/文案策划": {
+      "completed": 19,
+      "pending": 0
+    },
+    "2|技术策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "1|美术": {
+      "completed": 3,
+      "pending": 0
+    },
+    "2|角色原画": {
+      "completed": 24,
+      "pending": 4
+    },
+    "2|场景原画": {
+      "completed": 1,
+      "pending": 29
+    },
+    "2|游戏UI/UX": {
+      "completed": 1,
+      "pending": 22
+    },
+    "1|音频": {
+      "completed": 1,
+      "pending": 1
+    },
+    "1|运营数据": {
+      "completed": 1,
+      "pending": 1
+    },
+    "2|3D角色": {
+      "completed": 0,
+      "pending": 16
+    },
+    "2|3D场景/道具": {
+      "completed": 0,
+      "pending": 11
+    },
+    "2|地编": {
+      "completed": 0,
+      "pending": 23
+    },
+    "2|灯光": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|绑定": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|动画": {
+      "completed": 0,
+      "pending": 21
+    },
+    "2|特效": {
+      "completed": 0,
+      "pending": 18
+    },
+    "2|技术美术": {
+      "completed": 0,
+      "pending": 8
+    },
+    "2|客户端开发": {
+      "completed": 0,
+      "pending": 6
+    },
+    "2|服务端开发": {
+      "completed": 0,
+      "pending": 1
+    },
+    "2|游戏音频": {
+      "completed": 0,
+      "pending": 14
+    },
+    "1|CG": {
+      "completed": 0,
+      "pending": 5
+    },
+    "2|CG/过场动画": {
+      "completed": 0,
+      "pending": 24
+    },
+    "2|游戏数据分析": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|运营/发行": {
+      "completed": 0,
+      "pending": 8
+    }
+  },
+  "visualEvidence": {
+    "newArtGroups": 2,
+    "newDesignGroups": 3,
+    "totalGroups": 35,
+    "newCards": 15,
+    "totalCards": 122
+  },
+  "quality": {
+    "minEnglishWords": 511,
+    "maxEnglishWords": 524,
+    "fullBilingual": true,
+    "sourceReview": "实际阅读官网图集、开发者访谈、Playdead 光照制作前后对照，Xbox Wire 设计师署名移植复盘、Lucas Pope 书页开发日志，以及 GDC Summer 2020 第12、15、29页图表。未宣称内部未公开的稿件或数据。"
+  },
+  "linkReview": [
+    {
+      "videoId": "oCwQtZcLrVs",
+      "title": "Mining Your Own Design: Crafting the Crafting System in Astroneer",
+      "file": "https://media.gdcvault.com/gdcsummer2020/presentations/Biddlecom-Aaron-MiningYourOwnDesign.pdf",
+      "status": 200,
+      "contentType": "application/pdf",
+      "existingMapping": true
+    },
+    {
+      "videoId": "FMfC47xsImU",
+      "title": "Low Complexity, High Fidelity - INSIDE Rendering",
+      "file": "https://media.gdcvault.com/gdc2016/Presentations/Gjoel_Svendsen_Rendering_of_Inside.pdf",
+      "status": 200,
+      "contentType": "application/pdf",
+      "existingMapping": true
+    }
+  ]
+}
