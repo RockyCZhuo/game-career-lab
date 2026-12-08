@@ -1,0 +1,345 @@
+{
+  "version": "V123",
+  "date": "2026-12-09",
+  "eligible": 426,
+  "totalReviewed": 1100,
+  "completed": 341,
+  "remaining": 85,
+  "excluded": 674,
+  "newArticles": [
+    {
+      "key": "2|技术美术|2|0",
+      "role": "技术美术",
+      "theme": "构建PBR材质",
+      "game": "The Order: 1886",
+      "title": "The Material Library Is Part of the Picture",
+      "titleZh": "一座伦敦城的质感，首先来自材质库",
+      "englishWords": 499,
+      "sources": [
+        [
+          "David Neubelt and Matt Pettineo — Crafting a Next-Gen Material Pipeline for The Order: 1886, SIGGRAPH 2013",
+          "https://blog.selfshadow.com/publications/s2013-shading-course/rad/s2013_pbs_rad_notes.pdf"
+        ],
+        [
+          "Ready at Dawn — Crafting Victorian London, SIGGRAPH 2015",
+          "https://doi.org/10.1145/2775280.2775283"
+        ],
+        [
+          "Google Filament — Physically Based Rendering, Figure 21 (material layering)",
+          "https://google.github.io/filament/Filament.html"
+        ]
+      ]
+    },
+    {
+      "key": "2|技术美术|2|1",
+      "role": "技术美术",
+      "theme": "调整金属粗糙",
+      "game": "The Last of Us Part II",
+      "title": "Rust Is Not Merely an Orange Texture",
+      "titleZh": "锈蚀不只是把车身染成橙色",
+      "englishWords": 494,
+      "sources": [
+        [
+          "Matthew Trevelyan Johns — Driving Innovation: A New Vehicle Pipeline for The Last of Us: Part II, GDC 2021",
+          "https://media.gdcvault.com/GDC+2021/33713_GDC-2021-MatthewTJohns-ND.pdf"
+        ],
+        [
+          "Matthew Trevelyan Johns — GDC 2021 speaker's vehicle pipeline teaser",
+          "https://www.youtube.com/watch?v=4UegdHk3a6Y"
+        ],
+        [
+          "Epic Games — Physically Based Materials (Metallic and Roughness)",
+          "https://dev.epicgames.com/documentation/en-us/unreal-engine/physically-based-materials-in-unreal-engine"
+        ]
+      ]
+    },
+    {
+      "key": "2|技术美术|2|3",
+      "role": "技术美术",
+      "theme": "比较不同环境光",
+      "game": "Assassin's Creed Shadows",
+      "title": "A Material Has to Survive More Than Noon",
+      "titleZh": "同一件物件，不能只在正午好看",
+      "englishWords": 471,
+      "sources": [
+        [
+          "Ubisoft — Building the Next Generation of Assassin's Creed, developer interview",
+          "https://news.ubisoft.com/en-gb/article/2NvGq2f2HRuu11c03KJ0DG"
+        ],
+        [
+          "Nicolas Lopez — Rendering Assassin's Creed Shadows, GDC 2025",
+          "https://www.youtube.com/watch?v=yj5pYktC3X8"
+        ],
+        [
+          "GDC — Interview with Technical Architect Nicolas Lopez",
+          "https://gdconf.com/article/how-ubisoft-brought-feudal-japan-to-life-rendering-assassin-s-creed-shadows-with-nicolas-lopez/"
+        ]
+      ]
+    },
+    {
+      "key": "2|技术美术|3|2",
+      "role": "技术美术",
+      "theme": "实现溶解和描边",
+      "game": "League of Legends",
+      "title": "When a Character Changes Surface, What Happens to Its Edges?",
+      "titleZh": "角色变成石像时，边界应该怎样变化？",
+      "englishWords": 463,
+      "sources": [
+        [
+          "Riot Games — Better Living Through Materials, transition technique",
+          "https://www.riotgames.com/en/news/better-living-through-materials"
+        ],
+        [
+          "Samantha Stahlke — The Great Disappearing Act: Creating Dissolve VFX with Unity Surface Shaders",
+          "https://www.gamedeveloper.com/programming/the-great-disappearing-act-creating-dissolve-vfx-with-unity-surface-shaders"
+        ],
+        [
+          "Riot Games — Clarity in League",
+          "https://www.leagueoflegends.com/en-us/news/dev/clarity-in-league/"
+        ]
+      ]
+    },
+    {
+      "key": "2|技术美术|4|0",
+      "role": "技术美术",
+      "theme": "拆解风格参数",
+      "game": "Team Fortress 2",
+      "title": "A Painting Does Not Need to Be a Flat Image",
+      "titleZh": "让商业插画动起来，不只是加一个卡通滤镜",
+      "englishWords": 466,
+      "sources": [
+        [
+          "Jason Mitchell, Moby Francke and Dhabih Eng — Illustrative Rendering in Team Fortress 2, figures 1, 2, 6, 7",
+          "https://cdn.steamstatic.com/apps/valve/2007/NPAR07_IllustrativeRenderingInTeamFortress2.pdf"
+        ],
+        [
+          "Valve — Official Team Fortress 2 character introductions",
+          "https://www.teamfortress.com/classes.php"
+        ],
+        [
+          "Valve — Team Fortress 2 on Steam, game screenshots",
+          "https://store.steampowered.com/app/440/Team_Fortress_2/"
+        ]
+      ]
+    },
+    {
+      "key": "2|技术美术|4|1",
+      "role": "技术美术",
+      "theme": "实现色带与边缘",
+      "game": "Guilty Gear Xrd",
+      "title": "The Outline Is Drawn by the Model, Not by the World",
+      "titleZh": "描边不是全屏滤镜：看《罪恶装备Xrd》的线条取舍",
+      "englishWords": 473,
+      "sources": [
+        [
+          "Junya Christopher Motomura — Guilty Gear Xrd's Art Style, official GDC talk",
+          "https://www.youtube.com/watch?v=yhGjCzxJV3E"
+        ],
+        [
+          "Arc System Works — Original GDC 2015 handout",
+          "https://media.gdcvault.com/gdc2015/presentations/Motomura_Junya_GuiltyGearXrd.pdf"
+        ],
+        [
+          "Arc System Works — Official publication of the talk and handout",
+          "https://www.arcsystemworks.com/guilty-gear-xrds-art-style-the-x-factor-between-2d-and-3d-talk-from-gdc-2015-is-now-available-online/"
+        ]
+      ]
+    },
+    {
+      "key": "2|技术美术|4|2",
+      "role": "技术美术",
+      "theme": "添加动态控制",
+      "game": "Remember Me",
+      "title": "The Rain That Did Not Need to Change",
+      "titleZh": "雨已经设计好了，为什么还要取消动态着色？",
+      "englishWords": 448,
+      "sources": [
+        [
+          "Sébastien Lagarde and Laurent Harduin — The Art and Rendering of Remember Me, GDC Europe 2013, pp. 60–62",
+          "https://seblagarde.wordpress.com/wp-content/uploads/2013/08/gdce13_lagarde_harduin_light.pdf"
+        ],
+        [
+          "Sébastien Lagarde — Water drop 3b: Physically based wet surfaces",
+          "https://seblagarde.wordpress.com/2013/04/14/water-drop-3b-physically-based-wet-surfaces/"
+        ],
+        [
+          "Epic Games — Dontnod Entertainment Brings Neo-Paris to Life",
+          "https://www.unrealengine.com/blog/remember-me"
+        ]
+      ]
+    },
+    {
+      "key": "2|技术美术|4|3",
+      "role": "技术美术",
+      "theme": "比较可读性",
+      "game": "League of Legends",
+      "title": "What a Skin Is Allowed to Change",
+      "titleZh": "皮肤能改到什么程度？从两个布里茨说起",
+      "englishWords": 453,
+      "sources": [
+        [
+          "Riot Games — Ask Riot: Let’s Talk Clarity, skins art director's comparison",
+          "https://www.leagueoflegends.com/en-us/news/dev/ask-riot-let-s-talk-clarity/"
+        ],
+        [
+          "Riot Games — Clarity in League, champion silhouette and abilities",
+          "https://www.leagueoflegends.com/en-us/news/dev/clarity-in-league/"
+        ],
+        [
+          "Riot Games — Art Education: Visual Effects",
+          "https://www.riotgames.com/en/artedu/visual-effects"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "系统策划": {
+      "completed": 28,
+      "remaining": 0
+    },
+    "数值策划": {
+      "completed": 24,
+      "remaining": 0
+    },
+    "战斗与玩法策划": {
+      "completed": 45,
+      "remaining": 0
+    },
+    "关卡策划": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "任务策划": {
+      "completed": 17,
+      "remaining": 0
+    },
+    "剧情/文案策划": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "技术策划": {
+      "completed": 2,
+      "remaining": 0
+    },
+    "角色原画": {
+      "completed": 31,
+      "remaining": 0
+    },
+    "场景原画": {
+      "completed": 30,
+      "remaining": 0
+    },
+    "3D角色": {
+      "completed": 16,
+      "remaining": 0
+    },
+    "3D场景/道具": {
+      "completed": 11,
+      "remaining": 0
+    },
+    "地编": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "灯光": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "绑定": {
+      "completed": 3,
+      "remaining": 0
+    },
+    "动画": {
+      "completed": 21,
+      "remaining": 0
+    },
+    "特效": {
+      "completed": 18,
+      "remaining": 0
+    },
+    "游戏UI/UX": {
+      "completed": 1,
+      "remaining": 22
+    },
+    "技术美术": {
+      "completed": 8,
+      "remaining": 0
+    },
+    "游戏音频": {
+      "completed": 1,
+      "remaining": 15
+    },
+    "游戏数据分析": {
+      "completed": 1,
+      "remaining": 4
+    },
+    "客户端开发": {
+      "completed": 0,
+      "remaining": 6
+    },
+    "服务端开发": {
+      "completed": 0,
+      "remaining": 1
+    },
+    "CG/过场动画": {
+      "completed": 0,
+      "remaining": 29
+    },
+    "运营/发行": {
+      "completed": 0,
+      "remaining": 8
+    }
+  },
+  "figures": {
+    "groups": 226,
+    "cards": 697,
+    "newGroups": 9,
+    "newCards": 27
+  },
+  "quality": {
+    "minEnglishWords": 448,
+    "maxEnglishWords": 499,
+    "fullBilingual": true,
+    "sourceReview": "开发者原始论文、GDC讲稿和真实案例；6项PDF直接HTTP 200并核验内容类型。图像资料仅链接已核验出处，未直接复制。讲者ArtStation限制请求，替换为讲者本人公开演示视频。"
+  },
+  "slideReview": [
+    {
+      "video": "yhGjCzxJV3E",
+      "title": "GuiltyGearXrd's Art Style : The X Factor Between 2D and 3D",
+      "file": "https://media.gdcvault.com/gdc2015/presentations/Motomura_Junya_GuiltyGearXrd.pdf",
+      "http": 200,
+      "type": "application/pdf",
+      "result": "新增官方频道同场PDF映射"
+    },
+    {
+      "video": "4UegdHk3a6Y",
+      "title": "Driving Innovation: A New Vehicle Pipeline for The Last of Us: Part II",
+      "file": "https://media.gdcvault.com/GDC+2021/33713_GDC-2021-MatthewTJohns-ND.pdf",
+      "http": 200,
+      "type": "application/pdf",
+      "result": "讲者配套预告，新增完整原演讲映射，保留路径加号"
+    },
+    {
+      "video": "yj5pYktC3X8",
+      "title": "Rendering Assassin's Creed Shadows",
+      "file": "https://media.gdcvault.com/gdc2025/Slides/Lopez_Nicolas_Rendering_Assassins_Creed.pdf",
+      "http": 200,
+      "type": "application/pdf",
+      "result": "复验既有映射"
+    },
+    {
+      "title": "The Art and Rendering of Remember Me",
+      "file": "https://seblagarde.wordpress.com/wp-content/uploads/2013/08/gdce13_lagarde_harduin_light.pdf",
+      "http": 200,
+      "type": "application/pdf",
+      "result": "讲者原始GDC Europe 2013讲稿，不猜测对应YouTube ID"
+    }
+  ],
+  "newGameCase": {
+    "game": "Remember Me（勿忘我）",
+    "developer": "Dontnod Entertainment",
+    "publisher": "Capcom",
+    "year": 2013,
+    "source": "https://store.steampowered.com/app/228300/Remember_Me/"
+  }
+}

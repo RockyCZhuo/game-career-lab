@@ -8,14 +8,14 @@
     "events": 58,
     "slideSessions": 5284,
     "videoSnapshot": 2028,
-    "uniqueTitleAndConfirmedVariantMatches": 630,
-    "verifiedPDF": 622,
+    "uniqueTitleAndConfirmedVariantMatches": 631,
+    "verifiedPDF": 623,
     "verifiedPPTOrPPTX": 4,
     "officialSlidesPageOnly": 4,
     "ambiguous": 24,
-    "notMatched": 1370,
-    "additionalCuratedVideos": 3,
-    "additionalCuratedPDF": 2,
+    "notMatched": 1369,
+    "additionalCuratedVideos": 4,
+    "additionalCuratedPDF": 3,
     "criteria": "Same normalized title unique in public slides-only listing, or actual session title confirmed with track prefix removed; seven separately checked excerpts are linked as full-talk slides. Direct files are checked for HTTP 200 and a PDF/PPT/PPTX content type. No false attachment for unmatched or ambiguous items."
   },
   "existingGDCRefs": {
@@ -378,5 +378,16 @@
       "verified": "HTTP 200 application/pdf; 重定向自官方会话 mediaProxy 1027033",
       "date": "2026-12-08"
     }
-  ]
+  ],
+  "latestFollowup": {
+    "version": "V123",
+    "date": "2026-12-09",
+    "newChannelMatches": 1,
+    "newCuratedTeaserMatches": 1,
+    "verified": [
+      "yhGjCzxJV3E",
+      "4UegdHk3a6Y",
+      "yj5pYktC3X8"
+    ]
+  }
 }
