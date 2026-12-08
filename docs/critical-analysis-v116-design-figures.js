@@ -1,0 +1,3 @@
+Object.assign(gcl82ArtFigures,{
+"2|关卡策划|3|3":[{title:"Double Cherry 道具与同步运动的官方画面",source:"Nintendo · Wii U 原版官方游戏资料",url:"https://www.nintendo.com/en-gb/Games/Wii-U-games/SUPER-MARIO-3D-WORLD-765385.html",note:"从官方道具和原版游戏图片辨认克隆机制的可见特征；不是开发灰盒或首测记录。"},{"title":"初次出现时的玩法介绍至应用｜Double Cherry Pass",source:"Wii U 实机通关录像（非开发者测试）",url:"https://www.youtube.com/watch?v=qdNW501yZmw&t=2262s",note:"从37:42查看2-5开始区域，分析第一次获得道具后，场景如何让玩家判断同步移动以及如何过渡到更复杂的地形；是实际游玩记录，非官方测试数据。"},{"title":"关卡教学四阶段的实机画面解析",source:"Mark Brown · Game Maker's Toolkit 2015",url:"https://www.youtube.com/watch?v=dBmIkEvEBtA",note:"对照实际游戏截图中的介绍、发展、转折与结尾；系独立作者解析，不将其图像当作任天堂原型。"}]
+});

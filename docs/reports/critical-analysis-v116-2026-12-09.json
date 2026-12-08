@@ -1,0 +1,302 @@
+{
+  "version": "V116",
+  "date": "2026-12-09",
+  "eligible": 426,
+  "totalReviewed": 1100,
+  "completed": 297,
+  "remaining": 129,
+  "excluded": 674,
+  "newArticles": [
+    {
+      "key": "2|绑定|4|0",
+      "role": "绑定",
+      "theme": "设计极限姿态",
+      "game": "Marvel's Spider-Man",
+      "title": "The Crouch a Neutral Rig Cannot Predict",
+      "titleZh": "中立姿态推测不出的屈身动作",
+      "englishWords": 465,
+      "sources": [
+        [
+          "Rigging Dojo — interview with Insomniac character TD Sol Brennan",
+          "https://www.riggingdojo.com/2019/01/01/get-to-know-sol-brennan-character-td-at-insomniac-games-marvel-spider-man/"
+        ],
+        [
+          "Insomniac — Real-Time Cloth Solutions on Marvel's Spider-Man, GDC 2019",
+          "https://www.youtube.com/watch?v=kGvqlLlZUis"
+        ],
+        [
+          "Insomniac — the tech behind Marvel’s Spider-Man",
+          "https://blog.playstation.com/2018/09/06/insomniac-interview-the-tech-behind-marvels-spider-man/"
+        ],
+        [
+          "GDC Vault — session description",
+          "https://www.gdcvault.com/play/1025663"
+        ]
+      ]
+    },
+    {
+      "key": "2|绑定|5|0",
+      "role": "绑定",
+      "theme": "建立表情需求",
+      "game": "The Last of Us Part II",
+      "title": "An Expression Must Outlive the Cut",
+      "titleZh": "表情不该在镜头切换时消失",
+      "englishWords": 465,
+      "sources": [
+        [
+          "PlayStation Blog — Neil Paciello on systemic facial animation",
+          "https://blog.playstation.com/?p=334953"
+        ],
+        [
+          "Naughty Dog — official podcast episode 5",
+          "https://www.naughtydog.com/podcasts/thelastofus/en/ep-05"
+        ],
+        [
+          "Ellie facial rig prototype — technical demonstration",
+          "https://vimeo.com/436619509"
+        ]
+      ]
+    },
+    {
+      "key": "2|绑定|5|1",
+      "role": "绑定",
+      "theme": "制作基础表情",
+      "game": "inFAMOUS Second Son",
+      "title": "Why a Mouth Is More Than an Open and a Closed Shape",
+      "titleZh": "嘴部变形为什么不只有张开与闭合",
+      "englishWords": 475,
+      "sources": [
+        [
+          "Spencer Alexander — Sucker Punch's Performance Capture Pipeline, GDC 2014",
+          "https://media.gdcvault.com/GDC2014/Presentations/Alexander_Spencer_Sucker_Punchs_Performance.pdf"
+        ],
+        [
+          "Sucker Punch — official GDC video",
+          "https://www.youtube.com/watch?v=dTKrIa9uCgs"
+        ],
+        [
+          "fxguide — Facing Second Son, interview with Spencer Alexander",
+          "https://www.fxguide.com/fxfeatured/facing-second-son/"
+        ]
+      ]
+    },
+    {
+      "key": "2|动画|0|0",
+      "role": "动画",
+      "theme": "拍摄参考",
+      "game": "Marvel's Spider-Man 2",
+      "title": "A Reference Take That Is Also a Conversation",
+      "titleZh": "一段参考表演，本身就是一次对话",
+      "englishWords": 475,
+      "sources": [
+        [
+          "Insomniac Animation Directors — Thwips and Hugs, GDC 2024",
+          "https://www.youtube.com/watch?v=WMlEyfqVZLk"
+        ],
+        [
+          "PlayStation Blog — Bryan Intihar launch interview",
+          "https://blog.playstation.com/?p=385660"
+        ],
+        [
+          "The Nerds of Color — Natasha Ofili interview, 2024",
+          "https://thenerdsofcolor.org/2024/10/01/interview-natasha-ofili-of-miles-morales-and-spider-man-2-on-working-as-a-deaf-black-actor-in-videogames-and-music-videos/"
+        ]
+      ]
+    },
+    {
+      "key": "2|动画|0|1",
+      "role": "动画",
+      "theme": "分析节奏",
+      "game": "Ori and the Blind Forest",
+      "title": "The Beat That Waits for the Player",
+      "titleZh": "有一个节拍，要等玩家来决定",
+      "englishWords": 472,
+      "sources": [
+        [
+          "Thomas Mahler — Moon Studios Ori postmortem",
+          "https://www.gamedeveloper.com/audio/postmortem-moon-studios-heartfelt-i-ori-and-the-blind-forest-i-"
+        ],
+        [
+          "James Benson — The Animation Process of Ori and the Blind Forest",
+          "https://www.youtube.com/watch?v=m8lOwrWNbEY"
+        ],
+        [
+          "Ori community wiki — Bash (Blind Forest)",
+          "https://oriandtheblindforest.fandom.com/wiki/Bash_%28Blind_Forest%29"
+        ]
+      ]
+    },
+    {
+      "key": "2|动画|0|2",
+      "role": "动画",
+      "theme": "提炼关键姿势",
+      "game": "Cuphead",
+      "title": "What Survives the Pencil Test",
+      "titleZh": "铅笔测试留下的关键姿势",
+      "englishWords": 480,
+      "sources": [
+        [
+          "Studio MDHR interview — Cuphead influences and animation, 2015",
+          "https://whatsyourtagblog.wordpress.com/2015/07/03/idxbox-spotlight-we-talk-with-studio-mdhr-about-cuphead-influences-animation/"
+        ],
+        [
+          "Jake Clark — Cuphead's Animation Process and Philosophy, GDC 2017",
+          "https://www.youtube.com/watch?v=RmGb-jU3uVQ"
+        ],
+        [
+          "Unity — Made with Unity: Cuphead",
+          "https://unity.com/made-with-unity/cuphead"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "系统策划": {
+      "completed": 28,
+      "remaining": 0
+    },
+    "数值策划": {
+      "completed": 24,
+      "remaining": 0
+    },
+    "战斗与玩法策划": {
+      "completed": 45,
+      "remaining": 0
+    },
+    "关卡策划": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "任务策划": {
+      "completed": 17,
+      "remaining": 0
+    },
+    "剧情/文案策划": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "技术策划": {
+      "completed": 2,
+      "remaining": 0
+    },
+    "角色原画": {
+      "completed": 31,
+      "remaining": 0
+    },
+    "场景原画": {
+      "completed": 30,
+      "remaining": 0
+    },
+    "3D角色": {
+      "completed": 16,
+      "remaining": 0
+    },
+    "3D场景/道具": {
+      "completed": 11,
+      "remaining": 0
+    },
+    "地编": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "灯光": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "绑定": {
+      "completed": 3,
+      "remaining": 0
+    },
+    "动画": {
+      "completed": 3,
+      "remaining": 18
+    },
+    "游戏UI/UX": {
+      "completed": 1,
+      "remaining": 22
+    },
+    "游戏音频": {
+      "completed": 1,
+      "remaining": 15
+    },
+    "游戏数据分析": {
+      "completed": 1,
+      "remaining": 4
+    },
+    "特效": {
+      "completed": 0,
+      "remaining": 18
+    },
+    "技术美术": {
+      "completed": 0,
+      "remaining": 8
+    },
+    "客户端开发": {
+      "completed": 0,
+      "remaining": 6
+    },
+    "服务端开发": {
+      "completed": 0,
+      "remaining": 1
+    },
+    "CG/过场动画": {
+      "completed": 0,
+      "remaining": 29
+    },
+    "运营/发行": {
+      "completed": 0,
+      "remaining": 8
+    }
+  },
+  "figures": {
+    "groups": 175,
+    "cards": 544,
+    "newGroups": 7,
+    "newCards": 21
+  },
+  "quality": {
+    "minEnglishWords": 465,
+    "maxEnglishWords": 480,
+    "fullBilingual": true,
+    "sourceReview": "开发者本人及演员采访、官方项目文章和作品集、GDC 官方会话和技术原始幻灯片、明确标注社区实机资料。Second Son GDC 官方PDF GET 200 application/pdf；其他四讲稿待继续确认；静态与桌面移动端通过。"
+  },
+  "slideReview": [
+    {
+      "game": "inFAMOUS Second Son",
+      "url": "https://media.gdcvault.com/GDC2014/Presentations/Alexander_Spencer_Sucker_Punchs_Performance.pdf",
+      "session": "https://gdcvault.com/play/1021235/Sucker-Punch-s-Performance-Capture",
+      "video": "https://www.youtube.com/watch?v=dTKrIa9uCgs",
+      "status": 200,
+      "contentType": "application/pdf",
+      "mapping": "existing dTKrIa9uCgs"
+    },
+    {
+      "game": "Marvel’s Spider-Man",
+      "video": "https://www.youtube.com/watch?v=kGvqlLlZUis",
+      "session": "https://www.gdcvault.com/play/1025663",
+      "title": "Real-Time Cloth Solutions",
+      "status": "official talk verified; searched official title, speaker, year and PDF; no separate original PDF confirmed; not a claim of absence"
+    },
+    {
+      "game": "Marvel’s Spider-Man 2",
+      "video": "https://www.youtube.com/watch?v=WMlEyfqVZLk",
+      "session": "https://gdcvault.com/play/1034543/Animation-Summit-Thwips-and-Hugs",
+      "title": "Thwips and Hugs",
+      "status": "official talk verified; searched official title, speaker, year and PDF; no separate original PDF confirmed; not a claim of absence"
+    },
+    {
+      "game": "Ori and the Blind Forest",
+      "video": "https://www.youtube.com/watch?v=m8lOwrWNbEY",
+      "session": "https://gdcvault.com/play/1021791/Animation-Bootcamp-The-Animation-Process",
+      "title": "Animation Process of Ori",
+      "status": "official talk verified; searched official title, speaker, year and PDF; no separate original PDF confirmed; not a claim of absence"
+    },
+    {
+      "game": "Cuphead",
+      "video": "https://www.youtube.com/watch?v=RmGb-jU3uVQ",
+      "session": "https://www.gdcvault.com/play/1024315/Animation-Bootcamp-Cuphead-Process-and",
+      "title": "Cuphead Process and Philosophy",
+      "status": "official talk verified; searched official title, speaker, year and PDF; no separate original PDF confirmed; not a claim of absence"
+    }
+  ]
+}
