@@ -1,0 +1,330 @@
+{
+  "version": "V106",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "totalReviewed": 1100,
+  "completed": 236,
+  "remaining": 190,
+  "excluded": 674,
+  "newArticles": [
+    {
+      "key": "2|3D角色|2|2",
+      "role": "3D角色",
+      "theme": "制作衣褶与装备",
+      "game": "Horizon Zero Dawn",
+      "title": "Clothes That Make Room for a Body",
+      "titleZh": "让身体有活动余地的服装：《地平线》的衣褶和装备",
+      "englishWords": 445,
+      "sources": [
+        [
+          "Virtuos — Clothings | Guerrilla Games: Horizon Zero Dawn",
+          "https://virtuosgames.artstation.com/projects/dmZRe?album_id=9567684"
+        ],
+        [
+          "Arno Schmitz — Aloy Undergarment Costume",
+          "https://arno.artstation.com/projects/3D1z2"
+        ],
+        [
+          "逸之，《灵感创作原点：3A游戏角色概念设计技巧》（2024），第1章素材收集（PDF第9–10页）",
+          ""
+        ]
+      ]
+    },
+    {
+      "key": "2|3D角色|2|3",
+      "role": "3D角色",
+      "theme": "校验剪影",
+      "game": "Horizon Zero Dawn",
+      "title": "The Shape of a Moving Reservoir: Reading the Bellowback",
+      "titleZh": "移动的储液囊：《地平线》风背兽的剪影",
+      "englishWords": 458,
+      "sources": [
+        [
+          "Lennart Franken — Horizon Zero Dawn: BellowBack",
+          "https://lennartfranken.artstation.com/projects/l5EnG"
+        ],
+        [
+          "Lennart Franken — Horizon Zero Dawn Machines",
+          "https://lennartfranken.artstation.com/albums/81701"
+        ],
+        [
+          "Jan-Bart van Beek — A No Nonsense Approach to Designing Robot Dinosaurs, GDC 2018",
+          "https://gdcvault.com/play/1025049/Art-Direction-Bootcamp-A-No"
+        ],
+        [
+          "GDC official video",
+          "https://www.youtube.com/watch?v=iDqDPsjrz94"
+        ],
+        [
+          "逸之，《灵感创作原点》（2024），第3章剪影，印刷页50–51（PDF第57–58页）",
+          ""
+        ]
+      ]
+    },
+    {
+      "key": "2|3D角色|3|0",
+      "role": "3D角色",
+      "theme": "拆分头发形体",
+      "game": "Horizon Zero Dawn",
+      "title": "Fifty Curves, a Hundred Thousand Triangles, One Hairstyle",
+      "titleZh": "五十条曲线、十万三角面与一个发型：埃洛伊的头发",
+      "englishWords": 452,
+      "sources": [
+        [
+          "Johan Lithvall — Horizon Zero Dawn: Hair",
+          "https://lithvall.artstation.com/projects/EDbk4"
+        ],
+        [
+          "Guerrilla Games Horizon Zero Dawn Art Blast, ArtStation Magazine",
+          "https://magazine.artstation.com/2017/05/guerrilla-games-horizon-dawn-art-blast/"
+        ],
+        [
+          "Johan Lithvall — Create Twisted Hair preview, Vertex School",
+          "https://www.vertexschool.com/johan-lithvall-preview-videos"
+        ]
+      ]
+    },
+    {
+      "key": "2|3D角色|3|2",
+      "role": "3D角色",
+      "theme": "制作配件",
+      "game": "Uncharted 4",
+      "title": "An Accessory Belongs to Its Wearer",
+      "titleZh": "配件属于佩戴者：《神秘海域4》德雷克的随身装备",
+      "englishWords": 467,
+      "sources": [
+        [
+          "Colin Thomas — Drake's Clothing/Accessories, realtime low-resolution model",
+          "https://colinthomas.artstation.com/projects/QroyB"
+        ],
+        [
+          "Colin Thomas — Drake's Clothing/Accessories, production renders",
+          "https://colinthomas.artstation.com/projects/D52XO"
+        ],
+        [
+          "Ashley Swidowski — Nathan Drake concept",
+          "https://aswidowski.artstation.com/projects/lNkBz"
+        ],
+        [
+          "ArtStation Magazine — Naughty Dog artists show off Nathan Drake, 2014",
+          "https://magazine.artstation.com/2014/12/naughty-dog-artists-show-nathan-drake-uncharted-4-thiefs/"
+        ]
+      ]
+    },
+    {
+      "key": "2|3D角色|8|0",
+      "role": "3D角色",
+      "theme": "制作底色",
+      "game": "Uncharted 4",
+      "title": "The Color Under the Performance: Skin and Clothing in Uncharted 4",
+      "titleZh": "表演之下的底色：《神秘海域4》的皮肤与衣物",
+      "englishWords": 466,
+      "sources": [
+        [
+          "Yibing Jiang — Uncharted 4 Characters' Skin Material",
+          "https://yibingjiang.artstation.com/projects/lNk0z"
+        ],
+        [
+          "Frank Tzeng — Nathan Drake Head and Arm Details",
+          "https://frank_tzeng.artstation.com/projects/L3gJr?album_id=85245"
+        ],
+        [
+          "Colin Thomas — Samuel Art Dump",
+          "https://colinthomas.artstation.com/projects/xZkOm"
+        ],
+        [
+          "Epic Games — Material Inputs: Base Color",
+          "https://dev.epicgames.com/documentation/unreal-engine/material-inputs-in-unreal-engine?lang=en-US"
+        ],
+        [
+          "GDC 2016 — Texturing Uncharted 4: A Matter of Substance",
+          "https://www.gdcvault.com/play/1023488/Texturing-Uncharted-4-a-matter"
+        ]
+      ]
+    },
+    {
+      "key": "2|3D角色|8|1",
+      "role": "3D角色",
+      "theme": "调整金属粗糙",
+      "game": "Uncharted 4",
+      "title": "Shine Is Not Metal: Reading Nathan Drake's Island Outfit",
+      "titleZh": "闪亮不等于金属：《神秘海域4》岛屿服饰的材质判断",
+      "englishWords": 462,
+      "sources": [
+        [
+          "Yibing Jiang — Character Shading: Nathan Drake Island Outfit",
+          "https://yibingjiang.artstation.com/projects/Poqmn"
+        ],
+        [
+          "Colin Thomas — Drake Clothing/Accessories, low-resolution model",
+          "https://colinthomas.artstation.com/projects/QroyB"
+        ],
+        [
+          "Epic Games — Physically Based Materials: Roughness and Metallic",
+          "https://dev.epicgames.com/documentation/en-us/unreal-engine/physically-based-materials-in-unreal-engine"
+        ],
+        [
+          "Epic Games — Creating Shiny Materials",
+          "https://dev.epicgames.com/documentation/en-us/unreal-engine/creating-shiny-materials-in-unreal-engine"
+        ],
+        [
+          "Bradford Smith — GDC 2016, Texturing Uncharted 4",
+          "https://bradfolio.artstation.com/projects/G8oA81?album_id=40502"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "0|shared": {
+      "completed": 4,
+      "pending": 0
+    },
+    "1|策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "2|系统策划": {
+      "completed": 22,
+      "pending": 0
+    },
+    "2|数值策划": {
+      "completed": 24,
+      "pending": 0
+    },
+    "2|战斗与玩法策划": {
+      "completed": 45,
+      "pending": 0
+    },
+    "2|关卡策划": {
+      "completed": 23,
+      "pending": 0
+    },
+    "2|任务策划": {
+      "completed": 17,
+      "pending": 0
+    },
+    "2|剧情/文案策划": {
+      "completed": 19,
+      "pending": 0
+    },
+    "2|技术策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "1|美术": {
+      "completed": 3,
+      "pending": 0
+    },
+    "2|角色原画": {
+      "completed": 28,
+      "pending": 0
+    },
+    "2|场景原画": {
+      "completed": 30,
+      "pending": 0
+    },
+    "2|3D角色": {
+      "completed": 14,
+      "pending": 2
+    },
+    "2|游戏UI/UX": {
+      "completed": 1,
+      "pending": 22
+    },
+    "1|音频": {
+      "completed": 1,
+      "pending": 1
+    },
+    "1|运营数据": {
+      "completed": 1,
+      "pending": 1
+    },
+    "2|3D场景/道具": {
+      "completed": 0,
+      "pending": 11
+    },
+    "2|地编": {
+      "completed": 0,
+      "pending": 23
+    },
+    "2|灯光": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|绑定": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|动画": {
+      "completed": 0,
+      "pending": 21
+    },
+    "2|特效": {
+      "completed": 0,
+      "pending": 18
+    },
+    "2|技术美术": {
+      "completed": 0,
+      "pending": 8
+    },
+    "2|客户端开发": {
+      "completed": 0,
+      "pending": 6
+    },
+    "2|服务端开发": {
+      "completed": 0,
+      "pending": 1
+    },
+    "2|游戏音频": {
+      "completed": 0,
+      "pending": 14
+    },
+    "1|CG": {
+      "completed": 0,
+      "pending": 5
+    },
+    "2|CG/过场动画": {
+      "completed": 0,
+      "pending": 24
+    },
+    "2|游戏数据分析": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|运营/发行": {
+      "completed": 0,
+      "pending": 8
+    }
+  },
+  "figures": {
+    "groups": 104,
+    "cards": 329,
+    "newGroups": 7,
+    "newCards": 21
+  },
+  "quality": {
+    "minEnglishWords": 445,
+    "maxEnglishWords": 467,
+    "fullBilingual": true,
+    "sourceReview": "Guerrilla、Virtuos、Naughty Dog 开发团队原始作品及公开会话；独立 UE 教学资料与真实项目区分。"
+  },
+  "slideReview": [
+    {
+      "videoId": "iDqDPsjrz94",
+      "session": "https://gdcvault.com/play/1025049/Art-Direction-Bootcamp-A-No",
+      "status": "官方会话和视频确认，未查到可核验的同场讲稿文件"
+    },
+    {
+      "videoId": "UNxOxiR5T_M",
+      "session": "https://www.gdcvault.com/play/1023488/Texturing-Uncharted-4-a-matter",
+      "presenterPublication": "https://bradfolio.artstation.com/projects/G8oA81?album_id=40502",
+      "status": "官方会话和讲者作品页确认，未查到可核验的同场讲稿文件"
+    },
+    {
+      "videoId": "4RlpMhBKNr0",
+      "session": "https://www.gdcvault.com/play/1024307/The-Gamer-s-Brain-How",
+      "status": "官方会话和视频确认；原开发者文章存在动作示意图，未查到可核验的同场讲稿文件"
+    }
+  ],
+  "ui": "27个岗位的我的作品项目和登记入口停用；保留课时作业及模拟题"
+}
