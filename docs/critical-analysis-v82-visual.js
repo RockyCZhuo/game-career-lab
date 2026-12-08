@@ -2,9 +2,9 @@
    is linked to credited originals, not mirrored. */
 const gcl82ArtFigures={
  "1|美术|0|0":[
- {title:"历史参考｜19世纪晚期羊毛外套（1880–89）",source:"The Met · 1976.333 · Public Domain",url:"https://www.metmuseum.org/art/collection/search/103895",image:"https://collectionapi.metmuseum.org/api/collection/v1/iiif/103895/315452/main-image",note:"先看肩线、衣长与衣身的整体比例，再观察衣领和接缝。它是独立的时代参考，并非已确认被项目组使用过的照片。"},
- {title:"历史参考｜羊毛、毛皮大衣（1890–1900）",source:"The Met · 1980.439 · Public Domain",url:"https://www.metmuseum.org/art/collection/search/91999",image:"https://collectionapi.metmuseum.org/api/collection/v1/iiif/91999/344880/main-image",note:"比较大衣外轮廓和毛皮与羊毛的材质关系：怎样把保暖、身份和年代感转化为造型选择？"},
- {title:"历史参考｜步行着装（约1885）",source:"The Met · 2009.300.7035a,b · Public Domain",url:"https://www.metmuseum.org/art/collection/search/174170",image:"https://collectionapi.metmuseum.org/api/collection/v1/iiif/174170/374334/main-image",note:"观察衣裙的前后体量和面料如何影响剪影。此为独立参考，不代表英国魔法学校的真实制服。"},
+ {title:"历史参考｜19世纪晚期羊毛外套（1880–89）",source:"The Met · 1976.333 · Public Domain",url:"https://www.metmuseum.org/art/collection/search/103895",image:"https://images.metmuseum.org/CRDImages/ci/web-large/1976.333_F.jpg",note:"先看肩线、衣长与衣身的整体比例，再观察衣领和接缝。它是独立的时代参考，并非已确认被项目组使用过的照片。"},
+ {title:"历史参考｜羊毛、毛皮大衣（1890–1900）",source:"The Met · 1980.439 · Public Domain",url:"https://www.metmuseum.org/art/collection/search/91999",image:"https://images.metmuseum.org/CRDImages/ci/web-large/1980.439_F.jpg",note:"比较大衣外轮廓和毛皮与羊毛的材质关系：怎样把保暖、身份和年代感转化为造型选择？"},
+ {title:"历史参考｜步行着装（约1885）",source:"The Met · 2009.300.7035a,b · Public Domain",url:"https://www.metmuseum.org/art/collection/search/174170",image:"https://images.metmuseum.org/CRDImages/ci/web-large/58.12.1a-d_CP1.jpg",note:"观察衣裙的前后体量和面料如何影响剪影。此为独立参考，不代表英国魔法学校的真实制服。"},
  {title:"项目概念图｜两位教授与两套可收集长袍",source:"Ben Simonsen · Avalanche Software 项目作品集",url:"https://bensimonsen.artstation.com/projects/39w5PA",note:"在原作者作品集中依次找到 Eleazar Fig、Mudiwa Onai、History of Magic robe 和 Kelpie robe。比较职业、性格与可更换服饰的不同设计目的。"},
  {title:"原画到实装｜服装建模案例",source:"Ben Judd · Hogwarts Legacy Clothing（原作者署名作品集）",url:"https://www.artstation.com/artwork/xDJ9mm",note:"比较概念设计与最终立体服装的轮廓、材料和层次。追踪可见的结构，而不是猜测未公开的内部制作流程。"},
  {title:"实机参照｜角色创建界面截图",source:"Wizarding World · 官方展示，Character Creator 部分",url:"https://www.harrypotter.com/news/hogwarts-legacy-showcase-reveals-more-features-and-character-creator",note:"对照人物头发、面部与时代服饰选项，判断哪些视觉特征属于世界观，哪些特征应允许玩家选择。"}
