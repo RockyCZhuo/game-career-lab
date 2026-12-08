@@ -1,0 +1,197 @@
+{
+  "version": "V80",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "completed": 163,
+  "remaining": 263,
+  "excluded": 674,
+  "focus": "技术策划：状态机与任务状态，岗位所需分析全部完成",
+  "newArticles": [
+    {
+      "key": "2|技术策划|2|2",
+      "role": "技术策划",
+      "theme": "设计状态机",
+      "game": "Celeste",
+      "title": "The Difference Between Moving and Being Able to Move",
+      "titleZh": "正在冲刺，与还能冲刺，是两种不同的状态",
+      "englishWords": 466,
+      "sources": [
+        [
+          "Zack Hiwiller — Players Making Decisions, section 28.5",
+          "https://www.informit.com/store/players-making-decisions-game-design-essentials-and-9780134394664"
+        ],
+        [
+          "Tracy Fullerton — Game Design Workshop, p.137",
+          "https://www.routledge.com/Game-Design-Workshop/Fullerton/p/book/9781032607016"
+        ],
+        [
+          "Noel Berry — Celeste, publicly released player source",
+          "https://github.com/NoelFB/Celeste/blob/master/Source/Player/Player.cs"
+        ],
+        [
+          "Celeste — Chapter 1 Forsaken City gameplay",
+          "https://www.youtube.com/watch?v=n8WcV98Wnpk"
+        ]
+      ]
+    },
+    {
+      "key": "2|技术策划|4|1",
+      "role": "技术策划",
+      "theme": "实现任务状态",
+      "game": "Stardew Valley",
+      "title": "A Greenhouse Is More Than a Completed Checkbox",
+      "titleZh": "修好的温室，不只是任务表上的一个勾",
+      "englishWords": 466,
+      "sources": [
+        [
+          "Ernest Adams & Joris Dormans — Game Mechanics: Advanced Game Design, Ch.11",
+          "https://www.informit.com/store/game-mechanics-advanced-game-design-9780132946704"
+        ],
+        [
+          "Zack Hiwiller — Players Making Decisions, section 28.5",
+          "https://www.informit.com/store/players-making-decisions-game-design-essentials-and-9780134394664"
+        ],
+        [
+          "Stardew Valley Wiki — Bundles",
+          "https://stardewvalleywiki.com/Bundles"
+        ],
+        [
+          "Stardew Valley Wiki — Community Center",
+          "https://stardewvalleywiki.com/Community_Center"
+        ],
+        [
+          "Eric Barone — reflections on Community Center and JojaMart",
+          "https://www.gamesradar.com/games/simulation/if-i-made-stardew-valley-again-i-would-try-to-be-a-little-more-nuanced-eric-barone-says-the-community-center-versus-jojamart-battle-was-too-black-and-white/"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "0|shared": {
+      "completed": 4,
+      "pending": 0
+    },
+    "1|策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "2|系统策划": {
+      "completed": 22,
+      "pending": 0
+    },
+    "2|数值策划": {
+      "completed": 24,
+      "pending": 0
+    },
+    "2|战斗与玩法策划": {
+      "completed": 45,
+      "pending": 0
+    },
+    "2|关卡策划": {
+      "completed": 23,
+      "pending": 0
+    },
+    "2|任务策划": {
+      "completed": 17,
+      "pending": 0
+    },
+    "2|剧情/文案策划": {
+      "completed": 19,
+      "pending": 0
+    },
+    "2|技术策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "2|角色原画": {
+      "completed": 1,
+      "pending": 27
+    },
+    "2|场景原画": {
+      "completed": 1,
+      "pending": 29
+    },
+    "2|游戏UI/UX": {
+      "completed": 1,
+      "pending": 22
+    },
+    "1|音频": {
+      "completed": 1,
+      "pending": 1
+    },
+    "1|运营数据": {
+      "completed": 1,
+      "pending": 1
+    },
+    "1|美术": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|3D角色": {
+      "completed": 0,
+      "pending": 16
+    },
+    "2|3D场景/道具": {
+      "completed": 0,
+      "pending": 11
+    },
+    "2|地编": {
+      "completed": 0,
+      "pending": 23
+    },
+    "2|灯光": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|绑定": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|动画": {
+      "completed": 0,
+      "pending": 21
+    },
+    "2|特效": {
+      "completed": 0,
+      "pending": 18
+    },
+    "2|技术美术": {
+      "completed": 0,
+      "pending": 8
+    },
+    "2|客户端开发": {
+      "completed": 0,
+      "pending": 6
+    },
+    "2|服务端开发": {
+      "completed": 0,
+      "pending": 1
+    },
+    "2|游戏音频": {
+      "completed": 0,
+      "pending": 14
+    },
+    "1|CG": {
+      "completed": 0,
+      "pending": 5
+    },
+    "2|CG/过场动画": {
+      "completed": 0,
+      "pending": 24
+    },
+    "2|游戏数据分析": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|运营/发行": {
+      "completed": 0,
+      "pending": 8
+    }
+  },
+  "quality": {
+    "minEnglishWords": 466,
+    "maxEnglishWords": 466,
+    "fullBilingual": true,
+    "sourceReview": "核读 Hiwiller 中译版第28.5节、Fullerton 印刷页137、Adams & Dormans 第11章。核对开发者公开角色源码、实机展示、星露谷物语 Wiki 与开发者访谈。"
+  }
+}
