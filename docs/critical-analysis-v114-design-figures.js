@@ -1,0 +1,3 @@
+Object.assign(gcl82ArtFigures,{
+"2|关卡策划|1|1":[{title:"Hawk Peak 原始分区草图与高度门槛",source:"Adam Robinson-Yu · PlayStation Blog 2021",url:"https://blog.playstation.com/?p=356716",note:"阅读 drafted a quick map 段落，找区域草图，把海岸、家、山顶和羽毛需求按高度关系标注；作者强调不是强制唯一主路。"},{title:"制作复盘｜地图、地标与路线试错",source:"Adam Robinson-Yu · GDC 2020",url:"https://www.youtube.com/watch?v=ZW8gWgpptI8",note:"查看作者在关卡设计部分的地图与开发画面，比较原型探索与最终分区；公开会话为 Crafting a Tiny Open World，未找到可核验的独立 PDF。"},{title:"最终路线可见地标与环境分区",source:"Adam Robinson-Yu · A Short Hike 官方网站",url:"https://ashorthike.com/",note:"在公开实机图中寻找高低地形、海岸和路径开口，对照开发者关于后山洞穴让玩家回到预期路线的记录；此卡是最终游戏观察，不是早期迭代图。"}]
+});

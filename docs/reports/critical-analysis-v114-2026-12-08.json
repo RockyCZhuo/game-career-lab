@@ -1,0 +1,287 @@
+{
+  "version": "V114",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "totalReviewed": 1100,
+  "completed": 285,
+  "remaining": 141,
+  "excluded": 674,
+  "newArticles": [
+    {
+      "key": "2|灯光|2|0",
+      "role": "灯光",
+      "theme": "设置主光",
+      "game": "Ratchet and Clank: Rift Apart",
+      "title": "The Sun Before the Spectacle",
+      "titleZh": "先有太阳，才有奇观",
+      "englishWords": 460,
+      "sources": [
+        [
+          "J. Tuason — Planet shader breakdown",
+          "https://jtuason.artstation.com/projects/NxOdmP"
+        ],
+        [
+          "Insomniac Games — Art Blast",
+          "https://magazine.artstation.com/2021/07/insomniac-games-ratchet-clank-rift-apart-art-blast/"
+        ]
+      ]
+    },
+    {
+      "key": "2|灯光|2|1",
+      "role": "灯光",
+      "theme": "补光和轮廓",
+      "game": "Detroit: Become Human",
+      "title": "What the Dark Half of a Face Still Knows",
+      "titleZh": "脸的暗部仍然在说话",
+      "englishWords": 463,
+      "sources": [
+        [
+          "Quantic Dream — From Kara to Detroit",
+          "https://blog.playstation.com/2017/11/28/from-kara-to-detroit-the-evolution-of-quantic-dream/"
+        ],
+        [
+          "Remi Grabisch — Detroit lighting portfolio",
+          "https://remi_grabisch.artstation.com/projects/qgJPz"
+        ],
+        [
+          "Guillaume Caurant — The Lighting Technology of Detroit",
+          "https://media.gdcvault.com/gdc2018/presentations/CAURANT_GUILLAUME_The_Lighting_Technology.pdf"
+        ]
+      ]
+    },
+    {
+      "key": "2|灯光|2|2",
+      "role": "灯光",
+      "theme": "控制阴影",
+      "game": "INSIDE",
+      "title": "The Shadow That Follows the Torch",
+      "titleZh": "追随火把的影子",
+      "englishWords": 449,
+      "sources": [
+        [
+          "Marek Bogdan — The Lighting of INSIDE",
+          "https://blog.playdead.com/articles/the_lighting_of_inside/lighting_of_inside.html"
+        ],
+        [
+          "Mikkel Gjoel and Mikkel Svendsen — Low Complexity, High Fidelity: Rendering of INSIDE",
+          "https://media.gdcvault.com/gdc2016/Presentations/Gjoel_Svendsen_Rendering_of_Inside.pdf"
+        ]
+      ]
+    },
+    {
+      "key": "2|灯光|2|3",
+      "role": "灯光",
+      "theme": "测试焦点",
+      "game": "Ratchet and Clank: Rift Apart",
+      "title": "A Good Frame Is Not the End of the Review",
+      "titleZh": "好看的单帧，不是灯光验收的终点",
+      "englishWords": 460,
+      "sources": [
+        [
+          "Anna Roan and Brian Mullen — Recalibrating Our Limits, GDC slides",
+          "https://media.gdcvault.com/GDC+2022/Speaker+Slides/RecalibratingOurLimits_Mullen_Brian.pdf"
+        ],
+        [
+          "Brian Mullen — Rift Apart lighting work",
+          "https://mullenbr.artstation.com/projects/8e8ykw"
+        ]
+      ]
+    },
+    {
+      "key": "2|灯光|3|0",
+      "role": "灯光",
+      "theme": "室内光照",
+      "game": "Detroit: Become Human",
+      "title": "Between a Room and the World",
+      "titleZh": "门里与门外，光如何交接",
+      "englishWords": 449,
+      "sources": [
+        [
+          "Guillaume Caurant — The Lighting Technology of Detroit, GDC slides",
+          "https://media.gdcvault.com/gdc2018/presentations/CAURANT_GUILLAUME_The_Lighting_Technology.pdf"
+        ],
+        [
+          "GDC Vault — session description",
+          "https://www.gdcvault.com/play/1025339/The-Lighting-Technology-of-Detroit"
+        ],
+        [
+          "Remi Grabisch — Detroit lighting work",
+          "https://remi_grabisch.artstation.com/projects/qgJPz"
+        ]
+      ]
+    },
+    {
+      "key": "2|灯光|3|1",
+      "role": "灯光",
+      "theme": "室外光照",
+      "game": "God of War Ragnarök",
+      "title": "An Outdoor World That Can Change Its Mind",
+      "titleZh": "天空可以变，山谷仍是同一个山谷",
+      "englishWords": 468,
+      "sources": [
+        [
+          "Stephen McAuley — Rendering God of War Ragnarök, GDC",
+          "https://gdcvault.com/play/1029298/Rendering-God-of-War-Ragnarok"
+        ],
+        [
+          "Stephen McAuley — GDC PDF, outdoor lighting",
+          "https://media.gdcvault.com/gdc2023/Slides/Rendering_God_Of_McAuley_Stephen.pdf"
+        ],
+        [
+          "Sarah Baker — Vanaheim Crater lighting",
+          "https://baker3d.artstation.com/projects/4XWJvq"
+        ],
+        [
+          "Zach Gregory — Vanaheim Crater Jungle day",
+          "https://zachagreg.artstation.com/projects/DAnWrG"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "系统策划": {
+      "completed": 28,
+      "remaining": 0
+    },
+    "数值策划": {
+      "completed": 24,
+      "remaining": 0
+    },
+    "战斗与玩法策划": {
+      "completed": 45,
+      "remaining": 0
+    },
+    "关卡策划": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "任务策划": {
+      "completed": 17,
+      "remaining": 0
+    },
+    "剧情/文案策划": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "技术策划": {
+      "completed": 2,
+      "remaining": 0
+    },
+    "角色原画": {
+      "completed": 31,
+      "remaining": 0
+    },
+    "场景原画": {
+      "completed": 30,
+      "remaining": 0
+    },
+    "3D角色": {
+      "completed": 16,
+      "remaining": 0
+    },
+    "3D场景/道具": {
+      "completed": 11,
+      "remaining": 0
+    },
+    "地编": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "灯光": {
+      "completed": 13,
+      "remaining": 6
+    },
+    "游戏UI/UX": {
+      "completed": 1,
+      "remaining": 22
+    },
+    "游戏音频": {
+      "completed": 1,
+      "remaining": 15
+    },
+    "游戏数据分析": {
+      "completed": 1,
+      "remaining": 4
+    },
+    "绑定": {
+      "completed": 0,
+      "remaining": 3
+    },
+    "动画": {
+      "completed": 0,
+      "remaining": 21
+    },
+    "特效": {
+      "completed": 0,
+      "remaining": 18
+    },
+    "技术美术": {
+      "completed": 0,
+      "remaining": 8
+    },
+    "客户端开发": {
+      "completed": 0,
+      "remaining": 6
+    },
+    "服务端开发": {
+      "completed": 0,
+      "remaining": 1
+    },
+    "CG/过场动画": {
+      "completed": 0,
+      "remaining": 29
+    },
+    "运营/发行": {
+      "completed": 0,
+      "remaining": 8
+    }
+  },
+  "figures": {
+    "groups": 161,
+    "cards": 502,
+    "newGroups": 7,
+    "newCards": 21
+  },
+  "quality": {
+    "minEnglishWords": 449,
+    "maxEnglishWords": 468,
+    "fullBilingual": true,
+    "sourceReview": "开发者作品集、Playdead 官方文章、GDC 官方会话及幻灯片、PlayStation 官方开发者访谈；四份 PDF GET 200，application/pdf；桌面七个课时与手机浏览器验证通过。"
+  },
+  "slideReview": [
+    {
+      "game": "Ratchet",
+      "url": "https://media.gdcvault.com/GDC+2022/Speaker+Slides/RecalibratingOurLimits_Mullen_Brian.pdf",
+      "status": 200,
+      "contentType": "application/pdf",
+      "mapping": "existing: geErfczxwjc"
+    },
+    {
+      "game": "Detroit",
+      "url": "https://media.gdcvault.com/gdc2018/presentations/CAURANT_GUILLAUME_The_Lighting_Technology.pdf",
+      "status": 200,
+      "contentType": "application/pdf",
+      "mapping": "existing: 7dVv6XwkLbM"
+    },
+    {
+      "game": "INSIDE",
+      "url": "https://media.gdcvault.com/gdc2016/Presentations/Gjoel_Svendsen_Rendering_of_Inside.pdf",
+      "status": 200,
+      "contentType": "application/pdf",
+      "mapping": "existing: RdN06E6Xn9E, FMfC47xsImU"
+    },
+    {
+      "game": "God of War Ragnarök",
+      "url": "https://media.gdcvault.com/gdc2023/Slides/Rendering_God_Of_McAuley_Stephen.pdf",
+      "status": 200,
+      "contentType": "application/pdf",
+      "mapping": "official GDC Vault case; no matching official YouTube ID confirmed"
+    },
+    {
+      "game": "A Short Hike",
+      "video": "https://www.youtube.com/watch?v=ZW8gWgpptI8",
+      "session": "https://gdcvault.com/play/1028679/",
+      "status": "official talk verified; no independent PDF confirmed"
+    }
+  ]
+}
