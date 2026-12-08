@@ -25,7 +25,7 @@ if(typeof window.addEventListener==='function')window.addEventListener('message'
  const frame=[...document.querySelectorAll('.v38-activity-frame')].find(f=>f.contentWindow===e.source);if(!frame)return;
  const host=frame.closest('.v38-activity-host'),r=gcl46Route(host?.dataset.route);if(!r||r.id!==d.id||r.i+1!==d.lesson||d.record?.schema!=='GCL-V46-Lesson-Evidence'||!d.record?.checks?.every(x=>x.ok))return;
  const lesson=frame.closest('.v40-lesson'),input=lesson?.querySelector('[data-gcl-evidence]');if(!input)return;
- const key=lesson.querySelector('[data-v40-read]')?.dataset.v40Read;if(!key)return;
+ const key=lesson?.dataset.gclLessonKey;if(!key)return;
  const rec=gclRecord(key),line='互动工作台：'+d.record.title+'\n交付：'+d.record.output+' · 版本 '+d.record.version+'\n验收：'+d.record.checks.map(x=>x.name).join('；')+(d.record.notes?'\n分析：'+d.record.notes:'');
  if(!input.value.includes(line)){input.value=(input.value.trim()?input.value.trim()+'\n\n':'')+line;input.dispatchEvent(new Event('input',{bubbles:true}))}
  gclSave(key,{activities:{...(rec.activities||{}),[host.dataset.route]:{saved:true,note:d.record.notes||d.record.output,workbench:d.record,updated:Date.now()}}});

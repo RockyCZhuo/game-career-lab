@@ -57,7 +57,7 @@ const manualTopics28=[
       ],
       [
         "完成实际作业",
-        "到实践作业查看产出与验收要求。文档、模型、代码和测试结果应在合适的软件中完成；把源文件和依据保留下来，再标记阅读或通过实作自检。",
+        "到实践作业查看产出与验收要求。文档、模型、代码和测试结果应在合适的软件中完成；把源文件和依据保留下来，按课时验收要求检查自己的成果。",
         "#courses",
         "查看实践作业"
       ]
@@ -267,6 +267,7 @@ const manualTopics28=[
 function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['interview/mock','模拟题库与就业实战']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="manual-home-actions"><a class="btn" href="#manual/start">第一次使用：查看手册 ↗</a><a class="btn btn-secondary" href="#courses">进入课程中心</a></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
 function manualVersions28(){
  let extra=[
+  ["V104","2026-12-08","实操流程独立课程区块与主阅读区布局；取消回忆与自测及阅读状态；六篇场景原画和3D角色分析，补充关卡策划研读。",[["归档","reports/critical-analysis-v104-2026-12-08.json"],["策划图像归档","reports/design-visual-v104-2026-12-08.json"]]],
  ["V103","2026-12-08","策划课程独立实践：移除站内作品收集和实践记录，新增七个岗位实操学习流程。",[["实操流程归档","reports/planner-practice-v103-2026-12-08.json"]]],
   ["V102","2026-12-08","六篇场景原画：焦点与阅读顺序、光色、景深及色稿校验；补充关卡策划图像研读、Inside 官方讲稿。",[["归档","reports/critical-analysis-v102-2026-12-08.json"],["策划图像归档","reports/design-visual-v102-2026-12-08.json"]]],
   ["V101","2026-12-08","六篇场景原画深度案例：体块可读性、事件痕迹、关键场景、信息密度、主题和三档明度；补充剧情策划图像研读。",[["归档","reports/critical-analysis-v101-2026-12-08.json"],["策划图像归档","reports/design-visual-v101-2026-12-08.json"]]],

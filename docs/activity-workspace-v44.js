@@ -27,7 +27,7 @@ function gcl44Order(routes,ctx={}){
  return primary?[primary,...arr.filter(x=>x!==primary)]:arr
 }
 function gcl44Context(panel){
- const lesson=panel.closest('.v40-lesson'),key=lesson?.querySelector('[data-v40-read]')?.dataset.v40Read||'',parts=key.split('|');
+ const lesson=panel.closest('.v40-lesson'),key=lesson?.dataset.gclLessonKey||'',parts=key.split('|');
  if(!key)return {key:'',title:lesson?.querySelector('h2')?.textContent||'',output:''};
  const [s,role,mi,li]=parts,track=+s===0?cV2.tracks[0]:v38RoleBy(role)||cV2.tracks[0],m=v38Modules(track,+s)?.[+mi],it=m?.items[+li],p=it&&v8Plan(it,m,+s===0?null:track,v38StageKeys[+s]);
  return {key,title:it?.theme||'',output:it?.output||'',focus:p?.v14?.demonstration||p?.feature||'',p}

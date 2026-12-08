@@ -52,7 +52,7 @@ function v40CurrentHtml(it,m,t,s,mi,li){
  '<section class="v40-section" id="v40-concepts"><div class="v40-section-title"><span>02</span><h3>重点概念</h3></div>'+v40ConceptList(it,m,role,stage,p,topic)+v40RelationHTML(topic)+v40FormulaHtml(it,m,role,stage)+'</section>'+
  '<section class="v40-section" id="v40-structure"><div class="v40-section-title"><span>03</span><h3>课堂构成</h3></div><article class="v40-teach-step"><div><span>1</span><h4>知识讲解与案例拆解</h4></div><p>'+esc(p.v14?.concept||phases[0]?.body||topic.principle)+'</p><p>'+esc(topic.example)+'</p><p><b>先判断：</b>'+esc(topic.warning)+'</p>'+(sources[0]?'<p class="v40-lesson-citation">依据：'+esc(sources[0].title)+' · '+esc(sources[0].location||'正文')+ed29Footnotes(sources.slice(0,1))+'</p>':'')+'</article><article class="v40-teach-step"><div><span>2</span><h4>教师操作演示与工具</h4></div><p><b>工具：</b>'+esc(m.software)+'</p><p><b>本课具体功能：</b>'+esc(p.feature)+'</p><p><b>演示任务：</b>'+esc(specific)+'</p><ol>'+steps.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ol><p><b>观察要点：</b>'+esc(p.v14?.demonstration||topic.warning)+'</p>'+v40SpecificAgenda(phases)+'</article><article class="v40-teach-step"><div><span>3</span><h4>互动练习：在小样中验证</h4></div><p>阅读本活动的目标、输入方法、操作步骤和完成判定后开始。完成课堂实验并记录结果，再转入真实软件实作。</p><div class="v40-interactivity-destination"></div></article><article class="v40-teach-step"><div><span>4</span><h4>独立制作、对照和复盘</h4></div><p>'+esc(p.work)+'</p><p><b>验证标准：</b>'+esc(p.criterion)+'</p><p><b>证据：</b>'+esc(p.evidence)+'</p></article></section>'+
  '<section class="v40-section" id="v40-output"><div class="v40-section-title"><span>04</span><h3>实践产出</h3></div><div class="v40-output-card"><h4>'+esc(it.output)+'</h4><p><b>制作任务：</b>'+esc(p.work)+'</p><p><b>提交形式：</b>'+esc(p.format)+'</p><p><b>文件和证据：</b>'+esc(p.evidence)+'</p><p><b>验收：</b>'+esc(p.criterion)+'</p></div>'+v40TemplateHtml(it,m,role,stage,p,key)+v40FlowHtml(it,m,role,stage,p,topic,key)+'<div class="v40-example-slot"></div></section>'+
- '<section class="v40-section" id="v40-reference"><div class="v40-section-title"><span>05</span><h3>课时参考资料</h3></div><div class="v40-reference-slot"></div></section><div class="v40-end"><p>完成阅读并核对本课知识及实操要求后，标记阅读状态。</p>'+v40ReadButton(key)+'</div>';
+ '<section class="v40-section" id="v40-reference"><div class="v40-section-title"><span>05</span><h3>课时参考资料</h3></div><div class="v40-reference-slot"></div></section>';
  return {html:out,p,topic,key};
 }
 function v40ExtractOld(t,s,mi,li){
@@ -61,7 +61,7 @@ function v40ExtractOld(t,s,mi,li){
 }
 function v40MountLecture(main,t,s,mi,li,lab=''){
  const ms=v38Modules(t,s),m=ms[mi],it=m.items[li],data=v40CurrentHtml(it,m,t,s,mi,li),old=v40ExtractOld(t,s,mi,li);
- main.innerHTML='<article class="v40-lesson lesson" id="v38-lesson-'+mi+'-'+li+'">'+data.html+'</article>';
+ main.innerHTML='<article class="v40-lesson lesson" id="v38-lesson-'+mi+'-'+li+'" data-gcl-lesson-key="'+esc(data.key)+'">'+data.html+'</article>';
  const lesson=main.querySelector('.v40-lesson'),ref=lesson.querySelector('.v40-reference-slot'),example=lesson.querySelector('.v40-example-slot');
  if(old){
   old.querySelector('summary')?.remove();
