@@ -1,0 +1,259 @@
+{
+  "version": "V78",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "completed": 158,
+  "remaining": 268,
+  "excluded": 674,
+  "focus": "剧情/文案策划：叙事分支、条件与变量、选择回应及一致性检验",
+  "newArticles": [
+    {
+      "key": "2|剧情/文案策划|3|0",
+      "role": "剧情/文案策划",
+      "theme": "绘制叙事分支",
+      "game": "80 Days",
+      "title": "A Story You Can Draw on a Globe",
+      "titleZh": "一张可以画在地球仪上的故事分支图",
+      "englishWords": 463,
+      "sources": [
+        [
+          "Dille & Platten — The Ultimate Guide to Video Game Writing and Design, Chinese edition pp.32–33",
+          "https://www.penguinrandomhouse.com/books/40941/the-ultimate-guide-to-video-game-writing-and-design-by-flint-dille-and-john-zuur-platten/"
+        ],
+        [
+          "inkle — 80 Days",
+          "https://www.inklestudios.com/80days/"
+        ],
+        [
+          "Jon Ingold — 80 DAYS Post-mortem: Letting the Game Tell the Story, GDC",
+          "https://gdcvault.com/play/1021665/contactUs"
+        ],
+        [
+          "80 Days — gameplay description",
+          "https://en.wikipedia.org/wiki/80_Days_%282014_video_game%29"
+        ]
+      ]
+    },
+    {
+      "key": "2|剧情/文案策划|3|1",
+      "role": "剧情/文案策划",
+      "theme": "定义条件和变量",
+      "game": "Pentiment",
+      "title": "What Andreas Knows Before He Speaks",
+      "titleZh": "安德烈亚斯开口之前知道些什么",
+      "englishWords": 465,
+      "sources": [
+        [
+          "Dille & Platten — The Ultimate Guide to Video Game Writing and Design",
+          "https://www.penguinrandomhouse.com/books/40941/the-ultimate-guide-to-video-game-writing-and-design-by-flint-dille-and-john-zuur-platten/"
+        ],
+        [
+          "Clara Fernández-Vara — Introduction to Game Analysis, pp.207–208",
+          "https://www.routledge.com/link/link/p/book/9781032318349"
+        ],
+        [
+          "Joseph Bradford — Interview with Josh Sawyer",
+          "https://www.mmorpg.com/interviews/the-rpg-files-building-obsidians-pentiment-interview-with-game-director-josh-sawyer-2000126821"
+        ],
+        [
+          "Esther Wright — Layers of History, ROMchip",
+          "https://orca.cardiff.ac.uk/id/eprint/167639/8/Wright-%E2%80%9CLayers%20of%20History%E2%80%9D%20_%20ROMchip-July2024.pdf"
+        ]
+      ]
+    },
+    {
+      "key": "2|剧情/文案策划|3|2",
+      "role": "剧情/文案策划",
+      "theme": "实现选择与回应",
+      "game": "Life Is Strange",
+      "title": "A Small Conversation with Two Histories",
+      "titleZh": "拥有两段历史的一场小小交谈",
+      "englishWords": 472,
+      "sources": [
+        [
+          "Clara Fernández-Vara — Introduction to Game Analysis, p.207",
+          "https://www.routledge.com/link/link/p/book/9781032318349"
+        ],
+        [
+          "Dille & Platten — The Ultimate Guide to Video Game Writing and Design",
+          "https://www.penguinrandomhouse.com/books/40941/the-ultimate-guide-to-video-game-writing-and-design-by-flint-dille-and-john-zuur-platten/"
+        ],
+        [
+          "Feral Interactive — Life Is Strange manual",
+          "https://www.feralinteractive.com/en/manuals/lifeisstrange/latest/steam/"
+        ],
+        [
+          "DONTNOD — Butterfly Effect developer diary",
+          "https://www.youtube.com/watch?v=NVsMERVjEUg"
+        ],
+        [
+          "GameFAQs — Episode 1, Main Campus",
+          "https://gamefaqs.gamespot.com/ps3/119345-life-is-strange-episode-1-chrysalis/faqs/76453/main-campus"
+        ]
+      ]
+    },
+    {
+      "key": "2|剧情/文案策划|3|3",
+      "role": "剧情/文案策划",
+      "theme": "验证一致性",
+      "game": "Heaven's Vault",
+      "title": "The Past Does Not Change, Our Account of It Does",
+      "titleZh": "过去没有改变，改变的是我们对它的解释",
+      "englishWords": 457,
+      "sources": [
+        [
+          "Clara Fernández-Vara — Introduction to Game Analysis, pp.207–208",
+          "https://www.routledge.com/link/link/p/book/9781032318349"
+        ],
+        [
+          "Dille & Platten — The Ultimate Guide to Video Game Writing and Design",
+          "https://www.penguinrandomhouse.com/books/40941/the-ultimate-guide-to-video-game-writing-and-design-by-flint-dille-and-john-zuur-platten/"
+        ],
+        [
+          "Michael Breault — Narrative Design, p.87",
+          "https://www.routledge.com/Narrative-Design-The-Craft-of-Writing-for-Games/Breault/p/book/9780367191528"
+        ],
+        [
+          "inkle — Heaven's Vault",
+          "https://www.inklestudios.com/heavensvault/"
+        ],
+        [
+          "Game Developer — inkle's Heaven's Vault, interview",
+          "https://www.gamedeveloper.com/business/road-to-the-igf-inkle-s-i-heaven-s-vault-i-"
+        ],
+        [
+          "Game Developer — on the invented ancient language",
+          "https://www.gamedeveloper.com/design/how-inkle-developed-its-own-ancient-language-for-i-heaven-s-vault-i-"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "0|shared": {
+      "completed": 4,
+      "pending": 0
+    },
+    "1|策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "2|系统策划": {
+      "completed": 22,
+      "pending": 0
+    },
+    "2|数值策划": {
+      "completed": 24,
+      "pending": 0
+    },
+    "2|战斗与玩法策划": {
+      "completed": 45,
+      "pending": 0
+    },
+    "2|关卡策划": {
+      "completed": 23,
+      "pending": 0
+    },
+    "2|任务策划": {
+      "completed": 17,
+      "pending": 0
+    },
+    "2|剧情/文案策划": {
+      "completed": 16,
+      "pending": 3
+    },
+    "2|角色原画": {
+      "completed": 1,
+      "pending": 27
+    },
+    "2|场景原画": {
+      "completed": 1,
+      "pending": 29
+    },
+    "2|游戏UI/UX": {
+      "completed": 1,
+      "pending": 22
+    },
+    "1|音频": {
+      "completed": 1,
+      "pending": 1
+    },
+    "1|运营数据": {
+      "completed": 1,
+      "pending": 1
+    },
+    "2|技术策划": {
+      "completed": 0,
+      "pending": 2
+    },
+    "1|美术": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|3D角色": {
+      "completed": 0,
+      "pending": 16
+    },
+    "2|3D场景/道具": {
+      "completed": 0,
+      "pending": 11
+    },
+    "2|地编": {
+      "completed": 0,
+      "pending": 23
+    },
+    "2|灯光": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|绑定": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|动画": {
+      "completed": 0,
+      "pending": 21
+    },
+    "2|特效": {
+      "completed": 0,
+      "pending": 18
+    },
+    "2|技术美术": {
+      "completed": 0,
+      "pending": 8
+    },
+    "2|客户端开发": {
+      "completed": 0,
+      "pending": 6
+    },
+    "2|服务端开发": {
+      "completed": 0,
+      "pending": 1
+    },
+    "2|游戏音频": {
+      "completed": 0,
+      "pending": 14
+    },
+    "1|CG": {
+      "completed": 0,
+      "pending": 5
+    },
+    "2|CG/过场动画": {
+      "completed": 0,
+      "pending": 24
+    },
+    "2|游戏数据分析": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|运营/发行": {
+      "completed": 0,
+      "pending": 8
+    }
+  },
+  "quality": {
+    "minEnglishWords": 457,
+    "maxEnglishWords": 472,
+    "fullBilingual": true,
+    "sourceReview": "核读 Dille & Platten 中译版第32、33页、Fernández-Vara 印刷页207–208 及 Breault 印刷页87；GDC 复盘、开发者公开访谈、官方手册与实例攻略交叉验证。"
+  }
+}

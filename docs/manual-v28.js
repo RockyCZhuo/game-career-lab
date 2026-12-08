@@ -267,6 +267,7 @@ const manualTopics28=[
 function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['interview/mock','模拟题库与就业实战']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="manual-home-actions"><a class="btn" href="#manual/start">第一次使用：查看手册 ↗</a><a class="btn btn-secondary" href="#courses">进入课程中心</a></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
 function manualVersions28(){
  let extra=[
+  ["V78","2026-12-08","新增4篇剧情/文案策划批判性游戏分析：叙事分支、条件与变量、选择回应及一致性检验。",[["归档","reports/critical-analysis-v78-2026-12-08.json"]]],
   ["V77","2026-12-08","新增4篇剧情/文案策划批判性游戏分析：人物语气、任务提示、对白类型和文本审校。",[["归档","reports/critical-analysis-v77-2026-12-08.json"]]],
   ["V76","2026-12-08","新增6篇剧情/文案策划分析：关系与派系、世界一致性、主题、叙事节拍、玩家行动、环境叙事。",[["剧情文案策划第二批归档","reports/critical-analysis-v76-2026-12-08.json"]]],
   ["V75","2026-12-08","CRA、求职真题、相关公共课程与术语词典新增 SWOT 和 STAR / STAR-L 方法；新增剧情文案策划2篇书库分析。",[["版本归档","reports/critical-analysis-v75-2026-12-08.json"]]],
