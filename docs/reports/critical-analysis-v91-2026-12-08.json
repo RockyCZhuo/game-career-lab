@@ -1,0 +1,223 @@
+{
+  "version": "V91",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "completed": 187,
+  "remaining": 239,
+  "excluded": 674,
+  "focus": "角色原画：色彩分布、材质区分；策划图像研读第二批",
+  "newArticles": [
+    {
+      "key": "2|角色原画|6|0",
+      "role": "角色原画",
+      "theme": "确定色彩分布",
+      "game": "Genshin Impact",
+      "title": "A Costume That Does Not Have to Match Its Element",
+      "titleZh": "不是岩元素就一定要穿金色：《原神》云堇的色彩分配",
+      "englishWords": 511,
+      "sources": [
+        [
+          "逸之，《灵感创作原点：3A游戏角色概念设计技巧》，第158、192–195页",
+          "https://www.phei.com.cn/module/goods/wssd_content.jsp?bookid=65196"
+        ],
+        [
+          "miHoYo, The World of Opera: Creating Yun Jin",
+          "https://www.youtube.com/watch?v=thdCksamSog"
+        ],
+        [
+          "miHoYo, Yun Jin character demo",
+          "https://www.youtube.com/watch?v=YxIa114Od84"
+        ],
+        [
+          "miHoYo, Version 2.4 notice",
+          "https://genshin.hoyoverse.com/en/news/detail/18271"
+        ],
+        [
+          "Stephanie Liu, Siliconera, interview coverage",
+          "https://www.siliconera.com/mihoyo-discusses-how-it-created-yun-jin-in-genshin-impact/"
+        ]
+      ]
+    },
+    {
+      "key": "2|角色原画|6|1",
+      "role": "角色原画",
+      "theme": "设计材质区分",
+      "game": "Kena: Bridge of Spirits",
+      "title": "Hair Is Not a Cloth Pattern",
+      "titleZh": "让头发、织物与饰件拥有各自质感：《凯娜：精神之桥》",
+      "englishWords": 527,
+      "sources": [
+        [
+          "逸之，《灵感创作原点：3A游戏角色概念设计技巧》，第156、168–169、196页",
+          "https://www.phei.com.cn/module/goods/wssd_content.jsp?bookid=65196"
+        ],
+        [
+          "Hunter Schmidt, Ember Lab character development",
+          "https://blog.playstation.com/2021/09/15/bringing-the-lead-character-of-kena-bridge-of-spirits-to-life/"
+        ],
+        [
+          "Wanchana Intrasombat, Kena project art",
+          "https://www.kun-victorior.com/kenabridgeofspirits"
+        ],
+        [
+          "Hunter Schmidt, Ember Lab on art and animation",
+          "https://80.lv/articles/ember-lab-on-art-animation-behind-kena-bridge-of-spirits"
+        ],
+        [
+          "Game Informer, Designing Kena's protagonist",
+          "https://gameinformer.com/2020/09/11/designing-kena-bridge-of-spirits-fierce-and-compassionate-protagonist"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "0|shared": {
+      "completed": 4,
+      "pending": 0
+    },
+    "1|策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "2|系统策划": {
+      "completed": 22,
+      "pending": 0
+    },
+    "2|数值策划": {
+      "completed": 24,
+      "pending": 0
+    },
+    "2|战斗与玩法策划": {
+      "completed": 45,
+      "pending": 0
+    },
+    "2|关卡策划": {
+      "completed": 23,
+      "pending": 0
+    },
+    "2|任务策划": {
+      "completed": 17,
+      "pending": 0
+    },
+    "2|剧情/文案策划": {
+      "completed": 19,
+      "pending": 0
+    },
+    "2|技术策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "1|美术": {
+      "completed": 3,
+      "pending": 0
+    },
+    "2|角色原画": {
+      "completed": 22,
+      "pending": 6
+    },
+    "2|场景原画": {
+      "completed": 1,
+      "pending": 29
+    },
+    "2|游戏UI/UX": {
+      "completed": 1,
+      "pending": 22
+    },
+    "1|音频": {
+      "completed": 1,
+      "pending": 1
+    },
+    "1|运营数据": {
+      "completed": 1,
+      "pending": 1
+    },
+    "2|3D角色": {
+      "completed": 0,
+      "pending": 16
+    },
+    "2|3D场景/道具": {
+      "completed": 0,
+      "pending": 11
+    },
+    "2|地编": {
+      "completed": 0,
+      "pending": 23
+    },
+    "2|灯光": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|绑定": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|动画": {
+      "completed": 0,
+      "pending": 21
+    },
+    "2|特效": {
+      "completed": 0,
+      "pending": 18
+    },
+    "2|技术美术": {
+      "completed": 0,
+      "pending": 8
+    },
+    "2|客户端开发": {
+      "completed": 0,
+      "pending": 6
+    },
+    "2|服务端开发": {
+      "completed": 0,
+      "pending": 1
+    },
+    "2|游戏音频": {
+      "completed": 0,
+      "pending": 14
+    },
+    "1|CG": {
+      "completed": 0,
+      "pending": 5
+    },
+    "2|CG/过场动画": {
+      "completed": 0,
+      "pending": 24
+    },
+    "2|游戏数据分析": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|运营/发行": {
+      "completed": 0,
+      "pending": 8
+    }
+  },
+  "visualEvidence": {
+    "newArtGroups": 2,
+    "newDesignGroups": 3,
+    "totalGroups": 30,
+    "newCards": 15,
+    "totalCards": 107
+  },
+  "quality": {
+    "minEnglishWords": 511,
+    "maxEnglishWords": 527,
+    "fullBilingual": true,
+    "sourceReview": "实际阅读逸之印刷页156、158、168–169、192–196；核对miHoYo 2022官方纪录片、Ember Lab开发访谈以及设计图。策划研读核验Thekla开发日志、Patrick Traynor GDC 2024讲稿、Lucas Pope原始复盘。"
+  },
+  "linkReview": [
+    {
+      "file": "https://media.gdcvault.com/gdc2024/Slides/GDC+slide+presentations/Traynor_Patrick_SystemCentricPuzzle.pdf",
+      "video": "HAvS-RwkjdA",
+      "result": "HTTP 200 application/pdf，核对原讲稿内容及同场视频，V85已有映射。"
+    },
+    {
+      "url": "https://dukope.com/devlogs/papers-please/tig-10/",
+      "result": "2013开发日志公开并包含原始印章早期与新方案图。"
+    },
+    {
+      "url": "https://dukope.com/devlogs/papers-please/mobile/",
+      "result": "2022移植日志公开并包含设计改动图。"
+    }
+  ]
+}
