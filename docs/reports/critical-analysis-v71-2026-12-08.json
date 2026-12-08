@@ -1,0 +1,369 @@
+{
+  "version": "V71",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "completed": 126,
+  "remaining": 300,
+  "excluded": 674,
+  "focus": "完成关卡策划剩余10篇",
+  "newArticles": [
+    {
+      "key": "2|关卡策划|3|1",
+      "role": "关卡策划",
+      "theme": "布置地标视线",
+      "game": "The Legend of Zelda: Breath of the Wild",
+      "title": "A Mountain Need Not Be the Destination to Be Useful",
+      "titleZh": "那座山即使不是终点，也可以帮助辨认世界",
+      "englishWords": 454,
+      "sources": [
+        [
+          "Nintendo — GDC: Breaking Conventions with The Legend of Zelda: Breath of the Wild",
+          "https://www.youtube.com/watch?v=QyMsF31NdNc"
+        ],
+        [
+          "Game Developer — Nintendo CEDEC field level design report",
+          "https://www.gamedeveloper.com/design/enjoy-a-bit-of-fresh-insight-into-how-nintendo-built-i-breath-of-the-wild-i-"
+        ],
+        [
+          "Game Developer — 5 design lessons learned from Breath of the Wild",
+          "https://www.gamedeveloper.com/design/5-design-lessons-learned-from-i-the-legend-of-zelda-breath-of-the-wild-i-"
+        ]
+      ]
+    },
+    {
+      "key": "2|关卡策划|3|2",
+      "role": "关卡策划",
+      "theme": "调整光照和色彩提示",
+      "game": "Portal 2",
+      "title": "Color as a Promise About the Surface",
+      "titleZh": "颜色，是关于表面的一个约定",
+      "englishWords": 470,
+      "sources": [
+        [
+          "Valve — Portal 2 developer commentary transcript",
+          "https://theportalwiki.com/wiki/Portal_2_developer_commentary"
+        ],
+        [
+          "Game Developer — Rewarding the Players: Valve on Portal 2",
+          "https://www.gamedeveloper.com/design/rewarding-the-players-valve-on-i-portal-2-i-"
+        ],
+        [
+          "Valve — Portal 2 official store page",
+          "https://store.steampowered.com/app/620/Portal_2/"
+        ]
+      ]
+    },
+    {
+      "key": "2|关卡策划|3|3",
+      "role": "关卡策划",
+      "theme": "测试第一次进入",
+      "game": "Super Mario 3D World",
+      "title": "An Introduction Is an Experiment, Not an Explanation",
+      "titleZh": "开场是一次实验，不只是一段说明",
+      "englishWords": 458,
+      "sources": [
+        [
+          "Game Developer — The secret to Mario level design, Koichi Hayashida interview",
+          "https://www.gamedeveloper.com/design/the-secret-to-i-mario-i-level-design"
+        ],
+        [
+          "MCV/DEVELOP — Nintendo's level design secrets in four steps",
+          "https://mcvuk.com/business-news/publishing/video-nintendos-level-design-secrets-in-four-steps/"
+        ],
+        [
+          "Super Mario 3D World Wii U longplay, World 2-5 at 37:42",
+          "https://www.youtube.com/watch?v=qdNW501yZmw&t=2262s"
+        ]
+      ]
+    },
+    {
+      "key": "2|关卡策划|4|0",
+      "role": "关卡策划",
+      "theme": "设计战斗区域与安全区",
+      "game": "Celeste",
+      "title": "What a Place to Rest Means to a Platform Game",
+      "titleZh": "对平台游戏而言，休息处意味着什么",
+      "englishWords": 459,
+      "sources": [
+        [
+          "Maddy Thorson — GDC: Designing Celeste",
+          "https://www.youtube.com/watch?v=4RlpMhBKNr0"
+        ],
+        [
+          "Celeste official changelog, Chapter 6 campfire",
+          "https://www.celestegame.com/changelog.html"
+        ],
+        [
+          "Celeste Wiki — Chapter 6: Reflection",
+          "https://celestegame.fandom.com/wiki/Chapter_6%3A_Reflection"
+        ]
+      ]
+    },
+    {
+      "key": "2|关卡策划|4|2",
+      "role": "关卡策划",
+      "theme": "规划资源与战斗节奏",
+      "game": "Overcooked! 2",
+      "title": "A Kitchen Can Keep Its Shape and Change Its Tempo",
+      "titleZh": "厨房的形状不变，节奏却可以改变",
+      "englishWords": 462,
+      "sources": [
+        [
+          "Team17 — Overcooked! 2 FAQ, Christmas and Chinese New Year updates",
+          "https://www.team17.com/news/overcooked-2-faq"
+        ],
+        [
+          "Team17 — The A-Z of Overcooked! 2",
+          "https://www.team17.com/news/the-a-z-of-overcooked-2"
+        ],
+        [
+          "Team17 — PlayStation Blog launch article",
+          "https://blog.playstation.com/?p=203390"
+        ]
+      ]
+    },
+    {
+      "key": "2|关卡策划|4|3",
+      "role": "关卡策划",
+      "theme": "试玩并校验难度",
+      "game": "Kirby and the Forgotten Land",
+      "title": "The Same Adventure Need Not Mean the Same Conditions",
+      "titleZh": "同一场冒险，不必有完全相同的体验条件",
+      "englishWords": 468,
+      "sources": [
+        [
+          "Nintendo — Kirby and the Forgotten Land gameplay tips, difficulty selection",
+          "https://play.nintendo.com/news-tips/tips-tricks/kirby-and-forgotten-land-gameplay-tips/"
+        ],
+        [
+          "Nintendo — Kirby and the Forgotten Land official product page",
+          "https://www.nintendo.com/us/store/products/kirby-and-the-forgotten-land-switch/"
+        ],
+        [
+          "StrategyWiki — Kirby and the Forgotten Land gameplay",
+          "https://strategywiki.org/wiki/Kirby_and_the_Forgotten_Land/Gameplay"
+        ]
+      ]
+    },
+    {
+      "key": "2|关卡策划|5|2",
+      "role": "关卡策划",
+      "theme": "实现任务状态与失败重置",
+      "game": "Baba Is You",
+      "title": "The Puzzle That Lets You Go Back One Thought",
+      "titleZh": "允许玩家退回一个念头的谜题",
+      "englishWords": 470,
+      "sources": [
+        [
+          "Hempuli — developer interview on the rule-writing system",
+          "https://www.gamedeveloper.com/design/designing-i-baba-is-you-i-s-delightfully-innovative-rule-writing-system"
+        ],
+        [
+          "Arvi Teikari — GDC: Reading the Rules of Baba Is You",
+          "https://www.youtube.com/watch?v=Jf5O8S5GiOo"
+        ],
+        [
+          "Hempuli — Baba Is You official page",
+          "https://hempuli.com/baba/"
+        ]
+      ]
+    },
+    {
+      "key": "2|关卡策划|6|1",
+      "role": "关卡策划",
+      "theme": "规划事件和过场",
+      "game": "Florence",
+      "title": "A Conversation That Is an Event and an Activity",
+      "titleZh": "一场既是剧情事件、又是玩家活动的谈话",
+      "englishWords": 452,
+      "sources": [
+        [
+          "Ken Wong — GDC: Letting Go, A Florence Postmortem",
+          "https://www.youtube.com/watch?v=MhI03UIT70c"
+        ],
+        [
+          "Game Developer — Designing Florence to convey the ineffable feeling of being in love",
+          "https://www.gamedeveloper.com/audio/designing-i-florence-i-to-convey-the-ineffable-feeling-of-being-in-love"
+        ],
+        [
+          "Gameindustry.com — Ken Wong on Florence",
+          "https://www.gameindustry.com/interviews/ken-wong-florence-love-story-mobile/"
+        ]
+      ]
+    },
+    {
+      "key": "2|关卡策划|6|2",
+      "role": "关卡策划",
+      "theme": "整合提示和音效",
+      "game": "Unpacking",
+      "title": "A Sound Belongs to the Object and the Room",
+      "titleZh": "一个声音，既属于物件也属于房间",
+      "englishWords": 463,
+      "sources": [
+        [
+          "Jeff van Dyck — GDC: Unpacking, The Fun Behind the Foley",
+          "https://www.youtube.com/watch?v=mA4nZQA2wrs"
+        ],
+        [
+          "Game Developer — Auditory tales from the making of zen puzzler Unpacking",
+          "https://www.gamedeveloper.com/marketing/auditory-tales-from-the-making-of-zen-puzzler-unpacking"
+        ],
+        [
+          "A Sound Effect — Jeff and Angela van Dyck interview",
+          "https://www.asoundeffect.com/unpacking-game-audio/"
+        ]
+      ]
+    },
+    {
+      "key": "2|关卡策划|7|2",
+      "role": "关卡策划",
+      "theme": "分析热区与迷路点",
+      "game": "Super Mario Maker 2",
+      "title": "A Red Cross Is a Question, Not a Verdict",
+      "titleZh": "红色叉号提出了一个问题，而非判决",
+      "englishWords": 465,
+      "sources": [
+        [
+          "SUPERJUMP — Creating Better Courses in Super Mario Maker 2",
+          "https://www.superjumpmagazine.com/creating-better-courses-in-super-mario-maker-2/"
+        ],
+        [
+          "Super Mario Wiki — Super Mario Maker 2, course statistics",
+          "https://www.mariowiki.com/Super_Mario_Maker_2"
+        ],
+        [
+          "IEEE CoG 2025 paper on Super Mario Maker 2 course data",
+          "https://bugcounting.net/pubs/cog25-smm2.pdf"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "0|shared": {
+      "completed": 4,
+      "pending": 0
+    },
+    "1|策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "2|系统策划": {
+      "completed": 22,
+      "pending": 0
+    },
+    "2|数值策划": {
+      "completed": 24,
+      "pending": 0
+    },
+    "2|战斗与玩法策划": {
+      "completed": 45,
+      "pending": 0
+    },
+    "2|关卡策划": {
+      "completed": 23,
+      "pending": 0
+    },
+    "2|任务策划": {
+      "completed": 1,
+      "pending": 16
+    },
+    "2|角色原画": {
+      "completed": 1,
+      "pending": 27
+    },
+    "2|场景原画": {
+      "completed": 1,
+      "pending": 29
+    },
+    "2|游戏UI/UX": {
+      "completed": 1,
+      "pending": 22
+    },
+    "1|音频": {
+      "completed": 1,
+      "pending": 1
+    },
+    "1|运营数据": {
+      "completed": 1,
+      "pending": 1
+    },
+    "2|剧情/文案策划": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|技术策划": {
+      "completed": 0,
+      "pending": 2
+    },
+    "1|美术": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|3D角色": {
+      "completed": 0,
+      "pending": 16
+    },
+    "2|3D场景/道具": {
+      "completed": 0,
+      "pending": 11
+    },
+    "2|地编": {
+      "completed": 0,
+      "pending": 23
+    },
+    "2|灯光": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|绑定": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|动画": {
+      "completed": 0,
+      "pending": 21
+    },
+    "2|特效": {
+      "completed": 0,
+      "pending": 18
+    },
+    "2|技术美术": {
+      "completed": 0,
+      "pending": 8
+    },
+    "2|客户端开发": {
+      "completed": 0,
+      "pending": 6
+    },
+    "2|服务端开发": {
+      "completed": 0,
+      "pending": 1
+    },
+    "2|游戏音频": {
+      "completed": 0,
+      "pending": 14
+    },
+    "1|CG": {
+      "completed": 0,
+      "pending": 5
+    },
+    "2|CG/过场动画": {
+      "completed": 0,
+      "pending": 24
+    },
+    "2|游戏数据分析": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|运营/发行": {
+      "completed": 0,
+      "pending": 8
+    }
+  },
+  "quality": {
+    "minEnglishWords": 452,
+    "maxEnglishWords": 470,
+    "fullBilingual": true,
+    "sourceReview": "官方资料、GDC、开发者采访、游戏机制资料及评论；区分真实原作和分析。"
+  }
+}

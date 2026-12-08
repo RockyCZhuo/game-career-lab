@@ -267,6 +267,7 @@ const manualTopics28=[
 function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['interview/mock','模拟题库与就业实战']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="manual-home-actions"><a class="btn" href="#manual/start">第一次使用：查看手册 ↗</a><a class="btn btn-secondary" href="#courses">进入课程中心</a></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
 function manualVersions28(){
  let extra=[
+  ["V71","2026-12-08","完成关卡策划剩余10篇：地标、色彩、首进、活动节奏、难度、任务恢复、叙事事件与音效、试玩热区。",[["关卡策划分析第三批归档","reports/critical-analysis-v71-2026-12-08.json"]]],
   ["V70","2026-12-08","新增6篇关卡策划分析：主支线与回环、迷路诊断、角色尺度、虚拟距离、动线实测和体块。",[["关卡策划分析第二批归档","reports/critical-analysis-v70-2026-12-08.json"]]],
   ["V69","2026-12-08","开始关卡策划专项的4篇分析：玩法动词、空间类型、节奏节点、拓扑连接。",[["关卡策划分析第一批归档","reports/critical-analysis-v69-2026-12-08.json"]]],
   ["V68","2026-12-08","完成战斗与玩法策划剩余15篇：表现反馈、虚构角色职责、挑战构成、难度、变体与手感分析。",[["战斗与玩法策划分析第四批归档","reports/critical-analysis-v68-2026-12-08.json"]]],
