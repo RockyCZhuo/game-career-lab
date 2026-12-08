@@ -380,33 +380,44 @@
     }
   ],
   "latestFollowup": {
-    "version": "V129",
+    "version": "V130",
     "date": "2026-12-09",
     "review": [
       {
-        "video": "F_3kTjcYwKw",
-        "title": "Scoring the Open World Samurai Epic: Ghost of Tsushima",
-        "file": "https://media.gdcvault.com/GDC+2021/33116_Ghost+Music+-+GDC21+Master+Slide+v2.pdf",
+        "video": "izZcrG4WqGI",
+        "title": "User Research on Destiny",
+        "file": "https://media.gdcvault.com/gdc2015/presentations/Hopson_John_UserResearchOn.pdf",
         "http": 200,
         "type": "application/pdf",
-        "result": "已有映射，HEAD复验，保留路径加号。"
+        "result": "已有映射，核验正常；讲稿亦明确标注部分示例数据不来自游戏。"
       },
       {
-        "title": "The Sound Design for God of War",
-        "officialPage": "https://gdcvault.com/play/1026054/The-Sound-Design-for-God",
-        "result": "官方会话核验，未确认公开同场PDF；选用原始采访及PlayStation公开分析。"
+        "video": "7rqfbvnO_H0",
+        "title": "Slay the Spire: Metrics Driven Design and Balance",
+        "file": "https://media.gdcvault.com/gdc2019/presentations/Giovannetti_Anthony_SlayTheSpire.pdf",
+        "http": 200,
+        "type": "application/pdf",
+        "result": "已有映射，复验正常。"
       },
       {
-        "video": "U4FNBMZsqrY",
-        "title": "DOOM: Behind the Music",
-        "officialPage": "https://www.gdcvault.com/play/1024068/-DOOM-Behind-the",
-        "result": "正式会话和官方视频核验，未确认同场公开PDF；引用Bethesda官方访谈。"
+        "video": "iqk0I8tO5AI",
+        "title": "Data Informed Decisions with the Champions of League of Legends",
+        "file": "https://media.gdcvault.com/gdc2019/presentations/Blau_Nathan_DataInformedDecisions.pdf",
+        "http": 200,
+        "type": "application/pdf",
+        "result": "已有映射，复验正常。"
       },
       {
-        "video": "N-dPDsLTrTE",
-        "title": "Tunes of the Kingdom",
-        "officialPage": "https://www.gdcvault.com/play/1034667/Tunes-of-the-Kingdom-Evolving",
-        "result": "沿用V128核验结果，暂未确认独立讲稿。"
+        "video": "sCIK78OHrIY",
+        "title": "The TUNIC Audio Talk",
+        "officialPage": "https://www.gdcvault.com/play/1029369/The-TUNIC-Audio",
+        "result": "公开会话与原视频已确认；暂未确认同场独立讲稿。"
+      },
+      {
+        "video": "mA4nZQA2wrs",
+        "title": "Unpacking: The Fun Behind the Foley",
+        "officialPage": "https://www.gdcvault.com/play/1027728",
+        "result": "公开会话已确认；沿用V128记录，独立讲稿待确认。"
       }
     ]
   }

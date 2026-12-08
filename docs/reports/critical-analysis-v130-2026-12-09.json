@@ -1,0 +1,320 @@
+{
+  "version": "V130",
+  "date": "2026-12-09",
+  "eligible": 426,
+  "totalReviewed": 1100,
+  "completed": 389,
+  "remaining": 37,
+  "excluded": 674,
+  "newArticles": [
+    {
+      "key": "2|游戏音频|4|3",
+      "role": "游戏音频",
+      "theme": "检查过渡",
+      "game": "Hades",
+      "title": "A Musical Period at the End of a Chamber",
+      "titleZh": "房间结束时，音乐也需要一个句号",
+      "englishWords": 467,
+      "sources": [
+        [
+          "Darren Korb — The Sound of Hades, Gameplay interview transcript",
+          "https://lawson.media/shows/gameplay/episodes/hades-game-music-sound-design-darren-korb-supergiant-games"
+        ],
+        [
+          "Darren Korb — Audio middleware interview, Game Developer",
+          "https://www.gamedeveloper.com/audio/composer-darren-korb-talks-audio-middleware-and-its-importance-to-game-developers"
+        ],
+        [
+          "Supergiant Games — Hades",
+          "https://www.supergiantgames.com/games/hades/"
+        ]
+      ]
+    },
+    {
+      "key": "2|游戏音频|5|1",
+      "role": "游戏音频",
+      "theme": "配置随机变体",
+      "game": "Unpacking",
+      "title": "Chance Within a Material Family",
+      "titleZh": "随机变化也应当属于同一种材质",
+      "englishWords": 472,
+      "sources": [
+        [
+          "Witch Beam — Tim Dawson interview, Wwise use",
+          "https://www.gamedeveloper.com/design/telling-story-someones-belongings-unpacking"
+        ],
+        [
+          "Nintendo Life — developers' audio hierarchy and surface switching, 2021",
+          "https://www.nintendolife.com/news/2021/11/random-unpackings-14000-audio-files-make-for-one-hell-of-a-polished-game"
+        ],
+        [
+          "Audiokinetic — The Wwise Project, random and shuffle selection p. 18",
+          "https://www.audiokinetic.com/download/documents/WwiseProjectAdventure_en.pdf#page=18"
+        ]
+      ]
+    },
+    {
+      "key": "2|游戏音频|7|0",
+      "role": "游戏音频",
+      "theme": "执行听测",
+      "game": "TUNIC",
+      "title": "Can the Listener Discover the Same Puzzle?",
+      "titleZh": "听测要检查的，是能否发现同一个谜题",
+      "englishWords": 471,
+      "sources": [
+        [
+          "TUNIC — New Features, official Steam announcement Sep 27, 2022",
+          "https://store.steampowered.com/oldnews/?appgroupname=TUNIC&appids=553420&enddate=1772352000&feed=rps%2F1000"
+        ],
+        [
+          "Kevin Regamey — The TUNIC Audio Talk, GDC 2023",
+          "https://www.gdcvault.com/play/1029369/The-TUNIC-Audio"
+        ],
+        [
+          "Andrew Shouldice — TUNIC interview, Game Developer",
+          "https://www.gamedeveloper.com/business/how-tunic-weaves-wondrous-unknowable-worlds-inspired-by-inscrutable-nes-manuals"
+        ]
+      ]
+    },
+    {
+      "key": "1|运营数据|1|0",
+      "role": "游戏数据分析",
+      "theme": "设计分析假设",
+      "game": "Destiny",
+      "title": "The Player Type That Became a Hypothesis",
+      "titleZh": "当玩家类型变成一个待检验的假设",
+      "englishWords": 472,
+      "sources": [
+        [
+          "John Hopson — User Research on Destiny, GDC 2015",
+          "https://gdcvault.com/play/1022355/User-Research-on"
+        ],
+        [
+          "GDC 2015 official slides",
+          "https://media.gdcvault.com/gdc2015/presentations/Hopson_John_UserResearchOn.pdf"
+        ],
+        [
+          "Games User Researcher — GDC 2015 session report",
+          "https://www.gamedeveloper.com/audio/gdc-2015-the-delayed-impressions-of-a-games-user-researcher"
+        ]
+      ]
+    },
+    {
+      "key": "2|游戏数据分析|3|3",
+      "role": "游戏数据分析",
+      "theme": "分析异常环节",
+      "game": "Destiny 2",
+      "title": "When a Rank No Longer Explains Progress",
+      "titleZh": "当等级不再能说明成长",
+      "englishWords": 460,
+      "sources": [
+        [
+          "Destiny 2 Dev Team — Reflecting on Lightfall: Launch and Beyond, April 5, 2023",
+          "https://www.bungie.net/7/en/News/Article/reflecting-on-lightfall"
+        ],
+        [
+          "Bungie — Guardian Ranks Reminder, May 25, 2023",
+          "https://www.bungie.net/7/en/News/article/twab-may-25-2023"
+        ]
+      ]
+    },
+    {
+      "key": "2|游戏数据分析|5|0",
+      "role": "游戏数据分析",
+      "theme": "明确实验目标",
+      "game": "Slay the Spire",
+      "title": "A Card Nobody Picks Is Not Necessarily a Bad Card",
+      "titleZh": "没人选的牌，未必是一张坏牌",
+      "englishWords": 461,
+      "sources": [
+        [
+          "Anthony Giovannetti / Casey Yano — balancing Slay the Spire, Game Developer (2018)",
+          "https://www.gamedeveloper.com/design/how-i-slay-the-spire-i-s-devs-use-data-to-balance-their-roguelike-deck-builder"
+        ],
+        [
+          "Anthony Giovannetti — Metrics Driven Design and Balance, GDC 2019",
+          "https://www.youtube.com/watch?v=7rqfbvnO_H0"
+        ],
+        [
+          "Official GDC presentation",
+          "https://media.gdcvault.com/gdc2019/presentations/Giovannetti_Anthony_SlayTheSpire.pdf"
+        ]
+      ]
+    },
+    {
+      "key": "2|游戏数据分析|5|2",
+      "role": "游戏数据分析",
+      "theme": "比较效果指标",
+      "game": "League of Legends",
+      "title": "The Denominator Has a Point of View",
+      "titleZh": "指标的分母也有立场",
+      "englishWords": 459,
+      "sources": [
+        [
+          "Riot Games — Champion Balance Framework (2019)",
+          "https://www.leagueoflegends.com/en-ph/news/dev/dev-champion-balance-framework/"
+        ],
+        [
+          "Riot Games — Balancing New Champions (2020)",
+          "https://www.leagueoflegends.com/en-us/news/dev/dev-balancing-new-champions/"
+        ],
+        [
+          "Nathan Blau — Data Informed Decisions with the Champions of League of Legends, GDC 2019",
+          "https://www.youtube.com/watch?v=iqk0I8tO5AI"
+        ],
+        [
+          "Official GDC presentation",
+          "https://media.gdcvault.com/gdc2019/presentations/Blau_Nathan_DataInformedDecisions.pdf"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "系统策划": {
+      "completed": 28,
+      "remaining": 0
+    },
+    "数值策划": {
+      "completed": 24,
+      "remaining": 0
+    },
+    "战斗与玩法策划": {
+      "completed": 45,
+      "remaining": 0
+    },
+    "关卡策划": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "任务策划": {
+      "completed": 17,
+      "remaining": 0
+    },
+    "剧情/文案策划": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "技术策划": {
+      "completed": 2,
+      "remaining": 0
+    },
+    "角色原画": {
+      "completed": 31,
+      "remaining": 0
+    },
+    "场景原画": {
+      "completed": 30,
+      "remaining": 0
+    },
+    "3D角色": {
+      "completed": 16,
+      "remaining": 0
+    },
+    "3D场景/道具": {
+      "completed": 11,
+      "remaining": 0
+    },
+    "地编": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "灯光": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "绑定": {
+      "completed": 3,
+      "remaining": 0
+    },
+    "动画": {
+      "completed": 21,
+      "remaining": 0
+    },
+    "特效": {
+      "completed": 18,
+      "remaining": 0
+    },
+    "游戏UI/UX": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "技术美术": {
+      "completed": 8,
+      "remaining": 0
+    },
+    "客户端开发": {
+      "completed": 6,
+      "remaining": 0
+    },
+    "服务端开发": {
+      "completed": 1,
+      "remaining": 0
+    },
+    "游戏音频": {
+      "completed": 16,
+      "remaining": 0
+    },
+    "游戏数据分析": {
+      "completed": 5,
+      "remaining": 0
+    },
+    "CG/过场动画": {
+      "completed": 0,
+      "remaining": 29
+    },
+    "运营/发行": {
+      "completed": 0,
+      "remaining": 8
+    }
+  },
+  "figures": {
+    "groups": 255,
+    "cards": 784,
+    "newGroups": 1,
+    "newCards": 3
+  },
+  "quality": {
+    "minEnglishWords": 459,
+    "maxEnglishWords": 472,
+    "fullBilingual": true,
+    "sourceReview": "原始开发者采访、官方更新、技术手册及GDC正式讲稿。三份GDC PDF复验HTTP 200及application/pdf；未匹配讲稿不冒充。全1100课时静态与本批本地浏览器检测通过。"
+  },
+  "slideReview": [
+    {
+      "video": "izZcrG4WqGI",
+      "title": "User Research on Destiny",
+      "file": "https://media.gdcvault.com/gdc2015/presentations/Hopson_John_UserResearchOn.pdf",
+      "http": 200,
+      "type": "application/pdf",
+      "result": "已有映射，核验正常；讲稿亦明确标注部分示例数据不来自游戏。"
+    },
+    {
+      "video": "7rqfbvnO_H0",
+      "title": "Slay the Spire: Metrics Driven Design and Balance",
+      "file": "https://media.gdcvault.com/gdc2019/presentations/Giovannetti_Anthony_SlayTheSpire.pdf",
+      "http": 200,
+      "type": "application/pdf",
+      "result": "已有映射，复验正常。"
+    },
+    {
+      "video": "iqk0I8tO5AI",
+      "title": "Data Informed Decisions with the Champions of League of Legends",
+      "file": "https://media.gdcvault.com/gdc2019/presentations/Blau_Nathan_DataInformedDecisions.pdf",
+      "http": 200,
+      "type": "application/pdf",
+      "result": "已有映射，复验正常。"
+    },
+    {
+      "video": "sCIK78OHrIY",
+      "title": "The TUNIC Audio Talk",
+      "officialPage": "https://www.gdcvault.com/play/1029369/The-TUNIC-Audio",
+      "result": "公开会话与原视频已确认；暂未确认同场独立讲稿。"
+    },
+    {
+      "video": "mA4nZQA2wrs",
+      "title": "Unpacking: The Fun Behind the Foley",
+      "officialPage": "https://www.gdcvault.com/play/1027728",
+      "result": "公开会话已确认；沿用V128记录，独立讲稿待确认。"
+    }
+  ]
+}
