@@ -1,0 +1,300 @@
+{
+  "version": "V110",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "totalReviewed": 1100,
+  "completed": 261,
+  "remaining": 165,
+  "excluded": 674,
+  "newArticles": [
+    {
+      "key": "2|地编|1|3",
+      "role": "地编",
+      "theme": "试玩并修正坡度",
+      "game": "Journey",
+      "title": "When a Beautiful Slope Is an Unpleasant Slide",
+      "titleZh": "漂亮的坡面不一定好滑：《风之旅人》的峡谷修订",
+      "englishWords": 467,
+      "sources": [
+        [
+          "Matt Nava — 2022 development image thread",
+          "https://threadreaderapp.com/thread/1503152781795889152.html"
+        ],
+        [
+          "Matt Nava — Journey portfolio",
+          "https://mattnava.com/Journey-1"
+        ],
+        [
+          "John Edwards — Sand Rendering in Journey, GDC 2013",
+          "https://www.youtube.com/watch?v=wt2yYnBRD3U"
+        ]
+      ]
+    },
+    {
+      "key": "2|地编|2|0",
+      "role": "地编",
+      "theme": "定义模块尺寸",
+      "game": "Marvel's Spider-Man",
+      "title": "The City Block Is Not the Size of the Building Kit",
+      "titleZh": "街区不等于构件：《漫威蜘蛛侠》的模块尺度",
+      "englishWords": 454,
+      "sources": [
+        [
+          "David Santiago — Procedurally Crafting Manhattan, GDC 2019 PDF pp.57–63",
+          "https://media.gdcvault.com/gdc2019/presentations/santiago_david_procedurally_crafting_manhattan.pdf#page=57"
+        ],
+        [
+          "Paul Tran — Central Park Museum Exterior",
+          "https://paultran.artstation.com/projects/Yaqgy6"
+        ],
+        [
+          "Peyton Varney — Greenwich Village",
+          "https://peytonvarney.artstation.com/projects/6KYAN"
+        ]
+      ]
+    },
+    {
+      "key": "2|地编|2|1",
+      "role": "地编",
+      "theme": "搭建基础空间",
+      "game": "Celeste",
+      "title": "A Room Is More Than Its Empty Rectangle",
+      "titleZh": "房间不只是一个空矩形：《蔚蓝》的基础空间",
+      "englishWords": 454,
+      "sources": [
+        [
+          "Maddy Thorson — Designing Celeste, GDC 2017",
+          "https://www.youtube.com/watch?v=4RlpMhBKNr0"
+        ],
+        [
+          "GDC Vault — Level Design Workshop: Designing Celeste",
+          "https://www.gdcvault.com/play/1024307/Level-Design-Workshop-Designing-Celeste"
+        ],
+        [
+          "Ogmo Editor 3 — official manual",
+          "https://ogmo-editor-3.github.io/docs/"
+        ],
+        [
+          "Celeste — official game site",
+          "https://www.celestegame.com/"
+        ]
+      ]
+    },
+    {
+      "key": "2|地编|3|0",
+      "role": "地编",
+      "theme": "建立地标",
+      "game": "The Legend of Zelda: Breath of the Wild",
+      "title": "A Tower Is Not Enough",
+      "titleZh": "只有高塔并不够：《旷野之息》的地标吸引力",
+      "englishWords": 462,
+      "sources": [
+        [
+          "Nintendo Dream — CEDEC 2017 Field Level Design report",
+          "https://www.ndw.jp/post-1121/"
+        ],
+        [
+          "Game Developer — Nintendo's CEDEC development insights",
+          "https://www.gamedeveloper.com/design/enjoy-a-bit-of-fresh-insight-into-how-nintendo-built-i-breath-of-the-wild-i-"
+        ],
+        [
+          "Nintendo — Breath of the Wild official site",
+          "https://www.nintendo.com/jp/zelda/botw/index.html"
+        ]
+      ]
+    },
+    {
+      "key": "2|地编|3|1",
+      "role": "地编",
+      "theme": "布置道具和线索",
+      "game": "Firewatch",
+      "title": "The Supply Cache Has a Memory",
+      "titleZh": "补给箱里存放着什么？《看火人》的道具与线索",
+      "englishWords": 468,
+      "sources": [
+        [
+          "Campo Santo — Firewatch Audio Tour transcript",
+          "https://www.firewatchgame.com/media/Firewatch%20Audio%20Tour%201.0.pdf#page=23"
+        ],
+        [
+          "Jake Rodkin — Building Firewatch in Unity, GDC 2016, p.33",
+          "https://media.gdcvault.com/gdc2016/Presentations/Jake_Rodkin_BuildingFirewatchIn.pdf#page=33"
+        ],
+        [
+          "GeekDad — Firewatch review, supply cache screenshots",
+          "https://geekdad.com/2016/02/firewatch-by-campo-santo/"
+        ]
+      ]
+    },
+    {
+      "key": "2|地编|3|2",
+      "role": "地编",
+      "theme": "设计远近关系",
+      "game": "The Legend of Zelda: Breath of the Wild",
+      "title": "What the Near Hill Allows the Distant Mountain to Do",
+      "titleZh": "近丘与远山各有什么作用？《旷野之息》的空间层次",
+      "englishWords": 478,
+      "sources": [
+        [
+          "Nintendo Dream — CEDEC 2017 report, Field Level Design and 3D graphics",
+          "https://www.ndw.jp/post-1121/"
+        ],
+        [
+          "David Shaver — Invisible Intuition, GDC 2018 p.75",
+          "https://media.gdcvault.com/gdc2018/presentations/DShaver_Invisible_Intuition_GDC2018.pdf#page=75"
+        ],
+        [
+          "Nintendo — Breath of the Wild official site",
+          "https://www.nintendo.com/jp/zelda/botw/index.html"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "系统策划": {
+      "completed": 28,
+      "remaining": 0
+    },
+    "数值策划": {
+      "completed": 24,
+      "remaining": 0
+    },
+    "战斗与玩法策划": {
+      "completed": 45,
+      "remaining": 0
+    },
+    "关卡策划": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "任务策划": {
+      "completed": 17,
+      "remaining": 0
+    },
+    "剧情/文案策划": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "技术策划": {
+      "completed": 2,
+      "remaining": 0
+    },
+    "角色原画": {
+      "completed": 31,
+      "remaining": 0
+    },
+    "场景原画": {
+      "completed": 30,
+      "remaining": 0
+    },
+    "3D角色": {
+      "completed": 16,
+      "remaining": 0
+    },
+    "3D场景/道具": {
+      "completed": 11,
+      "remaining": 0
+    },
+    "地编": {
+      "completed": 12,
+      "remaining": 11
+    },
+    "游戏UI/UX": {
+      "completed": 1,
+      "remaining": 22
+    },
+    "游戏音频": {
+      "completed": 1,
+      "remaining": 15
+    },
+    "游戏数据分析": {
+      "completed": 1,
+      "remaining": 4
+    },
+    "灯光": {
+      "completed": 0,
+      "remaining": 19
+    },
+    "绑定": {
+      "completed": 0,
+      "remaining": 3
+    },
+    "动画": {
+      "completed": 0,
+      "remaining": 21
+    },
+    "特效": {
+      "completed": 0,
+      "remaining": 18
+    },
+    "技术美术": {
+      "completed": 0,
+      "remaining": 8
+    },
+    "客户端开发": {
+      "completed": 0,
+      "remaining": 6
+    },
+    "服务端开发": {
+      "completed": 0,
+      "remaining": 1
+    },
+    "CG/过场动画": {
+      "completed": 0,
+      "remaining": 29
+    },
+    "运营/发行": {
+      "completed": 0,
+      "remaining": 8
+    }
+  },
+  "figures": {
+    "groups": 133,
+    "cards": 418,
+    "newGroups": 7,
+    "newCards": 21
+  },
+  "quality": {
+    "minEnglishWords": 454,
+    "maxEnglishWords": 478,
+    "fullBilingual": true,
+    "sourceReview": "开发者制作记录、GDC及CEDEC同期报道；3份GDC及1份开发者导览PDF GET 200 application/pdf；本地桌面及移动端渲染通过"
+  },
+  "slideReview": [
+    {
+      "title": "Procedurally Crafting Manhattan for Marvel’s Spider-Man",
+      "videoId": "4aw9uyj9MAE",
+      "slides": "https://media.gdcvault.com/gdc2019/presentations/santiago_david_procedurally_crafting_manhattan.pdf",
+      "result": "已有精确映射，GET 200 application/pdf。"
+    },
+    {
+      "title": "Building Firewatch in Unity",
+      "catalog": "https://gdcvault.com/play/1023145/Level-Design-Workshop-Building-Firewatch",
+      "slides": "https://media.gdcvault.com/gdc2016/Presentations/Jake_Rodkin_BuildingFirewatchIn.pdf",
+      "result": "官方同场讲稿，GET 200 application/pdf；第33页工具界面。未确认当前公开频道同场 ID，直接引用讲稿。"
+    },
+    {
+      "title": "Invisible Intuition: Blockmesh and Lighting Tips to Guide Players and Set the Mood",
+      "session": "https://gdcvault.com/play/1025529/Level-Design-Workshop-Invisible-Intuition",
+      "slides": "https://media.gdcvault.com/gdc2018/presentations/DShaver_Invisible_Intuition_GDC2018.pdf",
+      "result": "David Shaver，GET 200 application/pdf；第75页 Zelda 例图为行业独立分析。未确认当前频道同场 ID。"
+    },
+    {
+      "title": "Sand Rendering in Journey",
+      "videoId": "wt2yYnBRD3U",
+      "session": "https://www.gdcvault.com/play/1017742/Sand-Rendering-in",
+      "result": "复查官方频道、演讲标题与2013讲稿索引，尚未确认同场公开讲稿；2012 SIGGRAPH Dynamic Sand Simulation 同作者、不同场，不替代。"
+    },
+    {
+      "title": "Level Design Workshop: Designing Celeste",
+      "videoId": "4RlpMhBKNr0",
+      "session": "https://www.gdcvault.com/play/1024307/Level-Design-Workshop-Designing-Celeste",
+      "result": "已验证 GDC 2017 官方视频与会话，检索公开幻灯片目录未确认同场 PDF。"
+    },
+    {
+      "title": "Firewatch Audio Tour",
+      "slides": "https://www.firewatchgame.com/media/Firewatch%20Audio%20Tour%201.0.pdf",
+      "result": "官方开发评论的转录 PDF，GET 200 application/pdf。"
+    }
+  ]
+}
