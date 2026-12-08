@@ -1,0 +1,3 @@
+Object.assign(gcl82ArtFigures,{
+"2|关卡策划|5|0":[{"title":"序章第二屏｜明确攀爬教学",source:"David Torres · Point’n Think（实机截图，评论）",url:"https://www.pointnthink.fr/en/celeste-philosophy/",note:"定位 The game’s second screen teaches Madeline a climbing technique 图，明确攀爬目标、必须的障碍以及输入提示。"},{"title":"坍塌桥面与 Dash 教学对照",source:"David Torres · Point’n Think（实机截图，评论）",url:"https://www.pointnthink.fr/en/celeste-philosophy/",note:"连看 collapsing bridge 与 Madeline learns about the dash 两张实机图；对照教学触发、冻结时间及成功条件，不称为官方迭代。"},{"title":"开发中的关卡地图与工具｜Designing Celeste",source:"Maddy Thorson · GDC 2017 开发者演讲",url:"https://www.youtube.com/watch?v=4RlpMhBKNr0",note:"开发者分享关于关卡制作和隐式教学的开发材料，结合实机图分析如何在空间中安排技能练习；暂未发现独立原始PDF。"}]
+});

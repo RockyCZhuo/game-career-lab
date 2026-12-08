@@ -1,0 +1,287 @@
+{
+  "version": "V115",
+  "date": "2026-12-09",
+  "eligible": 426,
+  "totalReviewed": 1100,
+  "completed": 291,
+  "remaining": 135,
+  "excluded": 674,
+  "newArticles": [
+    {
+      "key": "2|灯光|3|2",
+      "role": "灯光",
+      "theme": "暗区植入提示",
+      "game": "Alan Wake 2",
+      "title": "A Sign That Needs a Flashlight",
+      "titleZh": "需要手电才能读到的标记",
+      "englishWords": 455,
+      "sources": [
+        [
+          "Remedy — Alan Wake 2 official update notes",
+          "https://www.alanwake.com/story/alan-wake-2-update-notes/"
+        ],
+        [
+          "Destructoid — Initiation 2: Casey walkthrough and screenshots",
+          "https://www.destructoid.com/alan-wake-2-initiation-2-casey-walkthrough/"
+        ],
+        [
+          "Damian Stempniewski — Alan Wake 2 lighting",
+          "https://damians.artstation.com/projects/EzEXVq"
+        ]
+      ]
+    },
+    {
+      "key": "2|灯光|3|3",
+      "role": "灯光",
+      "theme": "比较空间阅读",
+      "game": "Horizon Forbidden West",
+      "title": "The Shape of an Underground Journey",
+      "titleZh": "地下旅程的形状：光线能说清空间吗",
+      "englishWords": 451,
+      "sources": [
+        [
+          "Dennis Micka — Designing Cauldrons for Horizon Forbidden West, GDC 2023",
+          "https://media.gdcvault.com/gdc2023/Slides/DesigningCauldronsForHorizonForbiddenWest_Micka_Dennis.pdf"
+        ],
+        [
+          "Guerrilla — Horizon Forbidden West official game page",
+          "https://www.playstation.com/en-us/games/horizon-forbidden-west/"
+        ]
+      ]
+    },
+    {
+      "key": "2|灯光|4|1",
+      "role": "灯光",
+      "theme": "比较动态阴影",
+      "game": "God of War Ragnarök",
+      "title": "The Edge of a Shadow Is Not a Constant",
+      "titleZh": "阴影边缘不应只有一种硬度",
+      "englishWords": 456,
+      "sources": [
+        [
+          "Stephen McAuley — Rendering God of War Ragnarök, GDC 2023",
+          "https://media.gdcvault.com/gdc2023/Slides/Rendering_God_Of_McAuley_Stephen.pdf"
+        ],
+        [
+          "GDC Vault — Rendering God of War Ragnarok",
+          "https://gdcvault.com/play/1029298/Rendering-God-of-War-Ragnarok"
+        ]
+      ]
+    },
+    {
+      "key": "2|灯光|4|2",
+      "role": "灯光",
+      "theme": "评估反射",
+      "game": "Rainbow Six Siege",
+      "title": "A Reflection Is Not a Second Room",
+      "titleZh": "反射不是另一间房",
+      "englishWords": 447,
+      "sources": [
+        [
+          "Jalal El Mansouri — Rendering Rainbow Six Siege, GDC 2016",
+          "https://media.gdcvault.com/gdc2016/Presentations/El_Mansouri_Jalal_Rendering_Rainbow_Six.pdf"
+        ],
+        [
+          "NVIDIA — Rainbow Six Siege Graphics & Performance Guide, 2015",
+          "https://www.nvidia.com/en-us/geforce/news/tom-clancys-rainbow-six-siege-graphics-and-performance-guide/"
+        ]
+      ]
+    },
+    {
+      "key": "2|灯光|5|0",
+      "role": "灯光",
+      "theme": "体积雾",
+      "game": "Detroit: Become Human",
+      "title": "Fog Has an Address",
+      "titleZh": "雾也应该有明确的位置",
+      "englishWords": 445,
+      "sources": [
+        [
+          "Guillaume Caurant — The Lighting Technology of Detroit, GDC 2018",
+          "https://media.gdcvault.com/gdc2018/presentations/CAURANT_GUILLAUME_The_Lighting_Technology.pdf"
+        ],
+        [
+          "GDC Vault — lighting session",
+          "https://www.gdcvault.com/play/1025339/The-Lighting-Technology-of-Detroit"
+        ],
+        [
+          "Remi Grabisch — Cinematic Lighting",
+          "https://remi_grabisch.artstation.com/projects/qgJPz"
+        ]
+      ]
+    },
+    {
+      "key": "2|灯光|5|2",
+      "role": "灯光",
+      "theme": "色彩分级",
+      "game": "God of War Ragnarök",
+      "title": "The Colour of a Place Remembered",
+      "titleZh": "记忆中的同一片土地，颜色可以不同",
+      "englishWords": 444,
+      "sources": [
+        [
+          "Brandon Cha — God of War Ragnarök: Valhalla Lighting",
+          "https://branmuffinzbt.artstation.com/projects/vDeV0O"
+        ],
+        [
+          "Santa Monica Studio — How Kratos' Past Shaped Valhalla",
+          "https://sms.playstation.com/stories/how-kratos-past-shaped-god-of-war-ragnarok-valhalla/media/1"
+        ],
+        [
+          "PlayStation — Valhalla official page",
+          "https://www.playstation.com/en-us/games/god-of-war-ragnarok/god-of-war-ragnarok-valhalla/"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "系统策划": {
+      "completed": 28,
+      "remaining": 0
+    },
+    "数值策划": {
+      "completed": 24,
+      "remaining": 0
+    },
+    "战斗与玩法策划": {
+      "completed": 45,
+      "remaining": 0
+    },
+    "关卡策划": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "任务策划": {
+      "completed": 17,
+      "remaining": 0
+    },
+    "剧情/文案策划": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "技术策划": {
+      "completed": 2,
+      "remaining": 0
+    },
+    "角色原画": {
+      "completed": 31,
+      "remaining": 0
+    },
+    "场景原画": {
+      "completed": 30,
+      "remaining": 0
+    },
+    "3D角色": {
+      "completed": 16,
+      "remaining": 0
+    },
+    "3D场景/道具": {
+      "completed": 11,
+      "remaining": 0
+    },
+    "地编": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "灯光": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "游戏UI/UX": {
+      "completed": 1,
+      "remaining": 22
+    },
+    "游戏音频": {
+      "completed": 1,
+      "remaining": 15
+    },
+    "游戏数据分析": {
+      "completed": 1,
+      "remaining": 4
+    },
+    "绑定": {
+      "completed": 0,
+      "remaining": 3
+    },
+    "动画": {
+      "completed": 0,
+      "remaining": 21
+    },
+    "特效": {
+      "completed": 0,
+      "remaining": 18
+    },
+    "技术美术": {
+      "completed": 0,
+      "remaining": 8
+    },
+    "客户端开发": {
+      "completed": 0,
+      "remaining": 6
+    },
+    "服务端开发": {
+      "completed": 0,
+      "remaining": 1
+    },
+    "CG/过场动画": {
+      "completed": 0,
+      "remaining": 29
+    },
+    "运营/发行": {
+      "completed": 0,
+      "remaining": 8
+    }
+  },
+  "figures": {
+    "groups": 168,
+    "cards": 523,
+    "newGroups": 7,
+    "newCards": 21
+  },
+  "quality": {
+    "minEnglishWords": 444,
+    "maxEnglishWords": 456,
+    "fullBilingual": true,
+    "sourceReview": "Remedy官方更新记录、GDC官方会话/幻灯片、Santa Monica Studio官方研发文章和制作人作品、NVIDIA图形设置指南及对应实机资料。四份官方PDF实际GET 200 application/pdf；桌面、手机显示通过。"
+  },
+  "slideReview": [
+    {
+      "game": "Horizon Forbidden West",
+      "url": "https://media.gdcvault.com/gdc2023/Slides/DesigningCauldronsForHorizonForbiddenWest_Micka_Dennis.pdf",
+      "session": "https://www.gdcvault.com/play/1029214/Level-Design-Summit-Designing-Cauldrons",
+      "status": 200,
+      "contentType": "application/pdf",
+      "mapping": "official GDC Vault session, no official GDC YouTube ID confirmed"
+    },
+    {
+      "game": "God of War Ragnarök",
+      "url": "https://media.gdcvault.com/gdc2023/Slides/Rendering_God_Of_McAuley_Stephen.pdf",
+      "session": "https://gdcvault.com/play/1029298/Rendering-God-of-War-Ragnarok",
+      "status": 200,
+      "contentType": "application/pdf",
+      "mapping": "official GDC Vault case; no matching official YouTube ID confirmed"
+    },
+    {
+      "game": "Rainbow Six Siege",
+      "url": "https://media.gdcvault.com/gdc2016/Presentations/El_Mansouri_Jalal_Rendering_Rainbow_Six.pdf",
+      "session": "https://www.gdcvault.com/play/1022990/Rendering-Rainbow-Six-Siege",
+      "status": 200,
+      "contentType": "application/pdf",
+      "mapping": "existing: RAy8UoO2blc"
+    },
+    {
+      "game": "Detroit",
+      "url": "https://media.gdcvault.com/gdc2018/presentations/CAURANT_GUILLAUME_The_Lighting_Technology.pdf",
+      "session": "https://www.gdcvault.com/play/1025339/The-Lighting-Technology-of-Detroit",
+      "status": 200,
+      "contentType": "application/pdf",
+      "mapping": "existing: 7dVv6XwkLbM"
+    },
+    {
+      "game": "Celeste",
+      "video": "https://www.youtube.com/watch?v=4RlpMhBKNr0",
+      "session": "https://www.gdcvault.com/play/1024307/Level-Design-Workshop-Designing-Celeste",
+      "status": "official GDC talk verified; no separate original PDF confirmed; not a claim of absence"
+    }
+  ]
+}
