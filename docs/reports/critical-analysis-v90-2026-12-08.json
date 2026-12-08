@@ -1,0 +1,223 @@
+{
+  "version": "V90",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "completed": 185,
+  "remaining": 241,
+  "excluded": 674,
+  "focus": "角色原画：修订冲突元素、低精度体块验证；策划图像研读首批",
+  "newArticles": [
+    {
+      "key": "2|角色原画|4|3",
+      "role": "角色原画",
+      "theme": "修订冲突元素",
+      "game": "League of Legends",
+      "title": "A Yeti That Had to Be Worth Hugging",
+      "titleZh": "雪人该让人害怕，还是让人想拥抱？努努与威朗普的造型修订",
+      "englishWords": 490,
+      "sources": [
+        [
+          "逸之，《灵感创作原点：3A游戏角色概念设计技巧》，第30–32、48–49、193–194页",
+          "https://www.phei.com.cn/module/goods/wssd_content.jsp?bookid=65196"
+        ],
+        [
+          "Riot Games, 9 Fun Facts from Nunu’s Development",
+          "https://www.leagueoflegends.com/en-au/news/dev/9-fun-facts-from-nunu-s-development/"
+        ],
+        [
+          "Julian del Rey, Nunu and Willump Champion Development",
+          "https://juliusking.artstation.com/projects/v22aBd"
+        ],
+        [
+          "Victor Maury, Nunu & Willump",
+          "https://victormaury.artstation.com/projects/JlPE1m"
+        ]
+      ]
+    },
+    {
+      "key": "2|角色原画|5|0",
+      "role": "角色原画",
+      "theme": "低精度体块验证",
+      "game": "Fall Guys",
+      "title": "Before the Bean Had a Costume",
+      "titleZh": "豆人穿上服装之前：《糖豆人》的低精度体块验证",
+      "englishWords": 484,
+      "sources": [
+        [
+          "逸之，《灵感创作原点：3A游戏角色概念设计技巧》，第177、187、189页",
+          "https://www.phei.com.cn/module/goods/wssd_content.jsp?bookid=65196"
+        ],
+        [
+          "Ash Kerins, Mediatonic character design article",
+          "https://blog.playstation.com/?p=224711"
+        ],
+        [
+          "Dan Hoang, visual development notes, author thread archived",
+          "https://threadreaderapp.com/thread/1296917830244405254.html"
+        ],
+        [
+          "Daniel Hoang, Fall Guys project art",
+          "https://danhoang.artstation.com/albums/2551343"
+        ],
+        [
+          "Mediatonic, Behind the Stumbles Part 3",
+          "https://www.youtube.com/watch?v=s1ppcbbGNeE"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "0|shared": {
+      "completed": 4,
+      "pending": 0
+    },
+    "1|策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "2|系统策划": {
+      "completed": 22,
+      "pending": 0
+    },
+    "2|数值策划": {
+      "completed": 24,
+      "pending": 0
+    },
+    "2|战斗与玩法策划": {
+      "completed": 45,
+      "pending": 0
+    },
+    "2|关卡策划": {
+      "completed": 23,
+      "pending": 0
+    },
+    "2|任务策划": {
+      "completed": 17,
+      "pending": 0
+    },
+    "2|剧情/文案策划": {
+      "completed": 19,
+      "pending": 0
+    },
+    "2|技术策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "1|美术": {
+      "completed": 3,
+      "pending": 0
+    },
+    "2|角色原画": {
+      "completed": 20,
+      "pending": 8
+    },
+    "2|场景原画": {
+      "completed": 1,
+      "pending": 29
+    },
+    "2|游戏UI/UX": {
+      "completed": 1,
+      "pending": 22
+    },
+    "1|音频": {
+      "completed": 1,
+      "pending": 1
+    },
+    "1|运营数据": {
+      "completed": 1,
+      "pending": 1
+    },
+    "2|3D角色": {
+      "completed": 0,
+      "pending": 16
+    },
+    "2|3D场景/道具": {
+      "completed": 0,
+      "pending": 11
+    },
+    "2|地编": {
+      "completed": 0,
+      "pending": 23
+    },
+    "2|灯光": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|绑定": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|动画": {
+      "completed": 0,
+      "pending": 21
+    },
+    "2|特效": {
+      "completed": 0,
+      "pending": 18
+    },
+    "2|技术美术": {
+      "completed": 0,
+      "pending": 8
+    },
+    "2|客户端开发": {
+      "completed": 0,
+      "pending": 6
+    },
+    "2|服务端开发": {
+      "completed": 0,
+      "pending": 1
+    },
+    "2|游戏音频": {
+      "completed": 0,
+      "pending": 14
+    },
+    "1|CG": {
+      "completed": 0,
+      "pending": 5
+    },
+    "2|CG/过场动画": {
+      "completed": 0,
+      "pending": 24
+    },
+    "2|游戏数据分析": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|运营/发行": {
+      "completed": 0,
+      "pending": 8
+    }
+  },
+  "visualEvidence": {
+    "newArtGroups": 2,
+    "newDesignGroups": 3,
+    "totalGroups": 25,
+    "newCards": 18,
+    "totalCards": 92
+  },
+  "quality": {
+    "minEnglishWords": 484,
+    "maxEnglishWords": 490,
+    "fullBilingual": true,
+    "sourceReview": "实际阅读逸之印刷页30–32、48–49、177、187、189、193–194；核对Riot 2018开发原文及原作者作品集，Mediatonic公开原型和形体迭代。策划研读核验ACMI原图、Team Cherry开发记录和两份原始GDC PDF。"
+  },
+  "linkReview": [
+    {
+      "file": "https://media.gdcvault.com/gdc2017/Presentations/Armstrong_Do_you_copy.pdf",
+      "result": "HTTP 200 application/pdf，核验第24、53–55页。"
+    },
+    {
+      "file": "https://media.gdcvault.com/gdc2019/presentations/Giovannetti_Anthony_SlayTheSpire.pdf",
+      "video": "7rqfbvnO_H0",
+      "result": "HTTP 200 application/pdf，核验第9–11页，V85已有映射。"
+    },
+    {
+      "url": "https://www.acmi.net.au/works/100545--hollow-knight-a3-map/",
+      "result": "ACMI原始展览记录已打开；Team Cherry 供图。"
+    },
+    {
+      "url": "https://www.acmi.net.au/it/works/100544--hollow-knight-a2-map/",
+      "result": "ACMI原始展览记录已打开；Team Cherry 供图。"
+    }
+  ]
+}
