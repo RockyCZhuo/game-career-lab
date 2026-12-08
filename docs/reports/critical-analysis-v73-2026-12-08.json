@@ -1,0 +1,209 @@
+{
+  "version": "V73",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "completed": 132,
+  "remaining": 294,
+  "excluded": 674,
+  "focus": "任务策划：基于书库论点的状态字段与解锁分析",
+  "newArticles": [
+    {
+      "key": "2|任务策划|1|0",
+      "role": "任务策划",
+      "theme": "定义状态及字段",
+      "game": "Patrick's Parabox",
+      "title": "The State Is Larger Than the Board We Can See",
+      "titleZh": "游戏状态比眼前的盘面更大",
+      "englishWords": 478,
+      "sources": [
+        [
+          "Ernest Adams and Joris Dormans — Game Mechanics: Advanced Game Design, §2.3.2, reference edition",
+          "https://www.informit.com/store/game-mechanics-advanced-game-design-9780132946704"
+        ],
+        [
+          "Patrick Traynor — Patrick's Parabox official press kit",
+          "https://www.patricksparabox.com/press/"
+        ],
+        [
+          "Patrick Traynor — GDC 2024: System-Centric Puzzle Design in Patrick's Parabox",
+          "https://www.youtube.com/watch?v=HAvS-RwkjdA"
+        ],
+        [
+          "Game Developer — Designing the mind-bending puzzles in Patrick's Parabox",
+          "https://www.gamedeveloper.com/design/patrick-s-parabox-"
+        ]
+      ]
+    },
+    {
+      "key": "2|任务策划|1|1",
+      "role": "任务策划",
+      "theme": "制定触发与解锁",
+      "game": "The Witness",
+      "title": "The Garden Makes Its Prerequisites Visible",
+      "titleZh": "花园把前置条件呈现给了玩家",
+      "englishWords": 485,
+      "sources": [
+        [
+          "Ernest Adams and Joris Dormans — Game Mechanics: Advanced Game Design, Chapter 10, reference edition",
+          "https://www.informit.com/store/game-mechanics-advanced-game-design-9780132946704"
+        ],
+        [
+          "The Paris Review — Jonathan Blow Discusses His New Game, The Witness",
+          "https://www.theparisreview.org/blog/2016/01/07/ready-player-none/"
+        ],
+        [
+          "GameSpot — The Witness review",
+          "https://www.gamespot.com/reviews/the-witness-review/1900-6416336/"
+        ],
+        [
+          "Thekla — The Witness official site",
+          "https://the-witness.net/"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "0|shared": {
+      "completed": 4,
+      "pending": 0
+    },
+    "1|策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "2|系统策划": {
+      "completed": 22,
+      "pending": 0
+    },
+    "2|数值策划": {
+      "completed": 24,
+      "pending": 0
+    },
+    "2|战斗与玩法策划": {
+      "completed": 45,
+      "pending": 0
+    },
+    "2|关卡策划": {
+      "completed": 23,
+      "pending": 0
+    },
+    "2|任务策划": {
+      "completed": 7,
+      "pending": 10
+    },
+    "2|角色原画": {
+      "completed": 1,
+      "pending": 27
+    },
+    "2|场景原画": {
+      "completed": 1,
+      "pending": 29
+    },
+    "2|游戏UI/UX": {
+      "completed": 1,
+      "pending": 22
+    },
+    "1|音频": {
+      "completed": 1,
+      "pending": 1
+    },
+    "1|运营数据": {
+      "completed": 1,
+      "pending": 1
+    },
+    "2|剧情/文案策划": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|技术策划": {
+      "completed": 0,
+      "pending": 2
+    },
+    "1|美术": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|3D角色": {
+      "completed": 0,
+      "pending": 16
+    },
+    "2|3D场景/道具": {
+      "completed": 0,
+      "pending": 11
+    },
+    "2|地编": {
+      "completed": 0,
+      "pending": 23
+    },
+    "2|灯光": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|绑定": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|动画": {
+      "completed": 0,
+      "pending": 21
+    },
+    "2|特效": {
+      "completed": 0,
+      "pending": 18
+    },
+    "2|技术美术": {
+      "completed": 0,
+      "pending": 8
+    },
+    "2|客户端开发": {
+      "completed": 0,
+      "pending": 6
+    },
+    "2|服务端开发": {
+      "completed": 0,
+      "pending": 1
+    },
+    "2|游戏音频": {
+      "completed": 0,
+      "pending": 14
+    },
+    "1|CG": {
+      "completed": 0,
+      "pending": 5
+    },
+    "2|CG/过场动画": {
+      "completed": 0,
+      "pending": 24
+    },
+    "2|游戏数据分析": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|运营/发行": {
+      "completed": 0,
+      "pending": 8
+    }
+  },
+  "quality": {
+    "minEnglishWords": 478,
+    "maxEnglishWords": 485,
+    "fullBilingual": true,
+    "sourceReview": "实际阅读 Adams 与 Dormans 第2.3.2节、图10.11；以独立新游戏案例检验理论，并逐篇引用游戏来源。"
+  },
+  "bookResearch": {
+    "book": "Game Mechanics: Advanced Game Design",
+    "locators": [
+      "§2.3.2 Gameplay and Game States",
+      "Chapter 10, Fig. 10.11 (Chinese edition)"
+    ],
+    "examplesInBook": [
+      "Tic-tac-toe",
+      "Connect Four",
+      "hypothetical flower-collecting game"
+    ],
+    "independentGameComparisons": [
+      "Patrick's Parabox",
+      "The Witness"
+    ]
+  }
+}
