@@ -8,12 +8,12 @@
     "events": 58,
     "slideSessions": 5284,
     "videoSnapshot": 2028,
-    "uniqueTitleAndConfirmedVariantMatches": 626,
-    "verifiedPDF": 618,
+    "uniqueTitleAndConfirmedVariantMatches": 627,
+    "verifiedPDF": 619,
     "verifiedPPTOrPPTX": 4,
     "officialSlidesPageOnly": 4,
     "ambiguous": 24,
-    "notMatched": 1374,
+    "notMatched": 1373,
     "additionalCuratedVideos": 3,
     "additionalCuratedPDF": 2,
     "criteria": "Same normalized title unique in public slides-only listing, or actual session title confirmed with track prefix removed; seven separately checked excerpts are linked as full-talk slides. Direct files are checked for HTTP 200 and a PDF/PPT/PPTX content type. No false attachment for unmatched or ambiguous items."
@@ -359,5 +359,16 @@
     "gdc-slides-v85-data.js",
     "gdc-slides-v85-data-2.js",
     "gdc-slides-v85-data-3.js"
+  ],
+  "lastUpdatedVersion": "V88",
+  "followups": [
+    {
+      "videoId": "fupHL5p-MtQ",
+      "session": "https://gdcvault.com/play/1027061/Technical-Artist-Summit-The-Art",
+      "file": "https://media.gdcvault.com/GDC+2021/GDC2021_SeanLow.pdf",
+      "title": "The Art of Not Reinventing the Wheel in 'Wild Rift' Asset Pipeline",
+      "verified": "HTTP 200 application/pdf",
+      "date": "2026-12-08"
+    }
   ]
 }

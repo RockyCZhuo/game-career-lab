@@ -1,0 +1,252 @@
+{
+  "version": "V88",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "completed": 180,
+  "remaining": 246,
+  "excluded": 674,
+  "focus": "角色原画：服装层次、配饰变化、穿戴空间",
+  "newArticles": [
+    {
+      "key": "2|角色原画|3|1",
+      "role": "角色原画",
+      "theme": "设计主体层次",
+      "game": "Final Fantasy XIV",
+      "title": "The Shape of a Coat Before the Shape of Its Trim",
+      "titleZh": "先读懂衣服的大形：《最终幻想14》的服装层次",
+      "englishWords": 495,
+      "sources": [
+        [
+          "逸之，《灵感创作原点：3A游戏角色概念设计技巧》，第112–115、193–195页",
+          "https://www.phei.com.cn/module/goods/wssd_content.jsp?bookid=65196"
+        ],
+        [
+          "CGWORLD，FFXIV角色美术班的工作与衣褶（2021）",
+          "https://cgworld.jp/feature/202109-costumes3.html"
+        ],
+        [
+          "Ayumi Namae, character concept artist interview (2018)",
+          "https://ulvespill.net/a-ffxiv-interview-namae-san/"
+        ],
+        [
+          "FFXIV official blog, Lead Item Designer Yosuke Hayashi",
+          "https://eu.finalfantasyxiv.com/blog/003402.html"
+        ]
+      ]
+    },
+    {
+      "key": "2|角色原画|3|2",
+      "role": "角色原画",
+      "theme": "制作配饰变化",
+      "game": "Animal Crossing: New Horizons",
+      "title": "One Umbrella, Many Objects",
+      "titleZh": "一把伞的多种身份：《集合啦！动物森友会》的配饰变化",
+      "englishWords": 490,
+      "sources": [
+        [
+          "逸之，《灵感创作原点：3A游戏角色概念设计技巧》，第158页",
+          "https://www.phei.com.cn/module/goods/wssd_content.jsp?bookid=65196"
+        ],
+        [
+          "Nintendo, March 2021 free update",
+          "https://www.nintendo.com/en-ca/whatsnew/free-update-for-animal-crossing-new-horizons-delivers-new-content/"
+        ],
+        [
+          "Yuki Kurosawa, optical illusions using Animal Crossing umbrella designs",
+          "https://automaton-media.com/en/news/20210323-588/"
+        ],
+        [
+          "Yuki Kurosawa, the evolution of custom 3D designs",
+          "https://automaton-media.com/en/news/20210409-652/"
+        ]
+      ]
+    },
+    {
+      "key": "2|角色原画|3|3",
+      "role": "角色原画",
+      "theme": "验证动作活动空间",
+      "game": "Sky: Children of the Light",
+      "title": "When a Garment Is Also the Means of Flight",
+      "titleZh": "披风既是衣服也是飞行姿态：《光·遇》的穿戴空间",
+      "englishWords": 509,
+      "sources": [
+        [
+          "逸之，《灵感创作原点：3A游戏角色概念设计技巧》，第158、187、195页",
+          "https://www.phei.com.cn/module/goods/wssd_content.jsp?bookid=65196"
+        ],
+        [
+          "Yuichiro Tanabe, GDC Summer 2020 Art of Sky",
+          "https://gdcvault.com/play/1026812/Art-of-Sky-Children-of"
+        ],
+        [
+          "Yuichiro Tanabe, GDC 2020 原始讲稿",
+          "https://media.gdcvault.com/gdcsummer2020/presentations/Tanabe-Yuichiro-Art%20of%20Sky_%20Children%20of%20the%20Light.pdf"
+        ],
+        [
+          "thatgamecompany, Winged Light 官方帮助",
+          "https://thatgamecompany.helpshift.com/hc/en/19-sky-pc-steam/faq/1219-how-does-winged-light-work/?p=all&s=news"
+        ],
+        [
+          "Nicolas Oueijan, Season of Flight",
+          "https://www.nickoueijan.com/sky_season-of-flight"
+        ],
+        [
+          "Nat Nichols, Sky character art portfolio",
+          "https://www.natnicholsart.com/sky"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "0|shared": {
+      "completed": 4,
+      "pending": 0
+    },
+    "1|策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "2|系统策划": {
+      "completed": 22,
+      "pending": 0
+    },
+    "2|数值策划": {
+      "completed": 24,
+      "pending": 0
+    },
+    "2|战斗与玩法策划": {
+      "completed": 45,
+      "pending": 0
+    },
+    "2|关卡策划": {
+      "completed": 23,
+      "pending": 0
+    },
+    "2|任务策划": {
+      "completed": 17,
+      "pending": 0
+    },
+    "2|剧情/文案策划": {
+      "completed": 19,
+      "pending": 0
+    },
+    "2|技术策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "1|美术": {
+      "completed": 3,
+      "pending": 0
+    },
+    "2|角色原画": {
+      "completed": 15,
+      "pending": 13
+    },
+    "2|场景原画": {
+      "completed": 1,
+      "pending": 29
+    },
+    "2|游戏UI/UX": {
+      "completed": 1,
+      "pending": 22
+    },
+    "1|音频": {
+      "completed": 1,
+      "pending": 1
+    },
+    "1|运营数据": {
+      "completed": 1,
+      "pending": 1
+    },
+    "2|3D角色": {
+      "completed": 0,
+      "pending": 16
+    },
+    "2|3D场景/道具": {
+      "completed": 0,
+      "pending": 11
+    },
+    "2|地编": {
+      "completed": 0,
+      "pending": 23
+    },
+    "2|灯光": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|绑定": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|动画": {
+      "completed": 0,
+      "pending": 21
+    },
+    "2|特效": {
+      "completed": 0,
+      "pending": 18
+    },
+    "2|技术美术": {
+      "completed": 0,
+      "pending": 8
+    },
+    "2|客户端开发": {
+      "completed": 0,
+      "pending": 6
+    },
+    "2|服务端开发": {
+      "completed": 0,
+      "pending": 1
+    },
+    "2|游戏音频": {
+      "completed": 0,
+      "pending": 14
+    },
+    "1|CG": {
+      "completed": 0,
+      "pending": 5
+    },
+    "2|CG/过场动画": {
+      "completed": 0,
+      "pending": 24
+    },
+    "2|游戏数据分析": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|运营/发行": {
+      "completed": 0,
+      "pending": 8
+    }
+  },
+  "visualEvidence": {
+    "newGroups": 3,
+    "totalGroups": 17,
+    "newCards": 11,
+    "totalCards": 63
+  },
+  "quality": {
+    "minEnglishWords": 490,
+    "maxEnglishWords": 509,
+    "fullBilingual": true,
+    "sourceReview": "实际读取逸之第112–115、158、187、193–195页；核对Square Enix制作访谈和规范、Nintendo更新与玩家创作报道、thatgamecompany GDC原稿。"
+  },
+  "linkReview": [
+    {
+      "session": "https://gdcvault.com/play/1026812/Art-of-Sky-Children-of",
+      "file": "https://media.gdcvault.com/gdcsummer2020/presentations/Tanabe-Yuichiro-Art%20of%20Sky_%20Children%20of%20the%20Light.pdf",
+      "result": "GDC原讲稿HTTP 200 application/pdf；未确认同场YouTube视频，直接引用官方场次及文件，不误配其他活动视频。"
+    },
+    {
+      "video": "fupHL5p-MtQ",
+      "session": "https://gdcvault.com/play/1027061/Technical-Artist-Summit-The-Art",
+      "file": "https://media.gdcvault.com/GDC+2021/GDC2021_SeanLow.pdf",
+      "result": "GDC 2021 Sean Low官方讲稿，HTTP 200 application/pdf；新增映射"
+    },
+    {
+      "video": "KRJkBxKv1VM",
+      "file": "https://media.gdcvault.com/gdc2017/Presentations/Sumaili_Creating%20Tools%20Pipeline.pdf",
+      "result": "HTTP 200 application/pdf；保留已有映射"
+    }
+  ]
+}
