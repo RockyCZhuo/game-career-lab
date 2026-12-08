@@ -380,36 +380,33 @@
     }
   ],
   "latestFollowup": {
-    "version": "V128",
+    "version": "V129",
     "date": "2026-12-09",
     "review": [
       {
-        "video": "idGHSezExTs",
-        "title": "Designing the Bustling Soundscape of New York City in Marvel's Spider-Man",
-        "file": "https://media.gdcvault.com/gdc2019/presentations/Previty_Alex_DesigningTheBustling.pdf",
+        "video": "F_3kTjcYwKw",
+        "title": "Scoring the Open World Samurai Epic: Ghost of Tsushima",
+        "file": "https://media.gdcvault.com/GDC+2021/33116_Ghost+Music+-+GDC21+Master+Slide+v2.pdf",
         "http": 200,
         "type": "application/pdf",
-        "result": "已有映射，成功下载核验类型；正文主要依据可读的开发者访谈。"
+        "result": "已有映射，HEAD复验，保留路径加号。"
       },
       {
-        "video": "zQIC16TzVrI",
-        "title": "Spatial Audio in Budget Cuts",
-        "file": "https://media.gdcvault.com/gdc2019/presentations/Kjellberg_Jonas_SpatialAudioIn.pdf",
-        "http": 200,
-        "type": "application/pdf",
-        "result": "已有映射，成功下载核验类型；正文主要依据GDC官方会话内容及Steam Audio文档。"
+        "title": "The Sound Design for God of War",
+        "officialPage": "https://gdcvault.com/play/1026054/The-Sound-Design-for-God",
+        "result": "官方会话核验，未确认公开同场PDF；选用原始采访及PlayStation公开分析。"
+      },
+      {
+        "video": "U4FNBMZsqrY",
+        "title": "DOOM: Behind the Music",
+        "officialPage": "https://www.gdcvault.com/play/1024068/-DOOM-Behind-the",
+        "result": "正式会话和官方视频核验，未确认同场公开PDF；引用Bethesda官方访谈。"
       },
       {
         "video": "N-dPDsLTrTE",
         "title": "Tunes of the Kingdom",
         "officialPage": "https://www.gdcvault.com/play/1034667/Tunes-of-the-Kingdom-Evolving",
-        "result": "正式会话核验；暂未确认独立讲稿；引用官方视频及现场技术报道。"
-      },
-      {
-        "video": "mA4nZQA2wrs",
-        "title": "Unpacking: The Fun Behind the Foley",
-        "officialPage": "https://www.gdcvault.com/play/1027728",
-        "result": "正式会话核验；暂未确认独立讲稿；引用开发者访谈及官方幕后资料。"
+        "result": "沿用V128核验结果，暂未确认独立讲稿。"
       }
     ]
   }

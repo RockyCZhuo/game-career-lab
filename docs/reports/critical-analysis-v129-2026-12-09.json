@@ -1,0 +1,290 @@
+{
+  "version": "V129",
+  "date": "2026-12-09",
+  "eligible": 426,
+  "totalReviewed": 1100,
+  "completed": 382,
+  "remaining": 44,
+  "excluded": 674,
+  "newArticles": [
+    {
+      "key": "2|游戏音频|2|0",
+      "role": "游戏音频",
+      "theme": "设计打击层次",
+      "game": "God of War",
+      "title": "The Weight of a Fictional Impact",
+      "titleZh": "虚构动作怎样获得听觉重量",
+      "englishWords": 472,
+      "sources": [
+        [
+          "PlayStation Blog — Game developers explain what makes God of War (2018)'s combat tick",
+          "https://blog.playstation.com/2022/10/04/game-developers-explain-what-makes-god-of-war-2018s-combat-tick/"
+        ],
+        [
+          "Formosa Group sound design team interview",
+          "https://wccftech.com/formosa-group-interview-sound-design/"
+        ],
+        [
+          "Mike Niederquell — The Sound Design for God of War, GDC 2019",
+          "https://www.gdcvault.com/play/1026054/The-Sound-Design-for-God"
+        ]
+      ]
+    },
+    {
+      "key": "2|游戏音频|2|1",
+      "role": "游戏音频",
+      "theme": "制作交互提示",
+      "game": "The Last of Us Part II",
+      "title": "A Prompt That Does Not Need a Screen",
+      "titleZh": "不必依赖画面的交互提示",
+      "englishWords": 464,
+      "sources": [
+        [
+          "Naughty Dog — The Last of Us Part II: Accessibility Features Detailed",
+          "https://www.naughtydog.com/blog/the_last_of_us_part_ii_accessibility_features_detailed"
+        ],
+        [
+          "PlayStation — Accessibility features detailed, 2020",
+          "https://blog.playstation.com/?p=331610"
+        ],
+        [
+          "SightlessKombat — The Last of Us Part II accessibility review",
+          "https://www.reviews.sightlesskombat.com/CIPT/TLOU2.shtml"
+        ]
+      ]
+    },
+    {
+      "key": "2|游戏音频|2|2",
+      "role": "游戏音频",
+      "theme": "制作环境细节",
+      "game": "Unpacking",
+      "title": "The School Outside the Bedroom",
+      "titleZh": "卧室之外、听不见画面的学校",
+      "englishWords": 479,
+      "sources": [
+        [
+          "Witch Beam — Taking a deep dive into Unpacking’s sound & design",
+          "https://witchbeam.com.au/2022/07/28/taking-a-deep-dive-into-unpackings-sound-design/"
+        ],
+        [
+          "Jeff van Dyck — Unpacking audio portfolio",
+          "https://jeffvandyck.com/project/unpacking-2021/"
+        ],
+        [
+          "Ella van Dyck — Unpacking audio credits and portfolio",
+          "https://ellavandyck.com/portfolio/unpacking/"
+        ]
+      ]
+    },
+    {
+      "key": "2|游戏音频|3|2",
+      "role": "游戏音频",
+      "theme": "模拟空间定位",
+      "game": "The Legend of Zelda: Tears of the Kingdom",
+      "title": "The Cave Is Part of the Instrument",
+      "titleZh": "洞穴也是声音的一部分",
+      "englishWords": 467,
+      "sources": [
+        [
+          "Nintendo — Tunes of the Kingdom, GDC 2024",
+          "https://www.youtube.com/watch?v=N-dPDsLTrTE"
+        ],
+        [
+          "4Gamer — Evolving physics and sound, GDC 2024 report",
+          "https://document.4gamer.net/games/578/G057883/20240321087/"
+        ],
+        [
+          "Game Developer — Tears of the Kingdom's sound physics",
+          "https://www.gamedeveloper.com/audio/tears-of-the-kingdom-s-sound-designers-unintentionally-made-a-physics-engine-for-sound-"
+        ]
+      ]
+    },
+    {
+      "key": "2|游戏音频|4|0",
+      "role": "游戏音频",
+      "theme": "设计音乐动机",
+      "game": "Ghost of Tsushima",
+      "title": "A Theme Seen From Two Sides",
+      "titleZh": "从两种立场听见同一个主题",
+      "englishWords": 467,
+      "sources": [
+        [
+          "Brad Meyer / Ilan Eshkeri / Shigeru Umebayashi — Score of Tsushima, PlayStation Blog",
+          "https://blog.playstation.com/?p=332981"
+        ],
+        [
+          "Buresh / Scaturro / Hemstapat — Scoring the Open World Samurai Epic, GDC 2021",
+          "https://www.gdcvault.com/play/1026983/Scoring-the-Open-World-Samurai"
+        ],
+        [
+          "Official GDC slides",
+          "https://media.gdcvault.com/GDC+2021/33116_Ghost+Music+-+GDC21+Master+Slide+v2.pdf"
+        ],
+        [
+          "Milan Records — soundtrack release",
+          "https://www.milanrecords.com/release/ghost-of-tsushima-music-from-the-video-game/"
+        ]
+      ]
+    },
+    {
+      "key": "2|游戏音频|4|2",
+      "role": "游戏音频",
+      "theme": "配置动态音乐段落",
+      "game": "DOOM (2016)",
+      "title": "A Song That the Player Has Not Finished Yet",
+      "titleZh": "一首尚未被玩家完成的音乐",
+      "englishWords": 473,
+      "sources": [
+        [
+          "Bethesda — Inside the DOOM Score, Mick Gordon interview (2016)",
+          "https://bethesda.net/en-ZA/news/inside-the-doom-score-mick-gordon-interview"
+        ],
+        [
+          "Mick Gordon — DOOM: Behind the Music, GDC 2017",
+          "https://www.youtube.com/watch?v=U4FNBMZsqrY"
+        ],
+        [
+          "GDC Vault — official session",
+          "https://www.gdcvault.com/play/1024068/-DOOM-Behind-the"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "系统策划": {
+      "completed": 28,
+      "remaining": 0
+    },
+    "数值策划": {
+      "completed": 24,
+      "remaining": 0
+    },
+    "战斗与玩法策划": {
+      "completed": 45,
+      "remaining": 0
+    },
+    "关卡策划": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "任务策划": {
+      "completed": 17,
+      "remaining": 0
+    },
+    "剧情/文案策划": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "技术策划": {
+      "completed": 2,
+      "remaining": 0
+    },
+    "角色原画": {
+      "completed": 31,
+      "remaining": 0
+    },
+    "场景原画": {
+      "completed": 30,
+      "remaining": 0
+    },
+    "3D角色": {
+      "completed": 16,
+      "remaining": 0
+    },
+    "3D场景/道具": {
+      "completed": 11,
+      "remaining": 0
+    },
+    "地编": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "灯光": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "绑定": {
+      "completed": 3,
+      "remaining": 0
+    },
+    "动画": {
+      "completed": 21,
+      "remaining": 0
+    },
+    "特效": {
+      "completed": 18,
+      "remaining": 0
+    },
+    "游戏UI/UX": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "技术美术": {
+      "completed": 8,
+      "remaining": 0
+    },
+    "客户端开发": {
+      "completed": 6,
+      "remaining": 0
+    },
+    "服务端开发": {
+      "completed": 1,
+      "remaining": 0
+    },
+    "游戏音频": {
+      "completed": 13,
+      "remaining": 3
+    },
+    "游戏数据分析": {
+      "completed": 1,
+      "remaining": 4
+    },
+    "CG/过场动画": {
+      "completed": 0,
+      "remaining": 29
+    },
+    "运营/发行": {
+      "completed": 0,
+      "remaining": 8
+    }
+  },
+  "figures": {
+    "groups": 254,
+    "cards": 781,
+    "newGroups": 1,
+    "newCards": 3
+  },
+  "quality": {
+    "minEnglishWords": 464,
+    "maxEnglishWords": 479,
+    "fullBilingual": true,
+    "sourceReview": "原开发者访谈、官方无障碍设置、GDC官方会话与同期技术报道。对马岛之魂原始PDF通过HTTP 200与内容类型核验。全1100课时静态与本批本地浏览器检测通过。"
+  },
+  "slideReview": [
+    {
+      "video": "F_3kTjcYwKw",
+      "title": "Scoring the Open World Samurai Epic: Ghost of Tsushima",
+      "file": "https://media.gdcvault.com/GDC+2021/33116_Ghost+Music+-+GDC21+Master+Slide+v2.pdf",
+      "http": 200,
+      "type": "application/pdf",
+      "result": "已有映射，HEAD复验，保留路径加号。"
+    },
+    {
+      "title": "The Sound Design for God of War",
+      "officialPage": "https://gdcvault.com/play/1026054/The-Sound-Design-for-God",
+      "result": "官方会话核验，未确认公开同场PDF；选用原始采访及PlayStation公开分析。"
+    },
+    {
+      "video": "U4FNBMZsqrY",
+      "title": "DOOM: Behind the Music",
+      "officialPage": "https://www.gdcvault.com/play/1024068/-DOOM-Behind-the",
+      "result": "正式会话和官方视频核验，未确认同场公开PDF；引用Bethesda官方访谈。"
+    },
+    {
+      "video": "N-dPDsLTrTE",
+      "title": "Tunes of the Kingdom",
+      "officialPage": "https://www.gdcvault.com/play/1034667/Tunes-of-the-Kingdom-Evolving",
+      "result": "沿用V128核验结果，暂未确认独立讲稿。"
+    }
+  ]
+}
