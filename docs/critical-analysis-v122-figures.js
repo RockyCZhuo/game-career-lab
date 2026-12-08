@@ -1,0 +1,20 @@
+Object.assign(gcl82ArtFigures,{
+"2|特效|4|2":[{title:"节点粒子与带状尾迹制作记录",source:"Risto Jankkila / Sharman Jagadeesan · Housemarque，2021",url:"https://housemarque.com/news/2021/9/15/returnal-vfx-breakdown",note:"定位 Node Particles 下 ribbons and trails，观察开发者解释当前对象和其残留轨迹。旧嵌入影片可能不可用，下方为正式官方录像。"},
+{title:"粒子带状效果原始演示",source:"Housemarque · PlayStation VFX Breakdown，2021",url:"https://www.youtube.com/watch?v=WdGg5QYybJU",note:"查看项目粒子表现演示，识别单个活动对象和逐渐变弱的画面残余；不据此推测游戏判定或未公开参数。"},
+{title:"粒子层级的技术复盘",source:"Risto Jankkila / Sharman Jagadeesan · GDC 2022",url:"https://www.youtube.com/watch?v=qbkb8ap7vts",note:"开发者原始讲座，结合节点粒子的前后关系观察尾迹的连续性。未确认同场独立PDF。"}],
+"2|特效|4|3":[{title:"正式版消行与环境变化",source:"Enhance · Tetris Effect 2018官方发售影片",url:"https://www.youtube.com/watch?v=PFVL6t8IHE8",note:"观察实际屏幕中方块、局部消行效果及背景音乐的关系，区分游戏状态与视觉表现。"},
+{title:"Journey Mode及不同关卡主题",source:"Enhance · Tetris Effect: Connected官方图例",url:"https://tetriseffect.game/connected/",note:"定位 Journey Mode，查看不同主题游戏画面，观察不改变基本规则的音画差异。"},
+{title:"Zone机制及初版视觉概念",source:"Mark MacDonald · PlayStation Blog 2018",url:"https://blog.playstation.com/2018/06/06/tetris-effect-announced-for-ps4-ps-vr-from-the-creator-of-rez-lumines/",note:"官方首发说明及画面，核对持续状态与单次消行的区别。不是制作组内部时序曲线。"}],
+"2|特效|6|0":[{title:"受光的VFX与PBR表现",source:"Daniel Briggs · Blizzard，2021年12月季度更新",url:"https://news.blizzard.com/en-us/article/23746639/diablo-iv-quarterly-updatedecember-2021",note:"定位 Visual Effects – Casting and Receiving Light 的公开测试影片和环境光照说明；关注非写实亮度选择与可读性。"},
+{title:"暗场与明场的图形技术",source:"Blizzard · Peeling Back the Varnish，2023",url:"https://news.blizzard.com/en-us/article/23964183/peeling-back-the-varnish-the-graphics-of-diablo-iv",note:"查阅公开PBR与材质技术图，观察环境受光与画面信息表达之间的约束。"},
+{title:"区域美术和氛围下的特效观察",source:"Blizzard · Diablo IV官方产品展示",url:"https://diablo4.blizzard.com/en-us/",note:"查看正式产品的环境氛围照片和影片；对照2021年在制项目的表达目标，不当作原始风格板。"}],
+"2|特效|6|1":[{title:"众神赐福真实项目分解",source:"Josh Barnett · Supergiant 2020，GameSpot收录",url:"https://www.gamespot.com/articles/hades-dev-shows-how-much-work-goes-into-its-gorgeous-visuals/1100-6483008/",note:"开发者公开 VFX 分解原帖嵌入和图文说明，区分宙斯雷霆、波塞冬波浪等主题。"},
+{title:"Hades 正式版游戏画面",source:"Supergiant Games · 官方游戏介绍及Gameplay Showcase",url:"https://www.supergiantgames.com/games/hades/",note:"观察普通游戏观看尺寸下不同赐福的短时表现，区别正式画面与独立资产。"},
+{title:"整体艺术方向原始访谈与原画",source:"Jen Zee · MCV/Develop 2021",url:"https://mcvuk.com/business-news/behind-the-art-of-hades-we-value-artistic-integrity-and-excellence-in-artistic-craft-at-supergiant-however-were-first-and-foremost-a-game-design-lead-team/",note:"查看项目原画及钢笔、墨线方向，理解为何元素效果需要共同风格语言。不冒称为原始粒子贴图。"}],
+"2|特效|6|2":[{title:"过度绘制测试的真实开发说明",source:"Lee Bledsoe · ArenaNet Hidden Arcana 2015",url:"https://www.guildwars2.com/en/news/hidden-arcana-developer-spotlight-on-lee-bledsoe/",note:"查阅开发者的Overdraw检查说明；用颜色显示重叠粒子的方式，与玩家所见密度相区别，公开页面为文字复盘。"},
+{title:"友方特效过滤的实际版本条件",source:"ArenaNet · Spring 2023 Studio Update",url:"https://www.guildwars2.com/en/news/studio-update-spring-2023/",note:"定位 June 6 Allied Player Visual-Effect Filtering，核对哪些类别预期会简化、哪些关键反馈保留。"},
+{title:"June 6 实机设置与效果测试",source:"玩家录屏 · Patch 2023-06",url:"https://www.youtube.com/watch?v=y3MNt5gFdRk",note:"对照正式游戏设置及视觉效果演示，非原始开发图；与开发者声明分别研读。"}],
+"2|特效|6|3":[{title:"Windicator与地形关系的初版及修改",source:"Matt Vainio · Sucker Punch / PlayStation Blog，2021",url:"https://blog.playstation.com/2021/01/12/how-stunning-visual-effects-bring-ghost-of-tsushima-to-life/",note:"定位 Wind；阅读初版贴地导致粒子在悬崖消失的问题，以及后续地形适配说明。"},
+{title:"风场调试与项目制作原始讲稿",source:"Bill Rockenbeck · GDC 2021",url:"https://media.gdcvault.com/GDC+2021/Rockenbeck-Bill-Blowing+from+the+West.pdf",note:"原始PDF，观察风场与植物、粒子等多个系统的协调关系。官方原URL保留加号。"},
+{title:"草丛位移与风指引的场景演示",source:"Bill Rockenbeck · GDC 2021",url:"https://www.youtube.com/watch?v=d61_o4CGQd8",note:"原始现场技术分享，结合场景变化观察动态方向提示如何保持相同含义，而不是直接画可走路线。"}]
+});
