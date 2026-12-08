@@ -1,0 +1,238 @@
+{
+  "version": "V86",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "completed": 174,
+  "remaining": 252,
+  "excluded": 674,
+  "focus": "角色原画：方案选择、骨骼比例、动态姿势",
+  "newArticles": [
+    {
+      "key": "2|角色原画|1|3",
+      "role": "角色原画",
+      "theme": "确定设计方向",
+      "game": "League of Legends",
+      "title": "A Doll with a Place in the World: Choosing Gwen",
+      "titleZh": "从哪张草图继续画？格温与角色方向的取舍",
+      "englishWords": 487,
+      "sources": [
+        [
+          "逸之，《灵感创作原点：3A游戏角色概念设计技巧》，第186–187页",
+          "https://www.phei.com.cn/module/goods/wssd_content.jsp?bookid=65196"
+        ],
+        [
+          "Riot Games, Champion Insights: Gwen (2021)",
+          "https://www.leagueoflegends.com/en-gb/news/dev/champion-insights-gwen/"
+        ],
+        [
+          "Paul Kwon, Gwen official concept art",
+          "https://zeronis-pk.artstation.com/projects/xJbkZR?album_id=101599"
+        ],
+        [
+          "Jason Namgung, Gwen the Hallowed Seamstress",
+          "https://ooyoo.artstation.com/projects/nYxk5r"
+        ],
+        [
+          "Riot Games, Gwen biography",
+          "https://universe.leagueoflegends.com/en_US/story/champion/gwen/"
+        ]
+      ]
+    },
+    {
+      "key": "2|角色原画|2|0",
+      "role": "角色原画",
+      "theme": "骨骼比例分析",
+      "game": "The Last Guardian",
+      "title": "The Architecture of an Imaginary Animal",
+      "titleZh": "虚构动物的身体如何站得住：《最后的守护者》",
+      "englishWords": 485,
+      "sources": [
+        [
+          "逸之，《灵感创作原点：3A游戏角色概念设计技巧》，第93–95页",
+          "https://www.phei.com.cn/module/goods/wssd_content.jsp?bookid=65196"
+        ],
+        [
+          "Fumito Ueda, PlayStation Blog Q&A",
+          "https://blog.playstation.com/?p=185876"
+        ],
+        [
+          "Corey Brotherson, The little details that make The Last Guardian an adventure to savour",
+          "https://blog.playstation.com/archive/2016/11/22/the-little-details-that-make-the-last-guardian-an-adventure-to-savour-on-ps4/"
+        ],
+        [
+          "Fumito Ueda, E3 interview 2015",
+          "https://blog.playstation.com/archive/2015/06/17/fumito-ueda-on-the-last-guardians-grand-e3-reveal/"
+        ]
+      ]
+    },
+    {
+      "key": "2|角色原画|2|1",
+      "role": "角色原画",
+      "theme": "构建动态姿势",
+      "game": "ABZÛ（智慧之海）",
+      "title": "A Pose That Looks Ahead of the Body",
+      "titleZh": "身体还没转过去，姿态已经预告了方向",
+      "englishWords": 493,
+      "sources": [
+        [
+          "逸之，《灵感创作原点：3A游戏角色概念设计技巧》，第187页",
+          "https://www.phei.com.cn/module/goods/wssd_content.jsp?bookid=65196"
+        ],
+        [
+          "Max Kaufmann, Fluid Motion in ABZÛ",
+          "https://giantsquidstudios.com/Fluid-Motion-in-ABZU"
+        ],
+        [
+          "Max Kaufmann, Camera Control in ABZÛ",
+          "https://giantsquidstudios.com/Camera-Control-in-ABZU"
+        ],
+        [
+          "Matt Nava, ABZU portfolio",
+          "https://mattnava.com/ABZU"
+        ],
+        [
+          "Matt Nava, Creating the Art of ABZU, GDC 2017",
+          "https://www.youtube.com/watch?v=l9NX06mvp2E"
+        ],
+        [
+          "Matt Nava, GDC 2017 slides",
+          "https://media.gdcvault.com/gdc2017/Presentations/Nava_Matt_Creating%20the%20Art.pdf"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "0|shared": {
+      "completed": 4,
+      "pending": 0
+    },
+    "1|策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "2|系统策划": {
+      "completed": 22,
+      "pending": 0
+    },
+    "2|数值策划": {
+      "completed": 24,
+      "pending": 0
+    },
+    "2|战斗与玩法策划": {
+      "completed": 45,
+      "pending": 0
+    },
+    "2|关卡策划": {
+      "completed": 23,
+      "pending": 0
+    },
+    "2|任务策划": {
+      "completed": 17,
+      "pending": 0
+    },
+    "2|剧情/文案策划": {
+      "completed": 19,
+      "pending": 0
+    },
+    "2|技术策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "1|美术": {
+      "completed": 3,
+      "pending": 0
+    },
+    "2|角色原画": {
+      "completed": 9,
+      "pending": 19
+    },
+    "2|场景原画": {
+      "completed": 1,
+      "pending": 29
+    },
+    "2|游戏UI/UX": {
+      "completed": 1,
+      "pending": 22
+    },
+    "1|音频": {
+      "completed": 1,
+      "pending": 1
+    },
+    "1|运营数据": {
+      "completed": 1,
+      "pending": 1
+    },
+    "2|3D角色": {
+      "completed": 0,
+      "pending": 16
+    },
+    "2|3D场景/道具": {
+      "completed": 0,
+      "pending": 11
+    },
+    "2|地编": {
+      "completed": 0,
+      "pending": 23
+    },
+    "2|灯光": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|绑定": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|动画": {
+      "completed": 0,
+      "pending": 21
+    },
+    "2|特效": {
+      "completed": 0,
+      "pending": 18
+    },
+    "2|技术美术": {
+      "completed": 0,
+      "pending": 8
+    },
+    "2|客户端开发": {
+      "completed": 0,
+      "pending": 6
+    },
+    "2|服务端开发": {
+      "completed": 0,
+      "pending": 1
+    },
+    "2|游戏音频": {
+      "completed": 0,
+      "pending": 14
+    },
+    "1|CG": {
+      "completed": 0,
+      "pending": 5
+    },
+    "2|CG/过场动画": {
+      "completed": 0,
+      "pending": 24
+    },
+    "2|游戏数据分析": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|运营/发行": {
+      "completed": 0,
+      "pending": 8
+    }
+  },
+  "visualEvidence": {
+    "newGroups": 3,
+    "totalGroups": 11,
+    "newCards": 9,
+    "totalCards": 43
+  },
+  "quality": {
+    "minEnglishWords": 485,
+    "maxEnglishWords": 493,
+    "fullBilingual": true,
+    "sourceReview": "实际核对逸之原书印刷页93–95、186–187；Riot角色开发、原画及实装模型；上田文人访谈；Giant Squid开发日志与创作者作品集。GDC 2017 Matt Nava官方PDF复核 HTTP 200 application/pdf，已在V85映射。"
+  }
+}
