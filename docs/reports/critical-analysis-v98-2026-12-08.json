@@ -1,0 +1,219 @@
+{
+  "version": "V98",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "completed": 201,
+  "remaining": 225,
+  "excluded": 674,
+  "focus": "场景原画的尺度、路径与空间可读性；Frostpunk 事件时间尺度与 Riot 数值研发图表",
+  "newArticles": [
+    {
+      "key": "2|场景原画|1|2",
+      "role": "场景原画",
+      "theme": "安排尺度与路径",
+      "game": "Firewatch",
+      "title": "A Distance Measured in Conversation",
+      "titleZh": "用一段对话衡量距离：《看火人》的尺度与路径",
+      "englishWords": 517,
+      "sources": [
+        [
+          "Jane Ng — Making the World of Firewatch, GDC 2016, slides",
+          "https://media.gdcvault.com/gdc2016/Presentations/Ng_Jane_MakingTheWorld.pdf"
+        ],
+        [
+          "Campo Santo — Firewatch Audio Tour, 50. Maintaining Scale in Level Design, pp. 103–105",
+          "https://www.firewatchgame.com/media/Firewatch%20Audio%20Tour%201.0.pdf#page=103"
+        ],
+        [
+          "霜狼_May — 游戏造梦师：游戏场景开发与设计，3.1–3.2（路径、Layout、Blockout）",
+          "https://opac.uibe.edu.cn/opac/book/f0b7393190aafa3e6a786dbca044e72f"
+        ]
+      ]
+    },
+    {
+      "key": "2|场景原画|1|3",
+      "role": "场景原画",
+      "theme": "检查空间可读性",
+      "game": "A Short Hike",
+      "title": "The Mountain You Can Read but Not Exhaust",
+      "titleZh": "看得懂，却看不尽：《A Short Hike》的空间可读性",
+      "englishWords": 520,
+      "sources": [
+        [
+          "Adam Robinson-Yu — A Short Hike, official press kit",
+          "https://ashorthike.com/press/"
+        ],
+        [
+          "Joel Couture — Road to the IGF: Adam Robinson-Yu's A Short Hike, developer interview (2020)",
+          "https://www.gamedeveloper.com/business/road-to-the-igf-adam-robinson-yu-s-i-a-short-hike-i-"
+        ],
+        [
+          "Adam Robinson-Yu — Crafting A Tiny Open World (GDC 2020)",
+          "https://www.youtube.com/watch?v=ZW8gWgpptI8"
+        ],
+        [
+          "Michael Salmond — Video Game Level Design, chapter 1",
+          "https://www.bloomsbury.com/uk/video-game-level-design-9781350015722/"
+        ],
+        [
+          "霜狼_May — 游戏造梦师：游戏场景开发与设计，3.1.3 游戏指引",
+          "https://opac.uibe.edu.cn/opac/book/f0b7393190aafa3e6a786dbca044e72f"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "0|shared": {
+      "completed": 4,
+      "pending": 0
+    },
+    "1|策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "2|系统策划": {
+      "completed": 22,
+      "pending": 0
+    },
+    "2|数值策划": {
+      "completed": 24,
+      "pending": 0
+    },
+    "2|战斗与玩法策划": {
+      "completed": 45,
+      "pending": 0
+    },
+    "2|关卡策划": {
+      "completed": 23,
+      "pending": 0
+    },
+    "2|任务策划": {
+      "completed": 17,
+      "pending": 0
+    },
+    "2|剧情/文案策划": {
+      "completed": 19,
+      "pending": 0
+    },
+    "2|技术策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "1|美术": {
+      "completed": 3,
+      "pending": 0
+    },
+    "2|角色原画": {
+      "completed": 28,
+      "pending": 0
+    },
+    "2|场景原画": {
+      "completed": 9,
+      "pending": 21
+    },
+    "2|游戏UI/UX": {
+      "completed": 1,
+      "pending": 22
+    },
+    "1|音频": {
+      "completed": 1,
+      "pending": 1
+    },
+    "1|运营数据": {
+      "completed": 1,
+      "pending": 1
+    },
+    "2|3D角色": {
+      "completed": 0,
+      "pending": 16
+    },
+    "2|3D场景/道具": {
+      "completed": 0,
+      "pending": 11
+    },
+    "2|地编": {
+      "completed": 0,
+      "pending": 23
+    },
+    "2|灯光": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|绑定": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|动画": {
+      "completed": 0,
+      "pending": 21
+    },
+    "2|特效": {
+      "completed": 0,
+      "pending": 18
+    },
+    "2|技术美术": {
+      "completed": 0,
+      "pending": 8
+    },
+    "2|客户端开发": {
+      "completed": 0,
+      "pending": 6
+    },
+    "2|服务端开发": {
+      "completed": 0,
+      "pending": 1
+    },
+    "2|游戏音频": {
+      "completed": 0,
+      "pending": 14
+    },
+    "1|CG": {
+      "completed": 0,
+      "pending": 5
+    },
+    "2|CG/过场动画": {
+      "completed": 0,
+      "pending": 24
+    },
+    "2|游戏数据分析": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|运营/发行": {
+      "completed": 0,
+      "pending": 8
+    }
+  },
+  "visualEvidence": {
+    "newArtGroups": 2,
+    "newDesignGroups": 2,
+    "totalGroups": 62,
+    "newCards": 12,
+    "totalCards": 203
+  },
+  "quality": {
+    "minEnglishWords": 517,
+    "maxEnglishWords": 520,
+    "fullBilingual": true,
+    "sourceReview": "核对原书、官方制作解说、GDC讲稿、作者访谈和版本记录；三份原始PDF及四项官网资料直接请求均返回200。"
+  },
+  "linkReview": [
+    {
+      "game": "Firewatch",
+      "session": "https://www.gdcvault.com/play/1023191/%24%24anonymous%24%24aking-the-World-of",
+      "file": "https://media.gdcvault.com/gdc2016/Presentations/Ng_Jane_MakingTheWorld.pdf",
+      "status": "HTTP 200 application/pdf; 独立2016讲稿，不与2015 The Art of Firewatch 视频混绑"
+    },
+    {
+      "game": "A Short Hike",
+      "video": "https://www.youtube.com/watch?v=ZW8gWgpptI8",
+      "session": "https://www.gdcvault.com/play/1028679/Independent-Games-Summit-Crafting-A",
+      "status": "官方会话与视频已核对；查询未定位独立公开 PDF，不标为不存在。"
+    },
+    {
+      "game": "Frostpunk",
+      "file": "https://media.gdcvault.com/gdc2019/presentations/Content%20fuelled%20gameplay%20programming%20in%20Frostpunk.pdf",
+      "status": "HTTP 200 application/pdf; developer GDC 2019 standalone document"
+    }
+  ]
+}
