@@ -2,3 +2,5 @@ Object.assign(gcl85SlideByVideo,{"HpjbkKjqPE8":["https://gdcvault.com/play/10201
 Object.assign(gcl85SlideByVideo,{"fupHL5p-MtQ":["https://gdcvault.com/play/1027061/Technical-Artist-Summit-The-Art","https://media.gdcvault.com/GDC+2021/GDC2021_SeanLow.pdf","The Art of Not Reinventing the Wheel in 'Wild Rift' Asset Pipeline","PDF",false]});
 
 Object.assign(gcl85SlideByVideo,{"ed2zmmcEryw":["https://gdcvault.com/play/1023143/Level-Design-Workshop-Level-Design","https://media.gdcvault.com/gdc2016/Presentations/Chyr_William_LevelDesignIn.pdf","Level Design Workshop: Level Design in Impossible Geometry","PDF",false]});
+
+Object.assign(gcl85SlideByVideo,{"RdN06E6Xn9E":["https://gdcvault.com/play/1023783/Low-Complexity-High-Fidelity-INSIDE","https://media.gdcvault.com/gdc2016/Presentations/Gjoel_Svendsen_Rendering_of_Inside.pdf","Low Complexity, High Fidelity: The Rendering of INSIDE","PDF",false]});

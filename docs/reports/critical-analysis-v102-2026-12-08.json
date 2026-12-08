@@ -1,0 +1,360 @@
+{
+  "version": "V102",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "completed": 218,
+  "remaining": 208,
+  "excluded": 674,
+  "focus": "六篇场景原画：焦点、阅读顺序、色温、主光环境光、空气透视、色彩校验",
+  "newArticles": [
+    {
+      "key": "2|场景原画|5|1",
+      "role": "场景原画",
+      "theme": "安排主次焦点",
+      "game": "Genshin Impact",
+      "title": "A Festival Has More Than One Point of Interest",
+      "titleZh": "一座港湾不止一个焦点：《原神》海灯节的主次关系",
+      "englishWords": 470,
+      "sources": [
+        [
+          "Haoyu Cai — Genshin Impact: Crafting an Anime Style Open World (GDC 2021 official video)",
+          "https://www.youtube.com/watch?v=-JFyAdI_rO8"
+        ],
+        [
+          "Haoyu Cai — GDC Vault session archive",
+          "https://www.gdcvault.com/play/1027539"
+        ],
+        [
+          "Haoyu Cai — presentation archive, Concept of Lantern Rite in Liyue",
+          "https://gdcvault.com/play/1027538/-Genshin-Impact-Crafting-an"
+        ],
+        [
+          "霜狼_May — 游戏造梦师：游戏场景开发与设计，2.2.3 色彩的对比与融合、2.3 构图",
+          "https://opac.uibe.edu.cn/opac/book/f0b7393190aafa3e6a786dbca044e72f"
+        ]
+      ]
+    },
+    {
+      "key": "2|场景原画|5|3",
+      "role": "场景原画",
+      "theme": "调整阅读顺序",
+      "game": "Inside",
+      "title": "Reading a Room Before Moving Through It",
+      "titleZh": "走过房间之前先读懂房间：《Inside》的阅读顺序",
+      "englishWords": 457,
+      "sources": [
+        [
+          "Mikkel Gjøl and Mikkel Svendsen — Rendering of Inside, GDC 2016",
+          "https://media.gdcvault.com/gdc2016/Presentations/Gjoel_Svendsen_Rendering_of_Inside.pdf"
+        ],
+        [
+          "Playdead — original GDC/GDCE presentation archive",
+          "https://blog.playdead.com/articles/inside_presentations/inside_publications.html"
+        ],
+        [
+          "GDC Festival of Gaming — Low Complexity, High Fidelity: The Rendering of INSIDE (GDCE 2016)",
+          "https://www.youtube.com/watch?v=RdN06E6Xn9E"
+        ],
+        [
+          "Game Developer — How Playdead rendered the unique visuals of Inside",
+          "https://www.gamedeveloper.com/programming/video-how-playdead-rendered-the-unique-visuals-of-i-inside-i-"
+        ],
+        [
+          "Playdead — Inside official game page",
+          "https://playdead.com/inside/"
+        ],
+        [
+          "霜狼_May — 游戏造梦师：游戏场景开发与设计，2.3 构图、3.1.3 游戏指引",
+          "https://opac.uibe.edu.cn/opac/book/f0b7393190aafa3e6a786dbca044e72f"
+        ]
+      ]
+    },
+    {
+      "key": "2|场景原画|6|0",
+      "role": "场景原画",
+      "theme": "选择色温组合",
+      "game": "ABZU",
+      "title": "Gold Kelp in a Blue World",
+      "titleZh": "蓝色海洋里的金色海草：《ABZÛ》的冷暖选色",
+      "englishWords": 458,
+      "sources": [
+        [
+          "Matt Nava — Creating the Art of ABZU, GDC 2017",
+          "https://www.youtube.com/watch?v=l9NX06mvp2E"
+        ],
+        [
+          "Matt Nava — ABZU portfolio",
+          "https://mattnava.com/ABZU"
+        ],
+        [
+          "Matt Nava interview — DualShockers, 2016",
+          "https://www.dualshockers.com/abzu-interview-talking-to-creative-director-matt-nava-about-scuba-diving-ocean-anxiety-and-austin-wintory/"
+        ],
+        [
+          "Matt Nava — Interview with the Creative Director of ABZU, 80 Level, 2016",
+          "https://80.lv/articles/interview-with-the-creative-director-of-abzu"
+        ],
+        [
+          "霜狼_May — 游戏造梦师：游戏场景开发与设计，2.2.2–2.2.3",
+          "https://opac.uibe.edu.cn/opac/book/f0b7393190aafa3e6a786dbca044e72f"
+        ]
+      ]
+    },
+    {
+      "key": "2|场景原画|6|1",
+      "role": "场景原画",
+      "theme": "绘制主光和环境光",
+      "game": "Ratchet & Clank: Rift Apart",
+      "title": "The Sky Is Not the Opposite of the Sun",
+      "titleZh": "天空不是太阳的反面：《瑞奇与叮当：时空跳转》的主光和环境光",
+      "englishWords": 473,
+      "sources": [
+        [
+          "Anna Roan and Brian Mullen — Recalibrating Our Limits: Lighting on Ratchet and Clank: Rift Apart (GDC 2022)",
+          "https://www.youtube.com/watch?v=geErfczxwjc"
+        ],
+        [
+          "Anna Roan and Brian Mullen — GDC slides and speaker notes, pp.21–25, 55–56",
+          "https://media.gdcvault.com/GDC+2022/Speaker+Slides/RecalibratingOurLimits_Mullen_Brian.pdf"
+        ],
+        [
+          "GDC Vault — official session",
+          "https://www.gdcvault.com/play/1027666/Recalibrating-Our-Limits-Lighting-on"
+        ],
+        [
+          "霜狼_May — 游戏造梦师：游戏场景开发与设计，2.4.1 打光的意义",
+          "https://opac.uibe.edu.cn/opac/book/f0b7393190aafa3e6a786dbca044e72f"
+        ]
+      ]
+    },
+    {
+      "key": "2|场景原画|6|2",
+      "role": "场景原画",
+      "theme": "加入空气与景深",
+      "game": "Outer Wilds",
+      "title": "When the Atmosphere Has Its Own Clock",
+      "titleZh": "当空气也有自己的时钟：《星际拓荒》的景深与雾",
+      "englishWords": 460,
+      "sources": [
+        [
+          "Mobius Digital — Taking On Timber Hearth, 2018 development blog",
+          "https://www.mobiusdigitalgames.com/news/taking-on-timber-hearth"
+        ],
+        [
+          "Kelsey Beachum — Sparking Curiosity-Driven Exploration Through Narrative in Outer Wilds, GDC 2021",
+          "https://www.youtube.com/watch?v=QaGu9tGCNbI"
+        ],
+        [
+          "Kelsey Beachum — official slides",
+          "https://media.gdcvault.com/GDC+2021/beachum_gdc_2021%281%29.pdf"
+        ],
+        [
+          "霜狼_May — 游戏造梦师：游戏场景开发与设计，2.4.1 打光的意义、3.1.3 游戏指引",
+          "https://opac.uibe.edu.cn/opac/book/f0b7393190aafa3e6a786dbca044e72f"
+        ]
+      ]
+    },
+    {
+      "key": "2|场景原画|6|3",
+      "role": "场景原画",
+      "theme": "完成色彩校验",
+      "game": "GRIS",
+      "title": "A Color Script Is Not a Collection of Pretty Colors",
+      "titleZh": "色彩脚本不是一组漂亮颜色：《GRIS》的色稿校验",
+      "englishWords": 470,
+      "sources": [
+        [
+          "Nomada Studio — GRIS official site",
+          "https://nomada.studio/gris-game/"
+        ],
+        [
+          "Devolver Digital — Behind the Schemes: GRIS with Nomada Studio, 2018",
+          "https://www.youtube.com/watch?v=HRYJ9AwberM"
+        ],
+        [
+          "Nomada Studio — interview, Xataka, 2018",
+          "https://www.xataka.com/literatura-comics-y-juegos/gris-asi-se-han-transformado-dibujos-este-artista-espanol-uno-videojuegos-bonitos-ano"
+        ],
+        [
+          "Nomada Studio — Qué significa GRIS?, Gamereactor, 2018",
+          "https://www.gamereactor.es/que-significa-gris-entrevista-a-nomada-studio/"
+        ],
+        [
+          "霜狼_May — 游戏造梦师：游戏场景开发与设计，2.2.2 色调与2.2.3 色彩的对比与融合",
+          "https://opac.uibe.edu.cn/opac/book/f0b7393190aafa3e6a786dbca044e72f"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "0|shared": {
+      "completed": 4,
+      "pending": 0
+    },
+    "1|策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "2|系统策划": {
+      "completed": 22,
+      "pending": 0
+    },
+    "2|数值策划": {
+      "completed": 24,
+      "pending": 0
+    },
+    "2|战斗与玩法策划": {
+      "completed": 45,
+      "pending": 0
+    },
+    "2|关卡策划": {
+      "completed": 23,
+      "pending": 0
+    },
+    "2|任务策划": {
+      "completed": 17,
+      "pending": 0
+    },
+    "2|剧情/文案策划": {
+      "completed": 19,
+      "pending": 0
+    },
+    "2|技术策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "1|美术": {
+      "completed": 3,
+      "pending": 0
+    },
+    "2|角色原画": {
+      "completed": 28,
+      "pending": 0
+    },
+    "2|场景原画": {
+      "completed": 26,
+      "pending": 4
+    },
+    "2|游戏UI/UX": {
+      "completed": 1,
+      "pending": 22
+    },
+    "1|音频": {
+      "completed": 1,
+      "pending": 1
+    },
+    "1|运营数据": {
+      "completed": 1,
+      "pending": 1
+    },
+    "2|3D角色": {
+      "completed": 0,
+      "pending": 16
+    },
+    "2|3D场景/道具": {
+      "completed": 0,
+      "pending": 11
+    },
+    "2|地编": {
+      "completed": 0,
+      "pending": 23
+    },
+    "2|灯光": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|绑定": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|动画": {
+      "completed": 0,
+      "pending": 21
+    },
+    "2|特效": {
+      "completed": 0,
+      "pending": 18
+    },
+    "2|技术美术": {
+      "completed": 0,
+      "pending": 8
+    },
+    "2|客户端开发": {
+      "completed": 0,
+      "pending": 6
+    },
+    "2|服务端开发": {
+      "completed": 0,
+      "pending": 1
+    },
+    "2|游戏音频": {
+      "completed": 0,
+      "pending": 14
+    },
+    "1|CG": {
+      "completed": 0,
+      "pending": 5
+    },
+    "2|CG/过场动画": {
+      "completed": 0,
+      "pending": 24
+    },
+    "2|游戏数据分析": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|运营/发行": {
+      "completed": 0,
+      "pending": 8
+    }
+  },
+  "visualEvidence": {
+    "newArtGroups": 6,
+    "newDesignGroups": 1,
+    "totalGroups": 84,
+    "newCards": 21,
+    "totalCards": 269
+  },
+  "quality": {
+    "minEnglishWords": 457,
+    "maxEnglishWords": 473,
+    "fullBilingual": true,
+    "sourceReview": "真实GDC讲座、作品集、开发日志、官方发布及开发者访谈；四份 PDF 200/application/pdf"
+  },
+  "linkReview": [
+    {
+      "game": "Genshin Impact",
+      "video": "https://www.youtube.com/watch?v=-JFyAdI_rO8",
+      "session": "https://gdcvault.com/play/1027538/-Genshin-Impact-Crafting-an",
+      "status": "Exact official session confirmed and archive cited; no direct verified official PDF found, third-party copy not mapped"
+    },
+    {
+      "game": "Inside",
+      "video": "https://www.youtube.com/watch?v=RdN06E6Xn9E",
+      "file": "https://media.gdcvault.com/gdc2016/Presentations/Gjoel_Svendsen_Rendering_of_Inside.pdf",
+      "status": "HTTP 200 application/pdf, developer official archive confirms same GDC/GDCE talk; map added"
+    },
+    {
+      "game": "ABZU",
+      "video": "https://www.youtube.com/watch?v=l9NX06mvp2E",
+      "file": "https://media.gdcvault.com/gdc2017/Presentations/Nava_Matt_Creating%20the%20Art.pdf",
+      "status": "HTTP 200 application/pdf, known match"
+    },
+    {
+      "game": "Ratchet & Clank: Rift Apart",
+      "video": "https://www.youtube.com/watch?v=geErfczxwjc",
+      "file": "https://media.gdcvault.com/GDC+2022/Speaker+Slides/RecalibratingOurLimits_Mullen_Brian.pdf",
+      "status": "HTTP 200 application/pdf, known exact mapping"
+    },
+    {
+      "game": "Outer Wilds",
+      "video": "https://www.youtube.com/watch?v=QaGu9tGCNbI",
+      "file": "https://media.gdcvault.com/GDC+2021/beachum_gdc_2021%281%29.pdf",
+      "status": "HTTP 200 application/pdf, existing mapping"
+    },
+    {
+      "game": "GRIS",
+      "status": "Official Nomada and Devolver developer documentary, not GDC"
+    }
+  ]
+}
