@@ -1,0 +1,229 @@
+{
+  "version": "V83",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "completed": 169,
+  "remaining": 257,
+  "excluded": 674,
+  "focus": "角色原画：角色身份、视觉关键词、参考可用性",
+  "newArticles": [
+    {
+      "key": "2|角色原画|0|1",
+      "role": "角色原画",
+      "theme": "明确角色身份",
+      "game": "League of Legends",
+      "title": "A Druid Before He Is a Tree",
+      "titleZh": "在成为树人之前，先成为德鲁伊",
+      "englishWords": 483,
+      "sources": [
+        [
+          "逸之 — 灵感创作原点：3A游戏角色概念设计技巧，第三章、第十章",
+          "https://www.phei.com.cn/module/goods/wssd_content.jsp?bookid=65196"
+        ],
+        [
+          "Riot Games — Don't Go Chasing Waterfall: Creative Development Using Agile Methods",
+          "https://www.riotgames.com/zh-cn/work-with-us/disciplines/dev-management/dont-go-chasing-waterfall-using-agile-methods-in-creative-development"
+        ],
+        [
+          "Riot Games — Ivern: Friend of the Forest",
+          "https://universe.leagueoflegends.com/en_US/champion/ivern/"
+        ],
+        [
+          "Daniel Orive — Ivern original project portfolio",
+          "https://danielorive.artstation.com/projects/y62RR"
+        ],
+        [
+          "Richard Chu — Ivern VFX",
+          "https://chuthulu.artstation.com/projects/g2Bblx"
+        ]
+      ]
+    },
+    {
+      "key": "2|角色原画|0|2",
+      "role": "角色原画",
+      "theme": "提炼三种视觉关键词",
+      "game": "Journey",
+      "title": "Three Words for a Traveler Without a Face",
+      "titleZh": "没有面孔的旅人，怎样用三个词来描述",
+      "englishWords": 485,
+      "sources": [
+        [
+          "逸之 — 灵感创作原点：3A游戏角色概念设计技巧",
+          "https://www.phei.com.cn/module/goods/wssd_content.jsp?bookid=65196"
+        ],
+        [
+          "Matt Nava — Journey 10th Anniversary Behind the Scenes Retrospective",
+          "https://mattnava.com/Journey-10th-Anniversary-Behind-the-Scenes-Retrospective"
+        ],
+        [
+          "Matt Nava — The Art of Journey, GDC 2013",
+          "https://www.gdcvault.com/play/1019016/The-Art-of"
+        ],
+        [
+          "Computer Graphics World — Journey visual style (2012)",
+          "https://digital.copcomm.com/i/77744-july-2012/43"
+        ]
+      ]
+    },
+    {
+      "key": "2|角色原画|0|3",
+      "role": "角色原画",
+      "theme": "分析参考可用性",
+      "game": "Horizon Zero Dawn",
+      "title": "An Animal That Is Not Quite Any Animal",
+      "titleZh": "像动物，却并非任何一种动物",
+      "englishWords": 493,
+      "sources": [
+        [
+          "逸之 — 灵感创作原点：3A游戏角色概念设计技巧，第1、3章",
+          "https://www.phei.com.cn/module/goods/wssd_content.jsp?bookid=65196"
+        ],
+        [
+          "Guerrilla Games — The Making of Horizon Zero Dawn's Machines",
+          "https://blog.playstation.com/2017/02/24/the-making-of-horizon-zero-dawns-machines/"
+        ],
+        [
+          "Jan-Bart van Beek — A No-Nonsense Approach to Designing Robot Dinosaurs, GDC 2018",
+          "https://gdcvault.com/play/1025049/Art-Direction-Bootcamp-A-No"
+        ],
+        [
+          "Miguel Angel Martinez — Horizon series development artwork",
+          "https://bymonje.com/horizon"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "0|shared": {
+      "completed": 4,
+      "pending": 0
+    },
+    "1|策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "2|系统策划": {
+      "completed": 22,
+      "pending": 0
+    },
+    "2|数值策划": {
+      "completed": 24,
+      "pending": 0
+    },
+    "2|战斗与玩法策划": {
+      "completed": 45,
+      "pending": 0
+    },
+    "2|关卡策划": {
+      "completed": 23,
+      "pending": 0
+    },
+    "2|任务策划": {
+      "completed": 17,
+      "pending": 0
+    },
+    "2|剧情/文案策划": {
+      "completed": 19,
+      "pending": 0
+    },
+    "2|技术策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "1|美术": {
+      "completed": 3,
+      "pending": 0
+    },
+    "2|角色原画": {
+      "completed": 4,
+      "pending": 24
+    },
+    "2|场景原画": {
+      "completed": 1,
+      "pending": 29
+    },
+    "2|游戏UI/UX": {
+      "completed": 1,
+      "pending": 22
+    },
+    "1|音频": {
+      "completed": 1,
+      "pending": 1
+    },
+    "1|运营数据": {
+      "completed": 1,
+      "pending": 1
+    },
+    "2|3D角色": {
+      "completed": 0,
+      "pending": 16
+    },
+    "2|3D场景/道具": {
+      "completed": 0,
+      "pending": 11
+    },
+    "2|地编": {
+      "completed": 0,
+      "pending": 23
+    },
+    "2|灯光": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|绑定": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|动画": {
+      "completed": 0,
+      "pending": 21
+    },
+    "2|特效": {
+      "completed": 0,
+      "pending": 18
+    },
+    "2|技术美术": {
+      "completed": 0,
+      "pending": 8
+    },
+    "2|客户端开发": {
+      "completed": 0,
+      "pending": 6
+    },
+    "2|服务端开发": {
+      "completed": 0,
+      "pending": 1
+    },
+    "2|游戏音频": {
+      "completed": 0,
+      "pending": 14
+    },
+    "1|CG": {
+      "completed": 0,
+      "pending": 5
+    },
+    "2|CG/过场动画": {
+      "completed": 0,
+      "pending": 24
+    },
+    "2|游戏数据分析": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|运营/发行": {
+      "completed": 0,
+      "pending": 8
+    }
+  },
+  "visualEvidence": {
+    "newGroups": 11,
+    "totalGroups": 28,
+    "source": "Riot 研发文章、项目艺术家作品集、Nava 开发回顾、Guerrilla 官方和 GDC；均链接原图与资料页面。"
+  },
+  "quality": {
+    "minEnglishWords": 483,
+    "maxEnglishWords": 493,
+    "fullBilingual": true,
+    "sourceReview": "核读逸之《灵感创作原点》印刷页2–3、10、48–51、186；游戏案例为独立对照，官方制作资料及作者作品集独立核验。"
+  }
+}
