@@ -1,0 +1,16 @@
+.gcl75-guide{margin:1rem 0;border:1px solid #ce773d;border-radius:12px;background:#251c18;color:#ffeedf;overflow:hidden}
+.gcl75-guide summary{display:flex;gap:.65rem;align-items:center;flex-wrap:wrap;padding:.85rem 1rem;cursor:pointer;list-style:revert}
+.gcl75-guide summary strong{color:#ffceaa;flex:1 1 12rem}
+.gcl75-guide summary>span:last-child{font-size:.85rem;color:#eac0a4}
+.gcl75-kicker{font-size:.72rem;color:#20130b;background:#ffae72;padding:.2rem .45rem;border-radius:6px;font-weight:700}
+.gcl75-content{padding:.2rem 1rem 1rem;min-width:0}
+.gcl75-content a{color:#ffbd8c;text-decoration:underline}
+.gcl75-table-wrap{overflow-x:auto;max-width:100%;margin:.7rem 0}
+.gcl75-table{width:100%;border-collapse:collapse;min-width:0;font-size:.88rem;color:#fff1e5;table-layout:fixed}
+.gcl75-table th,.gcl75-table td{border:1px solid #73523e;padding:.5rem;text-align:left;vertical-align:top;overflow-wrap:anywhere;background:#30231d}
+.gcl75-table thead th{background:#603726;color:#fff1e5}
+.gcl75-table th:first-child{width:26%}
+.gcl75-table th small{display:block;font-weight:400;color:#ffc59f}
+.gcl75-strategy{border-left:3px solid #ffae72;padding:.4rem .8rem;background:#3b271d}
+.gcl75-ref{font-size:.8rem;color:#e4bd9d}
+@media(max-width:600px){.gcl75-table th,.gcl75-table td{font-size:.76rem;padding:.3rem}.gcl75-content{padding:.2rem .6rem .75rem}.gcl75-guide summary{padding:.65rem}}

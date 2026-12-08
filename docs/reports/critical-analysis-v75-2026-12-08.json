@@ -1,0 +1,206 @@
+{
+  "version": "V75",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "completed": 144,
+  "remaining": 282,
+  "excluded": 674,
+  "focus": "新增 SWOT / STAR / STAR-L 方法；剧情文案策划两篇分析",
+  "newArticles": [
+    {
+      "key": "2|剧情/文案策划|0|0",
+      "role": "剧情/文案策划",
+      "theme": "提炼世界规则",
+      "game": "Hades",
+      "title": "The House That Remembers Every Return",
+      "titleZh": "一座记得每次归来的房子",
+      "englishWords": 468,
+      "sources": [
+        [
+          "Michael Breault — Narrative Design, Chapter 3",
+          "https://www.routledge.com/Narrative-Design-The-Craft-of-Writing-for-Games/Breault/p/book/9780367191528"
+        ],
+        [
+          "Flint Dille and John Zuur Platten — The Ultimate Guide to Video Game Writing and Design",
+          "https://www.penguinrandomhouse.com/books/40941/the-ultimate-guide-to-video-game-writing-and-design-by-flint-dille-and-john-zuur-platten/"
+        ],
+        [
+          "Supergiant Games — Hades FAQ",
+          "https://www.supergiantgames.com/blog/hades-faq/"
+        ],
+        [
+          "The Washington Post — Greg Kasavin on the origins of Hades",
+          "https://www.washingtonpost.com/video-games/2020/10/13/hades-game-origins/"
+        ]
+      ]
+    },
+    {
+      "key": "2|剧情/文案策划|0|1",
+      "role": "剧情/文案策划",
+      "theme": "设计角色动机冲突",
+      "game": "Pentiment",
+      "title": "A Village Is Made of Interests That Do Not Agree",
+      "titleZh": "一个村庄由彼此并不一致的诉求组成",
+      "englishWords": 454,
+      "sources": [
+        [
+          "Michael Breault — Narrative Design, Chapter 3, p.21",
+          "https://www.routledge.com/Narrative-Design-The-Craft-of-Writing-for-Games/Breault/p/book/9780367191528"
+        ],
+        [
+          "MMORPG.com — Building Obsidian's Pentiment, interview with Josh Sawyer",
+          "https://www.mmorpg.com/interviews/the-rpg-files-building-obsidians-pentiment-interview-with-game-director-josh-sawyer-2000126821"
+        ],
+        [
+          "WIRED — Josh Sawyer on Pentiment's characters and historical setting",
+          "https://www.wired.com/story/pentiment-josh-sawyer-interview/"
+        ],
+        [
+          "Digital Trends — Pentiment interview with Alec Frey",
+          "https://www.digitaltrends.com/gaming/pentiment-interview-alec-frey-choice/"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "0|shared": {
+      "completed": 4,
+      "pending": 0
+    },
+    "1|策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "2|系统策划": {
+      "completed": 22,
+      "pending": 0
+    },
+    "2|数值策划": {
+      "completed": 24,
+      "pending": 0
+    },
+    "2|战斗与玩法策划": {
+      "completed": 45,
+      "pending": 0
+    },
+    "2|关卡策划": {
+      "completed": 23,
+      "pending": 0
+    },
+    "2|任务策划": {
+      "completed": 17,
+      "pending": 0
+    },
+    "2|剧情/文案策划": {
+      "completed": 2,
+      "pending": 17
+    },
+    "2|角色原画": {
+      "completed": 1,
+      "pending": 27
+    },
+    "2|场景原画": {
+      "completed": 1,
+      "pending": 29
+    },
+    "2|游戏UI/UX": {
+      "completed": 1,
+      "pending": 22
+    },
+    "1|音频": {
+      "completed": 1,
+      "pending": 1
+    },
+    "1|运营数据": {
+      "completed": 1,
+      "pending": 1
+    },
+    "2|技术策划": {
+      "completed": 0,
+      "pending": 2
+    },
+    "1|美术": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|3D角色": {
+      "completed": 0,
+      "pending": 16
+    },
+    "2|3D场景/道具": {
+      "completed": 0,
+      "pending": 11
+    },
+    "2|地编": {
+      "completed": 0,
+      "pending": 23
+    },
+    "2|灯光": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|绑定": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|动画": {
+      "completed": 0,
+      "pending": 21
+    },
+    "2|特效": {
+      "completed": 0,
+      "pending": 18
+    },
+    "2|技术美术": {
+      "completed": 0,
+      "pending": 8
+    },
+    "2|客户端开发": {
+      "completed": 0,
+      "pending": 6
+    },
+    "2|服务端开发": {
+      "completed": 0,
+      "pending": 1
+    },
+    "2|游戏音频": {
+      "completed": 0,
+      "pending": 14
+    },
+    "1|CG": {
+      "completed": 0,
+      "pending": 5
+    },
+    "2|CG/过场动画": {
+      "completed": 0,
+      "pending": 24
+    },
+    "2|游戏数据分析": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|运营/发行": {
+      "completed": 0,
+      "pending": 8
+    }
+  },
+  "quality": {
+    "minEnglishWords": 454,
+    "maxEnglishWords": 468,
+    "fullBilingual": true,
+    "sourceReview": "实际查阅 Breault 第3章、Dille 和 Platten 印刷页63，核验开发者与采访来源。"
+  },
+  "careerMethods": {
+    "sections": [
+      "CRA",
+      "求职真题",
+      "职业定位/制定目标岗位及备选",
+      "求职与作品集/组织作品集故事、模拟面试及复盘",
+      "研发术语词典"
+    ],
+    "sourceLinks": [
+      "https://prod.cipd.org/uk/knowledge/factsheets/swot-analysis-factsheet/",
+      "https://nationalcareers.service.gov.uk/careers-advice/interview-advice/the-star-method"
+    ]
+  }
+}
