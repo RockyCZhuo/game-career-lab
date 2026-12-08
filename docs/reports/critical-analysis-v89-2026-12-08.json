@@ -1,0 +1,260 @@
+{
+  "version": "V89",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "completed": 183,
+  "remaining": 243,
+  "excluded": 674,
+  "focus": "角色原画：同项目视觉语言、第二角色剪影、共享色材",
+  "newArticles": [
+    {
+      "key": "2|角色原画|4|0",
+      "role": "角色原画",
+      "theme": "对照同项目视觉语言",
+      "game": "Hi-Fi RUSH",
+      "title": "The Comic Book That Had to Include the Background",
+      "titleZh": "不能只给角色加描边：《完美音浪》的共同视觉语言",
+      "englishWords": 491,
+      "sources": [
+        [
+          "逸之，《灵感创作原点：3A游戏角色概念设计技巧》，第112–115页",
+          "https://www.phei.com.cn/module/goods/wssd_content.jsp?bookid=65196"
+        ],
+        [
+          "Tango Gameworks, Hi-Fi Rush exclusive oral history",
+          "https://news.xbox.com/en-us/2023/10/04/hi-fi-rush-exclusive-oral-history/"
+        ],
+        [
+          "John Johanas, Unreal Engine developer interview",
+          "https://www.unrealengine.com/developer-interviews/hi-fi-rush-was-inspired-by-shaun-of-the-dead-and-futurama?lang=en-US"
+        ],
+        [
+          "Kosuke Tanaka and Takashi Komada, GDC 2024",
+          "https://www.youtube.com/watch?v=gdBACyIOCtc"
+        ],
+        [
+          "GDC 2024 original slides",
+          "https://media.gdcvault.com/gdc2024/Slides/GDC+slide+presentations/Tanaka_Kosuke_3D_Toon_Rendering.pdf"
+        ]
+      ]
+    },
+    {
+      "key": "2|角色原画|4|1",
+      "role": "角色原画",
+      "theme": "绘制第二角色剪影",
+      "game": "Psychonauts 2",
+      "title": "Family Resemblance Without Identical Outlines",
+      "titleZh": "一家人不用共用一个剪影：《意航员2》的阿夸托家族",
+      "englishWords": 500,
+      "sources": [
+        [
+          "逸之，《灵感创作原点：3A游戏角色概念设计技巧》，第38–40、48–51页",
+          "https://www.phei.com.cn/module/goods/wssd_content.jsp?bookid=65196"
+        ],
+        [
+          "Double Fine, Episode 6: The Aquato Family",
+          "https://www.doublefine.com/games/psychonauts-2/updates/episode-6-the-aquato-family"
+        ],
+        [
+          "Double Fine, project update video",
+          "https://www.youtube.com/watch?v=aQL2clXzrug"
+        ],
+        [
+          "Blake Hester, 20 Double Fine Years excerpt",
+          "https://gameinformer.com/2021/11/19/read-an-excerpt-from-double-fines-20th-anniversary-art-book"
+        ],
+        [
+          "Double Fine, Psychonauts 2 secrets",
+          "https://www.doublefine.com/news/making-psychonauts-2"
+        ]
+      ]
+    },
+    {
+      "key": "2|角色原画|4|2",
+      "role": "角色原画",
+      "theme": "定义共享色材",
+      "game": "Sackboy: A Big Adventure",
+      "title": "A World That Feels Cut, Sewn and Assembled",
+      "titleZh": "像被裁剪、缝合和拼装起来的世界：《麻布仔大冒险》",
+      "englishWords": 498,
+      "sources": [
+        [
+          "逸之，《灵感创作原点：3A游戏角色概念设计技巧》，第156、168–169页",
+          "https://www.phei.com.cn/module/goods/wssd_content.jsp?bookid=65196"
+        ],
+        [
+          "Ned Waterhouse, Sumo Digital launch development blog",
+          "https://blog.playstation.com/2020/09/29/embark-on-an-epic-3d-platform-journey-in-sackboy-a-big-adventure-coming-to-ps5"
+        ],
+        [
+          "George Garton, Materials Part 1",
+          "https://georgegarton.artstation.com/projects/ykqR2O"
+        ],
+        [
+          "George Garton, Materials Part 2",
+          "https://georgegarton.artstation.com/projects/L3vYyv"
+        ],
+        [
+          "Elias Albrecht, character costumes",
+          "https://ambientmoods.artstation.com/projects/x36O4r"
+        ],
+        [
+          "Brainbug, Sackboy project concepts",
+          "https://www.brainbugdesign.com/sackboy"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "0|shared": {
+      "completed": 4,
+      "pending": 0
+    },
+    "1|策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "2|系统策划": {
+      "completed": 22,
+      "pending": 0
+    },
+    "2|数值策划": {
+      "completed": 24,
+      "pending": 0
+    },
+    "2|战斗与玩法策划": {
+      "completed": 45,
+      "pending": 0
+    },
+    "2|关卡策划": {
+      "completed": 23,
+      "pending": 0
+    },
+    "2|任务策划": {
+      "completed": 17,
+      "pending": 0
+    },
+    "2|剧情/文案策划": {
+      "completed": 19,
+      "pending": 0
+    },
+    "2|技术策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "1|美术": {
+      "completed": 3,
+      "pending": 0
+    },
+    "2|角色原画": {
+      "completed": 18,
+      "pending": 10
+    },
+    "2|场景原画": {
+      "completed": 1,
+      "pending": 29
+    },
+    "2|游戏UI/UX": {
+      "completed": 1,
+      "pending": 22
+    },
+    "1|音频": {
+      "completed": 1,
+      "pending": 1
+    },
+    "1|运营数据": {
+      "completed": 1,
+      "pending": 1
+    },
+    "2|3D角色": {
+      "completed": 0,
+      "pending": 16
+    },
+    "2|3D场景/道具": {
+      "completed": 0,
+      "pending": 11
+    },
+    "2|地编": {
+      "completed": 0,
+      "pending": 23
+    },
+    "2|灯光": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|绑定": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|动画": {
+      "completed": 0,
+      "pending": 21
+    },
+    "2|特效": {
+      "completed": 0,
+      "pending": 18
+    },
+    "2|技术美术": {
+      "completed": 0,
+      "pending": 8
+    },
+    "2|客户端开发": {
+      "completed": 0,
+      "pending": 6
+    },
+    "2|服务端开发": {
+      "completed": 0,
+      "pending": 1
+    },
+    "2|游戏音频": {
+      "completed": 0,
+      "pending": 14
+    },
+    "1|CG": {
+      "completed": 0,
+      "pending": 5
+    },
+    "2|CG/过场动画": {
+      "completed": 0,
+      "pending": 24
+    },
+    "2|游戏数据分析": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|运营/发行": {
+      "completed": 0,
+      "pending": 8
+    }
+  },
+  "visualEvidence": {
+    "newGroups": 3,
+    "totalGroups": 20,
+    "newCards": 11,
+    "totalCards": 74
+  },
+  "quality": {
+    "minEnglishWords": 491,
+    "maxEnglishWords": 500,
+    "fullBilingual": true,
+    "sourceReview": "阅读逸之印刷页38–40、48–51、112–115、156、168–169；核对Tango GDC 2024原始讲稿、Double Fine开发日志与公开书籍节选、Sumo Digital原制作人员材质及服装图。"
+  },
+  "linkReview": [
+    {
+      "video": "gdBACyIOCtc",
+      "session": "https://gdcvault.com/play/1034330/3D-Toon-Rendering-in-Hi",
+      "file": "https://media.gdcvault.com/gdc2024/Slides/GDC+slide+presentations/Tanaka_Kosuke_3D_Toon_Rendering.pdf",
+      "result": "GDC 2024原讲稿HTTP 200 application/pdf；原映射保留。"
+    },
+    {
+      "video": "RoHrwAacTwo",
+      "session": "https://www.gdcvault.com/play/1017799/The-Art-of",
+      "result": "核对GDC 2013 Matt Nava官方场次及原作者作品集视频；尚未查得确认同场公开PDF，不误配其他Journey演讲。"
+    },
+    {
+      "video": "-JFyAdI_rO8",
+      "session": "https://www.gdcvault.com/play/1027539",
+      "result": "核对GDC 2021 Haoyu Cai官方场次；第三方PDF出现但原始官方地址未核验，不新增映射。"
+    }
+  ]
+}
