@@ -10,3 +10,5 @@ Object.assign(gcl85SlideByVideo,{"Ibe1JBF5i5Y":["https://gdcvault.com/play/10270
 Object.assign(gcl85SlideByVideo,{"yhGjCzxJV3E":["https://www.gdcvault.com/play/1022031","https://media.gdcvault.com/gdc2015/presentations/Motomura_Junya_GuiltyGearXrd.pdf","GuiltyGearXrd's Art Style : The X Factor Between 2D and 3D","PDF",false]});
 
 Object.assign(gcl85SlideByVideo,{"4UegdHk3a6Y":["https://www.gdcvault.com/play/1027001/contactUs","https://media.gdcvault.com/GDC+2021/33713_GDC-2021-MatthewTJohns-ND.pdf","Driving Innovation: A New Vehicle Pipeline for 'The Last of Us: Part II'","PDF",true]});
+
+Object.assign(gcl85SlideByVideo,{"Q1cnbIz4csA":["https://gdcvault.com/play/1024139/-Ice-Age-Adventures-UX","https://media.gdcvault.com/gdc2017/Presentations/Tandon_Om_UX%20Diagnosis%20for.pdf","'Ice Age Adventures': UX Diagnosis for a Live-Ops Game (Case Study)","PDF",false]});
