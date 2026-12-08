@@ -1,0 +1,235 @@
+{
+  "version": "V69",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "completed": 110,
+  "remaining": 316,
+  "excluded": 674,
+  "focus": "关卡策划：玩法动词、空间类型、节奏节点、拓扑连接",
+  "newArticles": [
+    {
+      "key": "2|关卡策划|0|0",
+      "role": "关卡策划",
+      "theme": "提炼玩法动词与目标",
+      "game": "Celeste",
+      "title": "A Room Written with Three Verbs",
+      "titleZh": "用三个动词写成一间房",
+      "englishWords": 471,
+      "sources": [
+        [
+          "Maddy Thorson — GDC: Level Design Workshop, Designing Celeste",
+          "https://www.youtube.com/watch?v=4RlpMhBKNr0"
+        ],
+        [
+          "Celeste — official game and changelog",
+          "https://www.celestegame.com/changelog.html"
+        ],
+        [
+          "Game Maker's Toolkit — Why Does Celeste Feel So Good to Play?",
+          "https://www.youtube.com/watch?v=yorTG9at90g"
+        ]
+      ]
+    },
+    {
+      "key": "2|关卡策划|0|1",
+      "role": "关卡策划",
+      "theme": "研究品类和空间类型",
+      "game": "Super Mario Odyssey",
+      "title": "A Kingdom Is Not Just a Bigger Corridor",
+      "titleZh": "王国不是放大了的走廊",
+      "englishWords": 463,
+      "sources": [
+        [
+          "Nintendo — Explore the Kingdoms",
+          "https://supermario.nintendo.com/explore/"
+        ],
+        [
+          "TIME — Interview with Yoshiaki Koizumi and Kenta Motokura, E3 2017",
+          "https://time.com/4816417/super-mario-odyssey-interview-e3/"
+        ],
+        [
+          "Nintendo — Super Mario Odyssey",
+          "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html"
+        ]
+      ]
+    },
+    {
+      "key": "2|关卡策划|0|2",
+      "role": "关卡策划",
+      "theme": "定义关卡节奏节点",
+      "game": "Journey",
+      "title": "A Mountain That Changes Before We Reach It",
+      "titleZh": "在抵达之前，那座山已经变了",
+      "englishWords": 471,
+      "sources": [
+        [
+          "Jenova Chen — GDC: Designing Journey",
+          "https://gdcvault.com/play/1017700/Designing"
+        ],
+        [
+          "Richard Lemarchand — GDC: Design Attention, Not Immersion",
+          "https://media.gdcvault.com/gdc2012/slides/Design%20Track/Lemarchand_Richard_Design_Attention_Not_Immersion.pdf"
+        ],
+        [
+          "Matt Nava — GDC: The Art of Journey",
+          "https://www.youtube.com/watch?v=RoHrwAacTwo"
+        ],
+        [
+          "The Ringer — Ten Years Ago, Journey Made a Convincing Case That Video Games Could Be Art",
+          "https://www.theringer.com/2022/03/11/video-games/journey-jenova-chen-thatgamecompany-video-games-art"
+        ]
+      ]
+    },
+    {
+      "key": "2|关卡策划|1|0",
+      "role": "关卡策划",
+      "theme": "绘制节点与连接",
+      "game": "Hollow Knight",
+      "title": "When a Map Has Two Kinds of Connection",
+      "titleZh": "当一张地图拥有两种连接",
+      "englishWords": 463,
+      "sources": [
+        [
+          "Team Cherry — Hollow Knight official page",
+          "https://www.hollowknight.com/"
+        ],
+        [
+          "PC Gamer — How to design a great Metroidvania map, developer interview",
+          "https://www.pcgamer.com/how-to-design-a-great-metroidvania-map/"
+        ],
+        [
+          "Hollow Knight Wiki — Fast Travel",
+          "https://hollowknight.wiki/w/Fast_Travel_(Hollow_Knight)"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "0|shared": {
+      "completed": 4,
+      "pending": 0
+    },
+    "1|策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "2|系统策划": {
+      "completed": 22,
+      "pending": 0
+    },
+    "2|数值策划": {
+      "completed": 24,
+      "pending": 0
+    },
+    "2|战斗与玩法策划": {
+      "completed": 45,
+      "pending": 0
+    },
+    "2|关卡策划": {
+      "completed": 7,
+      "pending": 16
+    },
+    "2|任务策划": {
+      "completed": 1,
+      "pending": 16
+    },
+    "2|角色原画": {
+      "completed": 1,
+      "pending": 27
+    },
+    "2|场景原画": {
+      "completed": 1,
+      "pending": 29
+    },
+    "2|游戏UI/UX": {
+      "completed": 1,
+      "pending": 22
+    },
+    "1|音频": {
+      "completed": 1,
+      "pending": 1
+    },
+    "1|运营数据": {
+      "completed": 1,
+      "pending": 1
+    },
+    "2|剧情/文案策划": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|技术策划": {
+      "completed": 0,
+      "pending": 2
+    },
+    "1|美术": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|3D角色": {
+      "completed": 0,
+      "pending": 16
+    },
+    "2|3D场景/道具": {
+      "completed": 0,
+      "pending": 11
+    },
+    "2|地编": {
+      "completed": 0,
+      "pending": 23
+    },
+    "2|灯光": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|绑定": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|动画": {
+      "completed": 0,
+      "pending": 21
+    },
+    "2|特效": {
+      "completed": 0,
+      "pending": 18
+    },
+    "2|技术美术": {
+      "completed": 0,
+      "pending": 8
+    },
+    "2|客户端开发": {
+      "completed": 0,
+      "pending": 6
+    },
+    "2|服务端开发": {
+      "completed": 0,
+      "pending": 1
+    },
+    "2|游戏音频": {
+      "completed": 0,
+      "pending": 14
+    },
+    "1|CG": {
+      "completed": 0,
+      "pending": 5
+    },
+    "2|CG/过场动画": {
+      "completed": 0,
+      "pending": 24
+    },
+    "2|游戏数据分析": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|运营/发行": {
+      "completed": 0,
+      "pending": 8
+    }
+  },
+  "quality": {
+    "minEnglishWords": 463,
+    "maxEnglishWords": 471,
+    "fullBilingual": true,
+    "sourceReview": "GDC、开发者采访、官方游戏资料与游戏机制说明；区分解读和原作事实。"
+  }
+}
