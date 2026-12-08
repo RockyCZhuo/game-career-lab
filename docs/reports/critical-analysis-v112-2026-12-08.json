@@ -1,0 +1,286 @@
+{
+  "version": "V112",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "totalReviewed": 1100,
+  "completed": 273,
+  "remaining": 153,
+  "excluded": 674,
+  "newArticles": [
+    {
+      "key": "2|地编|6|2",
+      "role": "地编",
+      "theme": "控制色彩与层次",
+      "game": "Ratchet and Clank: Rift Apart",
+      "title": "Orange Is a Place, Not a Complete Palette",
+      "titleZh": "橙色可以代表一个世界，却不能包办整张图：《瑞奇与叮当》的 Blizar 色彩层次",
+      "englishWords": 479,
+      "sources": [
+        [
+          "Anna Roan and Brian Mullen — Recalibrating Our Limits, GDC 2022, concept and iteration section",
+          "https://media.gdcvault.com/GDC+2022/Speaker+Slides/RecalibratingOurLimits_Mullen_Brian.pdf"
+        ],
+        [
+          "Matt Graczyk — Blizar Prime environment production",
+          "https://mattgraczyk.artstation.com/projects/g2a1qQ"
+        ],
+        [
+          "Albert Soto — Material Art of Planets",
+          "https://asoto.artstation.com/projects/B1NENl"
+        ]
+      ]
+    },
+    {
+      "key": "2|地编|7|0",
+      "role": "地编",
+      "theme": "设置基础光照",
+      "game": "Detroit: Become Human",
+      "title": "A Lighting Baseline Before the Beautiful Shot",
+      "titleZh": "先建立光照基线，再打磨画面：《底特律：变人》的场景曝光",
+      "englishWords": 467,
+      "sources": [
+        [
+          "Guillaume Caurant — The Lighting Technology of Detroit: Become Human, GDC 2018",
+          "https://media.gdcvault.com/gdc2018/presentations/CAURANT_GUILLAUME_The_Lighting_Technology.pdf"
+        ],
+        [
+          "GDC Vault — The Lighting Technology of Detroit: Become Human",
+          "https://www.gdcvault.com/play/1025339/The-Lighting-Technology-of-Detroit"
+        ],
+        [
+          "Remi Grabisch — Detroit cinematic lighting",
+          "https://remi_grabisch.artstation.com/projects/qgJPz"
+        ]
+      ]
+    },
+    {
+      "key": "2|地编|7|1",
+      "role": "地编",
+      "theme": "强调关键视线",
+      "game": "Ratchet and Clank: Rift Apart",
+      "title": "The Blue Exit Needs More Than a Blue Light",
+      "titleZh": "出口的蓝灯还需要什么？《瑞奇与叮当》的关键视线",
+      "englishWords": 461,
+      "sources": [
+        [
+          "Anna Roan and Brian Mullen — Recalibrating Our Limits, GDC 2022, slides 31–36",
+          "https://media.gdcvault.com/GDC+2022/Speaker+Slides/RecalibratingOurLimits_Mullen_Brian.pdf"
+        ],
+        [
+          "Brian Mullen — Nefarious City lighting",
+          "https://mullenbr.artstation.com/projects/8e8ykw"
+        ],
+        [
+          "GDC Vault — Recalibrating Our Limits",
+          "https://www.gdcvault.com/play/1027792/Recalibrating-Our-Limits-Lighting-on"
+        ]
+      ]
+    },
+    {
+      "key": "2|地编|7|2",
+      "role": "地编",
+      "theme": "模拟昼夜差异",
+      "game": "Marvel's Spider-Man",
+      "title": "Night Is Not a Darker Version of Noon",
+      "titleZh": "夜晚不是把正午调暗：《漫威蜘蛛侠》的不同时段",
+      "englishWords": 453,
+      "sources": [
+        [
+          "Brian Mullen — Marvel's Spider-Man: Open World atmospheres/lighting",
+          "https://mullenbr.artstation.com/projects/oO8nQB"
+        ],
+        [
+          "Insomniac — The Tech Behind Marvel's Spider-Man",
+          "https://blog.playstation.com/?p=204132"
+        ],
+        [
+          "Ryan Benno — GDC 2019 Open World Art Talk",
+          "https://ryanbenno.artstation.com/projects/N5oPJ5"
+        ]
+      ]
+    },
+    {
+      "key": "2|地编|7|3",
+      "role": "地编",
+      "theme": "复核视觉信息",
+      "game": "Ratchet and Clank: Rift Apart",
+      "title": "The Objects You Need and the Picture You Admire",
+      "titleZh": "哪些画面值得欣赏，哪些信息必须看清？《瑞奇与叮当》的视觉复核",
+      "englishWords": 455,
+      "sources": [
+        [
+          "Insomniac — Rift Apart accessibility options",
+          "https://support.insomniac.games/hc/en-us/articles/46716208107795-What-Accessibility-options-does-Ratchet-Clank-Rift-Apart-feature"
+        ],
+        [
+          "Sony — Focusing on What Matters with High Contrast Mode",
+          "https://www.sony.com/en/brand/futureproof/project/accessibility/text/shortvideo_01.html"
+        ],
+        [
+          "Anna Roan and Brian Mullen — Recalibrating Our Limits, GDC 2022",
+          "https://media.gdcvault.com/GDC+2022/Speaker+Slides/RecalibratingOurLimits_Mullen_Brian.pdf"
+        ]
+      ]
+    },
+    {
+      "key": "2|灯光|0|0",
+      "role": "灯光",
+      "theme": "拆解参考场景",
+      "game": "Detroit: Become Human",
+      "title": "Reference Is More Than a Photograph of the Desired Mood",
+      "titleZh": "参考图不是一张情绪照片：《底特律：变人》的照明参照",
+      "englishWords": 464,
+      "sources": [
+        [
+          "Guillaume Caurant — The Lighting Technology of Detroit: Become Human, GDC 2018, material calibration",
+          "https://media.gdcvault.com/gdc2018/presentations/CAURANT_GUILLAUME_The_Lighting_Technology.pdf"
+        ],
+        [
+          "GDC — The Lighting Technology of Detroit: Become Human",
+          "https://www.youtube.com/watch?v=7dVv6XwkLbM"
+        ],
+        [
+          "Remi Grabisch — Detroit cinematic lighting",
+          "https://remi_grabisch.artstation.com/projects/qgJPz"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "系统策划": {
+      "completed": 28,
+      "remaining": 0
+    },
+    "数值策划": {
+      "completed": 24,
+      "remaining": 0
+    },
+    "战斗与玩法策划": {
+      "completed": 45,
+      "remaining": 0
+    },
+    "关卡策划": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "任务策划": {
+      "completed": 17,
+      "remaining": 0
+    },
+    "剧情/文案策划": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "技术策划": {
+      "completed": 2,
+      "remaining": 0
+    },
+    "角色原画": {
+      "completed": 31,
+      "remaining": 0
+    },
+    "场景原画": {
+      "completed": 30,
+      "remaining": 0
+    },
+    "3D角色": {
+      "completed": 16,
+      "remaining": 0
+    },
+    "3D场景/道具": {
+      "completed": 11,
+      "remaining": 0
+    },
+    "地编": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "灯光": {
+      "completed": 1,
+      "remaining": 18
+    },
+    "游戏UI/UX": {
+      "completed": 1,
+      "remaining": 22
+    },
+    "游戏音频": {
+      "completed": 1,
+      "remaining": 15
+    },
+    "游戏数据分析": {
+      "completed": 1,
+      "remaining": 4
+    },
+    "绑定": {
+      "completed": 0,
+      "remaining": 3
+    },
+    "动画": {
+      "completed": 0,
+      "remaining": 21
+    },
+    "特效": {
+      "completed": 0,
+      "remaining": 18
+    },
+    "技术美术": {
+      "completed": 0,
+      "remaining": 8
+    },
+    "客户端开发": {
+      "completed": 0,
+      "remaining": 6
+    },
+    "服务端开发": {
+      "completed": 0,
+      "remaining": 1
+    },
+    "CG/过场动画": {
+      "completed": 0,
+      "remaining": 29
+    },
+    "运营/发行": {
+      "completed": 0,
+      "remaining": 8
+    }
+  },
+  "figures": {
+    "groups": 147,
+    "cards": 460,
+    "newGroups": 7,
+    "newCards": 21
+  },
+  "quality": {
+    "minEnglishWords": 453,
+    "maxEnglishWords": 479,
+    "fullBilingual": true,
+    "sourceReview": "GDC官方讲稿、项目制作记录与官方无障碍说明；三份 PDF 真实 GET 200 application/pdf；本地桌面和移动端测试通过"
+  },
+  "slideReview": [
+    {
+      "title": "Recalibrating Our Limits: Lighting on 'Ratchet and Clank: Rift Apart'",
+      "speaker": "Brian Mullen, Anna Roan",
+      "videoId": "geErfczxwjc",
+      "slides": "https://media.gdcvault.com/GDC+2022/Speaker+Slides/RecalibratingOurLimits_Mullen_Brian.pdf",
+      "result": "GET HTTP 200 application/pdf；原有精确映射正确；定位车站31–36及Blizar47–54印刷幻灯片编号。"
+    },
+    {
+      "title": "The Lighting Technology of Detroit: Become Human",
+      "speaker": "Guillaume Caurant",
+      "videoId": "7dVv6XwkLbM",
+      "slides": "https://media.gdcvault.com/gdc2018/presentations/CAURANT_GUILLAUME_The_Lighting_Technology.pdf",
+      "result": "GET HTTP 200 application/pdf；已有官方精确映射，Photometric Units 和 Material Calibration 部分核验。"
+    },
+    {
+      "title": "Making and Using Non-Standard Textures",
+      "slides": "https://steamcdn-a.akamaihd.net/apps/valve/2011/gdc_2011_grimes_nonstandard_textures.pdf",
+      "result": "Valve 官方托管 GDC 2011 技术讲稿，GET HTTP 200 application/pdf；真实涂料迭代及成品图，暂无对应同场频道视频标识。"
+    },
+    {
+      "title": "Marvel's Spider-Man: A Deep Dive into the Look Creation of Manhattan",
+      "speaker": "Brian Mullen, Ryan Benno, Matt McAuliffe",
+      "session": "https://gdcvault.com/play/1026495/contactUs",
+      "result": "工作室作品集和官方会话标题确认；本批引用作品集记录，不宣称已找到同场 PDF。"
+    }
+  ]
+}
