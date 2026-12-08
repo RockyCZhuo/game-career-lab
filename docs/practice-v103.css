@@ -1,0 +1,3 @@
+.gcl103-guide{padding:1.1rem;border:1px solid #ca7b38;border-radius:12px;background:var(--panel,#1b1a19);color:var(--text,#f4eee7)}.gcl103-guide h2{margin-top:0}.gcl103-steps{display:grid;gap:12px;padding-left:1.7rem}.gcl103-steps li{border-left:3px solid #e28e42;padding:10px 14px;background:rgba(224,139,68,.08);border-radius:6px}.gcl103-steps h4{margin:0 0 .4rem}.gcl103-steps p{margin:.35rem 0}.gcl103-guide details{margin-top:1rem}.gcl103-guide a{overflow-wrap:anywhere}.gcl103-intro{padding:.65rem;border-left:3px solid #e28e42;background:rgba(224,139,68,.08)}
+
+.gcl103-planner [data-gcl51-transfer],.gcl103-planner [data-gcl44-transfer],.gcl103-planner [data-gcl51-open-project]{display:none!important}
