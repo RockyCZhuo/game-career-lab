@@ -1,0 +1,331 @@
+{
+  "version": "V107",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "totalReviewed": 1100,
+  "completed": 242,
+  "remaining": 184,
+  "excluded": 674,
+  "newArticles": [
+    {
+      "key": "2|3D角色|8|2",
+      "role": "3D角色",
+      "theme": "构造材质层次",
+      "game": "Uncharted 4",
+      "title": "The Cloth, the Stitch, the Wear: Material Detail at Three Scales",
+      "titleZh": "布料、缝线与磨损：《神秘海域4》的三层材质细节",
+      "englishWords": 470,
+      "sources": [
+        [
+          "Yibing Jiang — Uncharted 4 Characters' Fabric Material",
+          "https://yibingjiang.artstation.com/projects/6kEmV"
+        ],
+        [
+          "Yibing Jiang — The Process of Creating Volumetric-based Materials in Uncharted 4, SIGGRAPH 2016",
+          "https://advances.realtimerendering.com/s2016/"
+        ],
+        [
+          "Colin Thomas — Drake Clothing/Accessories, realtime model",
+          "https://colinthomas.artstation.com/projects/QroyB"
+        ],
+        [
+          "Bradford Smith — Texturing Uncharted 4: A Matter of Substance",
+          "https://bradfolio.artstation.com/projects/G8oA81?album_id=40502"
+        ]
+      ]
+    },
+    {
+      "key": "2|3D角色|8|3",
+      "role": "3D角色",
+      "theme": "多光照检查",
+      "game": "Uncharted 4",
+      "title": "An Asset Does Not Live in a Preview Sphere",
+      "titleZh": "资产并不生活在预览球里：《神秘海域4》的多光照检验",
+      "englishWords": 469,
+      "sources": [
+        [
+          "Yibing Jiang — Character Shading for Nathan Drake",
+          "https://yibingjiang.artstation.com/projects/nYDQ4"
+        ],
+        [
+          "John Sweeney — Uncharted 4 Colorscripts",
+          "https://johnsweeney.artstation.com/projects/qZyq2"
+        ],
+        [
+          "Matt Morgan — Uncharted 4: Boat Chase",
+          "https://mattmorgan.artstation.com/projects/w8qAxY"
+        ],
+        [
+          "Matt Morgan — Uncharted 4: Open Water",
+          "https://mattmorgan.artstation.com/projects/W2zBay"
+        ],
+        [
+          "Epic Games — Physically Based Materials",
+          "https://dev.epicgames.com/documentation/en-us/unreal-engine/physically-based-materials-in-unreal-engine"
+        ]
+      ]
+    },
+    {
+      "key": "2|3D场景/道具|0|0",
+      "role": "3D场景/道具",
+      "theme": "收集参考",
+      "game": "Horizon Zero Dawn",
+      "title": "The Hut Before the Image: How References Become Production Decisions",
+      "titleZh": "小屋不始于精美插图：《地平线》诺拉建筑的参考研究",
+      "englishWords": 457,
+      "sources": [
+        [
+          "karakter / Benjamin Schulte — Horizon Zero Dawn: Nora Hut",
+          "https://karakter.artstation.com/projects/ZB2zZ"
+        ],
+        [
+          "Jeroen Heemskerk — Horizon Zero Dawn: Nora",
+          "https://jeroenheemskerk.artstation.com/projects/5xkGP"
+        ],
+        [
+          "Willem van Lelyveld — Horizon Zero Dawn Building Blocks",
+          "https://wvl.artstation.com/projects/rRBnk2"
+        ],
+        [
+          "霜狼_May，《游戏造梦师：游戏场景开发与设计》（2024），第3章场景制作流程",
+          ""
+        ]
+      ]
+    },
+    {
+      "key": "2|3D场景/道具|0|1",
+      "role": "3D场景/道具",
+      "theme": "测量现实尺寸",
+      "game": "Firewatch",
+      "title": "The Fourteen-Foot Room That Had to Grow",
+      "titleZh": "一间不得不放大的十四英尺小屋：《看火人》的真实尺度",
+      "englishWords": 447,
+      "sources": [
+        [
+          "Jane Ng and Jake Rodkin — Firewatch Audio Tour, stop 6: Building Two Forks Lookout, pp. 19–20",
+          "https://www.firewatchgame.com/media/Firewatch%20Audio%20Tour%201.0.pdf#page=19"
+        ],
+        [
+          "Jane Ng — The Art of Firewatch, GDC 2015",
+          "https://gdcvault.com/play/1022296/The-Art-of"
+        ],
+        [
+          "GDC slides",
+          "https://media.gdcvault.com/gdc2015/presentations/Ng_Jane_The_Art_Of.pdf"
+        ]
+      ]
+    },
+    {
+      "key": "2|3D场景/道具|1|0",
+      "role": "3D场景/道具",
+      "theme": "拆分重复部件",
+      "game": "Marvel's Spider-Man",
+      "title": "A City Made from Reusable Grammar, Not Repeated Buildings",
+      "titleZh": "城市的可复用语法：《漫威蜘蛛侠》的模块拆分",
+      "englishWords": 463,
+      "sources": [
+        [
+          "David Santiago — Procedurally Crafting Manhattan for Marvel's Spider-Man, GDC 2019, slide deck",
+          "https://media.gdcvault.com/gdc2019/presentations/santiago_david_procedurally_crafting_manhattan.pdf"
+        ],
+        [
+          "David Santiago — Procedural System Assisted Authoring of Open-World Content, SIGGRAPH 2019, p.1",
+          "https://history.siggraph.org/wp-content/uploads/2022/09/2019-Talks-Santiago_Procedural-System-Assisted-Authoring.pdf#page=1"
+        ],
+        [
+          "Peyton Varney — Spider-Man: Greenwich Village",
+          "https://peytonvarney.artstation.com/projects/6KYAN"
+        ],
+        [
+          "霜狼_May，《游戏造梦师：游戏场景开发与设计》（2024），第3章模块化资产需求清单",
+          ""
+        ]
+      ]
+    },
+    {
+      "key": "2|3D场景/道具|1|2",
+      "role": "3D场景/道具",
+      "theme": "考虑转角连接",
+      "game": "Marvel's Spider-Man",
+      "title": "The Corner Is a Test of the Whole Kit",
+      "titleZh": "转角是整套资产的检验：《漫威蜘蛛侠》的连接关系",
+      "englishWords": 472,
+      "sources": [
+        [
+          "Oscar Gonzalez — Spider-Man PS4: Midtown Landmarks",
+          "https://oscar3dart.artstation.com/projects/GXnOZV"
+        ],
+        [
+          "David Santiago — GDC 2019, Procedurally Crafting Manhattan, 'Disturbing the Neighbors' and pipeline diagrams",
+          "https://media.gdcvault.com/gdc2019/presentations/santiago_david_procedurally_crafting_manhattan.pdf"
+        ],
+        [
+          "Peyton Varney — Spider-Man: Greenwich Village",
+          "https://peytonvarney.artstation.com/projects/6KYAN"
+        ],
+        [
+          "Epic Games — FBX Static Mesh Pipeline",
+          "https://dev.epicgames.com/documentation/en-us/unreal-engine/fbx-static-mesh-pipeline-in-unreal-engine"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "0|shared": {
+      "completed": 4,
+      "pending": 0
+    },
+    "1|策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "2|系统策划": {
+      "completed": 22,
+      "pending": 0
+    },
+    "2|数值策划": {
+      "completed": 24,
+      "pending": 0
+    },
+    "2|战斗与玩法策划": {
+      "completed": 45,
+      "pending": 0
+    },
+    "2|关卡策划": {
+      "completed": 23,
+      "pending": 0
+    },
+    "2|任务策划": {
+      "completed": 17,
+      "pending": 0
+    },
+    "2|剧情/文案策划": {
+      "completed": 19,
+      "pending": 0
+    },
+    "2|技术策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "1|美术": {
+      "completed": 3,
+      "pending": 0
+    },
+    "2|角色原画": {
+      "completed": 28,
+      "pending": 0
+    },
+    "2|场景原画": {
+      "completed": 30,
+      "pending": 0
+    },
+    "2|3D角色": {
+      "completed": 16,
+      "pending": 0
+    },
+    "2|3D场景/道具": {
+      "completed": 4,
+      "pending": 7
+    },
+    "2|游戏UI/UX": {
+      "completed": 1,
+      "pending": 22
+    },
+    "1|音频": {
+      "completed": 1,
+      "pending": 1
+    },
+    "1|运营数据": {
+      "completed": 1,
+      "pending": 1
+    },
+    "2|地编": {
+      "completed": 0,
+      "pending": 23
+    },
+    "2|灯光": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|绑定": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|动画": {
+      "completed": 0,
+      "pending": 21
+    },
+    "2|特效": {
+      "completed": 0,
+      "pending": 18
+    },
+    "2|技术美术": {
+      "completed": 0,
+      "pending": 8
+    },
+    "2|客户端开发": {
+      "completed": 0,
+      "pending": 6
+    },
+    "2|服务端开发": {
+      "completed": 0,
+      "pending": 1
+    },
+    "2|游戏音频": {
+      "completed": 0,
+      "pending": 14
+    },
+    "1|CG": {
+      "completed": 0,
+      "pending": 5
+    },
+    "2|CG/过场动画": {
+      "completed": 0,
+      "pending": 24
+    },
+    "2|游戏数据分析": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|运营/发行": {
+      "completed": 0,
+      "pending": 8
+    }
+  },
+  "figures": {
+    "groups": 111,
+    "cards": 352,
+    "newGroups": 7,
+    "newCards": 23
+  },
+  "quality": {
+    "minEnglishWords": 447,
+    "maxEnglishWords": 472,
+    "fullBilingual": true,
+    "sourceReview": "Naughty Dog、Guerrilla、karakter、Campo Santo 和 Insomniac 研发者资料；官方GDC/SIGGRAPH PDF及Firewatch官方解说核验200/application/pdf。"
+  },
+  "slideReview": [
+    {
+      "videoId": "4aw9uyj9MAE",
+      "session": "https://gdcvault.com/play/1026415/Procedurally-Crafting-Manhattan-for-Marvel",
+      "file": "https://media.gdcvault.com/gdc2019/presentations/santiago_david_procedurally_crafting_manhattan.pdf",
+      "status": "已有映射复查 HTTP 200 application/pdf"
+    },
+    {
+      "videoId": "SdxQ3HlhTE8",
+      "session": "https://gdcvault.com/play/1022296/The-Art-of",
+      "file": "https://media.gdcvault.com/gdc2015/presentations/Ng_Jane_The_Art_Of.pdf",
+      "status": "已有映射复查 HTTP 200 application/pdf"
+    },
+    {
+      "videoId": "UNxOxiR5T_M",
+      "session": "https://www.gdcvault.com/play/1023488/Texturing-Uncharted-4-a-matter",
+      "status": "官方会话及讲者作品集确认；未找到该会话可核验讲稿"
+    },
+    {
+      "videoId": "RoHrwAacTwo",
+      "session": "https://gdcvault.com/play/1017799/The-Art-of",
+      "status": "官方会话及作者研发回顾确认；未找到该会话可核验讲稿"
+    }
+  ]
+}

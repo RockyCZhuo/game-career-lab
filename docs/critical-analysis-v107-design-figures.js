@@ -1,0 +1,3 @@
+Object.assign(gcl82ArtFigures,{
+"2|关卡策划|0|2":[{title:"沙漠坡面和滑行段编辑器",source:"Matt Nava / thatgamecompany，Journey 10th Anniversary Retrospective，surfing level",url:"https://mattnava.com/Journey-10th-Anniversary-Behind-the-Scenes-Retrospective",note:"观察原始编辑器坡面、位置和成品，分析移动加速与视野变化的节奏。"}, {title:"仪式塔从冷色变暖色",source:"Matt Nava，同一研发回顾，ceremonial tower 概念与最终游戏对照",url:"https://mattnava.com/Journey-10th-Anniversary-Behind-the-Scenes-Retrospective",note:"作者说明在寒冷雪山前安排暖色，分析两个连续关卡节点的对比。"}, {title:"终段原型和发布版本",source:"Matt Nava，同一研发回顾，final level mockups vs final",url:"https://mattnava.com/Journey-10th-Anniversary-Behind-the-Scenes-Retrospective",note:"区分早期原型和改为可玩的最终版本，说明情绪节点还依靠玩家控制而非单独颜色。"}]
+});
