@@ -1,0 +1,363 @@
+{
+  "version": "V85",
+  "checked": "2026-12-08",
+  "officialPolicy": "https://gdcvault.com/help.php",
+  "policy": "GDC speaker submission is optional. No public matched slides does not prove no slides exist.",
+  "officialSlideCatalogues": {
+    "source": "https://gdcvault.com/free/?media=s",
+    "events": 58,
+    "slideSessions": 5284,
+    "videoSnapshot": 2028,
+    "uniqueTitleAndConfirmedVariantMatches": 626,
+    "verifiedPDF": 618,
+    "verifiedPPTOrPPTX": 4,
+    "officialSlidesPageOnly": 4,
+    "ambiguous": 24,
+    "notMatched": 1374,
+    "additionalCuratedVideos": 3,
+    "additionalCuratedPDF": 2,
+    "criteria": "Same normalized title unique in public slides-only listing, or actual session title confirmed with track prefix removed; seven separately checked excerpts are linked as full-talk slides. Direct files are checked for HTTP 200 and a PDF/PPT/PPTX content type. No false attachment for unmatched or ambiguous items."
+  },
+  "existingGDCRefs": {
+    "pdfChecks": [
+      {
+        "http": "HTTP/1.1 200 OK",
+        "original": "https://media.gdcvault.com/gdc2019/presentations/Into%20the%20Breach%20Postmortem%20Final.pdf",
+        "contentType": "Content-Type: application/pdf",
+        "tested": "https://media.gdcvault.com/gdc2019/presentations/Into%20the%20Breach%20Postmortem%20Final.pdf"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "original": "https://media.gdcvault.com/gdc2012/slides/Design%20Track/Lemarchand_Richard_Design_Attention_Not_Immersion.pdf",
+        "contentType": "Content-Type: application/pdf",
+        "tested": "https://media.gdcvault.com/gdc2012/slides/Design%20Track/Lemarchand_Richard_Design_Attention_Not_Immersion.pdf"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "original": "https://media.gdcvault.com/gdc2017/Presentations/Armstrong_Do_you_copy.pdf",
+        "contentType": "Content-Type: application/pdf",
+        "tested": "https://media.gdcvault.com/gdc2017/Presentations/Armstrong_Do_you_copy.pdf"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "original": "https://media.gdcvault.com/GDC%2B2021/beachum_gdc_2021%281%29.pdf",
+        "contentType": "Content-Type: application/pdf",
+        "tested": "https://media.gdcvault.com/GDC+2021/beachum_gdc_2021%281%29.pdf"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "original": "https://media.gdcvault.com/gdc2019/presentations/Cleveland_Charlie_Design_Of_Subnautica.pdf",
+        "contentType": "Content-Type: application/pdf",
+        "tested": "https://media.gdcvault.com/gdc2019/presentations/Cleveland_Charlie_Design_Of_Subnautica.pdf"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "original": "https://media.gdcvault.com/gdc2018/presentations/Roberts_Jason_Gorogoa_design_of.pdf",
+        "contentType": "Content-Type: application/pdf",
+        "tested": "https://media.gdcvault.com/gdc2018/presentations/Roberts_Jason_Gorogoa_design_of.pdf"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "original": "https://media.gdcvault.com/gdc2019/presentations/Sheahan_Doug_ConcreteJungleGym.pdf",
+        "contentType": "Content-Type: application/pdf",
+        "tested": "https://media.gdcvault.com/gdc2019/presentations/Sheahan_Doug_ConcreteJungleGym.pdf"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "original": "https://media.gdcvault.com/gdc2018/GameNarrativeReview/Laks_GNR-James-Laks-Firewatch.pdf",
+        "contentType": "Content-Type: application/pdf",
+        "tested": "https://media.gdcvault.com/gdc2018/GameNarrativeReview/Laks_GNR-James-Laks-Firewatch.pdf"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "original": "https://media.gdcvault.com/gdcchina15/slides/Ng_Jane_Art%20of%20Firewatch_EN.pdf",
+        "contentType": "Content-Type: application/pdf",
+        "tested": "https://media.gdcvault.com/gdcchina15/slides/Ng_Jane_Art%20of%20Firewatch_EN.pdf"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "original": "https://media.gdcvault.com/GDC+2022/Speaker+Slides/RecalibratingOurLimits_Mullen_Brian.pdf",
+        "contentType": "Content-Type: application/pdf",
+        "tested": "https://media.gdcvault.com/GDC+2022/Speaker+Slides/RecalibratingOurLimits_Mullen_Brian.pdf"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "original": "https://media.gdcvault.com/gdc2019/presentations/Sheth_Mihir_EvolvingCombat.pdf",
+        "contentType": "Content-Type: application/pdf",
+        "tested": "https://media.gdcvault.com/gdc2019/presentations/Sheth_Mihir_EvolvingCombat.pdf"
+      }
+    ],
+    "canonicalSessionChecks": [
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1022476",
+        "original": "https://www.gdcvault.com/play/1022476/The-Art-of-Monument"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1026903",
+        "original": "https://gdcvault.com/play/1026903/Art-of-Sky-"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1027539",
+        "original": "https://www.gdcvault.com/play/1027539/-Genshin-Impact-Crafting-anprettysureit"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1024272",
+        "original": "https://www.gdcvault.com/play/1024272/contactUs"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1029024",
+        "original": "https://gdcvault.com/play/1029024/Designing-MARVEL-SNAP"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1024307",
+        "original": "https://www.gdcvault.com/play/1024307/The-Gamer-s-Brain-How"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1025788",
+        "original": "https://www.gdcvault.com/play/1025788/contactUs"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1026975",
+        "original": "https://www.gdcvault.com/play/1026975/Breathing-Life-into-Greek-Myth"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1026023",
+        "original": "https://gdcvault.com/play/1026023/Taking-an-Axe-to-God"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1029343",
+        "original": "https://gdcvault.com/play/1029343/"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1024120",
+        "original": "https://www.gdcvault.com/play/1024120/GPU-Based-Run-Time-Procedural"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1020475",
+        "original": "https://gdcvault.com/play/1020475/Monetization-Lessons-from-Asian-Free"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1024267",
+        "original": "https://gdcvault.com/play/1024267/The-Animation-Pipeline-of-Overwatch"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1022355",
+        "original": "https://gdcvault.com/play/1022355/User-Research-on"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1025021",
+        "original": "https://www.gdcvault.com/play/1025021/8-Frames-in-16ms-Rollback"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1015553",
+        "original": "https://gdcvault.com/play/1015553/Build-That-Wall-Creating-the"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1017799",
+        "original": "https://www.gdcvault.com/play/1017799/The-Art-of"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1024415",
+        "original": "https://www.gdcvault.com/play/1024415/Do-You-Copy-Dialog-System"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1027368",
+        "original": "https://www.gdcvault.com/play/1027368/Independent-Games-Summit-Sparking-Curiosity"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1027351",
+        "original": "https://www.gdcvault.com/play/1027351"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1025745",
+        "original": "https://www.gdcvault.com/play/1025745/The-Design-of-Subnauticann"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1025731",
+        "original": "https://www.gdcvault.com/play/1025731"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1026422",
+        "original": "https://gdcvault.com/play/1026422/Concrete-Jungle-Gym-Building-Traversal"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1017700",
+        "original": "https://gdcvault.com/play/1017700/Designing"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1021665",
+        "original": "https://gdcvault.com/play/1021665/contactUs"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1028897",
+        "original": "https://gdcvault.com/play/1028897/10-Key-Quest-Design-Lessons"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1025986",
+        "original": "https://www.gdcvault.com/play/1025986"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1019016",
+        "original": "https://www.gdcvault.com/play/1019016/The-Art-of"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1025049",
+        "original": "https://gdcvault.com/play/1025049/Art-Direction-Bootcamp-A-No"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1025360",
+        "original": "https://gdcvault.com/play/1025360/Level-Design-Workshop-Invisible-Intuition"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1018083",
+        "original": "https://gdcvault.com/play/1018083/Creating-Amazing"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1025545",
+        "original": "https://gdcvault.com/play/1025545/Technical-Artist-Bootcamp-Learning-an"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1015951",
+        "original": "https://gdcvault.com/play/1015951/Rigging-a-Resident-Evil-Inside"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1021008",
+        "original": "https://gdcvault.com/play/1021008/Economic-Balancing-and-Improved-Monetization"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1023386",
+        "original": "https://gdcvault.com/play/1023386/Finding-the-Right-Branching-Narrative"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1034522",
+        "original": "https://gdcvault.com/play/1034522/Game-Narrative-Summit-Branching-on"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1021677",
+        "original": "https://gdcvault.com/play/1021677/Every-Game-Is-A-Hit"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1019673",
+        "original": "https://gdcvault.com/play/1019673/Data-Gone-Wrong-Bad-Tests"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1027010",
+        "original": "https://gdcvault.com/play/1027010/Better-Live-Game-Releases-with"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1034565",
+        "original": "https://gdcvault.com/play/1034565/Game-Career-Seminar-Steam-Best"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/126",
+        "original": "https://gdcvault.com/play/126/Music-and-Sound-as-Game"
+      },
+      {
+        "http": "HTTP/1.1 200 OK",
+        "canonical": "https://gdcvault.com/play/1029205",
+        "original": "https://gdcvault.com/play/1029205/Launching-MARVEL-SNAP-on-Mobile"
+      }
+    ]
+  },
+  "otherCriticalAnalysisRefs": {
+    "uniqueBaseUrlsChecked": 396,
+    "headResponseCounts": {
+      "200": 189,
+      "401": 2,
+      "403": 112,
+      "404": 5,
+      "406": 1,
+      "000": 87
+    },
+    "verified200": 189,
+    "head404Get200": 2,
+    "confirmed404Replaced": 3,
+    "notConfirmed": 202,
+    "note": "HEAD 401/403/406 and network errors are not proof of a dead link; kept for follow-up. The two guildwars2 articles returned 200 via GET. Confirmed 404 links received verified replacements.",
+    "next": "Recheck unresolved links in batches with the actual source page; do not remove valid links or claim that all 2028 videos have a PDF."
+  },
+  "corrections": [
+    [
+      "https://media.gdcvault.com/GDC%2B2021/beachum_gdc_2021%281%29.pdf",
+      "https://media.gdcvault.com/GDC+2021/beachum_gdc_2021%281%29.pdf"
+    ],
+    [
+      "https://www.gdcvault.com/play/1027539/-Genshin-Impact-Crafting-anprettysureit",
+      "https://gdcvault.com/play/1027539"
+    ],
+    [
+      "https://www.gdcvault.com/play/1024272/contactUs",
+      "https://gdcvault.com/play/1024272"
+    ],
+    [
+      "https://www.gdcvault.com/play/1025788/contactUs",
+      "https://gdcvault.com/play/1025788"
+    ],
+    [
+      "https://www.gdcvault.com/play/1025745/The-Design-of-Subnauticann",
+      "https://gdcvault.com/play/1025745"
+    ],
+    [
+      "https://gdcvault.com/play/1021665/contactUs",
+      "https://gdcvault.com/play/1021665"
+    ],
+    [
+      "https://slayspiredb.com/sts1/monsters/jawworm",
+      "https://slaythespire.wiki.gg/wiki/Jaw_Worm"
+    ],
+    [
+      "https://www.ustwogames.co.uk/monument-valley",
+      "https://ustwogames.co.uk/our-games/monument-valley/"
+    ],
+    [
+      "https://blog.playstation.com/2015/06/16/firewatch-makes-its-console-debut-on-ps4/",
+      "https://blog.playstation.com/2015/06/15/firewatch-launching-on-ps4-this-year/"
+    ]
+  ],
+  "mapFiles": [
+    "gdc-slides-v85-data.js",
+    "gdc-slides-v85-data-2.js",
+    "gdc-slides-v85-data-3.js"
+  ]
+}

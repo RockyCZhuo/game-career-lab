@@ -1,0 +1,214 @@
+{
+  "version": "V85",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "completed": 171,
+  "remaining": 255,
+  "excluded": 674,
+  "focus": "角色原画：体块重心与远景识别；GDC 视频讲稿配对及历史链接维护",
+  "newArticles": [
+    {
+      "key": "2|角色原画|1|1",
+      "role": "角色原画",
+      "theme": "调整体块与重心",
+      "game": "Overwatch",
+      "title": "A Small Figure with a Large Visual Weight",
+      "titleZh": "小个头与大体量：托比昂为何站得住",
+      "englishWords": 479,
+      "sources": [
+        [
+          "逸之 — 灵感创作原点：3A游戏角色概念设计技巧，第三、十章",
+          "https://www.phei.com.cn/module/goods/wssd_content.jsp?bookid=65196"
+        ],
+        [
+          "Bill Petras & Arnold Tsang — The Art of Overwatch: Evolving a Legacy, GDC 2017",
+          "https://www.gdcvault.com/play/1024268/The-Art-of-Overwatch-Evolving"
+        ],
+        [
+          "Joseph Knoop — How Torbjörn became the art inspiration for all of Overwatch",
+          "https://www.pcgamer.com/how-torbjrn-became-the-art-inspiration-for-all-of-overwatch/"
+        ],
+        [
+          "Blizzard — What it's like to work on Overwatch as a concept artist",
+          "https://overwatch.blizzard.com/en-us/news/23537427/what-it-s-like-to-work-on-overwatch-as-a-concept-artist/"
+        ]
+      ]
+    },
+    {
+      "key": "2|角色原画|1|2",
+      "role": "角色原画",
+      "theme": "测试远景识别",
+      "game": "League of Legends",
+      "title": "Recognizing a Cat at the Scale of a Few Pixels",
+      "titleZh": "当猫缩到几个像素时，还是那只猫吗？",
+      "englishWords": 477,
+      "sources": [
+        [
+          "逸之 — 灵感创作原点：3A游戏角色概念设计技巧，第三章",
+          "https://www.phei.com.cn/module/goods/wssd_content.jsp?bookid=65196"
+        ],
+        [
+          "Riot Games — Clarity in League, March 2021",
+          "https://www.leagueoflegends.com/en-us/news/dev/clarity-in-league/"
+        ],
+        [
+          "Riot Games — Yuumi champion page",
+          "https://www.leagueoflegends.com/en-us/champions/yuumi/"
+        ],
+        [
+          "League of Legends Wiki — Yuumi Cosmetics, model and artwork gallery",
+          "https://wiki.leagueoflegends.com/en-us/Yuumi/Cosmetics"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "0|shared": {
+      "completed": 4,
+      "pending": 0
+    },
+    "1|策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "2|系统策划": {
+      "completed": 22,
+      "pending": 0
+    },
+    "2|数值策划": {
+      "completed": 24,
+      "pending": 0
+    },
+    "2|战斗与玩法策划": {
+      "completed": 45,
+      "pending": 0
+    },
+    "2|关卡策划": {
+      "completed": 23,
+      "pending": 0
+    },
+    "2|任务策划": {
+      "completed": 17,
+      "pending": 0
+    },
+    "2|剧情/文案策划": {
+      "completed": 19,
+      "pending": 0
+    },
+    "2|技术策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "1|美术": {
+      "completed": 3,
+      "pending": 0
+    },
+    "2|角色原画": {
+      "completed": 6,
+      "pending": 22
+    },
+    "2|场景原画": {
+      "completed": 1,
+      "pending": 29
+    },
+    "2|游戏UI/UX": {
+      "completed": 1,
+      "pending": 22
+    },
+    "1|音频": {
+      "completed": 1,
+      "pending": 1
+    },
+    "1|运营数据": {
+      "completed": 1,
+      "pending": 1
+    },
+    "2|3D角色": {
+      "completed": 0,
+      "pending": 16
+    },
+    "2|3D场景/道具": {
+      "completed": 0,
+      "pending": 11
+    },
+    "2|地编": {
+      "completed": 0,
+      "pending": 23
+    },
+    "2|灯光": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|绑定": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|动画": {
+      "completed": 0,
+      "pending": 21
+    },
+    "2|特效": {
+      "completed": 0,
+      "pending": 18
+    },
+    "2|技术美术": {
+      "completed": 0,
+      "pending": 8
+    },
+    "2|客户端开发": {
+      "completed": 0,
+      "pending": 6
+    },
+    "2|服务端开发": {
+      "completed": 0,
+      "pending": 1
+    },
+    "2|游戏音频": {
+      "completed": 0,
+      "pending": 14
+    },
+    "1|CG": {
+      "completed": 0,
+      "pending": 5
+    },
+    "2|CG/过场动画": {
+      "completed": 0,
+      "pending": 24
+    },
+    "2|游戏数据分析": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|运营/发行": {
+      "completed": 0,
+      "pending": 8
+    }
+  },
+  "visualEvidence": {
+    "newGroups": 6,
+    "totalGroups": 34
+  },
+  "quality": {
+    "minEnglishWords": 477,
+    "maxEnglishWords": 479,
+    "fullBilingual": true,
+    "sourceReview": "核读逸之第3章37–41、48–51页、第10章187页；暴雪 GDC 及 Riot 官方开发材料独立核验"
+  },
+  "gdc": {
+    "all": 2028,
+    "events": 58,
+    "slideSessions": 5284,
+    "indexMatches": 626,
+    "pdf": 618,
+    "presentation": 4,
+    "officialPageOnly": 4,
+    "ambiguous": 24,
+    "unmatched": 1374,
+    "notPublished": 4,
+    "variantMatches": 85,
+    "tried": 687,
+    "variantReviewPending": 0,
+    "extraCuratedTotal": 3,
+    "extraCuratedPDF": 2
+  }
+}

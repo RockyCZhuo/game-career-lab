@@ -1,0 +1,4 @@
+.gcl85-file-link{display:inline-flex!important;align-items:center;gap:.3rem;max-width:100%;width:fit-content;margin:.22rem .35rem .22rem .4rem;padding:.22rem .48rem;border:1px solid #cc8b4b;border-radius:6px;background:#33251d;color:#ffe0b6!important;font-size:.78rem;font-weight:650;line-height:1.4;white-space:normal;text-decoration:none!important;vertical-align:middle;overflow-wrap:anywhere}
+.gcl85-file-link:hover,.gcl85-file-link:focus-visible{background:#915420;color:white!important;outline:2px solid #ffc17d;outline-offset:2px}
+.resource-actions .gcl85-file-link{margin:0;align-self:center}
+@media(max-width:560px){.gcl85-file-link{margin:.2rem .24rem .2rem 0}}

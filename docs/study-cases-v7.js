@@ -5,7 +5,7 @@ const v7CaseTalks=[
 ['https://www.gdcvault.com/play/1026975/Breathing-Life-into-Greek-Myth','Breathing Life into Greek Myth: The Dialogue of Hades','多样化对白内容与互动语音','游戏音频|剧情/文案策划|任务策划','为三个叙事状态编写对白与触发规则。'],
 ['https://www.gdcvault.com/play/1024120/GPU-Based-Run-Time-Procedural','GPU-Based Run-Time Procedural Placement in Horizon: Zero Dawn','GPU生成环境与艺术家规则工具','技术美术|引擎/工具开发|地编|3D场景/道具','画出一套可配置散布规则并测量同场景差异。'],
 ['https://gdcvault.com/play/1029024/Designing-MARVEL-SNAP','Designing MARVEL SNAP','移动卡牌设计及规则选择','系统策划|数值策划|玩法策划|游戏UI/UX','比较规则边界与每回合信息量。'],
-['https://www.gdcvault.com/play/1024272/contactUs','Quest for the Healthy Metagame: Balancing Cards in Clash Royale','卡牌平衡与对战生态','数值策划|系统策划|游戏数据分析|运营/发行','定义平衡观测指标、样本分层和调整规则。'],
+['https://gdcvault.com/play/1024272','Quest for the Healthy Metagame: Balancing Cards in Clash Royale','卡牌平衡与对战生态','数值策划|系统策划|游戏数据分析|运营/发行','定义平衡观测指标、样本分层和调整规则。'],
 ['https://gdcvault.com/play/1029343/','The Final Battle of God of War Ragnarok: Techniques for Delivering High-Stakes Sequences','终局遭遇、跨专业生产及风险控制','关卡策划|战斗策划|项目管理|QA测试','拆分一个复杂遭遇并建立风险、测试和艺术交接清单。'],
 ['https://gdcvault.com/play/1020475/Monetization-Lessons-from-Asian-Free','In-Game and Cinematic Lighting of The Last of Us','实时灯光与过场叙事氛围','灯光|场景原画|地编|CG/过场动画','在同一虚构场景中以两种照明方式引导注意力。'],
 ['https://gdcvault.com/play/1026903/Art-of-Sky-','Art of Sky: Children of the Light','风格化艺术与环境气氛','场景原画|角色原画|灯光|地编|特效','分析三组色光、剪影与空间层次，制作原创参考方案。'],

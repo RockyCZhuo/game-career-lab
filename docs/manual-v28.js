@@ -267,6 +267,7 @@ const manualTopics28=[
 function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['interview/mock','模拟题库与就业实战']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="manual-home-actions"><a class="btn" href="#manual/start">第一次使用：查看手册 ↗</a><a class="btn btn-secondary" href="#courses">进入课程中心</a></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
 function manualVersions28(){
  let extra=[
+  ["V85","2026-12-08","GDC 视频匹配并配套公开讲稿/原始文件，修复历史链接，新增角色原画分析与图像研读。",[["归档","reports/critical-analysis-v85-2026-12-08.json"],["GDC 链接核验","reports/gdc-slide-link-audit-v85-2026-12-08.json"]]],
   ["V84","2026-12-08","修复 GDC《Recalibrating Our Limits》灯光演讲 PDF 地址，正文来源及6组原始图像链接均使用经验证的加号路径。",[["归档","reports/critical-analysis-v84-2026-12-08.json"]]],
   ["V83","2026-12-08","角色原画专项新增3篇分析及11组图像研读：角色身份、视觉关键词、参考可用性。",[["归档","reports/critical-analysis-v83-2026-12-08.json"]]],
   ["V82","2026-12-08","美术基础分析补充图像研读：历史服饰、概念图、实机图与 GDC 灯光调整对照图，馆藏开放图像直接显示，其他原图保留署名与入口。",[["归档","reports/critical-analysis-v82-2026-12-08.json"]]],
