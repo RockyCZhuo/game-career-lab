@@ -1,0 +1,231 @@
+{
+  "version": "V72",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "completed": 130,
+  "remaining": 296,
+  "excluded": 674,
+  "focus": "任务策划：任务定位、目标奖励、叙事节点、推进边界",
+  "newArticles": [
+    {
+      "key": "2|任务策划|0|0",
+      "role": "任务策划",
+      "theme": "确定任务定位",
+      "game": "The Witcher 3: Wild Hunt",
+      "title": "Why a Frying Pan Deserves a Quest",
+      "titleZh": "为什么一口平底锅值得成为任务",
+      "englishWords": 469,
+      "sources": [
+        [
+          "GameBanshee — A Frying Pan, Spick and Span",
+          "https://www.gamebanshee.com/thewitcher3/walkthrough/afryingpanspickandspan.php"
+        ],
+        [
+          "GamesRadar — The Witcher 3 side quests, White Orchard",
+          "https://www.gamesradar.com/witcher-3-side-quests/"
+        ],
+        [
+          "CD Projekt RED — The Witcher 3 official page",
+          "https://www.thewitcher.com/us/en/witcher3"
+        ]
+      ]
+    },
+    {
+      "key": "2|任务策划|0|1",
+      "role": "任务策划",
+      "theme": "设计目标与奖励",
+      "game": "Hades",
+      "title": "A Gift That Is Also a Record of a Relationship",
+      "titleZh": "一份礼物，也是关系的记录",
+      "englishWords": 459,
+      "sources": [
+        [
+          "Supergiant Games — Hades official page",
+          "https://www.supergiantgames.com/games/hades/"
+        ],
+        [
+          "Hades Wiki — Keepsakes",
+          "https://hades.fandom.com/wiki/Keepsakes"
+        ],
+        [
+          "Hades Wiki — House of Hades",
+          "https://hades.exputer.com/locations/house-of-hades"
+        ]
+      ]
+    },
+    {
+      "key": "2|任务策划|0|2",
+      "role": "任务策划",
+      "theme": "拆解叙事节点",
+      "game": "Firewatch",
+      "title": "An Opening Made of Small Decisions",
+      "titleZh": "由小小决定拼成的开场",
+      "englishWords": 461,
+      "sources": [
+        [
+          "Campo Santo — Firewatch Audio Tour transcript, Designing the Firewatch Prologue",
+          "https://www.firewatchgame.com/media/Firewatch%20Audio%20Tour%201.0.pdf"
+        ],
+        [
+          "Wireframe — Firewatch's Henry: tutorialising narrative",
+          "https://magazines-static.raspberrypi.org/issues/full_pdfs/000/000/365/original/Wireframe38.pdf"
+        ],
+        [
+          "Campo Santo — Firewatch official site",
+          "https://www.firewatchgame.com/"
+        ]
+      ]
+    },
+    {
+      "key": "2|任务策划|0|3",
+      "role": "任务策划",
+      "theme": "设置推进边界",
+      "game": "Animal Crossing: New Horizons",
+      "title": "A Museum That Is Not Open Yet",
+      "titleZh": "一座尚未开放的博物馆",
+      "englishWords": 453,
+      "sources": [
+        [
+          "Nintendo — Beginner Basics: Growing your island",
+          "https://www.nintendo.com/jp/ichikara/acbaa/02_en.html"
+        ],
+        [
+          "Nintendo — Explore your island",
+          "https://animalcrossing.nintendo.com/new-horizons/explore/"
+        ],
+        [
+          "Nintendo Life — How to unlock the museum",
+          "https://www.nintendolife.com/guides/animal-crossing-new-horizons-blathers-how-to-unlock-the-museum"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "0|shared": {
+      "completed": 4,
+      "pending": 0
+    },
+    "1|策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "2|系统策划": {
+      "completed": 22,
+      "pending": 0
+    },
+    "2|数值策划": {
+      "completed": 24,
+      "pending": 0
+    },
+    "2|战斗与玩法策划": {
+      "completed": 45,
+      "pending": 0
+    },
+    "2|关卡策划": {
+      "completed": 23,
+      "pending": 0
+    },
+    "2|任务策划": {
+      "completed": 5,
+      "pending": 12
+    },
+    "2|角色原画": {
+      "completed": 1,
+      "pending": 27
+    },
+    "2|场景原画": {
+      "completed": 1,
+      "pending": 29
+    },
+    "2|游戏UI/UX": {
+      "completed": 1,
+      "pending": 22
+    },
+    "1|音频": {
+      "completed": 1,
+      "pending": 1
+    },
+    "1|运营数据": {
+      "completed": 1,
+      "pending": 1
+    },
+    "2|剧情/文案策划": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|技术策划": {
+      "completed": 0,
+      "pending": 2
+    },
+    "1|美术": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|3D角色": {
+      "completed": 0,
+      "pending": 16
+    },
+    "2|3D场景/道具": {
+      "completed": 0,
+      "pending": 11
+    },
+    "2|地编": {
+      "completed": 0,
+      "pending": 23
+    },
+    "2|灯光": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|绑定": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|动画": {
+      "completed": 0,
+      "pending": 21
+    },
+    "2|特效": {
+      "completed": 0,
+      "pending": 18
+    },
+    "2|技术美术": {
+      "completed": 0,
+      "pending": 8
+    },
+    "2|客户端开发": {
+      "completed": 0,
+      "pending": 6
+    },
+    "2|服务端开发": {
+      "completed": 0,
+      "pending": 1
+    },
+    "2|游戏音频": {
+      "completed": 0,
+      "pending": 14
+    },
+    "1|CG": {
+      "completed": 0,
+      "pending": 5
+    },
+    "2|CG/过场动画": {
+      "completed": 0,
+      "pending": 24
+    },
+    "2|游戏数据分析": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|运营/发行": {
+      "completed": 0,
+      "pending": 8
+    }
+  },
+  "quality": {
+    "minEnglishWords": 453,
+    "maxEnglishWords": 469,
+    "fullBilingual": true,
+    "sourceReview": "开发者资料、官方说明、任务资料与评论；区分原作事实和推论。"
+  }
+}
