@@ -1,0 +1,20 @@
+Object.assign(gcl82ArtFigures,{
+"2|特效|1|2":[{title:"轮胎烟雾随季节与温度变化",source:"Playground Games · Forza 2021年10月更新",url:"https://forza.net/news/forza-horizon-5-road-to-mexico-october-update/",note:"查阅新VFX系统与烟雾的官方配套说明及展示。对照寒冷环境的弱表现与温暖条件，未公开真实曲线。"},
+{title:"Forza Horizon 5 粒子参数制作演示",source:"Valentyn Minytskyi · GDC 2022",url:"https://www.youtube.com/watch?v=8Pk-yAp7J_8",note:"观察节点编辑与参数化资产的原始讲座，了解为何共享系统能产生多种表现；尚未确认同场独立PDF。"},
+{title:"正式项目特效分解作品集",source:"Valentyn Minytskyi · Playground Games VFX团队",url:"https://www.youtube.com/watch?v=1wX_Qn21jLI",note:"原作者公开的制作作品集和分解影片；比较同一场景不同粒子层，不把演示画面称为温度数值表。"}],
+"2|特效|1|3":[{title:"Fiddlesticks 的形状与色彩新方向",source:"Jason Chisolm · Riot Games 2020 VGU复盘",url:"https://www.leagueoflegends.com/en-us/news/dev/dev-the-latest-on-fiddlesticks-vgu/",note:"定位 Visualizing an Ancient Evil 首段图像及视频，分析红黑与有机/尖锐形状的变化。"},
+{title:"Crowstorm 制作中的状态与持续层级",source:"Jason Chisolm · Riot Games 2020 VGU复盘",url:"https://www.leagueoflegends.com/en-us/news/dev/dev-the-latest-on-fiddlesticks-vgu/",note:"定位同文 Crowstorm 技能展示，观察初次出现、继续存在的画面密度；是公开开发版本而非当前正式版。"},
+{title:"正式英雄示例",source:"Riot Games · Fiddlesticks官方页面",url:"https://www.leagueoflegends.com/en-us/champions/fiddlesticks/",note:"查阅 Crowstorm 技能展示与角色剪影，在现行画面中继续比较视觉层级；不把它称为2020测试稿。"}],
+"2|特效|2|0":[{title:"沙粒的动态表现与取样",source:"John Edwards · GDC 2013",url:"https://www.youtube.com/watch?v=wt2yYnBRD3U",note:"观察原始演讲中沙粒闪光、远近尺度和分层演示；属于地表着色，不声称是粒子贴图。"},
+{title:"Dynamic Sand Simulation and Rendering 原始材料",source:"John Edwards · SIGGRAPH 2012 独立会话",url:"https://advances.realtimerendering.com/s2012/thatgamecompany/SandRenderingInJourney_thatgamecompany.pptx",note:"同一开发者早一年的公开技术幻灯片，原始PPTX，非GDC 2013同场讲稿。"},
+{title:"沙地各分层图像对照",source:"Nynne Kajs · DTU 2022论文，PDF第35页图3.4",url:"https://people.compute.dtu.dk/jerf/teaching/NynneKajs_MScThesis_GranularMaterials.pdf#page=35",note:"二手技术回顾的高度图、反射、闪光等逐层画面，观察单层细节对合成的贡献。"}],
+"2|特效|2|2":[{title:"Phrike 网格到体素的制作演示",source:"Risto Jankkila / Sharman Jagadeesan · Housemarque 2021",url:"https://housemarque.com/news/2021/9/15/returnal-vfx-breakdown",note:"定位 VOXELISER AND VOLUMETRIC EFFECTS；开发者说明体素化输出和从网格产生密度。旧的嵌入视频可能不可用，配合下方官方影片。"},
+{title:"原项目网格体素图再公开",source:"Martin Contel · Housemarque / PlayStation 2026技术回顾",url:"https://blog.playstation.com/2026/06/17/the-vfx-tech-behind-saros-from-ngp-to-graphite/",note:"定位 From Returnal days: voxelising Phrike into a grid for density emission，明确这是2021项目的回顾画面，而非Saros的新角色。"},
+{title:"Returnal官方视觉效果分解",source:"PlayStation / Housemarque 2021",url:"https://www.youtube.com/watch?v=WdGg5QYybJU",note:"观看项目体积雾和模型转换的原始演示，比较表面透明与体量延续。"}],
+"2|特效|4|0":[{title:"序章冰块脱落前的地形",source:"Casey Jarmes · Celeste Level Design Case Study 2020",url:"https://caseyjarmes.wordpress.com/2020/09/15/celeste-level-design-case-study/",note:"定位第一屏带标注游戏图和随后的落冰画面。二手学生案例分析，非原始设计图。"},
+{title:"序章实际操作录像",source:"玩家正式版完整实录 · Prologue",url:"https://www.youtube.com/watch?v=cX9NJPwseIQ",note:"从序章开始观察发生变化的场景及事件前动静，核对静态截图和实际时间。"},
+{title:"原关卡制作演讲",source:"Maddy Thorson · GDC 2017",url:"https://www.youtube.com/watch?v=4RlpMhBKNr0",note:"研读正式发行前的设计工具和关卡组织说明。不要将演讲中的在制关卡当作正式序章录像。"}],
+"2|特效|4|1":[{title:"以节拍体验为目标的旧版与新方案",source:"John Johanas · GDC 2024",url:"https://www.youtube.com/watch?v=pG4UxqRMNX0",note:"原始复盘的原型流程与积极反馈理念，观察图形重音与节拍的关系；未确认同场独立讲稿。"},
+{title:"游戏美术和原始原型记录",source:"Tango Gameworks · Xbox Wire 2023口述史",url:"https://news.xbox.com/en-us/2023/10/04/hi-fi-rush-exclusive-oral-history/",note:"定位 Building the Prototype 与 Art Direction，查阅真实开发图和对反馈设计的说明。"},
+{title:"节奏辅助界面与游戏反馈选项",source:"玩家实录 · Xbox Series X · 2023",url:"https://www.youtube.com/watch?v=q3P2HUXYMfU",note:"查看正式版无障碍设置录像中的节奏提示选项，区别持续节拍提示和单个结果的瞬间重音。"}]
+});

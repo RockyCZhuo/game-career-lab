@@ -1,0 +1,307 @@
+{
+  "version": "V121",
+  "date": "2026-12-09",
+  "eligible": 426,
+  "totalReviewed": 1100,
+  "completed": 327,
+  "remaining": 99,
+  "excluded": 674,
+  "newArticles": [
+    {
+      "key": "2|特效|1|2",
+      "role": "特效",
+      "theme": "制作强弱变体",
+      "game": "Forza Horizon 5",
+      "title": "Smoke Is Not a Single Intensity Slider",
+      "titleZh": "烟雾不是一根强度滑杆",
+      "englishWords": 475,
+      "sources": [
+        [
+          "Forza — The Road to Mexico, October 2021 update",
+          "https://forza.net/news/forza-horizon-5-road-to-mexico-october-update/"
+        ],
+        [
+          "Valentyn Minytskyi — How Parameters Drive the Particle Effects of Forza Horizon 5, GDC 2022",
+          "https://www.youtube.com/watch?v=8Pk-yAp7J_8"
+        ],
+        [
+          "Valentyn Minytskyi — VFX Reel, Forza Horizon 5 breakdown",
+          "https://www.youtube.com/watch?v=1wX_Qn21jLI"
+        ]
+      ]
+    },
+    {
+      "key": "2|特效|1|3",
+      "role": "特效",
+      "theme": "检查可读性",
+      "game": "League of Legends",
+      "title": "How Much of a Storm Should a Storm Obscure?",
+      "titleZh": "一场风暴究竟该遮住多少画面",
+      "englishWords": 495,
+      "sources": [
+        [
+          "Jason Chisolm — /dev: The Latest on Fiddlesticks' VGU",
+          "https://www.leagueoflegends.com/en-us/news/dev/dev-the-latest-on-fiddlesticks-vgu/"
+        ],
+        [
+          "Riot Games — Clarity in League",
+          "https://www.leagueoflegends.com/en-us/news/dev/clarity-in-league/"
+        ],
+        [
+          "Riot Games — Fiddlesticks official champion page",
+          "https://www.leagueoflegends.com/en-us/champions/fiddlesticks/"
+        ]
+      ]
+    },
+    {
+      "key": "2|特效|2|0",
+      "role": "特效",
+      "theme": "绘制粒子纹理",
+      "game": "Journey",
+      "title": "Draw the Grain, Not a Photograph of the Desert",
+      "titleZh": "要画的是颗粒，而不是一张沙漠照片",
+      "englishWords": 482,
+      "sources": [
+        [
+          "John Edwards — Sand Rendering in Journey, GDC 2013",
+          "https://www.youtube.com/watch?v=wt2yYnBRD3U"
+        ],
+        [
+          "John Edwards — Dynamic Sand Simulation and Rendering in Journey, SIGGRAPH 2012 slides (separate session)",
+          "https://advances.realtimerendering.com/s2012/thatgamecompany/SandRenderingInJourney_thatgamecompany.pptx"
+        ],
+        [
+          "Alan Zucconi — A Journey into Journey's Sand Shader, independent analysis",
+          "https://www.alanzucconi.com/2019/10/08/journey-sand-shader-1/"
+        ],
+        [
+          "DTU thesis — Real-Time Rendering of Granular Materials, section 3.4 (secondary)",
+          "https://people.compute.dtu.dk/jerf/teaching/NynneKajs_MScThesis_GranularMaterials.pdf#page=35"
+        ]
+      ]
+    },
+    {
+      "key": "2|特效|2|2",
+      "role": "特效",
+      "theme": "实现溶解效果",
+      "game": "Returnal",
+      "title": "What Remains of a Shape When It Becomes Fog?",
+      "titleZh": "当一个形体成为雾，还剩下什么",
+      "englishWords": 500,
+      "sources": [
+        [
+          "Housemarque — Returnal VFX breakdown, Voxeliser and Volumetric Effects",
+          "https://housemarque.com/news/2021/9/15/returnal-vfx-breakdown"
+        ],
+        [
+          "PlayStation Blog — The VFX tech behind Saros: from NGP to Graphite, 2026 retrospective of Phrike",
+          "https://blog.playstation.com/2026/06/17/the-vfx-tech-behind-saros-from-ngp-to-graphite/"
+        ],
+        [
+          "Housemarque — Returnal official VFX breakdown",
+          "https://www.youtube.com/watch?v=WdGg5QYybJU"
+        ]
+      ]
+    },
+    {
+      "key": "2|特效|4|0",
+      "role": "特效",
+      "theme": "制作预警段",
+      "game": "Celeste",
+      "title": "The Mountain Speaks Before It Changes",
+      "titleZh": "山体在改变之前先给出了提示",
+      "englishWords": 487,
+      "sources": [
+        [
+          "Casey Jarmes — Celeste Level Design Case Study, independent gameplay analysis",
+          "https://caseyjarmes.wordpress.com/2020/09/15/celeste-level-design-case-study/"
+        ],
+        [
+          "Maddy Thorson — Level Design Workshop: Designing Celeste, GDC 2017",
+          "https://www.youtube.com/watch?v=4RlpMhBKNr0"
+        ],
+        [
+          "Celeste — official v1.4.1.0 changelog",
+          "https://www.celestegame.com/changelog.html"
+        ],
+        [
+          "Celeste recorded full-game playthrough, prologue",
+          "https://www.youtube.com/watch?v=cX9NJPwseIQ"
+        ]
+      ]
+    },
+    {
+      "key": "2|特效|4|1",
+      "role": "特效",
+      "theme": "制作命中爆发",
+      "game": "Hi-Fi RUSH",
+      "title": "An Impact Belongs to the Music",
+      "titleZh": "一次既能听见也能看见的游戏重音",
+      "englishWords": 490,
+      "sources": [
+        [
+          "John Johanas — Developing Hi-Fi RUSH Backwards and Finding Our Positive Gameplay Loop, GDC 2024",
+          "https://www.youtube.com/watch?v=pG4UxqRMNX0"
+        ],
+        [
+          "Xbox Wire — Hi-Fi Rush exclusive oral history",
+          "https://news.xbox.com/en-us/2023/10/04/hi-fi-rush-exclusive-oral-history/"
+        ],
+        [
+          "Can I Play That? — Hi-Fi Rush drops the beat, and an accessibility guide",
+          "https://caniplaythat.com/2023/01/25/hi-fi-rush-drops-the-beat-and-an-accessibility-guide/"
+        ],
+        [
+          "Xbox Series X settings and accessibility menu, player-recorded walkthrough",
+          "https://www.youtube.com/watch?v=q3P2HUXYMfU"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "系统策划": {
+      "completed": 28,
+      "remaining": 0
+    },
+    "数值策划": {
+      "completed": 24,
+      "remaining": 0
+    },
+    "战斗与玩法策划": {
+      "completed": 45,
+      "remaining": 0
+    },
+    "关卡策划": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "任务策划": {
+      "completed": 17,
+      "remaining": 0
+    },
+    "剧情/文案策划": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "技术策划": {
+      "completed": 2,
+      "remaining": 0
+    },
+    "角色原画": {
+      "completed": 31,
+      "remaining": 0
+    },
+    "场景原画": {
+      "completed": 30,
+      "remaining": 0
+    },
+    "3D角色": {
+      "completed": 16,
+      "remaining": 0
+    },
+    "3D场景/道具": {
+      "completed": 11,
+      "remaining": 0
+    },
+    "地编": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "灯光": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "绑定": {
+      "completed": 3,
+      "remaining": 0
+    },
+    "动画": {
+      "completed": 21,
+      "remaining": 0
+    },
+    "特效": {
+      "completed": 12,
+      "remaining": 6
+    },
+    "游戏UI/UX": {
+      "completed": 1,
+      "remaining": 22
+    },
+    "游戏音频": {
+      "completed": 1,
+      "remaining": 15
+    },
+    "游戏数据分析": {
+      "completed": 1,
+      "remaining": 4
+    },
+    "技术美术": {
+      "completed": 0,
+      "remaining": 8
+    },
+    "客户端开发": {
+      "completed": 0,
+      "remaining": 6
+    },
+    "服务端开发": {
+      "completed": 0,
+      "remaining": 1
+    },
+    "CG/过场动画": {
+      "completed": 0,
+      "remaining": 29
+    },
+    "运营/发行": {
+      "completed": 0,
+      "remaining": 8
+    }
+  },
+  "figures": {
+    "groups": 210,
+    "cards": 649,
+    "newGroups": 7,
+    "newCards": 21
+  },
+  "quality": {
+    "minEnglishWords": 475,
+    "maxEnglishWords": 500,
+    "fullBilingual": true,
+    "sourceReview": "核对Forza、Riot、Housemarque、Tango公开开发记录、Celeste实际录像及GDC会话；SIGGRAPH原始PPTX与DTU论文实际返回HTTP 200。原ArtStation及Kotaku直接请求403，替换为作者原始视频与无障碍资料，并标明独立分析和实际开发图。"
+  },
+  "slideReview": [
+    {
+      "video": "8Pk-yAp7J_8",
+      "title": "How Parameters Drive the Particle Effects of Forza Horizon 5",
+      "official": "https://gdcvault.com/play/1027902/",
+      "result": "核对同场官方记录及题目，未确认公开同场独立讲稿；采用正式项目开发者作品集与Forza官网"
+    },
+    {
+      "video": "wt2yYnBRD3U",
+      "title": "Sand Rendering in Journey",
+      "official": "https://gdcvault.com/play/1017742/Sand-Rendering-in",
+      "result": "GDC 2013同场独立讲稿未确认。已验证同讲者2012 SIGGRAPH的独立报告，不将其作为同场映射",
+      "relatedFile": "https://advances.realtimerendering.com/s2012/thatgamecompany/SandRenderingInJourney_thatgamecompany.pptx",
+      "http": 200,
+      "type": "application/vnd.openxmlformats-officedocument.presentationml.presentation"
+    },
+    {
+      "video": "4RlpMhBKNr0",
+      "title": "Level Design Workshop: Designing Celeste",
+      "official": "https://gdcvault.com/play/1024307/Level-Design-Workshop-Designing-Celeste",
+      "result": "核对2017会话，未确认独立原始讲稿；使用同场视频与正式游戏图/地图对照"
+    },
+    {
+      "video": "pG4UxqRMNX0",
+      "title": "Developing Hi-Fi RUSH Backwards and Finding Our Positive Gameplay Loop",
+      "official": "https://gdcvault.com/play/1034256/Developing-Hi-Fi-RUSH-Backwards",
+      "result": "核对2024官方会话，未确认同场独立讲稿；同项目另有3D Toon Rendering讲稿但不作映射"
+    },
+    {
+      "title": "Nynne Kajs, Real-Time Rendering of Granular Materials",
+      "file": "https://people.compute.dtu.dk/jerf/teaching/NynneKajs_MScThesis_GranularMaterials.pdf",
+      "http": 200,
+      "type": "application/pdf",
+      "result": "DTU 2022二手技术分析第35页，非GDC讲稿"
+    }
+  ]
+}
