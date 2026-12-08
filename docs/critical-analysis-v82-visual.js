@@ -17,12 +17,12 @@ const gcl82ArtFigures={
  {title:"实机截图｜森林远近景",source:"Campo Santo · 官方网页截图组",url:"https://www.firewatchgame.com/",note:"从官方画面中选两处视点，分别画三个大明暗块，找出地形层次与可以充当视觉中心的物件。"}
  ],
  "1|美术|0|2":[
- {title:"图31｜火车站：灯光改造之前",source:"Insomniac · GDC 2022 · 原始演讲幻灯片第31页",url:"https://media.gdcvault.com/GDC%2B2022/Speaker%2BSlides/RecalibratingOurLimits_Mullen_Brian.pdf#page=31",note:"查看被过多光源压平的空间，先用灰阶观察站台和背景的层次。"},
- {title:"图32｜同一车站：重新组织光照后",source:"Insomniac · GDC 2022 · 第32页",url:"https://media.gdcvault.com/GDC%2B2022/Speaker%2BSlides/RecalibratingOurLimits_Mullen_Brian.pdf#page=32",note:"与图31并读，观察哪些体块的结构和材质可读性发生变化，避免只评价画面亮不亮。"},
- {title:"图33｜站台阴影对照",source:"Insomniac · GDC 2022 · 第33页 Shadows",url:"https://media.gdcvault.com/GDC%2B2022/Speaker%2BSlides/RecalibratingOurLimits_Mullen_Brian.pdf#page=33",note:"观察阴影如何交代立面、高度关系和接触感，把它对应到素描明暗。"},
- {title:"图34｜蓝色出口与视觉引导",source:"Insomniac · GDC 2022 · 第34页 Pathing",url:"https://media.gdcvault.com/GDC%2B2022/Speaker%2BSlides/RecalibratingOurLimits_Mullen_Brian.pdf#page=34",note:"查看前后对照中的蓝光强调；标出次要色彩竞争和从站台通向出口的视觉走向。"},
- {title:"图35｜角色在两套灯光中的表现",source:"Insomniac · GDC 2022 · 第35页 Character Impact",url:"https://media.gdcvault.com/GDC%2B2022/Speaker%2BSlides/RecalibratingOurLimits_Mullen_Brian.pdf#page=35",note:"对照瑞奇在环境光下的高光、轮廓与明暗转折；解释为何单独展示角色并不足以证明实装质量。"},
- {title:"图56｜同一空间的后期色彩调整",source:"Insomniac · GDC 2022 · 第56页 Going from Good to Great",url:"https://media.gdcvault.com/GDC%2B2022/Speaker%2BSlides/RecalibratingOurLimits_Mullen_Brian.pdf#page=56",note:"观察招牌自发光颜色改变前后的整体色彩关系，比较氛围和主次关系如何同时成立。"}
+ {title:"图31｜火车站：灯光改造之前",source:"Insomniac · GDC 2022 · 原始演讲幻灯片第31页",url:"https://media.gdcvault.com/GDC+2022/Speaker+Slides/RecalibratingOurLimits_Mullen_Brian.pdf#page=31",note:"查看被过多光源压平的空间，先用灰阶观察站台和背景的层次。"},
+ {title:"图32｜同一车站：重新组织光照后",source:"Insomniac · GDC 2022 · 第32页",url:"https://media.gdcvault.com/GDC+2022/Speaker+Slides/RecalibratingOurLimits_Mullen_Brian.pdf#page=32",note:"与图31并读，观察哪些体块的结构和材质可读性发生变化，避免只评价画面亮不亮。"},
+ {title:"图33｜站台阴影对照",source:"Insomniac · GDC 2022 · 第33页 Shadows",url:"https://media.gdcvault.com/GDC+2022/Speaker+Slides/RecalibratingOurLimits_Mullen_Brian.pdf#page=33",note:"观察阴影如何交代立面、高度关系和接触感，把它对应到素描明暗。"},
+ {title:"图34｜蓝色出口与视觉引导",source:"Insomniac · GDC 2022 · 第34页 Pathing",url:"https://media.gdcvault.com/GDC+2022/Speaker+Slides/RecalibratingOurLimits_Mullen_Brian.pdf#page=34",note:"查看前后对照中的蓝光强调；标出次要色彩竞争和从站台通向出口的视觉走向。"},
+ {title:"图35｜角色在两套灯光中的表现",source:"Insomniac · GDC 2022 · 第35页 Character Impact",url:"https://media.gdcvault.com/GDC+2022/Speaker+Slides/RecalibratingOurLimits_Mullen_Brian.pdf#page=35",note:"对照瑞奇在环境光下的高光、轮廓与明暗转折；解释为何单独展示角色并不足以证明实装质量。"},
+ {title:"图56｜同一空间的后期色彩调整",source:"Insomniac · GDC 2022 · 第56页 Going from Good to Great",url:"https://media.gdcvault.com/GDC+2022/Speaker+Slides/RecalibratingOurLimits_Mullen_Brian.pdf#page=56",note:"观察招牌自发光颜色改变前后的整体色彩关系，比较氛围和主次关系如何同时成立。"}
  ]
 };
 const gcl82ExistingAnalysisHtml=gcl59AnalysisHtml;

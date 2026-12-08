@@ -1,0 +1,23 @@
+{
+  "version": "V84",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "completed": 169,
+  "remaining": 257,
+  "excluded": 674,
+  "focus": "更正 GDC 灯光演讲 PDF URL",
+  "newArticles": [],
+  "linkFix": {
+    "invalid": "https://media.gdcvault.com/GDC%2B2022/Speaker%2BSlides/RecalibratingOurLimits_Mullen_Brian.pdf",
+    "verified": "https://media.gdcvault.com/GDC+2022/Speaker+Slides/RecalibratingOurLimits_Mullen_Brian.pdf",
+    "http": 200,
+    "contentType": "application/pdf",
+    "oldHttp": 403,
+    "affectedArticle": 1,
+    "affectedFigureCards": 6,
+    "reportCorrected": "critical-analysis-v81-2026-12-08.json"
+  },
+  "quality": {
+    "staticErrors": 0
+  }
+}
