@@ -1,0 +1,20 @@
+Object.assign(gcl82ArtFigures,{
+"2|动画|4|1":[{title:"山姆负重平衡与身体重心",source:"Kojima Productions · Director's Cut官方指南 Part 1",url:"https://www.kojimaproductions.jp/en/death-stranding-directors-cut-beginners-guide",note:"定位 Weight balancing in Death Stranding 官方图，观察身体与行李中心的关系。不是原始骨骼数据。"},
+{title:"货物管理的动画条件",source:"Kojima Productions · 官方指南 Part 1",url:"https://www.kojimaproductions.jp/en/death-stranding-directors-cut-beginners-guide",note:"定位 Cargo Optimization 的游戏画面；比较货物排布及界面可见的重量信息，用来确定应当由动画表现的状态。"},
+{title:"行走与崎岖地面",source:"GameSpot · 2019 正式版操作图解",url:"https://www.gamespot.com/articles/death-stranding-guide-tips-on-how-to-walk-in-the-w/1100-6471246/",note:"玩家视角游戏图示，比较路面变化以及负荷如何影响行走；不是引擎内部步态曲线。"}],
+"2|动画|4|2":[{title:"Benson 角色动画作品集",source:"James Benson · 原动画师个人展示 2016",url:"https://www.youtube.com/watch?v=gPWsk8N-EfE",note:"观看动画师公开的游戏项目作品集，寻找角色移动姿态、循环衔接和最终表现。"},
+{title:"原版预渲染精灵的制作约束",source:"James Benson · GDC 2015 Animation Bootcamp",url:"https://www.youtube.com/watch?v=m8lOwrWNbEY",note:"开发者公开制作演示。留意三维制作和最终画面之间的差别，非运行步幅表。"},
+{title:"原始动画设计、灰盒及开发流程",source:"Thomas Mahler / Moon Studios · 2015项目复盘",url:"https://www.gamedeveloper.com/audio/postmortem-moon-studios-heartfelt-i-ori-and-the-blind-forest-i-",note:"阅读文中早期动画设计及素材，理解动作为何先以短视频提出、再进入实际原型；不把正式截图误称为原始跑步循环。"}],
+"2|动画|5|0":[{title:"官方游戏指南与帧表字段",source:"CAPCOM · 2016官方收藏指南介绍",url:"https://news.capcomusa.com/lets/browse/street-fighter-v-collectors-guide-has-combos-frame-data-eguide-and-more",note:"查看公开指南封面及官方字段说明；本页并未展示完整帧数据原表。"},
+{title:"隆的游戏规则调整记录",source:"CAPCOM · 2018 Arcade Edition",url:"https://news.capcomusa.com/lets/browse/patch-notes-for-street-fighter-v-arcade-edition",note:"查看总时长、恢复与碰撞条件分别记录的条目，不把规则数据当成动画分镜。"},
+{title:"历史参考：格斗游戏动作时间结构图",source:"Game Developer Magazine · 2012年9月 PDF第12页",url:"https://media.gdcvault.com/GD_Mag_Archives/GDM_September_2012.pdf#page=12",note:"查看启动、生效、恢复三段的行业图例；这是2012年的历史示意，不是2016年《街头霸王V》数据。"}],
+"2|动画|5|1":[{title:"游戏动作与观众预期的制作差异",source:"Chris Zimmerman · Sucker Punch 2020",url:"https://blog.playstation.com/2020/06/23/ghost-of-tsushima-mastering-the-katana/",note:"开发者访谈及官方游戏演示画面，观察影视式角色表现如何与游戏的抽象反馈区分。"},
+{title:"Master of the Katana 开发者演示",source:"Chris Zimmerman · GDC 2021",url:"https://www.youtube.com/watch?v=1ih5BxnJu2I",note:"原始设计讲座的视频部分，用于观察视觉信息在完整游戏画面中的表达，而不是现实动作训练。"},
+{title:"原始讲稿与图表",source:"Chris Zimmerman · GDC 2021 官方PDF",url:"https://media.gdcvault.com/GDC+2021/chrisz+gdc+talk+2021+v4.pdf",note:"对照讲稿所展示的项目迭代和视觉效果；不从电影式造型推断真实动作技术。"}],
+"2|动画|5|2":[{title:"状态反馈的官方制作讲座",source:"Kurt Loudy / Jake Campbell · GDC 2018",url:"https://www.youtube.com/watch?v=2KQNpQD8Ayo",note:"关注虚构角色临时状态与整体游戏规则的区别，非现实暴力模拟。"},
+{title:"2016正式版截图与状态提示开关",source:"Peter Brown · GameSpot 2016年正式版评测",url:"https://www.gamespot.com/articles/doom-review-in-progress/1100-6439804/",note:"查看游戏图库和正文对可关闭色彩提示的说明。截图为游戏现场，不是id的内部动画资产。"},
+{title:"官方开发报道与实际场景",source:"Bethesda / id Software · 2016",url:"https://bethesda.net/en-US/news/inside-doom%27s-brutally-fast-single-player-campaign",note:"查看公开场景报道及相关图示，用于判断反馈时刻与持续状态的关系。页面为成熟游戏内容。"}],
+"2|动画|5|3":[{title:"失败的屏幕边缘提示",source:"Mihir Sheth · GDC 2019 PDF第80页",url:"https://media.gdcvault.com/gdc2019/presentations/Sheth_Mihir_EvolvingCombat.pdf#page=80",note:"开发组早期界面方案，玩家把边缘变化误读成已发生事件。"},
+{title:"正式方向箭头方案",source:"Mihir Sheth · GDC 2019 PDF第81页",url:"https://media.gdcvault.com/gdc2019/presentations/Sheth_Mihir_EvolvingCombat.pdf#page=81",note:"同一套原始讲稿下一页，观察围绕主角组织的画面外信息提示。"},
+{title:"提示语义与颜色区别",source:"Mihir Sheth · GDC 2019 PDF第82页",url:"https://media.gdcvault.com/gdc2019/presentations/Sheth_Mihir_EvolvingCombat.pdf#page=82",note:"分析正式方案如何区分附近角色和活动状态，重点是可读性而不是动作技术。"}]
+});

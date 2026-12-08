@@ -1,0 +1,298 @@
+{
+  "version": "V119",
+  "date": "2026-12-09",
+  "eligible": 426,
+  "totalReviewed": 1100,
+  "completed": 315,
+  "remaining": 111,
+  "excluded": 674,
+  "newArticles": [
+    {
+      "key": "2|动画|4|1",
+      "role": "动画",
+      "theme": "制作行走",
+      "game": "Death Stranding",
+      "title": "A Walk Cycle That Has to Admit It Might Fail",
+      "titleZh": "一个必须承认自己可能走不稳的行走循环",
+      "englishWords": 493,
+      "sources": [
+        [
+          "Kojima Productions — Director's Cut beginner's guide",
+          "https://www.kojimaproductions.jp/en/death-stranding-directors-cut-beginners-guide"
+        ],
+        [
+          "PlayStation Blog — Day-one Death Stranding tips",
+          "https://blog.playstation.com/2019/11/07/hit-the-ground-running-with-these-day-one-death-stranding-tips/"
+        ],
+        [
+          "GameSpot — How to walk in the weird world",
+          "https://www.gamespot.com/articles/death-stranding-guide-tips-on-how-to-walk-in-the-w/1100-6471246/"
+        ]
+      ]
+    },
+    {
+      "key": "2|动画|4|2",
+      "role": "动画",
+      "theme": "制作跑步",
+      "game": "Ori and the Blind Forest",
+      "title": "A Run Is More Than Its Drawing Rate",
+      "titleZh": "跑步的流畅不只是画了多少帧",
+      "englishWords": 501,
+      "sources": [
+        [
+          "James Benson — The Animation Process of Ori and the Blind Forest, GDC 2015",
+          "https://www.youtube.com/watch?v=m8lOwrWNbEY"
+        ],
+        [
+          "Thomas Mahler — Q&A celebrating eight years of Ori",
+          "https://www.orithegame.com/qa-with-thomas-mahler-celebrating-8-years-of-ori-the-game/"
+        ],
+        [
+          "Rock Paper Shotgun — How animation powers Ori and the Will of the Wisps (archived on Soeren Geier's blog)",
+          "https://soerengeier.com/blog/category/news/"
+        ]
+      ]
+    },
+    {
+      "key": "2|动画|5|0",
+      "role": "动画",
+      "theme": "定义攻击帧段",
+      "game": "Street Fighter V",
+      "title": "The Pose Is Not the Frame Table",
+      "titleZh": "动作姿势不等于帧表",
+      "englishWords": 511,
+      "sources": [
+        [
+          "CAPCOM — Street Fighter V Collector’s Guide announcement",
+          "https://news.capcomusa.com/lets/browse/street-fighter-v-collectors-guide-has-combos-frame-data-eguide-and-more"
+        ],
+        [
+          "CAPCOM — Patch notes for Street Fighter V: Arcade Edition, 2018",
+          "https://news.capcomusa.com/lets/browse/patch-notes-for-street-fighter-v-arcade-edition"
+        ],
+        [
+          "TopTier — Champion Edition March 2020 patch notes (reproduction)",
+          "https://toptier.gg/street-fighter-v-champion-edition-march-2020-patch-notes"
+        ],
+        [
+          "Game Developer Magazine — September 2012, p.12 (additional historical frame-diagram reference)",
+          "https://media.gdcvault.com/GD_Mag_Archives/GDM_September_2012.pdf#page=12"
+        ]
+      ]
+    },
+    {
+      "key": "2|动画|5|1",
+      "role": "动画",
+      "theme": "制作预备与命中",
+      "game": "Ghost of Tsushima",
+      "title": "What the Moment Before Contact Has to Say",
+      "titleZh": "接触之前的那一刻需要说什么",
+      "englishWords": 488,
+      "sources": [
+        [
+          "Chris Zimmerman — Ghost of Tsushima: Mastering the katana",
+          "https://blog.playstation.com/2020/06/23/ghost-of-tsushima-mastering-the-katana/"
+        ],
+        [
+          "Chris Zimmerman — Master of the Katana, GDC 2021",
+          "https://www.youtube.com/watch?v=1ih5BxnJu2I"
+        ],
+        [
+          "GDC slides — Master of the Katana",
+          "https://media.gdcvault.com/GDC+2021/chrisz+gdc+talk+2021+v4.pdf"
+        ]
+      ]
+    },
+    {
+      "key": "2|动画|5|2",
+      "role": "动画",
+      "theme": "制作恢复和受击",
+      "game": "DOOM (2016)",
+      "title": "A Reaction Is Also a Change of State",
+      "titleZh": "受击反应也是游戏状态的改变",
+      "englishWords": 514,
+      "sources": [
+        [
+          "Kurt Loudy and Jake Campbell — Embracing Push Forward Combat in DOOM, GDC 2018",
+          "https://www.youtube.com/watch?v=2KQNpQD8Ayo"
+        ],
+        [
+          "Bethesda — Inside DOOM's Single-Player Campaign",
+          "https://bethesda.net/en-US/news/inside-doom%27s-brutally-fast-single-player-campaign"
+        ],
+        [
+          "GameSpot — Doom review in progress",
+          "https://www.gamespot.com/articles/doom-review-in-progress/1100-6439804/"
+        ]
+      ]
+    },
+    {
+      "key": "2|动画|5|3",
+      "role": "动画",
+      "theme": "测试可读性",
+      "game": "God of War",
+      "title": "The Camera Can Make a Good Performance Unreadable",
+      "titleZh": "一个演得很好的动作也可能被镜头遮住",
+      "englishWords": 503,
+      "sources": [
+        [
+          "Mihir Sheth — Evolving Combat in God of War for a New Perspective, GDC 2019",
+          "https://www.youtube.com/watch?v=hE5tWF-Ou2k"
+        ],
+        [
+          "Mihir Sheth — original GDC slides, pp.78–84",
+          "https://media.gdcvault.com/gdc2019/presentations/Sheth_Mihir_EvolvingCombat.pdf#page=78"
+        ],
+        [
+          "PlayStation Blog — Game developers explain what makes God of War (2018)'s combat tick",
+          "https://blog.playstation.com/2022/10/04/game-developers-explain-what-makes-god-of-war-2018s-combat-tick/"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "系统策划": {
+      "completed": 28,
+      "remaining": 0
+    },
+    "数值策划": {
+      "completed": 24,
+      "remaining": 0
+    },
+    "战斗与玩法策划": {
+      "completed": 45,
+      "remaining": 0
+    },
+    "关卡策划": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "任务策划": {
+      "completed": 17,
+      "remaining": 0
+    },
+    "剧情/文案策划": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "技术策划": {
+      "completed": 2,
+      "remaining": 0
+    },
+    "角色原画": {
+      "completed": 31,
+      "remaining": 0
+    },
+    "场景原画": {
+      "completed": 30,
+      "remaining": 0
+    },
+    "3D角色": {
+      "completed": 16,
+      "remaining": 0
+    },
+    "3D场景/道具": {
+      "completed": 11,
+      "remaining": 0
+    },
+    "地编": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "灯光": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "绑定": {
+      "completed": 3,
+      "remaining": 0
+    },
+    "动画": {
+      "completed": 21,
+      "remaining": 0
+    },
+    "游戏UI/UX": {
+      "completed": 1,
+      "remaining": 22
+    },
+    "游戏音频": {
+      "completed": 1,
+      "remaining": 15
+    },
+    "游戏数据分析": {
+      "completed": 1,
+      "remaining": 4
+    },
+    "特效": {
+      "completed": 0,
+      "remaining": 18
+    },
+    "技术美术": {
+      "completed": 0,
+      "remaining": 8
+    },
+    "客户端开发": {
+      "completed": 0,
+      "remaining": 6
+    },
+    "服务端开发": {
+      "completed": 0,
+      "remaining": 1
+    },
+    "CG/过场动画": {
+      "completed": 0,
+      "remaining": 29
+    },
+    "运营/发行": {
+      "completed": 0,
+      "remaining": 8
+    }
+  },
+  "figures": {
+    "groups": 196,
+    "cards": 607,
+    "newGroups": 7,
+    "newCards": 21
+  },
+  "quality": {
+    "minEnglishWords": 488,
+    "maxEnglishWords": 514,
+    "fullBilingual": true,
+    "sourceReview": "官方游戏指南、项目复盘、开发者访谈及GDC资料交叉核验；2份GDC独立讲稿及1份行业杂志PDF返回HTTP 200。替换实际请求返回503/403/522的Capcom CFN、Prima、Twinfinite及论文链接，使用Capcom USA、TopTier与社区编辑器资料。"
+  },
+  "slideReview": [
+    {
+      "video": "1ih5BxnJu2I",
+      "title": "Master of the Katana: Melee Combat in Ghost of Tsushima",
+      "file": "https://media.gdcvault.com/GDC+2021/chrisz+gdc+talk+2021+v4.pdf",
+      "http": 200,
+      "type": "application/pdf",
+      "result": "同会话，已有映射，原URL加号保留"
+    },
+    {
+      "video": "hE5tWF-Ou2k",
+      "title": "Evolving Combat in God of War for a New Perspective",
+      "file": "https://media.gdcvault.com/gdc2019/presentations/Sheth_Mihir_EvolvingCombat.pdf",
+      "http": 200,
+      "type": "application/pdf",
+      "result": "同会话，已有映射，检查PDF第80–82页"
+    },
+    {
+      "video": "m8lOwrWNbEY",
+      "official": "https://www.gdcvault.com/play/1021791/Animation-Bootcamp-The-Animation-Process",
+      "result": "核对2015 GDC官方会话；未确认同会话公开独立PDF"
+    },
+    {
+      "video": "2KQNpQD8Ayo",
+      "official": "https://www.gdcvault.com/play/1024940/Embracing-Push-Forward-Combat-in",
+      "result": "核对2018官方会话；未确认公开同场独立PDF"
+    },
+    {
+      "title": "Game Developer Magazine September 2012 p.12",
+      "file": "https://media.gdcvault.com/GD_Mag_Archives/GDM_September_2012.pdf",
+      "http": 200,
+      "type": "application/pdf",
+      "result": "历史独立图例，不是SFV原图或会话讲稿"
+    }
+  ]
+}
