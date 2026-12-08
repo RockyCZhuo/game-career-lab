@@ -1,7 +1,7 @@
 {
   "version": "V104",
   "date": "2026-12-08",
-  "eligible": 1100,
+  "eligible": 426,
   "completed": 224,
   "remaining": 202,
   "excluded": 674,
@@ -326,5 +326,6 @@
       "https://media.gdcvault.com/GDC+2021/beachum_gdc_2021%281%29.pdf"
     ],
     "overwatch": "官方GDC会话已查到，未确认讲稿PDF"
-  }
+  },
+  "totalReviewed": 1100
 }
