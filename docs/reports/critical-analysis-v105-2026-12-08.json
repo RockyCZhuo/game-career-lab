@@ -1,0 +1,295 @@
+{
+  "version": "V105",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "totalReviewed": 1100,
+  "completed": 230,
+  "remaining": 196,
+  "excluded": 674,
+  "newArticles": [
+    {
+      "key": "2|3D角色|1|0",
+      "role": "3D角色",
+      "theme": "建立头身与骨架",
+      "game": "Horizon Zero Dawn",
+      "title": "The Body Before the Character: Guerrilla's Shared Anatomy",
+      "titleZh": "角色出现以前：《地平线：零之曙光》的基础人体",
+      "englishWords": 459,
+      "sources": [
+        [
+          "Arno Schmitz — Horizon Zero Dawn: Base Bodies",
+          "https://arno.artstation.com/projects/v2zO5A"
+        ],
+        [
+          "Dan Calvert — Repopulating the Earth, GDC 2018",
+          "https://www.gdcvault.com/play/1024992/Repopulating-the-Earth-Character-Production"
+        ],
+        [
+          "Ilya Golitsyn — Horizon Zero Dawn story characters concept art",
+          "https://www.artstation.com/artwork/dl4vX"
+        ]
+      ]
+    },
+    {
+      "key": "2|3D角色|1|1",
+      "role": "3D角色",
+      "theme": "塑造躯干",
+      "game": "Horizon Zero Dawn",
+      "title": "Under the Costume: The Torso Shared by Sylens and Helis",
+      "titleZh": "服饰下面的躯干：《地平线》赛伦斯与赫利斯",
+      "englishWords": 457,
+      "sources": [
+        [
+          "Ben Erdt — Horizon Zero Dawn: Sylens and Helis",
+          "https://benerdt.artstation.com/projects/wnOYg"
+        ],
+        [
+          "Dan Calvert — Sylens, final character",
+          "https://dc_gg.artstation.com/projects/l5E2k"
+        ],
+        [
+          "Ilya Golitsyn — Horizon Zero Dawn story characters concept art",
+          "https://www.artstation.com/artwork/dl4vX"
+        ],
+        [
+          "Dan Calvert — GDC 2018 character production",
+          "https://www.gdcvault.com/play/1024992/Repopulating-the-Earth-Character-Production"
+        ]
+      ]
+    },
+    {
+      "key": "2|3D角色|1|2",
+      "role": "3D角色",
+      "theme": "塑造四肢",
+      "game": "Horizon Zero Dawn",
+      "title": "A Hand Suddenly in View: What Aloy's Fingers Demand of a Model",
+      "titleZh": "突然进入近景的手：埃洛伊手部模型的制作要求",
+      "englishWords": 460,
+      "sources": [
+        [
+          "Arno Schmitz — Horizon Zero Dawn: Aloy Hand",
+          "https://arno.artstation.com/projects/68vq2V"
+        ],
+        [
+          "Arno Schmitz — Horizon Zero Dawn: Aloy Undergarment Costume",
+          "https://arno.artstation.com/projects/3D1z2"
+        ],
+        [
+          "Epic Games — FBX Skeletal Mesh Pipeline",
+          "https://dev.epicgames.com/documentation/en-us/unreal-engine/fbx-skeletal-mesh-pipeline-in-unreal-engine"
+        ]
+      ]
+    },
+    {
+      "key": "2|3D角色|1|3",
+      "role": "3D角色",
+      "theme": "多视角校验",
+      "game": "Destiny",
+      "title": "The Turnaround Is an Interface: Reading the Foresttracker Armor",
+      "titleZh": "转台图也是交接界面：《命运》Foresttracker 护甲",
+      "englishWords": 452,
+      "sources": [
+        [
+          "Ian McIntosh — Destiny: The Taken King, Hunter, Foresttracker High Poly",
+          "https://ian_mcintosh.artstation.com/projects/XGylL"
+        ],
+        [
+          "Scott Shepherd — Building Customizable Characters for Bungie's Destiny, GDC 2014",
+          "https://gdcvault.com/play/1020412/Building-Customizable-Characters-for-Bungie"
+        ],
+        [
+          "Official GDC video",
+          "https://www.youtube.com/watch?v=V9KBUXyGnAA"
+        ],
+        [
+          "Game Developer — Video: Building customizable characters for Destiny (2014)",
+          "https://www.gamedeveloper.com/design/video-building-customizable-characters-for-i-destiny-i-"
+        ]
+      ]
+    },
+    {
+      "key": "2|3D角色|2|0",
+      "role": "3D角色",
+      "theme": "建立大形",
+      "game": "Destiny",
+      "title": "First Read the Mass: Destiny's Cabal Legionary",
+      "titleZh": "先读出体量：《命运》卡巴尔军团士兵的大形",
+      "englishWords": 467,
+      "sources": [
+        [
+          "Chris Alderson — Destiny: Cabal Legionary High Poly",
+          "https://chrisalderson.artstation.com/projects/Aor4ym"
+        ],
+        [
+          "Chris Alderson — Destiny: Cabal Legionary, low-poly game model",
+          "https://chrisalderson.artstation.com/projects/yAJ3J3"
+        ],
+        [
+          "Scott Shepherd — GDC 2014, Building Customizable Characters",
+          "https://gdcvault.com/play/1020412/Building-Customizable-Characters-for-Bungie"
+        ]
+      ]
+    },
+    {
+      "key": "2|3D角色|2|1",
+      "role": "3D角色",
+      "theme": "细化五官与肌肉",
+      "game": "Horizon Zero Dawn",
+      "title": "Sculpting Time into a Face: Child Aloy's Unfinished Complexity",
+      "titleZh": "把年龄塑进面部：《地平线》童年埃洛伊的细化",
+      "englishWords": 456,
+      "sources": [
+        [
+          "Arno Schmitz — Horizon Zero Dawn: Child Aloy",
+          "https://arno.artstation.com/projects/om0lk"
+        ],
+        [
+          "Josip Vrandečić — Child Aloy, character facial work",
+          "https://josipvrandecic.artstation.com/projects/N50Z25"
+        ],
+        [
+          "Ilya Golitsyn — Story character concepts, Young Aloy",
+          "https://www.artstation.com/artwork/dl4vX"
+        ],
+        [
+          "Dan Calvert — GDC 2018 character production",
+          "https://www.gdcvault.com/play/1024992/Repopulating-the-Earth-Character-Production"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "0|shared": {
+      "completed": 4,
+      "pending": 0
+    },
+    "1|策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "2|系统策划": {
+      "completed": 22,
+      "pending": 0
+    },
+    "2|数值策划": {
+      "completed": 24,
+      "pending": 0
+    },
+    "2|战斗与玩法策划": {
+      "completed": 45,
+      "pending": 0
+    },
+    "2|关卡策划": {
+      "completed": 23,
+      "pending": 0
+    },
+    "2|任务策划": {
+      "completed": 17,
+      "pending": 0
+    },
+    "2|剧情/文案策划": {
+      "completed": 19,
+      "pending": 0
+    },
+    "2|技术策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "1|美术": {
+      "completed": 3,
+      "pending": 0
+    },
+    "2|角色原画": {
+      "completed": 28,
+      "pending": 0
+    },
+    "2|场景原画": {
+      "completed": 30,
+      "pending": 0
+    },
+    "2|3D角色": {
+      "completed": 8,
+      "pending": 8
+    },
+    "2|游戏UI/UX": {
+      "completed": 1,
+      "pending": 22
+    },
+    "1|音频": {
+      "completed": 1,
+      "pending": 1
+    },
+    "1|运营数据": {
+      "completed": 1,
+      "pending": 1
+    },
+    "2|3D场景/道具": {
+      "completed": 0,
+      "pending": 11
+    },
+    "2|地编": {
+      "completed": 0,
+      "pending": 23
+    },
+    "2|灯光": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|绑定": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|动画": {
+      "completed": 0,
+      "pending": 21
+    },
+    "2|特效": {
+      "completed": 0,
+      "pending": 18
+    },
+    "2|技术美术": {
+      "completed": 0,
+      "pending": 8
+    },
+    "2|客户端开发": {
+      "completed": 0,
+      "pending": 6
+    },
+    "2|服务端开发": {
+      "completed": 0,
+      "pending": 1
+    },
+    "2|游戏音频": {
+      "completed": 0,
+      "pending": 14
+    },
+    "1|CG": {
+      "completed": 0,
+      "pending": 5
+    },
+    "2|CG/过场动画": {
+      "completed": 0,
+      "pending": 24
+    },
+    "2|游戏数据分析": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|运营/发行": {
+      "completed": 0,
+      "pending": 8
+    }
+  },
+  "figures": {
+    "groups": 97,
+    "cards": 308,
+    "newGroups": 6,
+    "newCards": 18
+  },
+  "quality": {
+    "minEnglishWords": 452,
+    "maxEnglishWords": 467,
+    "fullBilingual": true,
+    "sourceReview": "Guerrilla 和 Bungie 项目参与者原始作品集，GDC 2014、2018 公开会话。未确认讲稿PDF，不添加推测链接。"
+  }
+}

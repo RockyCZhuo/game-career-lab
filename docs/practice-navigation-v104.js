@@ -7,10 +7,10 @@ gcl47OpenProject=function(t){if(gcl103Planner(t)){location.hash=gcl104FlowHref(t
 const gcl104InitBase=v5CourseInit;
 v5CourseInit=function(pref=''){
  const flow=/~flow$/.test(String(pref)),role=flow?String(pref).slice(0,-5):'',t0=flow?v38RoleBy(role):null;
- gcl104InitBase(flow&&gcl103Planner(t0)?t0.name+'~stage~2':pref);
+ gcl104InitBase(flow&&gcl105HasFlow(t0)?t0.name+'~stage~2':pref);
  const t=v38Role(),nav=document.querySelector('.v38-stage-tabs');if(!nav)return;
- nav.querySelector('#gcl104-flow-tab')?.remove();nav.classList.toggle('gcl104-has-flow',gcl103Planner(t));
- if(!gcl103Planner(t))return;
+ nav.querySelector('#gcl104-flow-tab')?.remove();nav.classList.toggle('gcl104-has-flow',gcl105HasFlow(t));
+ if(!gcl105HasFlow(t))return;
  const btn=document.createElement('button');btn.type='button';btn.id='gcl104-flow-tab';btn.textContent='实操流程';btn.setAttribute('aria-current',flow?'page':'false');if(!flow)btn.classList.add('secondary');btn.onclick=()=>{location.hash=gcl104FlowHref(t)};nav.append(btn);
  if(!flow)return;
  nav.querySelectorAll('[data-course-v2]').forEach(b=>{b.setAttribute('aria-current','false');b.classList.add('secondary')});
