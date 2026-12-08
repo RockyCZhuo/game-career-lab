@@ -1,0 +1,283 @@
+{
+  "version": "V111",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "totalReviewed": 1100,
+  "completed": 267,
+  "remaining": 159,
+  "excluded": 674,
+  "newArticles": [
+    {
+      "key": "2|地编|3|3",
+      "role": "地编",
+      "theme": "测试导视",
+      "game": "A Short Hike",
+      "title": "The Wrong Way Round the Mountain Is Still a Way",
+      "titleZh": "玩家绕到山背后之后：《短途徒步》的导视测试",
+      "englishWords": 467,
+      "sources": [
+        [
+          "Adam Robinson-Yu — The award-winning A Short Hike hits PS4 November 16",
+          "https://blog.playstation.com/?p=356716"
+        ],
+        [
+          "Adam Robinson-Yu — Crafting a tiny open world",
+          "https://blog.playstation.com/?p=351732"
+        ],
+        [
+          "A Short Hike official site",
+          "https://ashorthike.com/"
+        ]
+      ]
+    },
+    {
+      "key": "2|地编|4|2",
+      "role": "地编",
+      "theme": "试玩可达区域",
+      "game": "Ghost of Tsushima",
+      "title": "An Apparent Route Must Survive the Climb",
+      "titleZh": "看起来能爬的路径，真的能到达吗？《对马岛之魂》的神社验收",
+      "englishWords": 465,
+      "sources": [
+        [
+          "John Germann — Arrow Peak Shrine",
+          "https://johngermann.artstation.com/projects/L3YbOP"
+        ],
+        [
+          "Philip Ouellette — Kin Shrine",
+          "https://filboticus.artstation.com/projects/nYJeZ1"
+        ],
+        [
+          "Tyler Smith — Golden Summit Shrine",
+          "https://tsmith3d.artstation.com/projects/yk42Qn"
+        ]
+      ]
+    },
+    {
+      "key": "2|地编|5|0",
+      "role": "地编",
+      "theme": "配置植被规则",
+      "game": "Ghost of Tsushima",
+      "title": "A Rule Can Grow a Recognizable Field",
+      "titleZh": "植被规则不等于随机撒草：《对马岛之魂》的可识别草地",
+      "englishWords": 476,
+      "sources": [
+        [
+          "Joanna Wang — Crafting the world of Tsushima",
+          "https://blog.playstation.com/2020/07/09/crafting-the-world-of-tsushima/"
+        ],
+        [
+          "Phillip Jenné — Ground Materials and Procedural Work",
+          "https://phillipjenne.artstation.com/projects/QrKGQl"
+        ],
+        [
+          "Eric Wohllaib — Procedural Grass in Ghost of Tsushima, GDC 2021",
+          "https://www.youtube.com/watch?v=Ibe1JBF5i5Y"
+        ],
+        [
+          "Eric Wohllaib — verified official PDF",
+          "https://media.gdcvault.com/GDC+2021/gdc_2021_procedural_grass_in_got.pdf"
+        ]
+      ]
+    },
+    {
+      "key": "2|地编|5|1",
+      "role": "地编",
+      "theme": "制作疏密层次",
+      "game": "Firewatch",
+      "title": "Twenty-Three Trees Do Not Make Twenty-Three Forests",
+      "titleZh": "二十三种树如何组成一座森林？《看火人》的疏密层次",
+      "englishWords": 466,
+      "sources": [
+        [
+          "Jane Ng — Making the World of Firewatch, GDC 2016, PDF pp.40–48",
+          "https://media.gdcvault.com/gdc2016/Presentations/Ng_Jane_MakingTheWorld.pdf#page=43"
+        ],
+        [
+          "PCGamesN — Jane Ng talks creating Firewatch's Wyoming wilderness",
+          "https://www.pcgamesn.com/firewatch/there-was-a-lot-of-copy-pasting-jane-ng-talks-creating-firewatchs-wyoming-wilderness"
+        ],
+        [
+          "Campo Santo — Firewatch Audio Tour, p.23",
+          "https://www.firewatchgame.com/media/Firewatch%20Audio%20Tour%201.0.pdf#page=23"
+        ]
+      ]
+    },
+    {
+      "key": "2|地编|5|2",
+      "role": "地编",
+      "theme": "定义生态变化",
+      "game": "No Man's Sky",
+      "title": "A Biome Is a Promise of a Different Visit",
+      "titleZh": "生态区不能只是换一套植物：《无人深空》的世界变化",
+      "englishWords": 473,
+      "sources": [
+        [
+          "Hello Games — Worlds Part I update 5.0",
+          "https://www.nomanssky.com/worlds-part-i-update/"
+        ],
+        [
+          "Hello Games — July 17, 2024 development release",
+          "https://www.nomanssky.com/2024/07/no-mans-sky-worlds-part-i/"
+        ],
+        [
+          "Hello Games — Worlds Part 1 Patch 5.01.1",
+          "https://www.nomanssky.com/2024/07/worlds-part-1-5-1-1/"
+        ]
+      ]
+    },
+    {
+      "key": "2|地编|6|0",
+      "role": "地编",
+      "theme": "规划材质分区",
+      "game": "Ghost of Tsushima",
+      "title": "Mud Belongs Around Something",
+      "titleZh": "泥土为什么出现在这里？《对马岛之魂》的地表材质分区",
+      "englishWords": 468,
+      "sources": [
+        [
+          "Phillip Jenné — Ground Materials and Procedural Work",
+          "https://phillipjenne.artstation.com/projects/QrKGQl"
+        ],
+        [
+          "Blake Mead — Ghost of Tsushima Environments",
+          "https://blakeovitch.artstation.com/projects/0nl2DK"
+        ],
+        [
+          "John Germann — Toyotama Region",
+          "https://johngermann.artstation.com/projects/Ze0PbG"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "系统策划": {
+      "completed": 28,
+      "remaining": 0
+    },
+    "数值策划": {
+      "completed": 24,
+      "remaining": 0
+    },
+    "战斗与玩法策划": {
+      "completed": 45,
+      "remaining": 0
+    },
+    "关卡策划": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "任务策划": {
+      "completed": 17,
+      "remaining": 0
+    },
+    "剧情/文案策划": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "技术策划": {
+      "completed": 2,
+      "remaining": 0
+    },
+    "角色原画": {
+      "completed": 31,
+      "remaining": 0
+    },
+    "场景原画": {
+      "completed": 30,
+      "remaining": 0
+    },
+    "3D角色": {
+      "completed": 16,
+      "remaining": 0
+    },
+    "3D场景/道具": {
+      "completed": 11,
+      "remaining": 0
+    },
+    "地编": {
+      "completed": 18,
+      "remaining": 5
+    },
+    "游戏UI/UX": {
+      "completed": 1,
+      "remaining": 22
+    },
+    "游戏音频": {
+      "completed": 1,
+      "remaining": 15
+    },
+    "游戏数据分析": {
+      "completed": 1,
+      "remaining": 4
+    },
+    "灯光": {
+      "completed": 0,
+      "remaining": 19
+    },
+    "绑定": {
+      "completed": 0,
+      "remaining": 3
+    },
+    "动画": {
+      "completed": 0,
+      "remaining": 21
+    },
+    "特效": {
+      "completed": 0,
+      "remaining": 18
+    },
+    "技术美术": {
+      "completed": 0,
+      "remaining": 8
+    },
+    "客户端开发": {
+      "completed": 0,
+      "remaining": 6
+    },
+    "服务端开发": {
+      "completed": 0,
+      "remaining": 1
+    },
+    "CG/过场动画": {
+      "completed": 0,
+      "remaining": 29
+    },
+    "运营/发行": {
+      "completed": 0,
+      "remaining": 8
+    }
+  },
+  "figures": {
+    "groups": 140,
+    "cards": 439,
+    "newGroups": 7,
+    "newCards": 21
+  },
+  "quality": {
+    "minEnglishWords": 465,
+    "maxEnglishWords": 476,
+    "fullBilingual": true,
+    "sourceReview": "开发者原始制作展示、官方项目复盘与发布记录；两份GDC及一份导览 PDF GET HTTP 200 application/pdf；本地桌面及移动端通过"
+  },
+  "slideReview": [
+    {
+      "title": "Advanced Graphics Summit: Procedural Grass in 'Ghost of Tsushima'",
+      "speaker": "Eric Wohllaib",
+      "videoId": "Ibe1JBF5i5Y",
+      "session": "https://gdcvault.com/play/1027033/Advanced-Graphics-Summit-Procedural-Grass",
+      "slides": "https://media.gdcvault.com/GDC+2021/gdc_2021_procedural_grass_in_got.pdf",
+      "result": "官方目录标记 slides，mediaProxy sid=1027033 的实际重定向 URL GET HTTP 200 application/pdf。新增同场频道视频映射及归档。"
+    },
+    {
+      "title": "Making the World of Firewatch",
+      "slides": "https://media.gdcvault.com/gdc2016/Presentations/Ng_Jane_MakingTheWorld.pdf",
+      "result": "GET 200 application/pdf，定位第43–46页，树种及LOD材料通过。"
+    },
+    {
+      "title": "Firewatch Audio Tour",
+      "slides": "https://www.firewatchgame.com/media/Firewatch%20Audio%20Tour%201.0.pdf",
+      "result": "GET 200 application/pdf，官方开发者访谈转录；开场、补给箱章节。"
+    }
+  ]
+}

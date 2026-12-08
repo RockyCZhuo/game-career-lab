@@ -8,12 +8,12 @@
     "events": 58,
     "slideSessions": 5284,
     "videoSnapshot": 2028,
-    "uniqueTitleAndConfirmedVariantMatches": 627,
-    "verifiedPDF": 619,
+    "uniqueTitleAndConfirmedVariantMatches": 630,
+    "verifiedPDF": 622,
     "verifiedPPTOrPPTX": 4,
     "officialSlidesPageOnly": 4,
     "ambiguous": 24,
-    "notMatched": 1373,
+    "notMatched": 1370,
     "additionalCuratedVideos": 3,
     "additionalCuratedPDF": 2,
     "criteria": "Same normalized title unique in public slides-only listing, or actual session title confirmed with track prefix removed; seven separately checked excerpts are linked as full-talk slides. Direct files are checked for HTTP 200 and a PDF/PPT/PPTX content type. No false attachment for unmatched or ambiguous items."
@@ -360,7 +360,7 @@
     "gdc-slides-v85-data-2.js",
     "gdc-slides-v85-data-3.js"
   ],
-  "lastUpdatedVersion": "V88",
+  "lastUpdatedVersion": "V111",
   "followups": [
     {
       "videoId": "fupHL5p-MtQ",
@@ -368,6 +368,14 @@
       "file": "https://media.gdcvault.com/GDC+2021/GDC2021_SeanLow.pdf",
       "title": "The Art of Not Reinventing the Wheel in 'Wild Rift' Asset Pipeline",
       "verified": "HTTP 200 application/pdf",
+      "date": "2026-12-08"
+    },
+    {
+      "videoId": "Ibe1JBF5i5Y",
+      "session": "https://gdcvault.com/play/1027033/Advanced-Graphics-Summit-Procedural-Grass",
+      "file": "https://media.gdcvault.com/GDC+2021/gdc_2021_procedural_grass_in_got.pdf",
+      "title": "Advanced Graphics Summit: Procedural Grass in 'Ghost of Tsushima'",
+      "verified": "HTTP 200 application/pdf; 重定向自官方会话 mediaProxy 1027033",
       "date": "2026-12-08"
     }
   ]
