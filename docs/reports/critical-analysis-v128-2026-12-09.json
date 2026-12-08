@@ -1,0 +1,297 @@
+{
+  "version": "V128",
+  "date": "2026-12-09",
+  "eligible": 426,
+  "totalReviewed": 1100,
+  "completed": 376,
+  "remaining": 50,
+  "excluded": 674,
+  "newArticles": [
+    {
+      "key": "1|音频|1|0",
+      "role": "游戏音频",
+      "theme": "认识事件与声音资源",
+      "game": "Unpacking",
+      "title": "A Ceramic Cup Is Not a Sound File",
+      "titleZh": "一只陶瓷杯并不等于一个声音文件",
+      "englishWords": 462,
+      "sources": [
+        [
+          "Wren Brier / Jeff van Dyck — Game Developer interview",
+          "https://www.gamedeveloper.com/design/intimacy-from-the-inanimate-in-house-moving-puzzler-unpacking"
+        ],
+        [
+          "Witch Beam — Taking a deep dive into Unpacking’s sound & design",
+          "https://witchbeam.com.au/2022/07/28/taking-a-deep-dive-into-unpackings-sound-design/"
+        ],
+        [
+          "Jeff van Dyck — GDC 2022, The Fun Behind the Foley",
+          "https://www.gdcvault.com/play/1027728"
+        ]
+      ]
+    },
+    {
+      "key": "2|游戏音频|0|0",
+      "role": "游戏音频",
+      "theme": "分析体验目标",
+      "game": "Budget Cuts",
+      "title": "A Room You Hear Before You See",
+      "titleZh": "先被听见、后被看见的房间",
+      "englishWords": 455,
+      "sources": [
+        [
+          "Kjellberg / Antani — Spatial Audio in Budget Cuts, GDC 2019",
+          "https://www.gdcvault.com/play/1026098/Spatial-Audio-in-Budget-Cuts"
+        ],
+        [
+          "GDC presentation PDF",
+          "https://media.gdcvault.com/gdc2019/presentations/Kjellberg_Jonas_SpatialAudioIn.pdf"
+        ],
+        [
+          "Valve — Steam Audio documentation",
+          "https://partner.steamgames.com/doc/features/steam_audio?language=english"
+        ],
+        [
+          "Neat Corporation — Budget Cuts official Steam listing",
+          "https://store.steampowered.com/app/400940/Budget_Cuts/"
+        ]
+      ]
+    },
+    {
+      "key": "2|游戏音频|0|1",
+      "role": "游戏音频",
+      "theme": "确定类别和触发",
+      "game": "The Legend of Zelda: Tears of the Kingdom",
+      "title": "An Event That Belongs to a Part, Not a Vehicle",
+      "titleZh": "触发事件属于部件，而不是一辆车",
+      "englishWords": 456,
+      "sources": [
+        [
+          "Dohta / Takayama / Osada — Tunes of the Kingdom, GDC 2024",
+          "https://www.youtube.com/watch?v=N-dPDsLTrTE"
+        ],
+        [
+          "Game Developer — Tears of the Kingdom's physics engine for sound",
+          "https://www.gamedeveloper.com/audio/tears-of-the-kingdom-s-sound-designers-unintentionally-made-a-physics-engine-for-sound-"
+        ],
+        [
+          "4Gamer — GDC 2024 Nintendo session report",
+          "https://document.4gamer.net/games/578/G057883/20240321087/"
+        ]
+      ]
+    },
+    {
+      "key": "2|游戏音频|0|3",
+      "role": "游戏音频",
+      "theme": "制定声场风格",
+      "game": "Marvel's Spider-Man",
+      "title": "The City Between Breath and Conversation",
+      "titleZh": "喘息和交谈之间的城市",
+      "englishWords": 458,
+      "sources": [
+        [
+          "Previty / Johnson — Designing the Bustling Soundscape of New York City, GDC 2019",
+          "https://www.gdcvault.com/play/1026515/Designing-the-Bustling-Soundscape-of"
+        ],
+        [
+          "GDC 2019 — presentation slides",
+          "https://media.gdcvault.com/gdc2019/presentations/Previty_Alex_DesigningTheBustling.pdf"
+        ],
+        [
+          "Herschell Bailey — A Sound Effect developer interview",
+          "https://www.asoundeffect.com/marvels-spider-man-sound/"
+        ],
+        [
+          "Kotaku — Insomniac writers and audio designers on dialogue recording",
+          "https://kotaku.com/it-s-easy-to-miss-one-of-spider-man-s-coolest-audio-det-1828947620"
+        ]
+      ]
+    },
+    {
+      "key": "2|游戏音频|1|2",
+      "role": "游戏音频",
+      "theme": "进行层叠",
+      "game": "The Legend of Zelda: Tears of the Kingdom",
+      "title": "Listening to the Joints of an Invention",
+      "titleZh": "听见一件发明的接缝",
+      "englishWords": 474,
+      "sources": [
+        [
+          "Dohta / Takayama / Osada — Tunes of the Kingdom, GDC 2024",
+          "https://www.youtube.com/watch?v=N-dPDsLTrTE"
+        ],
+        [
+          "Game Developer — sound and physics session report",
+          "https://www.gamedeveloper.com/audio/tears-of-the-kingdom-s-sound-designers-unintentionally-made-a-physics-engine-for-sound-"
+        ],
+        [
+          "Famitsu — GDC 2024 report with demonstration figures",
+          "https://www.famitsu.com/news/202403/22337814.html"
+        ]
+      ]
+    },
+    {
+      "key": "2|游戏音频|1|3",
+      "role": "游戏音频",
+      "theme": "比较变体",
+      "game": "Unpacking",
+      "title": "Difference Without Losing Identity",
+      "titleZh": "变化，但不失去物件的身份",
+      "englishWords": 469,
+      "sources": [
+        [
+          "Jeff van Dyck — Unpacking, audio portfolio",
+          "https://jeffvandyck.com/project/unpacking-2021/"
+        ],
+        [
+          "Wren Brier / Jeff van Dyck — Game Developer production interview",
+          "https://www.gamedeveloper.com/design/intimacy-from-the-inanimate-in-house-moving-puzzler-unpacking"
+        ],
+        [
+          "Game Developer — Auditory tales from the making of zen puzzler Unpacking",
+          "https://www.gamedeveloper.com/marketing/auditory-tales-from-the-making-of-zen-puzzler-unpacking"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "系统策划": {
+      "completed": 28,
+      "remaining": 0
+    },
+    "数值策划": {
+      "completed": 24,
+      "remaining": 0
+    },
+    "战斗与玩法策划": {
+      "completed": 45,
+      "remaining": 0
+    },
+    "关卡策划": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "任务策划": {
+      "completed": 17,
+      "remaining": 0
+    },
+    "剧情/文案策划": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "技术策划": {
+      "completed": 2,
+      "remaining": 0
+    },
+    "角色原画": {
+      "completed": 31,
+      "remaining": 0
+    },
+    "场景原画": {
+      "completed": 30,
+      "remaining": 0
+    },
+    "3D角色": {
+      "completed": 16,
+      "remaining": 0
+    },
+    "3D场景/道具": {
+      "completed": 11,
+      "remaining": 0
+    },
+    "地编": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "灯光": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "绑定": {
+      "completed": 3,
+      "remaining": 0
+    },
+    "动画": {
+      "completed": 21,
+      "remaining": 0
+    },
+    "特效": {
+      "completed": 18,
+      "remaining": 0
+    },
+    "游戏UI/UX": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "技术美术": {
+      "completed": 8,
+      "remaining": 0
+    },
+    "客户端开发": {
+      "completed": 6,
+      "remaining": 0
+    },
+    "服务端开发": {
+      "completed": 1,
+      "remaining": 0
+    },
+    "游戏音频": {
+      "completed": 7,
+      "remaining": 9
+    },
+    "游戏数据分析": {
+      "completed": 1,
+      "remaining": 4
+    },
+    "CG/过场动画": {
+      "completed": 0,
+      "remaining": 29
+    },
+    "运营/发行": {
+      "completed": 0,
+      "remaining": 8
+    }
+  },
+  "figures": {
+    "groups": 253,
+    "cards": 778,
+    "newGroups": 1,
+    "newCards": 3
+  },
+  "quality": {
+    "minEnglishWords": 455,
+    "maxEnglishWords": 474,
+    "fullBilingual": true,
+    "sourceReview": "GDC官方会话、开发者访谈、官方技术文档及同期报道；两份GDC PDF通过GET 200和类型确认，另外两份PDF尚未确认；全1100课时静态与本批本地浏览器检测通过。"
+  },
+  "slideReview": [
+    {
+      "video": "idGHSezExTs",
+      "title": "Designing the Bustling Soundscape of New York City in Marvel's Spider-Man",
+      "file": "https://media.gdcvault.com/gdc2019/presentations/Previty_Alex_DesigningTheBustling.pdf",
+      "http": 200,
+      "type": "application/pdf",
+      "result": "已有映射，成功下载核验类型；正文主要依据可读的开发者访谈。"
+    },
+    {
+      "video": "zQIC16TzVrI",
+      "title": "Spatial Audio in Budget Cuts",
+      "file": "https://media.gdcvault.com/gdc2019/presentations/Kjellberg_Jonas_SpatialAudioIn.pdf",
+      "http": 200,
+      "type": "application/pdf",
+      "result": "已有映射，成功下载核验类型；正文主要依据GDC官方会话内容及Steam Audio文档。"
+    },
+    {
+      "video": "N-dPDsLTrTE",
+      "title": "Tunes of the Kingdom",
+      "officialPage": "https://www.gdcvault.com/play/1034667/Tunes-of-the-Kingdom-Evolving",
+      "result": "正式会话核验；暂未确认独立讲稿；引用官方视频及现场技术报道。"
+    },
+    {
+      "video": "mA4nZQA2wrs",
+      "title": "Unpacking: The Fun Behind the Foley",
+      "officialPage": "https://www.gdcvault.com/play/1027728",
+      "result": "正式会话核验；暂未确认独立讲稿；引用开发者访谈及官方幕后资料。"
+    }
+  ]
+}

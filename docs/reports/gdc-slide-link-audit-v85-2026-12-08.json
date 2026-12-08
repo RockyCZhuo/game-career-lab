@@ -380,24 +380,36 @@
     }
   ],
   "latestFollowup": {
-    "version": "V127",
+    "version": "V128",
     "date": "2026-12-09",
     "review": [
       {
-        "video": "OEaGEaCUq3g",
-        "title": "Concrete Jungle Gym: Building Traversal in Marvel's Spider-Man",
-        "file": "https://media.gdcvault.com/gdc2019/presentations/Sheahan_Doug_ConcreteJungleGym.pdf",
+        "video": "idGHSezExTs",
+        "title": "Designing the Bustling Soundscape of New York City in Marvel's Spider-Man",
+        "file": "https://media.gdcvault.com/gdc2019/presentations/Previty_Alex_DesigningTheBustling.pdf",
         "http": 200,
         "type": "application/pdf",
-        "result": "已有映射，复验"
+        "result": "已有映射，成功下载核验类型；正文主要依据可读的开发者访谈。"
       },
       {
-        "video": "Jf5O8S5GiOo",
-        "title": "Reading the Rules of Baba Is You",
-        "file": "https://media.gdcvault.com/gdc2020/presentations/Reading%20the%20rules_Teikari_Arvi.pdf",
+        "video": "zQIC16TzVrI",
+        "title": "Spatial Audio in Budget Cuts",
+        "file": "https://media.gdcvault.com/gdc2019/presentations/Kjellberg_Jonas_SpatialAudioIn.pdf",
         "http": 200,
         "type": "application/pdf",
-        "result": "已有映射，复验"
+        "result": "已有映射，成功下载核验类型；正文主要依据GDC官方会话内容及Steam Audio文档。"
+      },
+      {
+        "video": "N-dPDsLTrTE",
+        "title": "Tunes of the Kingdom",
+        "officialPage": "https://www.gdcvault.com/play/1034667/Tunes-of-the-Kingdom-Evolving",
+        "result": "正式会话核验；暂未确认独立讲稿；引用官方视频及现场技术报道。"
+      },
+      {
+        "video": "mA4nZQA2wrs",
+        "title": "Unpacking: The Fun Behind the Foley",
+        "officialPage": "https://www.gdcvault.com/play/1027728",
+        "result": "正式会话核验；暂未确认独立讲稿；引用开发者访谈及官方幕后资料。"
       }
     ]
   }
