@@ -1,0 +1,252 @@
+{
+  "version": "V95",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "completed": 195,
+  "remaining": 231,
+  "excluded": 674,
+  "focus": "场景功能和建筑自然参考；系统策划核心交互循环、反馈认知负荷及非强迫选择",
+  "newArticles": [
+    {
+      "key": "2|场景原画|0|0",
+      "role": "场景原画",
+      "theme": "分析场景功能",
+      "game": "The Witness",
+      "title": "The View That Was Worth Rebuilding a Yard For",
+      "titleZh": "为了一眼山峰，值得重做整个开场吗？",
+      "englishWords": 508,
+      "sources": [
+        [
+          "霜狼_May，《游戏造梦师：游戏场景开发与设计》，2024，3.1、3.2.1",
+          "https://opac.uibe.edu.cn/opac/book/f0b7393190aafa3e6a786dbca044e72f"
+        ],
+        [
+          "Michael Salmond, Video Game Level Design, 2021, Chapter 1 pp. 4–5",
+          "https://www.bloomsbury.com/uk/video-game-level-design-9781350015722/"
+        ],
+        [
+          "Luis Antonio, Entry Yard（艺术家项目复盘）",
+          "https://www.artofluis.com/3d-work/the-art-of-the-witness/entry-yard/"
+        ],
+        [
+          "Luis Antonio, Road to E3 – Day 1, The Witness（2014）",
+          "https://the-witness.net/news/2014/06/road-to-e3-day-1/"
+        ],
+        [
+          "Luis Antonio and Orsi Spanyol, Road to E3 – Day 4",
+          "https://the-witness.net/news/2014/06/road-to-e3-day-4/"
+        ],
+        [
+          "Luis Antonio, The Art of The Witness, GDC 2014",
+          "https://media.gdcvault.com/GDC2014/Presentations/Antonio_Luis_Art_Of_The.pdf"
+        ]
+      ]
+    },
+    {
+      "key": "2|场景原画|0|1",
+      "role": "场景原画",
+      "theme": "整理建筑自然参考",
+      "game": "Ghost of Tsushima",
+      "title": "An Island Made of Selected Memories",
+      "titleZh": "不是把岛屿复刻一遍：《对马岛之魂》的建筑与自然参考",
+      "englishWords": 515,
+      "sources": [
+        [
+          "Michael Salmond, Video Game Level Design, 2021, Chapter 1 pp. 4–5",
+          "https://www.bloomsbury.com/uk/video-game-level-design-9781350015722/"
+        ],
+        [
+          "霜狼_May，《游戏造梦师：游戏场景开发与设计》，2.2 色彩基础",
+          "https://opac.uibe.edu.cn/opac/book/f0b7393190aafa3e6a786dbca044e72f"
+        ],
+        [
+          "Joanna Wang, Sucker Punch, Crafting the world of Tsushima（2020）",
+          "https://blog.playstation.com/2020/07/09/crafting-the-world-of-tsushima/"
+        ],
+        [
+          "Ian Jun Wei Chiew, Sucker Punch, From brush to blade（2020）",
+          "https://blog.playstation.com/2020/10/26/from-brush-to-blade-the-concept-art-process-behind-ghost-of-tsushima/"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "0|shared": {
+      "completed": 4,
+      "pending": 0
+    },
+    "1|策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "2|系统策划": {
+      "completed": 22,
+      "pending": 0
+    },
+    "2|数值策划": {
+      "completed": 24,
+      "pending": 0
+    },
+    "2|战斗与玩法策划": {
+      "completed": 45,
+      "pending": 0
+    },
+    "2|关卡策划": {
+      "completed": 23,
+      "pending": 0
+    },
+    "2|任务策划": {
+      "completed": 17,
+      "pending": 0
+    },
+    "2|剧情/文案策划": {
+      "completed": 19,
+      "pending": 0
+    },
+    "2|技术策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "1|美术": {
+      "completed": 3,
+      "pending": 0
+    },
+    "2|角色原画": {
+      "completed": 28,
+      "pending": 0
+    },
+    "2|场景原画": {
+      "completed": 3,
+      "pending": 27
+    },
+    "2|游戏UI/UX": {
+      "completed": 1,
+      "pending": 22
+    },
+    "1|音频": {
+      "completed": 1,
+      "pending": 1
+    },
+    "1|运营数据": {
+      "completed": 1,
+      "pending": 1
+    },
+    "2|3D角色": {
+      "completed": 0,
+      "pending": 16
+    },
+    "2|3D场景/道具": {
+      "completed": 0,
+      "pending": 11
+    },
+    "2|地编": {
+      "completed": 0,
+      "pending": 23
+    },
+    "2|灯光": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|绑定": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|动画": {
+      "completed": 0,
+      "pending": 21
+    },
+    "2|特效": {
+      "completed": 0,
+      "pending": 18
+    },
+    "2|技术美术": {
+      "completed": 0,
+      "pending": 8
+    },
+    "2|客户端开发": {
+      "completed": 0,
+      "pending": 6
+    },
+    "2|服务端开发": {
+      "completed": 0,
+      "pending": 1
+    },
+    "2|游戏音频": {
+      "completed": 0,
+      "pending": 14
+    },
+    "1|CG": {
+      "completed": 0,
+      "pending": 5
+    },
+    "2|CG/过场动画": {
+      "completed": 0,
+      "pending": 24
+    },
+    "2|游戏数据分析": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|运营/发行": {
+      "completed": 0,
+      "pending": 8
+    }
+  },
+  "visualEvidence": {
+    "newArtGroups": 2,
+    "newDesignGroups": 3,
+    "totalGroups": 50,
+    "newCards": 15,
+    "totalCards": 167,
+    "revisedGroups": [
+      "2|系统策划|3|2"
+    ]
+  },
+  "quality": {
+    "minEnglishWords": 508,
+    "maxEnglishWords": 515,
+    "fullBilingual": true,
+    "sourceReview": "阅读霜狼_May 与 Michael Salmond 原书相关章，开发者 The Witness 入口复盘与2014逐日原文、Sucker Punch两篇官方文章、Mega Crit发布日志、Subnautica GDC 2019初版截图及 A Short Hike 两篇作者访谈、发布演讲。追加 Factorio 第408篇官方统计开发图。The Witness Day 4 和 FDG论文经网页工具原文可读，本地HEAD超时，留待后续复核。"
+  },
+  "linkReview": [
+    {
+      "title": "The Art of The Witness",
+      "file": "https://media.gdcvault.com/GDC2014/Presentations/Antonio_Luis_Art_Of_The.pdf",
+      "status": 200,
+      "contentType": "application/pdf",
+      "session": "https://www.gdcvault.com/play/1021148/The-Art-of-The",
+      "notes": "2014官方讲稿，未发现对应公开GDC频道视频ID，文章直接链接PDF。"
+    },
+    {
+      "videoId": "7rqfbvnO_H0",
+      "title": "Slay the Spire: Metrics Driven Design and Balance",
+      "file": "https://media.gdcvault.com/gdc2019/presentations/Giovannetti_Anthony_SlayTheSpire.pdf",
+      "status": 200,
+      "contentType": "application/pdf",
+      "existingMapping": true
+    },
+    {
+      "videoId": "fkjY_R7zQsM",
+      "title": "Subnautica Postmortem",
+      "file": "https://media.gdcvault.com/gdc2019/presentations/Boetel_Jonas_Subnautica_Postmortem.pdf",
+      "status": 200,
+      "contentType": "application/pdf",
+      "existingMapping": true
+    },
+    {
+      "videoId": "7R-x9NSBS2Y",
+      "title": "The Design of Subnautica",
+      "file": "https://media.gdcvault.com/gdc2019/presentations/Cleveland_Charlie_Design_Of_Subnautica.pdf",
+      "status": 200,
+      "contentType": "application/pdf",
+      "existingMapping": true
+    },
+    {
+      "videoId": "ZW8gWgpptI8",
+      "title": "Crafting A Tiny Open World: A Short Hike Postmortem",
+      "session": "https://www.gdcvault.com/play/1026613/Independent-Games-Summit-Crafting-A",
+      "sessionStatus": 200,
+      "notes": "检索GDC 2020及Showcase 2021官方目录未找到可确认匹配的公开PDF，不表示不存在，保留官方视频。"
+    }
+  ]
+}
