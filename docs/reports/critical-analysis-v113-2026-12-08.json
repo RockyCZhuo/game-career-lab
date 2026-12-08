@@ -1,0 +1,294 @@
+{
+  "version": "V113",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "totalReviewed": 1100,
+  "completed": 279,
+  "remaining": 147,
+  "excluded": 674,
+  "newArticles": [
+    {
+      "key": "2|灯光|0|1",
+      "role": "灯光",
+      "theme": "分析主辅光",
+      "game": "God of War",
+      "title": "Fill Is Not a Second Sun",
+      "titleZh": "辅光不是第二个太阳：《战神》（2018）的间接光与体量",
+      "englishWords": 456,
+      "sources": [
+        [
+          "Josh Hobson — The Indirect Lighting Pipeline of God of War, GDC 2019",
+          "https://media.gdcvault.com/gdc2019/presentations/Hobson_Josh_The_Indirect_Lighting.pdf"
+        ],
+        [
+          "Mariusz Wiechec — God of War game environment lighting 2018",
+          "https://mariuszw.artstation.com/projects/veayE"
+        ],
+        [
+          "Erik Jakobsen — God of War: Alfheim",
+          "https://eriktheviking7.artstation.com/projects/2JwrA"
+        ]
+      ]
+    },
+    {
+      "key": "2|灯光|0|2",
+      "role": "灯光",
+      "theme": "定义氛围目标",
+      "game": "Ratchet and Clank: Rift Apart",
+      "title": "The Same Planet Should Feel Different on the Return",
+      "titleZh": "再访不是重复一张风景照：《瑞奇与叮当》的 Sargasso 氛围",
+      "englishWords": 466,
+      "sources": [
+        [
+          "Brian Mullen — Sargasso lighting, first and return visit",
+          "https://mullenbr.artstation.com/projects/Po3kmo"
+        ],
+        [
+          "Giovanni Martinez — Sargasso environment",
+          "https://n-gon.artstation.com/projects/q9rrw2"
+        ],
+        [
+          "Anna Roan and Brian Mullen — Recalibrating Our Limits, GDC 2022",
+          "https://media.gdcvault.com/GDC+2022/Speaker+Slides/RecalibratingOurLimits_Mullen_Brian.pdf"
+        ]
+      ]
+    },
+    {
+      "key": "2|灯光|0|3",
+      "role": "灯光",
+      "theme": "校验色彩基线",
+      "game": "Horizon Forbidden West",
+      "title": "A Colour Baseline Is Not a Single Finished Image",
+      "titleZh": "色彩基线不等于一张成品图：《地平线：西之绝境》的基地",
+      "englishWords": 452,
+      "sources": [
+        [
+          "Erik van Helvoirt — HFW The Base, lighting overpaints",
+          "https://erikvh.artstation.com/projects/PeBom8"
+        ],
+        [
+          "Scotty Brown — Horizon Forbidden West: The Base",
+          "https://scottyartist.artstation.com/projects/4XdzXl"
+        ],
+        [
+          "Guerrilla — Spotlight: Idris Grey MacChruiteir",
+          "https://www.guerrilla-games.com/read/guerrilla-spotlight-Idris-Grey-MacChruiteir"
+        ]
+      ]
+    },
+    {
+      "key": "2|灯光|1|1",
+      "role": "灯光",
+      "theme": "调整色温",
+      "game": "God of War",
+      "title": "A Different Realm Is Not Just a Different Kelvin Value",
+      "titleZh": "不同国度不是换一个开尔文数值：《战神》的色温关系",
+      "englishWords": 465,
+      "sources": [
+        [
+          "Kevin Quinn — God of War: Realm Travel Room In-Game",
+          "https://kevinquinn.artstation.com/projects/GB8bB"
+        ],
+        [
+          "Kevin Quinn — God of War video",
+          "https://kevinquinn.artstation.com/projects/l0DGJ"
+        ],
+        [
+          "Nate Stephens — God of War: Helheim",
+          "https://pombero.artstation.com/projects/J4BXA"
+        ]
+      ]
+    },
+    {
+      "key": "2|灯光|1|2",
+      "role": "灯光",
+      "theme": "控制对比",
+      "game": "INSIDE",
+      "title": "A Quiet Image Can Contain a Very Deliberate Contrast",
+      "titleZh": "安静画面中的精确对比：《INSIDE》的手工布光",
+      "englishWords": 456,
+      "sources": [
+        [
+          "Marek Bogdan — The Lighting of INSIDE, Playdead",
+          "https://blog.playdead.com/articles/the_lighting_of_inside/lighting_of_inside.html"
+        ],
+        [
+          "Mikkel Gjoel and Mikkel Svendsen — Low Complexity, High Fidelity, GDC 2016",
+          "https://media.gdcvault.com/gdc2016/Presentations/Gjoel_Svendsen_Rendering_of_Inside.pdf"
+        ],
+        [
+          "Playdead — INSIDE presentations and publications",
+          "https://blog.playdead.com/articles/inside_presentations/inside_publications.html"
+        ]
+      ]
+    },
+    {
+      "key": "2|灯光|1|3",
+      "role": "灯光",
+      "theme": "检验过曝欠曝",
+      "game": "Detroit: Become Human",
+      "title": "A White Pixel Is Not Enough Evidence",
+      "titleZh": "一个白像素并不能说明过曝：《底特律：变人》的曝光调试",
+      "englishWords": 467,
+      "sources": [
+        [
+          "Guillaume Caurant — The Lighting Technology of Detroit: Become Human, GDC 2018",
+          "https://media.gdcvault.com/gdc2018/presentations/CAURANT_GUILLAUME_The_Lighting_Technology.pdf"
+        ],
+        [
+          "GDC — The Lighting Technology of Detroit: Become Human",
+          "https://www.youtube.com/watch?v=7dVv6XwkLbM"
+        ],
+        [
+          "Remi Grabisch — Detroit cinematic lighting",
+          "https://remi_grabisch.artstation.com/projects/qgJPz"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "系统策划": {
+      "completed": 28,
+      "remaining": 0
+    },
+    "数值策划": {
+      "completed": 24,
+      "remaining": 0
+    },
+    "战斗与玩法策划": {
+      "completed": 45,
+      "remaining": 0
+    },
+    "关卡策划": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "任务策划": {
+      "completed": 17,
+      "remaining": 0
+    },
+    "剧情/文案策划": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "技术策划": {
+      "completed": 2,
+      "remaining": 0
+    },
+    "角色原画": {
+      "completed": 31,
+      "remaining": 0
+    },
+    "场景原画": {
+      "completed": 30,
+      "remaining": 0
+    },
+    "3D角色": {
+      "completed": 16,
+      "remaining": 0
+    },
+    "3D场景/道具": {
+      "completed": 11,
+      "remaining": 0
+    },
+    "地编": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "灯光": {
+      "completed": 7,
+      "remaining": 12
+    },
+    "游戏UI/UX": {
+      "completed": 1,
+      "remaining": 22
+    },
+    "游戏音频": {
+      "completed": 1,
+      "remaining": 15
+    },
+    "游戏数据分析": {
+      "completed": 1,
+      "remaining": 4
+    },
+    "绑定": {
+      "completed": 0,
+      "remaining": 3
+    },
+    "动画": {
+      "completed": 0,
+      "remaining": 21
+    },
+    "特效": {
+      "completed": 0,
+      "remaining": 18
+    },
+    "技术美术": {
+      "completed": 0,
+      "remaining": 8
+    },
+    "客户端开发": {
+      "completed": 0,
+      "remaining": 6
+    },
+    "服务端开发": {
+      "completed": 0,
+      "remaining": 1
+    },
+    "CG/过场动画": {
+      "completed": 0,
+      "remaining": 29
+    },
+    "运营/发行": {
+      "completed": 0,
+      "remaining": 8
+    }
+  },
+  "figures": {
+    "groups": 154,
+    "cards": 481,
+    "newGroups": 7,
+    "newCards": 21
+  },
+  "quality": {
+    "minEnglishWords": 452,
+    "maxEnglishWords": 467,
+    "fullBilingual": true,
+    "sourceReview": "GDC原始讲稿与一手美术图集、制作记录、官方开发日志；四份PDF GET HTTP 200 application/pdf；本地桌面及移动端通过"
+  },
+  "slideReview": [
+    {
+      "title": "The Indirect Lighting Pipeline of God of War",
+      "speaker": "Josh Hobson",
+      "session": "https://www.gdcvault.com/play/1026046/The-Indirect-Lighting-Pipeline-of",
+      "slides": "https://media.gdcvault.com/gdc2019/presentations/Hobson_Josh_The_Indirect_Lighting.pdf",
+      "result": "GET HTTP 200 application/pdf；原始GI体积及动态角色实际问题案例。已查官方会话，当前公开频道未确认对应同场 ID，直接放讲稿。"
+    },
+    {
+      "title": "Recalibrating Our Limits: Lighting on Ratchet and Clank: Rift Apart",
+      "videoId": "geErfczxwjc",
+      "slides": "https://media.gdcvault.com/GDC+2022/Speaker+Slides/RecalibratingOurLimits_Mullen_Brian.pdf",
+      "result": "GET HTTP 200 application/pdf；原有映射正确。"
+    },
+    {
+      "title": "Low Complexity, High Fidelity: The Rendering of INSIDE",
+      "videoIds": [
+        "RdN06E6Xn9E",
+        "FMfC47xsImU"
+      ],
+      "slides": "https://media.gdcvault.com/gdc2016/Presentations/Gjoel_Svendsen_Rendering_of_Inside.pdf",
+      "result": "GET HTTP 200 application/pdf；两个已有同主题的官方会话完成复查，原有映射保留。"
+    },
+    {
+      "title": "The Lighting Technology of Detroit: Become Human",
+      "videoId": "7dVv6XwkLbM",
+      "slides": "https://media.gdcvault.com/gdc2018/presentations/CAURANT_GUILLAUME_The_Lighting_Technology.pdf",
+      "result": "GET HTTP 200 application/pdf；已有精准映射。"
+    },
+    {
+      "title": "Designing Monument Valley: Less Game, More Experience",
+      "session": "https://www.gdcvault.com/play/1021380/Designing-Monument-Valley-Less-Game",
+      "result": "核对 Ken Wong GDC Europe 2014 官方会话及同名检索；未确认同场可下载PDF。2014 China keynote 及 2015 The Art of Monument Valley 为不同会话，不混接。此批图例采用原始开发博客。"
+    }
+  ]
+}
