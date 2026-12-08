@@ -1,0 +1,220 @@
+{
+  "version": "V79",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "completed": 161,
+  "remaining": 265,
+  "excluded": 674,
+  "focus": "剧情/文案策划：目标对白对应、镜头表演和节奏修订，岗位所需分析全部完成",
+  "newArticles": [
+    {
+      "key": "2|剧情/文案策划|4|0",
+      "role": "剧情/文案策划",
+      "theme": "设计目标与对白对应",
+      "game": "The Witcher 3",
+      "title": "A Modest Request and a Larger Story",
+      "titleZh": "小小的请求，另一段故事",
+      "englishWords": 467,
+      "sources": [
+        [
+          "Dille & Platten — The Ultimate Guide to Video Game Writing and Design, Chinese edition p.37",
+          "https://www.penguinrandomhouse.com/books/40941/the-ultimate-guide-to-video-game-writing-and-design-by-flint-dille-and-john-zuur-platten/"
+        ],
+        [
+          "Michael Breault — Narrative Design, p.83",
+          "https://www.routledge.com/Narrative-Design-The-Craft-of-Writing-for-Games/Breault/p/book/9780367191528"
+        ],
+        [
+          "Guides4Gamers — A Frying Pan, Spick and Span quest stages",
+          "https://guides4gamers.com/witcher-3-wild-hunt/quests/a-frying-pan-spick-and-span/"
+        ],
+        [
+          "GameBanshee — A Frying Pan, Spick and Span",
+          "https://www.gamebanshee.com/thewitcher3/walkthrough/afryingpanspickandspan.php"
+        ],
+        [
+          "Paweł Sasko — 10 Key Quest Design Lessons, GDC 2023",
+          "https://gdcvault.com/play/1028897/10-Key-Quest-Design-Lessons"
+        ]
+      ]
+    },
+    {
+      "key": "2|剧情/文案策划|4|1",
+      "role": "剧情/文案策划",
+      "theme": "标注镜头与表演",
+      "game": "God of War",
+      "title": "The Father in the Background",
+      "titleZh": "焦点之外的父亲",
+      "englishWords": 469,
+      "sources": [
+        [
+          "Dille & Platten — The Ultimate Guide to Video Game Writing and Design",
+          "https://www.penguinrandomhouse.com/books/40941/the-ultimate-guide-to-video-game-writing-and-design-by-flint-dille-and-john-zuur-platten/"
+        ],
+        [
+          "Dori Arazi — The Art of the Scene: Cinematic Challenges in God of War",
+          "https://blog.playstation.com/2018/09/28/the-art-of-the-scene-cinematic-challenges-in-god-of-war/"
+        ],
+        [
+          "GDC — Creating a Deeper Emotional Connection: The Cinematography of God of War",
+          "https://www.gdcvault.com/play/1025986"
+        ]
+      ]
+    },
+    {
+      "key": "2|剧情/文案策划|5|1",
+      "role": "剧情/文案策划",
+      "theme": "修订节奏和提示",
+      "game": "A Short Hike",
+      "title": "How Long Should a Detour Be?",
+      "titleZh": "绕一段路，究竟该花多久？",
+      "englishWords": 472,
+      "sources": [
+        [
+          "Michael Breault — Narrative Design, pp.83–84",
+          "https://www.routledge.com/Narrative-Design-The-Craft-of-Writing-for-Games/Breault/p/book/9780367191528"
+        ],
+        [
+          "Dille & Platten — The Ultimate Guide to Video Game Writing and Design, Chinese edition p.37",
+          "https://www.penguinrandomhouse.com/books/40941/the-ultimate-guide-to-video-game-writing-and-design-by-flint-dille-and-john-zuur-platten/"
+        ],
+        [
+          "Adam Robinson-Yu — A Short Hike PS4 developer account",
+          "https://blog.playstation.com/2021/11/13/the-award-winning-a-short-hike-hits-ps4-november-16/"
+        ],
+        [
+          "Game Developer — Road to the IGF, interview with Adam Robinson-Yu",
+          "https://www.gamedeveloper.com/business/road-to-the-igf-adam-robinson-yu-s-i-a-short-hike-i-"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "0|shared": {
+      "completed": 4,
+      "pending": 0
+    },
+    "1|策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "2|系统策划": {
+      "completed": 22,
+      "pending": 0
+    },
+    "2|数值策划": {
+      "completed": 24,
+      "pending": 0
+    },
+    "2|战斗与玩法策划": {
+      "completed": 45,
+      "pending": 0
+    },
+    "2|关卡策划": {
+      "completed": 23,
+      "pending": 0
+    },
+    "2|任务策划": {
+      "completed": 17,
+      "pending": 0
+    },
+    "2|剧情/文案策划": {
+      "completed": 19,
+      "pending": 0
+    },
+    "2|角色原画": {
+      "completed": 1,
+      "pending": 27
+    },
+    "2|场景原画": {
+      "completed": 1,
+      "pending": 29
+    },
+    "2|游戏UI/UX": {
+      "completed": 1,
+      "pending": 22
+    },
+    "1|音频": {
+      "completed": 1,
+      "pending": 1
+    },
+    "1|运营数据": {
+      "completed": 1,
+      "pending": 1
+    },
+    "2|技术策划": {
+      "completed": 0,
+      "pending": 2
+    },
+    "1|美术": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|3D角色": {
+      "completed": 0,
+      "pending": 16
+    },
+    "2|3D场景/道具": {
+      "completed": 0,
+      "pending": 11
+    },
+    "2|地编": {
+      "completed": 0,
+      "pending": 23
+    },
+    "2|灯光": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|绑定": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|动画": {
+      "completed": 0,
+      "pending": 21
+    },
+    "2|特效": {
+      "completed": 0,
+      "pending": 18
+    },
+    "2|技术美术": {
+      "completed": 0,
+      "pending": 8
+    },
+    "2|客户端开发": {
+      "completed": 0,
+      "pending": 6
+    },
+    "2|服务端开发": {
+      "completed": 0,
+      "pending": 1
+    },
+    "2|游戏音频": {
+      "completed": 0,
+      "pending": 14
+    },
+    "1|CG": {
+      "completed": 0,
+      "pending": 5
+    },
+    "2|CG/过场动画": {
+      "completed": 0,
+      "pending": 24
+    },
+    "2|游戏数据分析": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|运营/发行": {
+      "completed": 0,
+      "pending": 8
+    }
+  },
+  "quality": {
+    "minEnglishWords": 467,
+    "maxEnglishWords": 472,
+    "fullBilingual": true,
+    "sourceReview": "核读 Dille & Platten 中译版第37、64及66页和 Breault 印刷页83–84；GDC 演讲概要、开发团队官方复盘及真实任务攻略交叉核验。"
+  }
+}
