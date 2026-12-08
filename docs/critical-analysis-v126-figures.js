@@ -1,0 +1,27 @@
+Object.assign(gcl82ArtFigures,{
+"2|游戏UI/UX|4|0":[{title:"正式UI字号的默认与最大对照",source:"Santa Monica Studio · PlayStation无障碍资料",url:"https://www.playstation.com/en-us/games/god-of-war-ragnarok/accessibility/",note:"定位 UI Text Size，比较默认与XX-Large；不要从截图推断实际字号数值。"},
+{title:"两套字体与样式分级的研发说明",source:"Zach Bohn · UI技术设计师公开采访",url:"https://80.lv/articles/a-deep-dive-into-god-of-war-ragnar-k-s-user-interface",note:"定位 Working on Fonts 和项目截图，观察Header与Body及不同文本层级。"},
+{title:"字幕颜色与高对比背景",source:"Santa Monica Studio · 官方无障碍功能介绍",url:"https://sms.playstation.com/stories/god-of-war-ragnarok-accessibility-features",note:"核对字幕大小、说话者颜色及对比度，区别阅读信息与装饰。"}],
+"2|游戏UI/UX|4|1":[{title:"早期双库存与重叠装备图标",source:"David Candland · Bungie，GDC 2016原始讲稿",url:"https://media.gdcvault.com/gdc2016/Presentations/Candland_David_Tenacious_Design_and.pdf",note:"定位 Creating Gear Icons / Early Explorations，比较早期密集、重叠等未采用方案。"},
+{title:"装备栏的嵌套结构",source:"David Candland · 同场GDC 2016原演讲",url:"https://gdcvault.com/play/1023460/Agency-Drive-and-Motivation",note:"观察不同层级如何把已装备与可选装备分开，分析信息何时出现。"},
+{title:"图标拍摄工具与受控光照",source:"David Candland · 同讲稿 Gear Icons制作流程",url:"https://media.gdcvault.com/gdc2016/Presentations/Candland_David_Tenacious_Design_and.pdf",note:"定位图标拍摄工具、光照环境及装备渲染图组；区分生产一致性和最终可辨识度。"}],
+"2|游戏UI/UX|4|2":[{title:"默认HUD与调整后HUD",source:"Blizzard · Dragonflight官方界面改版，2022",url:"https://news.blizzard.com/en-us/article/23841481/world-of-warcraft-dragonflight-hud-and-ui-revamp",note:"观察Default HUD Display与Edited HUD Display，比较组间留白、界面区域和对齐。"},
+{title:"Edit Mode及界面组件的实际设置",source:"Blizzard · Dragonflight预更新说明",url:"https://news.blizzard.com/en-us/article/23814291/dragonflight-pre-expansion-update-notesnow-live",note:"核对Edit Mode和专精布局的功能，理解哪些组件可被定位与配置。"},
+{title:"上线后扩充的可编辑组件",source:"Blizzard · Dragonflight 10.0.5 官方更新",url:"https://worldofwarcraft.blizzard.com/en-us/news/23892227/dragonflight-1005-content-update-notes",note:"定位UI与Accessibility部分的经验条、背包、微型按钮等后续调整范围，不假定内部栅格像素值。"}],
+"2|游戏UI/UX|5|1":[{title:"技能可用与不可用的实际图标",source:"Square Enix · 官方日文新手指南，PDF第16页",url:"https://www.finalfantasyxiv.com/beginner/read/read2111.pdf#page=16",note:"核对明亮/暗化对照和再使用时间，区分游戏可用性而不是仅指针状态。"},
+{title:"技能登记和选择操作",source:"Square Enix · UI Guide Player Actions",url:"https://na.finalfantasyxiv.com/uiguide/know/know-action/action_how_to.html",note:"比较鼠标及手柄如何选择和登记技能；观察动作帮助与点击的不同。"},
+{title:"倒计时位置与大小",source:"Square Enix · UI Guide Recast Timer",url:"https://na.finalfantasyxiv.com/uiguide/know/know-hb/hotbar_recasttimes.html",note:"查看默认/居中较大的倒计时图组，区别状态和状态表现样式。"}],
+"2|游戏UI/UX|5|2":[{title:"动态布局的开发原理",source:"Zach Bohn · 80 Level采访",url:"https://80.lv/articles/a-deep-dive-into-god-of-war-ragnar-k-s-user-interface",note:"定位 Dynamic Layouts、Font Scaling及示例图，观察组件之间相对位置如何影响布局。"},
+{title:"独立字号与图标尺寸变体",source:"Santa Monica Studio · PlayStation无障碍资料",url:"https://www.playstation.com/en-us/games/god-of-war-ragnarok/accessibility/",note:"比较默认、放大UI文字和独立图标尺寸示例，不将等比例缩放当作唯一方案。"},
+{title:"项目中的实际界面实例",source:"Zach Bohn · 项目工作记录",url:"https://zachgamedev.com/god-of-war-ragnarok/",note:"观察作者公开的实际菜单设计，记录控件与文字之间的空间关系；不推测未公开尺寸。"}],
+"2|游戏UI/UX|5|3":[{title:"核心屏幕先行及复用阶段",source:"James Lipscomb · GDC 2019原讲稿",url:"https://media.gdcvault.com/gdc2019/presentations/Lipscomb_James_Changing_Navigation_Mid-Flight.pdf",note:"定位Engineering Phase 1与2的原型和更新，研究共用导航是如何逐步形成的。"},
+{title:"不同功能中的统一表现",source:"Pocket Gems · 官方导航更新截图",url:"https://wardragons.com/blog/2NBBlN7cVpBLENZzsf4CzM/updates-to-dragons-navigation",note:"将攻击、龙列表、骑士、任务和聊天界面横向对照，区别结构统一与内容差异。"},
+{title:"实际用户反馈与后续应用",source:"James Lipscomb · GDC 2019原演讲",url:"https://www.youtube.com/watch?v=t3nx0sMi-5A",note:"观察原型、测试与分期发布记录，避免只凭视觉相似判断交互一致。"}],
+"2|游戏UI/UX|6|1":[{title:"HUD消息队列与多Boss管理",source:"Zach Bohn · UI技术访谈",url:"https://80.lv/articles/a-deep-dive-into-god-of-war-ragnar-k-s-user-interface",note:"定位Setting Up the HUD Elements，查看消息与首领状态的公开项目截图和讲者描述。"},
+{title:"HUD状态设置与可见性选项",source:"Santa Monica Studio · PlayStation无障碍资料",url:"https://www.playstation.com/en-us/games/god-of-war-ragnarok/accessibility/",note:"定位HUD选项的On、Swipe和Off，判断界面可见性与底层事件并不等同。"},
+{title:"续作UI系统研发复盘",source:"Zach Bohn · GDC 2023公开视频",url:"https://www.youtube.com/watch?v=C5gfkeFXDq8",note:"观察开发者讲述界面系统维护和实际状态变化，未确认公开直达讲稿PDF。"}],
+"2|游戏UI/UX|6|2":[{title:"字幕、视觉和听觉信息无障碍复盘",source:"Andrew Bair · Gearbox，GDC 2020",url:"https://www.youtube.com/watch?v=4OQDLTdhTX8",note:"观察项目的字幕及提示方式，核对不同视觉/听觉条件；同场PDF尚未确认。"},
+{title:"纵向分屏与新主机的正式改版",source:"2K · PAX Online 官方公告，2020",url:"https://newsroom.2k.com/news/new-borderlandsr-3-content-features-and-plans-revealed-during-pax-online",note:"核对纵向双人及新主机多屏功能说明，明确适配的平台和版本差异。"},
+{title:"合作游戏正式画面",source:"Gearbox / 2K · 官方Guide to the Borderlands",url:"https://www.youtube.com/watch?v=H1gY6cKC37M",note:"观察游戏及合作模式的原始官方画面；结合正式公告判断视口变化，而非宣称所有布局状态都已展示。"}]
+});
+

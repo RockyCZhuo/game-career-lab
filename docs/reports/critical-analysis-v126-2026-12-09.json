@@ -1,0 +1,348 @@
+{
+  "version": "V126",
+  "date": "2026-12-09",
+  "eligible": 426,
+  "totalReviewed": 1100,
+  "completed": 363,
+  "remaining": 63,
+  "excluded": 674,
+  "newArticles": [
+    {
+      "key": "2|游戏UI/UX|4|0",
+      "role": "游戏UI/UX",
+      "theme": "选择色彩与字体",
+      "game": "God of War Ragnarök",
+      "title": "A Readable Interface Has More Than One Size",
+      "titleZh": "可读性不是选择一个漂亮的字号",
+      "englishWords": 438,
+      "sources": [
+        [
+          "Zach Bohn — A Deep Dive Into God of War Ragnarök's User Interface, 80 Level interview",
+          "https://80.lv/articles/a-deep-dive-into-god-of-war-ragnar-k-s-user-interface"
+        ],
+        [
+          "Santa Monica Studio — Accessibility, UI text size and subtitle colors",
+          "https://www.playstation.com/en-us/games/god-of-war-ragnarok/accessibility/"
+        ],
+        [
+          "Santa Monica Studio — God of War Ragnarök accessibility features",
+          "https://sms.playstation.com/stories/god-of-war-ragnarok-accessibility-features"
+        ]
+      ]
+    },
+    {
+      "key": "2|游戏UI/UX|4|1",
+      "role": "游戏UI/UX",
+      "theme": "设计图标与层级",
+      "game": "Destiny",
+      "title": "An Icon Can Identify a Thing Without Showing All of It",
+      "titleZh": "装备图标不必展示完整装备，才能让玩家认出它",
+      "englishWords": 443,
+      "sources": [
+        [
+          "David Candland — Tenacious Design and The Interface of Destiny, original GDC 2016 presentation",
+          "https://media.gdcvault.com/gdc2016/Presentations/Candland_David_Tenacious_Design_and.pdf"
+        ],
+        [
+          "David Candland — Developer's presentation index",
+          "https://david-candland.squarespace.com/presentations"
+        ],
+        [
+          "GDC Vault — Tenacious Design and The Interface of Destiny",
+          "https://gdcvault.com/play/1023460/Agency-Drive-and-Motivation"
+        ]
+      ]
+    },
+    {
+      "key": "2|游戏UI/UX|4|2",
+      "role": "游戏UI/UX",
+      "theme": "规范间距与栅格",
+      "game": "World of Warcraft",
+      "title": "A Grid Is Useful Even When Players Are Allowed to Move It",
+      "titleZh": "玩家可以自由排版，为什么还需要栅格？",
+      "englishWords": 446,
+      "sources": [
+        [
+          "Blizzard — Dragonflight HUD and UI Revamp, 2022",
+          "https://news.blizzard.com/en-us/article/23841481/world-of-warcraft-dragonflight-hud-and-ui-revamp"
+        ],
+        [
+          "Blizzard — Dragonflight pre-expansion update notes",
+          "https://news.blizzard.com/en-us/article/23814291/dragonflight-pre-expansion-update-notesnow-live"
+        ],
+        [
+          "Blizzard — Dragonflight content update 10.0.5, Edit Mode changes",
+          "https://worldofwarcraft.blizzard.com/en-us/news/23892227/dragonflight-1005-content-update-notes"
+        ]
+      ]
+    },
+    {
+      "key": "2|游戏UI/UX|5|1",
+      "role": "游戏UI/UX",
+      "theme": "定义hover选中禁用",
+      "game": "Final Fantasy XIV",
+      "title": "Focus, Selection and Availability Are Independent Conditions",
+      "titleZh": "光标停在一个技能上，并不代表它现在可以使用",
+      "englishWords": 437,
+      "sources": [
+        [
+          "Square Enix — UI Guide: Action help positioning",
+          "https://na.finalfantasyxiv.com/uiguide/know/know-hud/hud_details.html"
+        ],
+        [
+          "Square Enix — UI Guide: Using Player Actions, Step by Step",
+          "https://na.finalfantasyxiv.com/uiguide/know/know-action/action_how_to.html"
+        ],
+        [
+          "Square Enix — FFXIV beginner guide, action icon usable and unavailable (Japanese), PDF p.16",
+          "https://www.finalfantasyxiv.com/beginner/read/read2111.pdf"
+        ],
+        [
+          "Square Enix — UI Guide: Recast timer size",
+          "https://na.finalfantasyxiv.com/uiguide/know/know-hb/hotbar_recasttimes.html"
+        ]
+      ]
+    },
+    {
+      "key": "2|游戏UI/UX|5|2",
+      "role": "游戏UI/UX",
+      "theme": "制作布局变体",
+      "game": "God of War Ragnarök",
+      "title": "The Larger Version of a Component Is Not a Magnified Screenshot",
+      "titleZh": "更大的界面组件，不是把原图直接放大",
+      "englishWords": 452,
+      "sources": [
+        [
+          "Zach Bohn — UI interview: Dynamic Layouts and font scaling",
+          "https://80.lv/articles/a-deep-dive-into-god-of-war-ragnar-k-s-user-interface"
+        ],
+        [
+          "Santa Monica Studio — God of War Ragnarök accessibility, default and XXL UI",
+          "https://www.playstation.com/en-us/games/god-of-war-ragnarok/accessibility/"
+        ],
+        [
+          "Zach Bohn — Ragnarök project UI illustrations",
+          "https://zachgamedev.com/god-of-war-ragnarok/"
+        ]
+      ]
+    },
+    {
+      "key": "2|游戏UI/UX|5|3",
+      "role": "游戏UI/UX",
+      "theme": "监测一致性",
+      "game": "War Dragons",
+      "title": "Consistency Is a Property of Repeated Use",
+      "titleZh": "一致性不是每个页面长得一样，而是重复使用时不用重新学",
+      "englishWords": 435,
+      "sources": [
+        [
+          "James Lipscomb — Changing Navigation Mid-Flight, GDC 2019",
+          "https://www.youtube.com/watch?v=t3nx0sMi-5A"
+        ],
+        [
+          "James Lipscomb — Original GDC slides: Engineering phases and consistency",
+          "https://media.gdcvault.com/gdc2019/presentations/Lipscomb_James_Changing_Navigation_Mid-Flight.pdf"
+        ],
+        [
+          "Pocket Gems — Official navigation update and screenshots",
+          "https://wardragons.com/blog/2NBBlN7cVpBLENZzsf4CzM/updates-to-dragons-navigation"
+        ]
+      ]
+    },
+    {
+      "key": "2|游戏UI/UX|6|1",
+      "role": "游戏UI/UX",
+      "theme": "绑定界面状态",
+      "game": "God of War Ragnarök",
+      "title": "The HUD Is Not Merely a Collection of Independent Widgets",
+      "titleZh": "当任务更新、过场和暂停同时出现，HUD该听谁的？",
+      "englishWords": 460,
+      "sources": [
+        [
+          "Zach Bohn — A Deep Dive Into God of War Ragnarök's User Interface, Setting Up the HUD Elements",
+          "https://80.lv/articles/a-deep-dive-into-god-of-war-ragnar-k-s-user-interface"
+        ],
+        [
+          "Santa Monica Studio — God of War Ragnarök accessibility, HUD customization",
+          "https://www.playstation.com/en-us/games/god-of-war-ragnarok/accessibility/"
+        ],
+        [
+          "Zach Bohn — Building the UI for a AAA Sequel, GDC 2023",
+          "https://www.youtube.com/watch?v=C5gfkeFXDq8"
+        ]
+      ]
+    },
+    {
+      "key": "2|游戏UI/UX|6|2",
+      "role": "游戏UI/UX",
+      "theme": "适配分辨率与手柄",
+      "game": "Borderlands 3",
+      "title": "A Smaller Viewport Is Still a Complete Player's View",
+      "titleZh": "分屏缩小了画面，却没有缩减玩家的任务",
+      "englishWords": 455,
+      "sources": [
+        [
+          "Andrew Bair — Baked in Accessibility: How Features Were Approached in Borderlands 3, GDC 2020",
+          "https://www.youtube.com/watch?v=4OQDLTdhTX8"
+        ],
+        [
+          "2K — New Borderlands 3 Content, Features, and Plans Revealed During PAX Online",
+          "https://newsroom.2k.com/news/new-borderlandsr-3-content-features-and-plans-revealed-during-pax-online"
+        ],
+        [
+          "VGC — Borderlands 3 accessibility features include a ping system, Guardian Con report",
+          "https://www.videogameschronicle.com/news/borderlands-3-accessibility-features-include-a-ping-system/"
+        ],
+        [
+          "2K — Borderlands 3 FAQ, display and local multiplayer",
+          "https://support.borderlands.com/hc/en-us/articles/40195786211091-Borderlands-3-FAQ"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "系统策划": {
+      "completed": 28,
+      "remaining": 0
+    },
+    "数值策划": {
+      "completed": 24,
+      "remaining": 0
+    },
+    "战斗与玩法策划": {
+      "completed": 45,
+      "remaining": 0
+    },
+    "关卡策划": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "任务策划": {
+      "completed": 17,
+      "remaining": 0
+    },
+    "剧情/文案策划": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "技术策划": {
+      "completed": 2,
+      "remaining": 0
+    },
+    "角色原画": {
+      "completed": 31,
+      "remaining": 0
+    },
+    "场景原画": {
+      "completed": 30,
+      "remaining": 0
+    },
+    "3D角色": {
+      "completed": 16,
+      "remaining": 0
+    },
+    "3D场景/道具": {
+      "completed": 11,
+      "remaining": 0
+    },
+    "地编": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "灯光": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "绑定": {
+      "completed": 3,
+      "remaining": 0
+    },
+    "动画": {
+      "completed": 21,
+      "remaining": 0
+    },
+    "特效": {
+      "completed": 18,
+      "remaining": 0
+    },
+    "游戏UI/UX": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "技术美术": {
+      "completed": 8,
+      "remaining": 0
+    },
+    "游戏音频": {
+      "completed": 1,
+      "remaining": 15
+    },
+    "游戏数据分析": {
+      "completed": 1,
+      "remaining": 4
+    },
+    "客户端开发": {
+      "completed": 0,
+      "remaining": 6
+    },
+    "服务端开发": {
+      "completed": 0,
+      "remaining": 1
+    },
+    "CG/过场动画": {
+      "completed": 0,
+      "remaining": 29
+    },
+    "运营/发行": {
+      "completed": 0,
+      "remaining": 8
+    }
+  },
+  "figures": {
+    "groups": 251,
+    "cards": 772,
+    "newGroups": 9,
+    "newCards": 27
+  },
+  "quality": {
+    "minEnglishWords": 435,
+    "maxEnglishWords": 460,
+    "fullBilingual": true,
+    "sourceReview": "公开的开发者原稿、官方无障碍选项、项目更新及游戏手册。2份GDC PDF和FFXIV官方新手指南均实测HTTP 200 application/pdf；尚未确认的三份独立讲稿不标作已核验。"
+  },
+  "slideReview": [
+    {
+      "title": "Tenacious Design and The Interface of Destiny",
+      "file": "https://media.gdcvault.com/gdc2016/Presentations/Candland_David_Tenacious_Design_and.pdf",
+      "http": 200,
+      "type": "application/pdf",
+      "result": "再次确认开发者原稿，链接会话页与讲稿"
+    },
+    {
+      "video": "t3nx0sMi-5A",
+      "title": "Changing Navigation Mid-Flight: War Dragons",
+      "file": "https://media.gdcvault.com/gdc2019/presentations/Lipscomb_James_Changing_Navigation_Mid-Flight.pdf",
+      "http": 200,
+      "type": "application/pdf",
+      "result": "复验已有映射"
+    },
+    {
+      "video": "C5gfkeFXDq8",
+      "title": "God of War Ragnarök: Building the UI for a AAA Sequel",
+      "officialPage": "https://sms.playstation.com/stories/gdc-2023-presentations/media/1006",
+      "result": "工作室公开发布页存在；直达PDF仍未核验，不以其他演讲PDF冒充"
+    },
+    {
+      "video": "4OQDLTdhTX8",
+      "title": "Baked in Accessibility: How Features Were Approached in Borderlands 3",
+      "officialPage": "https://www.gdcvault.com/play/1026602/Baked-in-Accessibility-How-Features",
+      "result": "同场公开PDF尚未确认，使用官方原视频及2K历史公告"
+    },
+    {
+      "video": "mA4nZQA2wrs",
+      "title": "Unpacking: The Fun Behind the Foley",
+      "officialPage": "https://gdcvault.com/play/1027728/-Unpacking-The-Fun-Behind",
+      "result": "同场公开PDF未确认，使用GDC原视频、Witch Beam幕后文章及开发者访谈"
+    }
+  ]
+}

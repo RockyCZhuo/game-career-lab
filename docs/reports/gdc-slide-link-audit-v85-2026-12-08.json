@@ -380,14 +380,21 @@
     }
   ],
   "latestFollowup": {
-    "version": "V125",
+    "version": "V126",
     "date": "2026-12-09",
-    "newChannelMatches": 1,
+    "newChannelMatches": 0,
     "verified": [
-      "TW7T9s1nYiU",
-      "Zr4u5Kf_CT4",
-      "Jf5O8S5GiOo",
       "t3nx0sMi-5A"
+    ],
+    "verifiedDirectPDF": [
+      "Tenacious Design and The Interface of Destiny"
+    ],
+    "officialListingOnly": [
+      "C5gfkeFXDq8"
+    ],
+    "unresolvedPDF": [
+      "4OQDLTdhTX8",
+      "mA4nZQA2wrs"
     ]
   }
 }
