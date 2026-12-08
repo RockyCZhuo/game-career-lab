@@ -1,0 +1,20 @@
+Object.assign(gcl82ArtFigures,{
+"2|游戏UI/UX|2|1":[{title:"Duty Finder选择与登记",source:"Square Enix · 官方Party Play手册",url:"https://eu.finalfantasyxiv.com/game_manual/pp/",note:"定位Duty Finder的 Registering for Duties，查阅真实操作说明与界面，分别标出选择和登记。"},
+{title:"匹配完成与Commence确认",source:"Square Enix · 同手册 Joining Duties",url:"https://eu.finalfantasyxiv.com/game_manual/pp/",note:"在手册内查找Joining Duties和Duty Finder penalty，观察确认窗口与撤回条件；区分等待与进入任务。"},
+{title:"已经进入任务后的退出",source:"Square Enix · UI Guide Leaving a Duty",url:"https://eu.finalfantasyxiv.com/uiguide/party/party-how/party_exit.html",note:"查看退出任务的正式位置和操作截图；比较未进入任务时取消登记的不同含义。"}],
+"2|游戏UI/UX|2|2":[{title:"错误状态分类原始说明",source:"Rare · Beard Errors 官方支持目录",url:"https://support.seaofthieves.com/articles/115005299167-",note:"比较Bluebeard、Beigebeard和Ashbeard的条件及建议。原文主要是状态说明，非游戏内错误面板截图。"},
+{title:"服务运行状态与后续处理",source:"Rare · 官方 Game Status",url:"https://status.seaofthieves.com/",note:"查看官方状态界面，区分服务不可用与单一玩家的本地状态。页面内容实时更新，不代表历史故障。"},
+{title:"历史界面及进入会话异常",source:"Rare · 官方2.0.15更新记录",url:"https://www.seaofthieves.com/release-notes/2.0.15",note:"定位Stuck UI Menus及Joining a Session - Groomedbeard，记录发生情境；未公开对应每个游戏内弹窗的视觉稿。"}],
+"2|游戏UI/UX|2|3":[{title:"活动进度延迟的已确认说明",source:"Pocket Gems · 官方Help Center",url:"https://pocketgems-support.helpshift.com/hc/en/3-war-dragons/faq/623-temporary-issues-during-events/",note:"区分积分、奖励显示迟延与真实状态；此项为官方规则及问题说明，非内部接口协议。"},
+{title:"团队任务零进度条件",source:"Pocket Gems · 官方Team Quest说明",url:"https://pocketgems-support.helpshift.com/hc/en/3-war-dragons/faq/1016-team-quest---no-progress-towards-the-quest-given/",note:"观察为什么进度条为0可能与每日进入活动页条件有关；不要自动归为同步失败。"},
+{title:"活动屏幕的实际改版",source:"James Lipscomb · GDC 2019 原始讲稿",url:"https://media.gdcvault.com/gdc2019/presentations/Lipscomb_James_Changing_Navigation_Mid-Flight.pdf",note:"定位Events对应原型及排名/奖励画面，将状态说明和实际导航设计联读。"}],
+"2|游戏UI/UX|3|1":[{title:"正式测试环境与设备",source:"Richard Lemarchand · Naughty Dog，GDC 2012 PDF第86–88页",url:"https://media.gdcvault.com/gdc2012/slides/Design%20Track/Lemarchand_Richard_Design_Attention_Not_Immersion.pdf#page=86",note:"观察隔开的试玩位置与正式测试方法，理解为什么避免参与者相互提示。"},
+{title:"注意力与物件交互行为",source:"Richard Lemarchand · 同讲稿第92页",url:"https://media.gdcvault.com/gdc2012/slides/Design%20Track/Lemarchand_Richard_Design_Attention_Not_Immersion.pdf#page=92",note:"查看《神秘海域3》环境截图和反复经过、靠近却未使用物件两种观察；不是《神秘海域4》。"},
+{title:"指标与试玩目标的原始讨论",source:"Richard Lemarchand · GDC 2012视频",url:"https://www.youtube.com/watch?v=TW7T9s1nYiU",note:"对照正式演讲最后的测试数据部分，分辨观察、行为与假设。"}],
+"2|游戏UI/UX|3|2":[{title:"船只体验的设计目标",source:"Ed Dearien · GDC 2019 原始讲稿",url:"https://media.gdcvault.com/gdc2019/presentations/Dearien_Ed_Playtesting%20God%20of.pdf",note:"查找Boat Pillars和Boat Feedback，比较探索、收集、叙事目标与实际体验反馈。"},
+{title:"船速、控制及地图提示的修改",source:"Ed Dearien · 同场GDC原视频",url:"https://www.youtube.com/watch?v=Zr4u5Kf_CT4",note:"定位Boat Updates，对照操控与摄像机、地图靠岸点，不把完成旅程等同体验满意。"},
+{title:"探索空间与支线选择",source:"Santa Monica Studio · 官方开发复盘",url:"https://blog.playstation.com/2018/12/05/how-santa-monica-studios-nailed-exploration-in-god-of-war/",note:"查看Lake of Nine和水位变化及任务图示，理解为何到达某个岸边只是多个探索目标之一。"}],
+"2|游戏UI/UX|3|3":[{title:"任务给予流程及测试前后改动",source:"Santa Monica Studio · 官方开发复盘，2018",url:"https://blog.playstation.com/2018/12/05/how-santa-monica-studios-nailed-exploration-in-god-of-war/",note:"定位Got time for a favor? 原始流程图和初版提示时机、修订解释。"},
+{title:"叙事与可操控的交互阶段",source:"Santa Monica Studio · 同文简报、补充对白与完成环节",url:"https://blog.playstation.com/2018/12/05/how-santa-monica-studios-nailed-exploration-in-god-of-war/",note:"阅读同一项目的交互时机和限制，标明哪些内容为必须、哪些为可选。"},
+{title:"正式试玩复盘的设计修订原则",source:"Ed Dearien · GDC 2019 原始讲稿",url:"https://media.gdcvault.com/gdc2019/presentations/Dearien_Ed_Playtesting%20God%20of.pdf",note:"定位Takeaway等原始图示及过程；与官方任务流程文章互证，不声称讲稿中包含所有任务迭代细节。"}]
+});

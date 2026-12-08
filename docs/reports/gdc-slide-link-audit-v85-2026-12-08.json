@@ -8,12 +8,12 @@
     "events": 58,
     "slideSessions": 5284,
     "videoSnapshot": 2028,
-    "uniqueTitleAndConfirmedVariantMatches": 632,
-    "verifiedPDF": 624,
+    "uniqueTitleAndConfirmedVariantMatches": 633,
+    "verifiedPDF": 625,
     "verifiedPPTOrPPTX": 4,
     "officialSlidesPageOnly": 4,
     "ambiguous": 24,
-    "notMatched": 1368,
+    "notMatched": 1367,
     "additionalCuratedVideos": 4,
     "additionalCuratedPDF": 3,
     "criteria": "Same normalized title unique in public slides-only listing, or actual session title confirmed with track prefix removed; seven separately checked excerpts are linked as full-talk slides. Direct files are checked for HTTP 200 and a PDF/PPT/PPTX content type. No false attachment for unmatched or ambiguous items."
@@ -380,18 +380,14 @@
     }
   ],
   "latestFollowup": {
-    "version": "V124",
+    "version": "V125",
     "date": "2026-12-09",
     "newChannelMatches": 1,
     "verified": [
-      "Q1cnbIz4csA",
+      "TW7T9s1nYiU",
+      "Zr4u5Kf_CT4",
+      "Jf5O8S5GiOo",
       "t3nx0sMi-5A"
-    ],
-    "officialListingOnly": [
-      "C5gfkeFXDq8"
-    ],
-    "unresolvedPDF": [
-      "pXGWJRV1Zoc"
     ]
   }
 }

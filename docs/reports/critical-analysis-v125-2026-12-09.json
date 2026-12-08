@@ -1,0 +1,297 @@
+{
+  "version": "V125",
+  "date": "2026-12-09",
+  "eligible": 426,
+  "totalReviewed": 1100,
+  "completed": 355,
+  "remaining": 71,
+  "excluded": 674,
+  "newArticles": [
+    {
+      "key": "2|游戏UI/UX|2|1",
+      "role": "游戏UI/UX",
+      "theme": "设定核心流程",
+      "game": "Final Fantasy XIV",
+      "title": "Joining a Duty Is More Than Pressing Join",
+      "titleZh": "按下加入，并不等于已经进入副本",
+      "englishWords": 458,
+      "sources": [
+        [
+          "Square Enix — Final Fantasy XIV, official Party Play manual, Duty Finder",
+          "https://eu.finalfantasyxiv.com/game_manual/pp/"
+        ],
+        [
+          "Square Enix — UI Guide: Leaving a Duty",
+          "https://eu.finalfantasyxiv.com/uiguide/party/party-how/party_exit.html"
+        ],
+        [
+          "Gamer Escape — Active Help: Using the Duty Finder (game help transcription)",
+          "https://ffxiv.gamerescape.com/wiki/Active_Help/Using_the_Duty_Finder"
+        ]
+      ]
+    },
+    {
+      "key": "2|游戏UI/UX|2|2",
+      "role": "游戏UI/UX",
+      "theme": "设计错误及空态",
+      "game": "Sea of Thieves",
+      "title": "The Same Closed Door Can Have Very Different Causes",
+      "titleZh": "同样进不了游戏，背后的状态可能截然不同",
+      "englishWords": 459,
+      "sources": [
+        [
+          "Rare — Official Sea of Thieves Beard Errors support catalogue",
+          "https://support.seaofthieves.com/articles/115005299167-"
+        ],
+        [
+          "Rare — Sea of Thieves game status",
+          "https://status.seaofthieves.com/"
+        ],
+        [
+          "Sea of Thieves Wiki — Beard Errors, community reference",
+          "https://seaofthieves.wiki.gg/wiki/Beard_Errors"
+        ],
+        [
+          "Rare — Release notes 2.0.15, known issues",
+          "https://www.seaofthieves.com/release-notes/2.0.15"
+        ]
+      ]
+    },
+    {
+      "key": "2|游戏UI/UX|2|3",
+      "role": "游戏UI/UX",
+      "theme": "进度反馈",
+      "game": "War Dragons",
+      "title": "A Progress Bar Should Not Lie About Time",
+      "titleZh": "进度没有立刻增加，并不一定意味着玩家没有完成任务",
+      "englishWords": 453,
+      "sources": [
+        [
+          "Pocket Gems — Temporary issues during Events, official help",
+          "https://pocketgems-support.helpshift.com/hc/en/3-war-dragons/faq/623-temporary-issues-during-events/"
+        ],
+        [
+          "Pocket Gems — Team Quest: No Progress towards the quest given",
+          "https://pocketgems-support.helpshift.com/hc/en/3-war-dragons/faq/1016-team-quest---no-progress-towards-the-quest-given/"
+        ],
+        [
+          "James Lipscomb — Changing Navigation Mid-Flight, GDC 2019, events and navigation",
+          "https://media.gdcvault.com/gdc2019/presentations/Lipscomb_James_Changing_Navigation_Mid-Flight.pdf"
+        ]
+      ]
+    },
+    {
+      "key": "2|游戏UI/UX|3|1",
+      "role": "游戏UI/UX",
+      "theme": "设计用户任务",
+      "game": "Uncharted 3: Drake's Deception",
+      "title": "A Test Can Accidentally Tell the Player What to Notice",
+      "titleZh": "测试指令可能无意间告诉玩家该看哪里",
+      "englishWords": 445,
+      "sources": [
+        [
+          "Richard Lemarchand — Attention, Not Immersion, GDC 2012",
+          "https://www.youtube.com/watch?v=TW7T9s1nYiU"
+        ],
+        [
+          "Richard Lemarchand — Original GDC slides, pp.85–98",
+          "https://media.gdcvault.com/gdc2012/slides/Design%20Track/Lemarchand_Richard_Design_Attention_Not_Immersion.pdf"
+        ],
+        [
+          "Game Developer — Video: Make your games better with playtesting, the Uncharted way",
+          "https://www.gamedeveloper.com/business/video-make-your-games-better-with-playtesting-the-i-uncharted-i-way"
+        ]
+      ]
+    },
+    {
+      "key": "2|游戏UI/UX|3|2",
+      "role": "游戏UI/UX",
+      "theme": "观察完成路径",
+      "game": "God of War",
+      "title": "Why a Boat Journey Can Fail Even When Players Reach the Shore",
+      "titleZh": "玩家划到了岸边，为什么船只体验仍然可能失败？",
+      "englishWords": 444,
+      "sources": [
+        [
+          "Ed Dearien — Playtesting God of War, GDC 2019",
+          "https://www.youtube.com/watch?v=Zr4u5Kf_CT4"
+        ],
+        [
+          "Ed Dearien — Original GDC slides, Boat section",
+          "https://media.gdcvault.com/gdc2019/presentations/Dearien_Ed_Playtesting%20God%20of.pdf"
+        ],
+        [
+          "Santa Monica Studio — How Santa Monica Studio Nailed Exploration in God of War",
+          "https://blog.playstation.com/2018/12/05/how-santa-monica-studios-nailed-exploration-in-god-of-war/"
+        ]
+      ]
+    },
+    {
+      "key": "2|游戏UI/UX|3|3",
+      "role": "游戏UI/UX",
+      "theme": "修订流程",
+      "game": "God of War",
+      "title": "An Invitation to a Quest Should Arrive Before the Player Walks Away",
+      "titleZh": "玩家还没听完招呼，就错过了整项任务",
+      "englishWords": 455,
+      "sources": [
+        [
+          "Santa Monica Studio — How Santa Monica Studio Nailed Exploration in God of War, quest flow and iteration",
+          "https://blog.playstation.com/2018/12/05/how-santa-monica-studios-nailed-exploration-in-god-of-war/"
+        ],
+        [
+          "Ed Dearien — Playtesting God of War, GDC 2019",
+          "https://www.youtube.com/watch?v=Zr4u5Kf_CT4"
+        ],
+        [
+          "Ed Dearien — Original GDC playtesting slides",
+          "https://media.gdcvault.com/gdc2019/presentations/Dearien_Ed_Playtesting%20God%20of.pdf"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "系统策划": {
+      "completed": 28,
+      "remaining": 0
+    },
+    "数值策划": {
+      "completed": 24,
+      "remaining": 0
+    },
+    "战斗与玩法策划": {
+      "completed": 45,
+      "remaining": 0
+    },
+    "关卡策划": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "任务策划": {
+      "completed": 17,
+      "remaining": 0
+    },
+    "剧情/文案策划": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "技术策划": {
+      "completed": 2,
+      "remaining": 0
+    },
+    "角色原画": {
+      "completed": 31,
+      "remaining": 0
+    },
+    "场景原画": {
+      "completed": 30,
+      "remaining": 0
+    },
+    "3D角色": {
+      "completed": 16,
+      "remaining": 0
+    },
+    "3D场景/道具": {
+      "completed": 11,
+      "remaining": 0
+    },
+    "地编": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "灯光": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "绑定": {
+      "completed": 3,
+      "remaining": 0
+    },
+    "动画": {
+      "completed": 21,
+      "remaining": 0
+    },
+    "特效": {
+      "completed": 18,
+      "remaining": 0
+    },
+    "游戏UI/UX": {
+      "completed": 15,
+      "remaining": 8
+    },
+    "技术美术": {
+      "completed": 8,
+      "remaining": 0
+    },
+    "游戏音频": {
+      "completed": 1,
+      "remaining": 15
+    },
+    "游戏数据分析": {
+      "completed": 1,
+      "remaining": 4
+    },
+    "客户端开发": {
+      "completed": 0,
+      "remaining": 6
+    },
+    "服务端开发": {
+      "completed": 0,
+      "remaining": 1
+    },
+    "CG/过场动画": {
+      "completed": 0,
+      "remaining": 29
+    },
+    "运营/发行": {
+      "completed": 0,
+      "remaining": 8
+    }
+  },
+  "figures": {
+    "groups": 242,
+    "cards": 745,
+    "newGroups": 7,
+    "newCards": 21
+  },
+  "quality": {
+    "minEnglishWords": 444,
+    "maxEnglishWords": 459,
+    "fullBilingual": true,
+    "sourceReview": "开发者原稿、官方任务手册及实际用户问题说明。GDC 4份PDF实际HTTP200。Rare及部分社区来源直连自动化请求403，但公开索引提供正文，未判定链接失效；不把错误说明冒充真实界面截图。"
+  },
+  "slideReview": [
+    {
+      "video": "TW7T9s1nYiU",
+      "title": "Attention, Not Immersion: Making Your Games Better with Psychology and Playtesting, the Uncharted Way",
+      "file": "https://media.gdcvault.com/gdc2012/slides/Design%20Track/Lemarchand_Richard_Design_Attention_Not_Immersion.pdf",
+      "http": 200,
+      "type": "application/pdf",
+      "result": "新增同场PDF，纠正推荐课时误标注为Uncharted 4，演讲为2012且包含Uncharted 3"
+    },
+    {
+      "video": "Zr4u5Kf_CT4",
+      "title": "Playtesting God of War",
+      "file": "https://media.gdcvault.com/gdc2019/presentations/Dearien_Ed_Playtesting%20God%20of.pdf",
+      "http": 200,
+      "type": "application/pdf",
+      "result": "复验已有关联"
+    },
+    {
+      "video": "Jf5O8S5GiOo",
+      "title": "Reading the Rules of Baba Is You",
+      "file": "https://media.gdcvault.com/gdc2020/presentations/Reading%20the%20rules_Teikari_Arvi.pdf",
+      "http": 200,
+      "type": "application/pdf",
+      "result": "复验已有关联"
+    },
+    {
+      "video": "t3nx0sMi-5A",
+      "title": "Changing Navigation Mid-Flight: War Dragons",
+      "file": "https://media.gdcvault.com/gdc2019/presentations/Lipscomb_James_Changing_Navigation_Mid-Flight.pdf",
+      "http": 200,
+      "type": "application/pdf",
+      "result": "复验已有关联"
+    }
+  ]
+}
