@@ -1,0 +1,258 @@
+{
+  "version": "V99",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "completed": 204,
+  "remaining": 222,
+  "excluded": 674,
+  "focus": "场景原画透视、体块与镜头；缺氧反馈环路和杀戮尖塔回合数值状态图",
+  "newArticles": [
+    {
+      "key": "2|场景原画|2|0",
+      "role": "场景原画",
+      "theme": "建立地平线消失点",
+      "game": "The Witness",
+      "title": "When the Picture Becomes a Place",
+      "titleZh": "当画面变成可操作的空间：《见证者》的透视秩序",
+      "englishWords": 491,
+      "sources": [
+        [
+          "Luis Antonio — The Art of The Witness, GDC 2014, slides",
+          "https://media.gdcvault.com/GDC2014/Presentations/Antonio_Luis_Art_Of_The.pdf"
+        ],
+        [
+          "Fletcher Studio / FOURM — The Witness: Designing Video Game Environments (2017)",
+          "https://www.fletcher.studio/blog/2017/5/26/the-witness-designing-video-game-environments"
+        ],
+        [
+          "Hans-Joachim Backe — Spaces of Allegory, DiGRA 2020, Figures 3–5, pp. 9–10",
+          "https://dl.digra.org/index.php/dl/article/download/1196/1196#page=9"
+        ],
+        [
+          "霜狼_May — 游戏造梦师：游戏场景开发与设计，2.3 构图及3.2.3 Blockout",
+          "https://opac.uibe.edu.cn/opac/book/f0b7393190aafa3e6a786dbca044e72f"
+        ]
+      ]
+    },
+    {
+      "key": "2|场景原画|2|1",
+      "role": "场景原画",
+      "theme": "绘制大中小体块",
+      "game": "Outer Wilds",
+      "title": "A Cave Must Remain a Cave",
+      "titleZh": "洞穴首先得是一座洞穴：《星际拓荒》的体块层次",
+      "englishWords": 509,
+      "sources": [
+        [
+          "Mobius Digital — Assembling the Hourglass Twins, development log, 11 May 2018",
+          "https://www.mobiusdigitalgames.com/news/assembling-the-hourglass-twins"
+        ],
+        [
+          "Mobius Digital — Taking On Timber Hearth, development log, 27 April 2018",
+          "https://www.mobiusdigitalgames.com/news/taking-on-timber-hearth"
+        ],
+        [
+          "霜狼_May — 游戏造梦师：游戏场景开发与设计，3.2.3 Blockout（体块法、组件法）",
+          "https://opac.uibe.edu.cn/opac/book/f0b7393190aafa3e6a786dbca044e72f"
+        ]
+      ]
+    },
+    {
+      "key": "2|场景原画|2|2",
+      "role": "场景原画",
+      "theme": "尝试不同镜头",
+      "game": "Journey",
+      "title": "Three Views of One Destination",
+      "titleZh": "同一个目的地的三种视图：《风之旅人》的镜头安排",
+      "englishWords": 507,
+      "sources": [
+        [
+          "Richard Lemarchand — Attention, Not Immersion, GDC 2012, p.79",
+          "https://media.gdcvault.com/gdc2012/slides/Design%20Track/Lemarchand_Richard_Design_Attention_Not_Immersion.pdf#page=79"
+        ],
+        [
+          "Matt Nava — Journey, original artist portfolio and making-of film",
+          "https://mattnava.com/Journey-1"
+        ],
+        [
+          "Matt Nava — The Art of Journey, GDC 2013",
+          "https://www.youtube.com/watch?v=RoHrwAacTwo"
+        ],
+        [
+          "霜狼_May — 游戏造梦师：游戏场景开发与设计，2.3 构图与3.1.3 游戏指引",
+          "https://opac.uibe.edu.cn/opac/book/f0b7393190aafa3e6a786dbca044e72f"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "0|shared": {
+      "completed": 4,
+      "pending": 0
+    },
+    "1|策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "2|系统策划": {
+      "completed": 22,
+      "pending": 0
+    },
+    "2|数值策划": {
+      "completed": 24,
+      "pending": 0
+    },
+    "2|战斗与玩法策划": {
+      "completed": 45,
+      "pending": 0
+    },
+    "2|关卡策划": {
+      "completed": 23,
+      "pending": 0
+    },
+    "2|任务策划": {
+      "completed": 17,
+      "pending": 0
+    },
+    "2|剧情/文案策划": {
+      "completed": 19,
+      "pending": 0
+    },
+    "2|技术策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "1|美术": {
+      "completed": 3,
+      "pending": 0
+    },
+    "2|角色原画": {
+      "completed": 28,
+      "pending": 0
+    },
+    "2|场景原画": {
+      "completed": 12,
+      "pending": 18
+    },
+    "2|游戏UI/UX": {
+      "completed": 1,
+      "pending": 22
+    },
+    "1|音频": {
+      "completed": 1,
+      "pending": 1
+    },
+    "1|运营数据": {
+      "completed": 1,
+      "pending": 1
+    },
+    "2|3D角色": {
+      "completed": 0,
+      "pending": 16
+    },
+    "2|3D场景/道具": {
+      "completed": 0,
+      "pending": 11
+    },
+    "2|地编": {
+      "completed": 0,
+      "pending": 23
+    },
+    "2|灯光": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|绑定": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|动画": {
+      "completed": 0,
+      "pending": 21
+    },
+    "2|特效": {
+      "completed": 0,
+      "pending": 18
+    },
+    "2|技术美术": {
+      "completed": 0,
+      "pending": 8
+    },
+    "2|客户端开发": {
+      "completed": 0,
+      "pending": 6
+    },
+    "2|服务端开发": {
+      "completed": 0,
+      "pending": 1
+    },
+    "2|游戏音频": {
+      "completed": 0,
+      "pending": 14
+    },
+    "1|CG": {
+      "completed": 0,
+      "pending": 5
+    },
+    "2|CG/过场动画": {
+      "completed": 0,
+      "pending": 24
+    },
+    "2|游戏数据分析": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|运营/发行": {
+      "completed": 0,
+      "pending": 8
+    }
+  },
+  "visualEvidence": {
+    "newArtGroups": 3,
+    "newDesignGroups": 2,
+    "totalGroups": 67,
+    "newCards": 15,
+    "totalCards": 218
+  },
+  "quality": {
+    "minEnglishWords": 491,
+    "maxEnglishWords": 509,
+    "fullBilingual": true,
+    "sourceReview": "原书、官方研发日志、演讲原始PDF、学术论文及制作访谈；五份PDF直连200；Mobius官方文章可通过网页研读，当前本机HEAD为403，不声明直连成功。"
+  },
+  "linkReview": [
+    {
+      "game": "The Witness",
+      "session": "https://www.gdcvault.com/play/1021148/The-Art-of-The",
+      "file": "https://media.gdcvault.com/GDC2014/Presentations/Antonio_Luis_Art_Of_The.pdf",
+      "status": "HTTP 200 application/pdf; exact GDC 2014 standalone talk."
+    },
+    {
+      "game": "Journey",
+      "video": "https://www.youtube.com/watch?v=RoHrwAacTwo",
+      "session": "https://www.gdcvault.com/play/1017799/The-Art-of",
+      "status": "作者页与官方会话确认；未定位公开匹配独立PDF，不使用别的演讲代替。"
+    },
+    {
+      "game": "Journey",
+      "file": "https://media.gdcvault.com/gdc2012/slides/Design%20Track/Lemarchand_Richard_Design_Attention_Not_Immersion.pdf",
+      "status": "HTTP 200 application/pdf; Richard Lemarchand 2012独立演讲，非Nava 2013讲稿。"
+    },
+    {
+      "game": "Slay the Spire",
+      "video": "https://www.youtube.com/watch?v=j-5BaEoSU8Y",
+      "file": "https://media.gdcvault.com/gdc2019/presentations/Yano_Casey_SlayTheSpire.pdf",
+      "status": "HTTP 200 application/pdf; 已有精确映射，不重复添加。"
+    },
+    {
+      "game": "The Witness",
+      "file": "https://dl.digra.org/index.php/dl/article/download/1196/1196",
+      "status": "HTTP 200 application/pdf; 改用论文正式发表处，原院校地址解析失败。"
+    },
+    {
+      "game": "Outer Wilds",
+      "url": "https://www.mobiusdigitalgames.com/news/assembling-the-hourglass-twins",
+      "status": "网页检索可读取原文及图像说明；本机HEAD 403，未证明失效，保留官方来源。"
+    }
+  ]
+}
