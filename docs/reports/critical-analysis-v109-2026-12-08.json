@@ -1,0 +1,289 @@
+{
+  "version": "V109",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "totalReviewed": 1100,
+  "completed": 255,
+  "remaining": 171,
+  "excluded": 674,
+  "newArticles": [
+    {
+      "key": "2|地编|0|0",
+      "role": "地编",
+      "theme": "明确场景目标",
+      "game": "Ghost of Tsushima",
+      "title": "What Is the Landscape Supposed to Invite?",
+      "titleZh": "这片湿地想让玩家做什么？《对马岛之魂》的场景目标",
+      "englishWords": 463,
+      "sources": [
+        [
+          "Joanna Wang — Crafting the world of Tsushima",
+          "https://blog.playstation.com/2020/07/09/crafting-the-world-of-tsushima/"
+        ],
+        [
+          "Blake Mead — Ghost of Tsushima: Environments",
+          "https://blakeovitch.artstation.com/projects/0nl2DK"
+        ],
+        [
+          "Parker Hamilton — Exploration in Ghost of Tsushima, GDC 2021",
+          "https://gdcvault.com/play/1027399/Exploration-in-Ghost-of-Tsushima"
+        ]
+      ]
+    },
+    {
+      "key": "2|地编|0|1",
+      "role": "地编",
+      "theme": "梳理主路径",
+      "game": "Firewatch",
+      "title": "A Trail That Gives a Conversation Time to Happen",
+      "titleZh": "给一段对白留出路程：《看火人》的主路径",
+      "englishWords": 455,
+      "sources": [
+        [
+          "Jane Ng — Making the World of Firewatch, GDC 2016, slides",
+          "https://media.gdcvault.com/gdc2016/Presentations/Ng_Jane_MakingTheWorld.pdf"
+        ],
+        [
+          "GDC Vault — Making the World of Firewatch",
+          "https://www.gdcvault.com/play/1023191/Making-the-World-of"
+        ],
+        [
+          "Firewatch Audio Tour — Campo Santo",
+          "https://www.firewatchgame.com/media/Firewatch%20Audio%20Tour%201.0.pdf"
+        ]
+      ]
+    },
+    {
+      "key": "2|地编|0|2",
+      "role": "地编",
+      "theme": "标记背景和焦点",
+      "game": "Journey",
+      "title": "First a Hill, Then a Mountain",
+      "titleZh": "先是沙丘，再是远山：《风之旅人》的两级视觉焦点",
+      "englishWords": 452,
+      "sources": [
+        [
+          "Richard Lemarchand — Attention, Not Immersion, GDC 2012, PDF p.79",
+          "https://media.gdcvault.com/gdc2012/slides/Design%20Track/Lemarchand_Richard_Design_Attention_Not_Immersion.pdf#page=79"
+        ],
+        [
+          "Matt Nava — Journey development recollections",
+          "https://threadreaderapp.com/scrolly/1503152781795889152"
+        ],
+        [
+          "Computer Graphics World — Mysterious Journey, interviews with art team",
+          "https://www.cgw.com/Publications/CGW/2012/Volume-35-Issue-4-June-July-2012/Mysterious-Journey.aspx"
+        ]
+      ]
+    },
+    {
+      "key": "2|地编|0|3",
+      "role": "地编",
+      "theme": "设定场景尺度",
+      "game": "A Short Hike",
+      "title": "The Height of a Hill Is Measured in Feathers",
+      "titleZh": "用金羽毛衡量山的高度：《短途徒步》的场景尺度",
+      "englishWords": 456,
+      "sources": [
+        [
+          "Adam Robinson-Yu — The award-winning A Short Hike hits PS4 November 16",
+          "https://blog.playstation.com/?p=356716"
+        ],
+        [
+          "Adam Robinson-Yu — Crafting a tiny open world",
+          "https://blog.playstation.com/?p=351732"
+        ],
+        [
+          "GDC Vault — Crafting A Tiny Open World: A Short Hike Postmortem",
+          "https://www.gdcvault.com/play/1028679/Independent-Games-Summit-Crafting-A"
+        ]
+      ]
+    },
+    {
+      "key": "2|地编|1|0",
+      "role": "地编",
+      "theme": "创建高低起伏",
+      "game": "Ghost of Tsushima",
+      "title": "A Mountain Range Can Separate Places Without Becoming a Wall",
+      "titleZh": "山脉不只是高墙：《对马岛之魂》的高低起伏",
+      "englishWords": 440,
+      "sources": [
+        [
+          "Tyler Smith — North Toyotama Mountain Range",
+          "https://tsmith3d.artstation.com/projects/48NP9n"
+        ],
+        [
+          "Tyler Smith — World and Waterfall Shots",
+          "https://tsmith3d.artstation.com/projects/48NPak"
+        ],
+        [
+          "John Germann — Toyotama Region",
+          "https://johngermann.artstation.com/projects/Ze0PbG"
+        ]
+      ]
+    },
+    {
+      "key": "2|地编|1|1",
+      "role": "地编",
+      "theme": "雕刻坡面和路径",
+      "game": "Ghost of Tsushima",
+      "title": "A Road Is a Negotiation with the Ground",
+      "titleZh": "道路与地形之间的协商：《对马岛之魂》的坡面与通行",
+      "englishWords": 457,
+      "sources": [
+        [
+          "John Germann — Toyotama Region",
+          "https://johngermann.artstation.com/projects/Ze0PbG"
+        ],
+        [
+          "John Germann — Iki Island",
+          "https://johngermann.artstation.com/projects/5Xra5O"
+        ],
+        [
+          "Blake Mead — Environments",
+          "https://blakeovitch.artstation.com/projects/0nl2DK"
+        ],
+        [
+          "Tyler Smith — Golden Summit Shrine",
+          "https://tsmith3d.artstation.com/projects/yk42Qn"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "系统策划": {
+      "completed": 28,
+      "remaining": 0
+    },
+    "数值策划": {
+      "completed": 24,
+      "remaining": 0
+    },
+    "战斗与玩法策划": {
+      "completed": 45,
+      "remaining": 0
+    },
+    "关卡策划": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "任务策划": {
+      "completed": 17,
+      "remaining": 0
+    },
+    "剧情/文案策划": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "技术策划": {
+      "completed": 2,
+      "remaining": 0
+    },
+    "角色原画": {
+      "completed": 31,
+      "remaining": 0
+    },
+    "场景原画": {
+      "completed": 30,
+      "remaining": 0
+    },
+    "3D角色": {
+      "completed": 16,
+      "remaining": 0
+    },
+    "3D场景/道具": {
+      "completed": 11,
+      "remaining": 0
+    },
+    "地编": {
+      "completed": 6,
+      "remaining": 17
+    },
+    "游戏UI/UX": {
+      "completed": 1,
+      "remaining": 22
+    },
+    "游戏音频": {
+      "completed": 1,
+      "remaining": 15
+    },
+    "游戏数据分析": {
+      "completed": 1,
+      "remaining": 4
+    },
+    "灯光": {
+      "completed": 0,
+      "remaining": 19
+    },
+    "绑定": {
+      "completed": 0,
+      "remaining": 3
+    },
+    "动画": {
+      "completed": 0,
+      "remaining": 21
+    },
+    "特效": {
+      "completed": 0,
+      "remaining": 18
+    },
+    "技术美术": {
+      "completed": 0,
+      "remaining": 8
+    },
+    "客户端开发": {
+      "completed": 0,
+      "remaining": 6
+    },
+    "服务端开发": {
+      "completed": 0,
+      "remaining": 1
+    },
+    "CG/过场动画": {
+      "completed": 0,
+      "remaining": 29
+    },
+    "运营/发行": {
+      "completed": 0,
+      "remaining": 8
+    }
+  },
+  "figures": {
+    "groups": 126,
+    "cards": 397,
+    "newGroups": 7,
+    "newCards": 21
+  },
+  "quality": {
+    "minEnglishWords": 440,
+    "maxEnglishWords": 463,
+    "fullBilingual": true,
+    "sourceReview": "环境制作人员作品集、公开项目复盘、官方讲稿；两份讲稿均 GET 200 application/pdf；本地桌面及移动端渲染通过"
+  },
+  "slideReview": [
+    {
+      "title": "Making the World of Firewatch",
+      "url": "https://www.gdcvault.com/play/1023191/Making-the-World-of",
+      "slides": "https://media.gdcvault.com/gdc2016/Presentations/Ng_Jane_MakingTheWorld.pdf",
+      "result": "同场官方讲稿，GET HTTP 200 application/pdf；未发现当前公开频道数据中的同场视频 ID，直接在文章引用。同名领域的 GDC 2015 Art of Firewatch 不是同场。"
+    },
+    {
+      "title": "Attention, Not Immersion",
+      "session": "https://gdcvault.com/play/1015464/Attention-Not-Immersion-Making-Your",
+      "slides": "https://media.gdcvault.com/gdc2012/slides/Design%20Track/Lemarchand_Richard_Design_Attention_Not_Immersion.pdf",
+      "result": "GET HTTP 200 application/pdf；第79页直接讨论 Journey 开场。当前已收录频道无明确同场 ID，直接在文章引用。"
+    },
+    {
+      "title": "Exploration in Ghost of Tsushima: Letting the Island Guide You",
+      "url": "https://gdcvault.com/play/1027399/Exploration-in-Ghost-of-Tsushima",
+      "videoId": "b5rUPBWgwuw",
+      "result": "已核实同场官方视频。检索会话名、Parker Hamilton、同年官方目录；未确认可核验同场公开讲稿，不替用其他 Ghost 演讲。"
+    },
+    {
+      "title": "Crafting A Tiny Open World: A Short Hike Postmortem",
+      "url": "https://www.gdcvault.com/play/1028679/Independent-Games-Summit-Crafting-A",
+      "videoId": "ZW8gWgpptI8",
+      "result": "已核实公开频道视频及官方会话，核对 2020 活动目录、完整会话标题；未确认可核验同场公开讲稿。"
+    }
+  ]
+}
