@@ -1,0 +1,310 @@
+{
+  "version": "V117",
+  "date": "2026-12-09",
+  "eligible": 426,
+  "totalReviewed": 1100,
+  "completed": 303,
+  "remaining": 123,
+  "excluded": 674,
+  "newArticles": [
+    {
+      "key": "2|动画|0|3",
+      "role": "动画",
+      "theme": "明确表现目标",
+      "game": "Spiritfarer",
+      "title": "A Brief for a Hug",
+      "titleZh": "给一个拥抱写动画简报",
+      "englishWords": 464,
+      "sources": [
+        [
+          "Nicolas Guerin — Inside the thoughtful design of Spiritfarer",
+          "https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-"
+        ],
+        [
+          "Thunder Lotus — Studio animation interview and rough animation",
+          "https://www.toonboom.com/thunder-lotus-games-on-animating-the-afterlife-in-spiritfarer"
+        ],
+        [
+          "Thunder Lotus — Spiritfarer official game",
+          "https://thunderlotusgames.com/games/spiritfarer/"
+        ]
+      ]
+    },
+    {
+      "key": "2|动画|1|0",
+      "role": "动画",
+      "theme": "制作重心转移",
+      "game": "Detroit: Become Human",
+      "title": "Turning Is a Transfer, Not a Rotation",
+      "titleZh": "转身不是转动模型，而是转移承重",
+      "englishWords": 467,
+      "sources": [
+        [
+          "Ingrid Sanassee — Quantic Dream & Me, Motion Kit Animation",
+          "https://blog.quanticdream.com/quantic-dream-me-interview-with-ingrid-motion-kit-lead/"
+        ],
+        [
+          "Geoffrey Grandseigne — Detroit performance and body motion capture work",
+          "https://geoffreygrandseigne.artstation.com/projects/BkWZPA"
+        ],
+        [
+          "Quantic Dream — From Kara to Detroit",
+          "https://blog.playstation.com/2017/11/28/from-kara-to-detroit-the-evolution-of-quantic-dream/"
+        ]
+      ]
+    },
+    {
+      "key": "2|动画|1|1",
+      "role": "动画",
+      "theme": "建立预备动作",
+      "game": "Skullgirls",
+      "title": "A Preparatory Pose Has to Earn Its Time",
+      "titleZh": "让预备姿势证明自己值得那一点时间",
+      "englishWords": 465,
+      "sources": [
+        [
+          "Mariel Cartwright — Animation Bootcamp, GDC 2014",
+          "https://www.youtube.com/watch?v=Mw0h9WmBlsw"
+        ],
+        [
+          "Mariel Cartwright — Powerful and Effective Animation for 2D/3D Games, GDC China 2014",
+          "https://media.gdcvault.com/gdcchina14/presentations/833784_MarielCartwright_PowerfulAndEffective_EN.pdf"
+        ],
+        [
+          "GDC Vault — Fluid and Powerful Animation within Frame Restrictions",
+          "https://gdcvault.com/play/1020575/"
+        ]
+      ]
+    },
+    {
+      "key": "2|动画|1|2",
+      "role": "动画",
+      "theme": "制作发力与惯性",
+      "game": "Marvel's Spider-Man",
+      "title": "Carrying Momentum Across the Next Swing",
+      "titleZh": "让惯性跨过下一次摆荡",
+      "englishWords": 451,
+      "sources": [
+        [
+          "Doug Sheahan — Concrete Jungle Gym, GDC 2019",
+          "https://media.gdcvault.com/gdc2019/presentations/Sheahan_Doug_ConcreteJungleGym.pdf"
+        ],
+        [
+          "Insomniac — The Tech Behind Marvel's Spider-Man",
+          "https://blog.playstation.com/2018/09/06/insomniac-interview-the-tech-behind-marvels-spider-man/"
+        ],
+        [
+          "Game Developer — Don't mean a thing if you ain't got that swing",
+          "https://www.gamedeveloper.com/design/don-t-mean-a-thing-if-you-ain-t-got-that-swing-in-i-spider-man-i-"
+        ]
+      ]
+    },
+    {
+      "key": "2|动画|1|3",
+      "role": "动画",
+      "theme": "检查轮廓",
+      "game": "Ori and the Blind Forest",
+      "title": "Small Enough to Lose, Clear Enough to Follow",
+      "titleZh": "小得足以消失，却清楚得足以追随",
+      "englishWords": 459,
+      "sources": [
+        [
+          "Johannes Figlhuber — Ori character concept",
+          "https://johannesfiglhuber.artstation.com/projects/BeVlA"
+        ],
+        [
+          "Airborn Studios — Ori 3D Model",
+          "https://airbornstudios.artstation.com/projects/JeBrz"
+        ],
+        [
+          "Xbox Wire — The Art of Ori and the Blind Forest",
+          "https://news.xbox.com/en-us/2015/03/17/games-the-artwork-of-ori-and-the-blind-forest/"
+        ],
+        [
+          "James Benson — Ori Animation Reel",
+          "https://www.youtube.com/watch?v=gPWsk8N-EfE"
+        ]
+      ]
+    },
+    {
+      "key": "2|动画|2|2",
+      "role": "动画",
+      "theme": "调整缓入缓出",
+      "game": "Gears of War 4",
+      "title": "A Curve That Begins with What Is Already Moving",
+      "titleZh": "曲线应从正在发生的运动开始",
+      "englishWords": 466,
+      "sources": [
+        [
+          "David Bollo — Inertialization, GDC 2018",
+          "https://media.gdcvault.com/gdc2018/presentations/bollo_david_inertialization_high_performance.pdf"
+        ],
+        [
+          "The Coalition — official GDC video",
+          "https://www.youtube.com/watch?v=BYyv4KTegJI"
+        ],
+        [
+          "GDC Vault — Inertialization session",
+          "https://www.gdcvault.com/play/1025331/Inertialization"
+        ],
+        [
+          "The Coalition — High Performance Animation in Gears of War 4 Supplemental, SIGGRAPH 2017",
+          "https://cdn.gearsofwar.com/thecoalition/publications/SIGGRAPH%202017%20-%20High%20Performance%20Animation%20in%20Gears%20ofWar%204%20-%20Supplemental.pdf"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "系统策划": {
+      "completed": 28,
+      "remaining": 0
+    },
+    "数值策划": {
+      "completed": 24,
+      "remaining": 0
+    },
+    "战斗与玩法策划": {
+      "completed": 45,
+      "remaining": 0
+    },
+    "关卡策划": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "任务策划": {
+      "completed": 17,
+      "remaining": 0
+    },
+    "剧情/文案策划": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "技术策划": {
+      "completed": 2,
+      "remaining": 0
+    },
+    "角色原画": {
+      "completed": 31,
+      "remaining": 0
+    },
+    "场景原画": {
+      "completed": 30,
+      "remaining": 0
+    },
+    "3D角色": {
+      "completed": 16,
+      "remaining": 0
+    },
+    "3D场景/道具": {
+      "completed": 11,
+      "remaining": 0
+    },
+    "地编": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "灯光": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "绑定": {
+      "completed": 3,
+      "remaining": 0
+    },
+    "动画": {
+      "completed": 9,
+      "remaining": 12
+    },
+    "游戏UI/UX": {
+      "completed": 1,
+      "remaining": 22
+    },
+    "游戏音频": {
+      "completed": 1,
+      "remaining": 15
+    },
+    "游戏数据分析": {
+      "completed": 1,
+      "remaining": 4
+    },
+    "特效": {
+      "completed": 0,
+      "remaining": 18
+    },
+    "技术美术": {
+      "completed": 0,
+      "remaining": 8
+    },
+    "客户端开发": {
+      "completed": 0,
+      "remaining": 6
+    },
+    "服务端开发": {
+      "completed": 0,
+      "remaining": 1
+    },
+    "CG/过场动画": {
+      "completed": 0,
+      "remaining": 29
+    },
+    "运营/发行": {
+      "completed": 0,
+      "remaining": 8
+    }
+  },
+  "figures": {
+    "groups": 182,
+    "cards": 565,
+    "newGroups": 7,
+    "newCards": 21
+  },
+  "quality": {
+    "minEnglishWords": 451,
+    "maxEnglishWords": 467,
+    "fullBilingual": true,
+    "sourceReview": "项目主创及动画制作人原始访谈、官方GDC与SIGGRAPH技术资料、一手艺术家作品、真实图像及游戏官方资料。5份文件实际GET HTTP 200 application/pdf；静态与桌面手机显示通过。"
+  },
+  "slideReview": [
+    {
+      "game": "Skullgirls",
+      "url": "https://media.gdcvault.com/gdcchina14/presentations/833784_MarielCartwright_PowerfulAndEffective_EN.pdf",
+      "status": 200,
+      "contentType": "application/pdf",
+      "mapping": "GDC China 2014 companion presentation; not the exact March 2014 YouTube talk, so no same-session mapping"
+    },
+    {
+      "game": "Marvel's Spider-Man",
+      "url": "https://media.gdcvault.com/gdc2019/presentations/Sheahan_Doug_ConcreteJungleGym.pdf",
+      "status": 200,
+      "contentType": "application/pdf",
+      "mapping": "existing video OEaGEaCUq3g"
+    },
+    {
+      "game": "Gears of War 4",
+      "url": "https://media.gdcvault.com/gdc2018/presentations/bollo_david_inertialization_high_performance.pdf",
+      "status": 200,
+      "contentType": "application/pdf",
+      "mapping": "existing video BYyv4KTegJI"
+    },
+    {
+      "game": "Gears of War 4",
+      "url": "https://cdn.gearsofwar.com/thecoalition/publications/GDC%202018%20-%20Inertialization%20-%20High%20Performance%20Animation%20Transitions%20in%20Gears%20of%20War.pdf",
+      "status": 200,
+      "contentType": "application/pdf",
+      "mapping": "developer-hosted official GDC slide mirror"
+    },
+    {
+      "game": "Gears of War 4",
+      "url": "https://cdn.gearsofwar.com/thecoalition/publications/SIGGRAPH%202017%20-%20High%20Performance%20Animation%20in%20Gears%20ofWar%204%20-%20Supplemental.pdf",
+      "status": 200,
+      "contentType": "application/pdf",
+      "mapping": "developer-hosted SIGGRAPH supplemental paper"
+    },
+    {
+      "game": "Skullgirls",
+      "video": "https://www.youtube.com/watch?v=Mw0h9WmBlsw",
+      "session": "https://gdcvault.com/play/1020575/",
+      "status": "official GDC March 2014 talk verified; searched title/speaker/year; independent PDF of exact meeting not confirmed; October China companion PDF verified"
+    }
+  ]
+}

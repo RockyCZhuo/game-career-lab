@@ -1,0 +1,3 @@
+Object.assign(gcl82ArtFigures,{
+"2|关卡策划|0|1":[{title:"王国整体旅行地图与空间主题",source:"Nintendo · Super Mario Odyssey 官方网站",url:"https://supermario.nintendo.com/explore/",note:"查看官方王国地图以及 Sand、Metro 等不同地点的画面，比较整体探索空间结构，不称为开发灰盒。"},{"title":"Luncheon Kingdom 发售前开发者演示",source:"Yoshiaki Koizumi · Nintendo / gamescom 2017",url:"https://www.nintendo.com/en-gb/News/2017/August/Producer-Yoshiaki-Koizumi-leaps-into-the-Luncheon-Kingdom-in-Super-Mario-Odyssey-1255041.html",note:"观察游戏制作人在发售前展示的火山与 Lava Bubble 实机画面，研究空间主题如何支持特定运动规则。"},{"title":"Sand Kingdom 服装及建筑概念设定",source:"Nintendo 原始公开概念稿，NintendoSoup 2018 报道",url:"https://nintendosoup.com/heres-concept-art-super-mario-odysseys-sand-kingdom/",note:"核对公开的沙之国建筑外观设计图，与官方最终王国画面对照，区分美术探索和关卡拓扑，不推定未公开的灰盒迭代。"}]
+});
