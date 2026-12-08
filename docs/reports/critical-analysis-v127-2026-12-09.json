@@ -1,0 +1,292 @@
+{
+  "version": "V127",
+  "date": "2026-12-09",
+  "eligible": 426,
+  "totalReviewed": 1100,
+  "completed": 370,
+  "remaining": 56,
+  "excluded": 674,
+  "newArticles": [
+    {
+      "key": "2|客户端开发|3|1",
+      "role": "客户端开发",
+      "theme": "移动转向",
+      "game": "Marvel's Spider-Man",
+      "title": "Turning a Swing into a Decision",
+      "titleZh": "一次转向如何成为玩家的决定",
+      "englishWords": 479,
+      "sources": [
+        [
+          "Doug Sheahan — Concrete Jungle Gym: Building Traversal in Marvel's Spider-Man",
+          "https://gdcvault.com/play/1026422/Concrete-Jungle-Gym-Building-Traversal"
+        ],
+        [
+          "GDC — Concrete Jungle Gym, slides",
+          "https://media.gdcvault.com/gdc2019/presentations/Sheahan_Doug_ConcreteJungleGym.pdf"
+        ],
+        [
+          "Ryan Smith interview — Game Developer",
+          "https://www.gamedeveloper.com/design/don-t-mean-a-thing-if-you-ain-t-got-that-swing-in-i-spider-man-i-"
+        ]
+      ]
+    },
+    {
+      "key": "2|客户端开发|3|2",
+      "role": "客户端开发",
+      "theme": "跳跃与碰撞",
+      "game": "Celeste",
+      "title": "Why a Pixel Can Be a Promise",
+      "titleZh": "一个像素何以成为规则的承诺",
+      "englishWords": 469,
+      "sources": [
+        [
+          "Maddy Thorson — Celeste & TowerFall Physics",
+          "https://www.mattmakesgames.com/articles/celeste_and_towerfall_physics/index.html"
+        ],
+        [
+          "Celeste official site",
+          "https://www.celestegame.com/"
+        ],
+        [
+          "NoelFB — Celeste, selected developer source materials",
+          "https://github.com/NoelFB/Celeste"
+        ]
+      ]
+    },
+    {
+      "key": "2|客户端开发|3|3",
+      "role": "客户端开发",
+      "theme": "相机跟随",
+      "game": "Marvel's Spider-Man",
+      "title": "What the Camera Chooses to Remember",
+      "titleZh": "镜头应该记住哪一段运动",
+      "englishWords": 466,
+      "sources": [
+        [
+          "Doug Sheahan — Concrete Jungle Gym, GDC 2019",
+          "https://gdcvault.com/play/1026422/Concrete-Jungle-Gym-Building-Traversal"
+        ],
+        [
+          "GDC slides — traversal camera, PDF pages 165 onward",
+          "https://media.gdcvault.com/gdc2019/presentations/Sheahan_Doug_ConcreteJungleGym.pdf"
+        ],
+        [
+          "PlayStation Blog — Marvel's Spider-Man developer discussion",
+          "https://blog.playstation.com/?p=204132"
+        ]
+      ]
+    },
+    {
+      "key": "2|客户端开发|4|0",
+      "role": "客户端开发",
+      "theme": "实现对象状态",
+      "game": "Baba Is You",
+      "title": "When a Rule Changes Its Own Subject",
+      "titleZh": "当一条规则改变了自己的主语",
+      "englishWords": 473,
+      "sources": [
+        [
+          "Arvi Teikari — Reading the Rules of Baba Is You, GDC slides",
+          "https://media.gdcvault.com/gdc2020/presentations/Reading%20the%20rules_Teikari_Arvi.pdf"
+        ],
+        [
+          "Arvi Teikari developer interview — Game Developer",
+          "https://www.gamedeveloper.com/design/designing-i-baba-is-you-i-s-delightfully-innovative-rule-writing-system"
+        ],
+        [
+          "Hempuli — Baba Is You",
+          "https://hempuli.com/baba/"
+        ]
+      ]
+    },
+    {
+      "key": "2|客户端开发|4|2",
+      "role": "客户端开发",
+      "theme": "处理冷却和资源",
+      "game": "Guild Wars 2",
+      "title": "A Cooldown Shared by No Button",
+      "titleZh": "当技能不再各自等待冷却",
+      "englishWords": 481,
+      "sources": [
+        [
+          "ArenaNet — Thief profession",
+          "https://www.guildwars2.com/en/the-game/professions/thief/"
+        ],
+        [
+          "Guild Wars 2 Wiki — Initiative",
+          "https://wiki.guildwars2.com/wiki/Initiative"
+        ],
+        [
+          "Guild Wars 2 Wiki — Weapon skill",
+          "https://wiki.guildwars2.com/wiki/Weapon_skill"
+        ]
+      ]
+    },
+    {
+      "key": "2|客户端开发|5|0",
+      "role": "客户端开发",
+      "theme": "设计敌人状态",
+      "game": "Pac-Man",
+      "title": "A Maze With More Than One Mood",
+      "titleZh": "迷宫里的敌人为何不总在追逐",
+      "englishWords": 482,
+      "sources": [
+        [
+          "Jamey Pittman — The Pac-Man Dossier, Game Developer",
+          "https://www.gamedeveloper.com/design/the-pac-man-dossier"
+        ],
+        [
+          "Pac-Man official site",
+          "https://www.pacman.com/en/"
+        ]
+      ]
+    },
+    {
+      "key": "2|服务端开发|6|0",
+      "role": "服务端开发",
+      "theme": "定义匹配条件",
+      "game": "Destiny 2",
+      "title": "Fairness Before the First Round",
+      "titleZh": "第一局开始前，公平就已经是个问题",
+      "englishWords": 478,
+      "sources": [
+        [
+          "Bungie — This Week at Bungie, July 28, 2022, Making Matches",
+          "https://www.bungie.net/7/en/News/Article/51618"
+        ],
+        [
+          "Bungie — This Week in Destiny, February 22, 2024, Crucible updates",
+          "https://www.bungie.net/7/en/News/Article/this-week-in-destiny-02-22-24"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "系统策划": {
+      "completed": 28,
+      "remaining": 0
+    },
+    "数值策划": {
+      "completed": 24,
+      "remaining": 0
+    },
+    "战斗与玩法策划": {
+      "completed": 45,
+      "remaining": 0
+    },
+    "关卡策划": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "任务策划": {
+      "completed": 17,
+      "remaining": 0
+    },
+    "剧情/文案策划": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "技术策划": {
+      "completed": 2,
+      "remaining": 0
+    },
+    "角色原画": {
+      "completed": 31,
+      "remaining": 0
+    },
+    "场景原画": {
+      "completed": 30,
+      "remaining": 0
+    },
+    "3D角色": {
+      "completed": 16,
+      "remaining": 0
+    },
+    "3D场景/道具": {
+      "completed": 11,
+      "remaining": 0
+    },
+    "地编": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "灯光": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "绑定": {
+      "completed": 3,
+      "remaining": 0
+    },
+    "动画": {
+      "completed": 21,
+      "remaining": 0
+    },
+    "特效": {
+      "completed": 18,
+      "remaining": 0
+    },
+    "游戏UI/UX": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "技术美术": {
+      "completed": 8,
+      "remaining": 0
+    },
+    "客户端开发": {
+      "completed": 6,
+      "remaining": 0
+    },
+    "服务端开发": {
+      "completed": 1,
+      "remaining": 0
+    },
+    "游戏音频": {
+      "completed": 1,
+      "remaining": 15
+    },
+    "游戏数据分析": {
+      "completed": 1,
+      "remaining": 4
+    },
+    "CG/过场动画": {
+      "completed": 0,
+      "remaining": 29
+    },
+    "运营/发行": {
+      "completed": 0,
+      "remaining": 8
+    }
+  },
+  "figures": {
+    "groups": 252,
+    "cards": 775,
+    "newGroups": 1,
+    "newCards": 3
+  },
+  "quality": {
+    "minEnglishWords": 466,
+    "maxEnglishWords": 482,
+    "fullBilingual": true,
+    "sourceReview": "原始开发者记录、GDC讲稿、ArenaNet及Bungie官方公告；历史技术分析明确标为第三方。2份GDC PDF通过HTTP 200及类型检查；全部1100课时静态测试与本批本地浏览器测试通过。"
+  },
+  "slideReview": [
+    {
+      "video": "OEaGEaCUq3g",
+      "title": "Concrete Jungle Gym: Building Traversal in Marvel's Spider-Man",
+      "file": "https://media.gdcvault.com/gdc2019/presentations/Sheahan_Doug_ConcreteJungleGym.pdf",
+      "http": 200,
+      "type": "application/pdf",
+      "result": "已有映射，复验"
+    },
+    {
+      "video": "Jf5O8S5GiOo",
+      "title": "Reading the Rules of Baba Is You",
+      "file": "https://media.gdcvault.com/gdc2020/presentations/Reading%20the%20rules_Teikari_Arvi.pdf",
+      "http": 200,
+      "type": "application/pdf",
+      "result": "已有映射，复验"
+    }
+  ]
+}

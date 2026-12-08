@@ -380,21 +380,25 @@
     }
   ],
   "latestFollowup": {
-    "version": "V126",
+    "version": "V127",
     "date": "2026-12-09",
-    "newChannelMatches": 0,
-    "verified": [
-      "t3nx0sMi-5A"
-    ],
-    "verifiedDirectPDF": [
-      "Tenacious Design and The Interface of Destiny"
-    ],
-    "officialListingOnly": [
-      "C5gfkeFXDq8"
-    ],
-    "unresolvedPDF": [
-      "4OQDLTdhTX8",
-      "mA4nZQA2wrs"
+    "review": [
+      {
+        "video": "OEaGEaCUq3g",
+        "title": "Concrete Jungle Gym: Building Traversal in Marvel's Spider-Man",
+        "file": "https://media.gdcvault.com/gdc2019/presentations/Sheahan_Doug_ConcreteJungleGym.pdf",
+        "http": 200,
+        "type": "application/pdf",
+        "result": "已有映射，复验"
+      },
+      {
+        "video": "Jf5O8S5GiOo",
+        "title": "Reading the Rules of Baba Is You",
+        "file": "https://media.gdcvault.com/gdc2020/presentations/Reading%20the%20rules_Teikari_Arvi.pdf",
+        "http": 200,
+        "type": "application/pdf",
+        "result": "已有映射，复验"
+      }
     ]
   }
 }
