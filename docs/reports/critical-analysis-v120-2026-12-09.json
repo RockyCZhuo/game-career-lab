@@ -1,0 +1,283 @@
+{
+  "version": "V120",
+  "date": "2026-12-09",
+  "eligible": 426,
+  "totalReviewed": 1100,
+  "completed": 321,
+  "remaining": 105,
+  "excluded": 674,
+  "newArticles": [
+    {
+      "key": "2|特效|0|0",
+      "role": "特效",
+      "theme": "分析技能目的",
+      "game": "Returnal",
+      "title": "The Reason a Cloud of Particles Exists",
+      "titleZh": "一团粒子究竟为什么存在",
+      "englishWords": 468,
+      "sources": [
+        [
+          "Risto Jankkila and Sharman Jagadeesan — Returnal VFX breakdown",
+          "https://housemarque.com/news/2021/9/15/returnal-vfx-breakdown"
+        ],
+        [
+          "GDC 2022 — Can We Do It with Particles?",
+          "https://www.youtube.com/watch?v=qbkb8ap7vts"
+        ],
+        [
+          "Risto Jankkila — From Resogun to Returnal, PlayStation Blog",
+          "https://blog.playstation.com/2021/09/16/from-resogun-to-returnal-the-evolving-vfx-magic-that-brought-atropos-to-life/"
+        ]
+      ]
+    },
+    {
+      "key": "2|特效|0|1",
+      "role": "特效",
+      "theme": "标记有效范围",
+      "game": "League of Legends",
+      "title": "A Circle Is Not Always an Area",
+      "titleZh": "一个圆圈未必代表整个圆内区域",
+      "englishWords": 486,
+      "sources": [
+        [
+          "Riot Sirhaian and Riot Riru — Behind the Scenes of VFX Updates",
+          "https://www.leagueoflegends.com/en-us/news/dev/dev-behind-the-scenes-of-vfx-updates/"
+        ],
+        [
+          "Riot Games — Clarity in League",
+          "https://www.leagueoflegends.com/en-us/news/dev/clarity-in-league/"
+        ],
+        [
+          "Surrender at 20 — 8.19 PBE cycle, archived public test comparisons",
+          "https://www.surrenderat20.net/p/819-pbe-cycle.html"
+        ]
+      ]
+    },
+    {
+      "key": "2|特效|0|2",
+      "role": "特效",
+      "theme": "定义友敌识别",
+      "game": "Overwatch",
+      "title": "A Team Is a Role, Not a Hue",
+      "titleZh": "阵营是一种身份，不是一种颜色",
+      "englishWords": 492,
+      "sources": [
+        [
+          "Blizzard — Overwatch patch notes, October 11, 2018",
+          "https://overwatch.blizzard.com/en-gb/news/patch-notes/live/2018/10/"
+        ],
+        [
+          "Douglas Pennant — Solving an Invisible Problem, GDC 2019",
+          "https://www.youtube.com/watch?v=KbFs9ghIIEI"
+        ],
+        [
+          "GDC slides — Solving an Invisible Problem, pp.59–60",
+          "https://media.gdcvault.com/gdc2019/presentations/Solving%20An%20Invisible%20Problem-Colour-Blindness.pdf#page=59"
+        ]
+      ]
+    },
+    {
+      "key": "2|特效|0|3",
+      "role": "特效",
+      "theme": "确定开始命中消散",
+      "game": "God of War",
+      "title": "The Wall Is Gone, the Dust Is Still Here",
+      "titleZh": "墙已经消失，尘埃仍留在这里",
+      "englishWords": 496,
+      "sources": [
+        [
+          "Rupert Renard — Disintegrating Meshes with Particles in God of War, GDC 2019",
+          "https://www.youtube.com/watch?v=ajNSrTprWsg"
+        ],
+        [
+          "GDC slides — emission timing, pp.22–23",
+          "https://media.gdcvault.com/gdc2019/presentations/Renard_Rupert_Disintegrating_Meshes.pdf#page=22"
+        ],
+        [
+          "GDC slides — hidden wall and camera limitations, pp.28–31",
+          "https://media.gdcvault.com/gdc2019/presentations/Renard_Rupert_Disintegrating_Meshes.pdf#page=29"
+        ]
+      ]
+    },
+    {
+      "key": "2|特效|1|0",
+      "role": "特效",
+      "theme": "设计形状语言",
+      "game": "League of Legends",
+      "title": "Keeping the Heart When It Turns",
+      "titleZh": "心形转过去以后，怎样依然是一颗心",
+      "englishWords": 476,
+      "sources": [
+        [
+          "Riot Sirhaian — /dev: Ahri's ASU, VFX section",
+          "https://www.leagueoflegends.com/en-us/news/dev/dev-ahri-s-asu/"
+        ],
+        [
+          "Riot Games — Visual Effects Art Education",
+          "https://www.riotgames.com/en/artedu/visual-effects"
+        ],
+        [
+          "Riot Games — Clarity in League",
+          "https://www.leagueoflegends.com/en-us/news/dev/clarity-in-league/"
+        ]
+      ]
+    },
+    {
+      "key": "2|特效|1|1",
+      "role": "特效",
+      "theme": "绘制预警草稿",
+      "game": "Final Fantasy XIV",
+      "title": "A Warning Is a Sentence the Player Has to Learn",
+      "titleZh": "预警也是需要玩家学会的一句话",
+      "englishWords": 519,
+      "sources": [
+        [
+          "Square Enix — Final Fantasy XIV Patch 7.1 notes",
+          "https://na.finalfantasyxiv.com/lodestone/topics/detail/4ae80e9471306053afa281e8704dd0ed13ce530a/"
+        ],
+        [
+          "FFXIV community wiki — Tactical Training, Exercise 1",
+          "https://ffxiv.consolegameswiki.com/wiki/Tactical_Training_-_Exercise_1%3A_React_to_Attack_Markers"
+        ],
+        [
+          "Recorded Hall of the Novice advanced exercises, 7.1",
+          "https://www.youtube.com/watch?v=BcqdFBqTd8M"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "系统策划": {
+      "completed": 28,
+      "remaining": 0
+    },
+    "数值策划": {
+      "completed": 24,
+      "remaining": 0
+    },
+    "战斗与玩法策划": {
+      "completed": 45,
+      "remaining": 0
+    },
+    "关卡策划": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "任务策划": {
+      "completed": 17,
+      "remaining": 0
+    },
+    "剧情/文案策划": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "技术策划": {
+      "completed": 2,
+      "remaining": 0
+    },
+    "角色原画": {
+      "completed": 31,
+      "remaining": 0
+    },
+    "场景原画": {
+      "completed": 30,
+      "remaining": 0
+    },
+    "3D角色": {
+      "completed": 16,
+      "remaining": 0
+    },
+    "3D场景/道具": {
+      "completed": 11,
+      "remaining": 0
+    },
+    "地编": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "灯光": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "绑定": {
+      "completed": 3,
+      "remaining": 0
+    },
+    "动画": {
+      "completed": 21,
+      "remaining": 0
+    },
+    "特效": {
+      "completed": 6,
+      "remaining": 12
+    },
+    "游戏UI/UX": {
+      "completed": 1,
+      "remaining": 22
+    },
+    "游戏音频": {
+      "completed": 1,
+      "remaining": 15
+    },
+    "游戏数据分析": {
+      "completed": 1,
+      "remaining": 4
+    },
+    "技术美术": {
+      "completed": 0,
+      "remaining": 8
+    },
+    "客户端开发": {
+      "completed": 0,
+      "remaining": 6
+    },
+    "服务端开发": {
+      "completed": 0,
+      "remaining": 1
+    },
+    "CG/过场动画": {
+      "completed": 0,
+      "remaining": 29
+    },
+    "运营/发行": {
+      "completed": 0,
+      "remaining": 8
+    }
+  },
+  "figures": {
+    "groups": 203,
+    "cards": 628,
+    "newGroups": 7,
+    "newCards": 21
+  },
+  "quality": {
+    "minEnglishWords": 468,
+    "maxEnglishWords": 519,
+    "fullBilingual": true,
+    "sourceReview": "对照Housemarque、Riot、Blizzard、Square Enix公开项目记录与GDC讲稿；两份独立同场PDF均HTTP 200。正式版、PBE、开发者资料及玩家实录分别标明。 其余13个资料网页实际返回200；Epic采访链接直接请求受限，改为同作者PlayStation公开技术文。"
+  },
+  "slideReview": [
+    {
+      "video": "ajNSrTprWsg",
+      "title": "Disintegrating Meshes with Particles in God of War",
+      "file": "https://media.gdcvault.com/gdc2019/presentations/Renard_Rupert_Disintegrating_Meshes.pdf",
+      "http": 200,
+      "type": "application/pdf",
+      "result": "已映射；同场原始讲稿，核对第22–23及28–31页"
+    },
+    {
+      "video": "KbFs9ghIIEI",
+      "title": "Solving an Invisible Problem: Designing for Color-Blindness in Games",
+      "file": "https://media.gdcvault.com/gdc2019/presentations/Solving%20An%20Invisible%20Problem-Colour-Blindness.pdf",
+      "http": 200,
+      "type": "application/pdf",
+      "result": "已映射；同场原始讲稿，核对第58–60页"
+    },
+    {
+      "video": "qbkb8ap7vts",
+      "title": "Can We Do It with Particles? VFX Learnings from Returnal",
+      "official": "https://gdcvault.com/play/1027742/Visual-Effects-Summit-Can-We",
+      "result": "核对官方会话，未确认同场独立PDF；使用同一开发者的完整公开技术复盘及官方演示，不把其他Returnal讲稿映射到此视频"
+    }
+  ]
+}

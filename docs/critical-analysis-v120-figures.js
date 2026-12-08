@@ -1,0 +1,20 @@
+Object.assign(gcl82ArtFigures,{
+"2|特效|0|0":[{title:"外星生物的附肢与雾气：开发者原始演示",source:"Risto Jankkila / Housemarque · PlayStation 2021",url:"https://www.youtube.com/watch?v=WdGg5QYybJU",note:"在官方VFX breakdown中比较环境体积雾与角色附肢的两类表现。观察状态变化与连续氛围，不把任何测试片段当成玩家实录。"},
+{title:"Overgrown Ruins的体积雾迭代",source:"Risto Jankkila · PlayStation Blog 2021",url:"https://blog.playstation.com/2021/09/16/from-resogun-to-returnal-the-evolving-vfx-magic-that-brought-atropos-to-life/",note:"定位 Volumetric Effects，查看原始说明和图示；比较程序化放置困难与环境团队手放体积、边缘渐隐的处理。"},
+{title:"粒子层级与角色表现的原始讲座",source:"Risto Jankkila / Sharman Jagadeesan · GDC 2022",url:"https://www.youtube.com/watch?v=qbkb8ap7vts",note:"对照角色效果、体积雾与粒子层级在开发过程中的不同目的。独立讲稿暂无确认。"}],
+"2|特效|0|1":[{title:"Veigar 围栏2018年更新前后",source:"Riot Sirhaian · Riot Games 2022开发复盘",url:"https://www.leagueoflegends.com/en-us/news/dev/dev-behind-the-scenes-of-vfx-updates/",note:"定位 Veigar’s cage before and after the 2018 update 原始对照，观察边缘与内部的视觉主次。"},
+{title:"8.19 公开测试阶段的效果调整",source:"Surrender at 20 · 2018 PBE档案（收录开发者发布图）",url:"https://www.surrenderat20.net/p/819-pbe-cycle.html",note:"定位 Veigar VFX 更新和 Event Horizon 的视觉边界说明；PBE并非现行正式版本。"},
+{title:"正式角色能力展示与图标",source:"Riot Games · Veigar 官方英雄介绍",url:"https://www.leagueoflegends.com/en-us/champions/veigar/",note:"查看 Event Horizon 能力条目，并与2018复盘的范围示意对照；不是旧版内部判定调试工具。"}],
+"2|特效|0|2":[{title:"Overwatch UI / Auras 的色觉案例",source:"Douglas Pennant · GDC 2019 官方讲稿，第58页",url:"https://media.gdcvault.com/gdc2019/presentations/Solving%20An%20Invisible%20Problem-Colour-Blindness.pdf#page=58",note:"该页开启守望先锋UI与光环案例；讲者来自Creative Assembly，并非Blizzard内部生产图。"},
+{title:"设置与实机画面的色觉对照",source:"Douglas Pennant · GDC 2019，第59页",url:"https://media.gdcvault.com/gdc2019/presentations/Solving%20An%20Invisible%20Problem-Colour-Blindness.pdf#page=59",note:"对照正常显示与色觉差异情况下的人名、轮廓与环境；讨论颜色之外的区别。"},
+{title:"不同观看者的实机画面",source:"Douglas Pennant · GDC 2019，第60页",url:"https://media.gdcvault.com/gdc2019/presentations/Solving%20An%20Invisible%20Problem-Colour-Blindness.pdf#page=60",note:"观察开发者演讲中引用的玩家游戏画面，理解为何独立配色选择仍需情境测试。"}],
+"2|特效|0|3":[{title:"网格消失与粒子提前出现",source:"Rupert Renard · GDC 2019，PDF第22–23页",url:"https://media.gdcvault.com/gdc2019/presentations/Renard_Rupert_Disintegrating_Meshes.pdf#page=22",note:"原始讲稿区分网格绘制的变化和粒子时序，两者可以不同步。"},
+{title:"镜头外部分无法发射的限制",source:"Rupert Renard · GDC 2019，PDF第27–28页",url:"https://media.gdcvault.com/gdc2019/presentations/Renard_Rupert_Disintegrating_Meshes.pdf#page=28",note:"查阅原始可视范围限制说明，对照屏幕内外的差异；不以画面事件推断碰撞时刻。"},
+{title:"隐藏通道墙体消散的项目实例",source:"Rupert Renard · GDC 2019，PDF第29–31页",url:"https://media.gdcvault.com/gdc2019/presentations/Renard_Rupert_Disintegrating_Meshes.pdf#page=29",note:"查阅开发者记载的假墙实例和镜头问题；关注非角色粒子消散的时序。"}],
+"2|特效|1|0":[{title:"Ahri 法球内部狐狸形状",source:"Riot Sirhaian · /dev: Ahri’s ASU (VFX部分)",url:"https://www.leagueoflegends.com/en-us/news/dev/dev-ahri-s-asu/",note:"定位 A fox shape sometimes appears in the orb 对应视频；比较正常游戏尺度与细节过密的早期方向。"},
+{title:"Ahri E 心形视觉表达",source:"Riot Sirhaian · /dev: Ahri’s ASU (VFX部分)",url:"https://www.leagueoflegends.com/en-us/news/dev/dev-ahri-s-asu/",note:"定位最终基础版 E 演示；观察三维心形转动并稳定时如何保持符号可识别。"},
+{title:"能量光效与形状表达",source:"Riot Games · 官方特效美术教育",url:"https://www.riotgames.com/en/artedu/visual-effects",note:"查看官方图例和影片中的形状、色彩、时序与清晰度讨论；属于行业教学，不是Ahri的内部草稿。"}],
+"2|特效|1|1":[{title:"战术训练新增的官方游戏截图",source:"Square Enix · FFXIV 7.1 更新公告",url:"https://na.finalfantasyxiv.com/lodestone/topics/detail/4ae80e9471306053afa281e8704dd0ed13ce530a/",note:"定位 Hall of the Novice / Tactical training exercises，查看官方训练截图，理解符号教学为何被单独加入。"},
+{title:"分散标记的训练实录",source:"玩家公开录像 · Patch 7.1 (0:46)",url:"https://www.youtube.com/watch?v=BcqdFBqTd8M&t=46s",note:"观察正式游戏中的符号轮廓和人物周围的范围，记录玩家能看到什么；是玩家实录而非开发草稿。"},
+{title:"集合标记的训练实录",source:"同一实录 · Patch 7.1 (1:53)",url:"https://www.youtube.com/watch?v=BcqdFBqTd8M&t=113s",note:"对照集合与分散两种符号的视觉差异，记录含义而非模拟现实动作。"}]
+});
