@@ -267,6 +267,7 @@ const manualTopics28=[
 function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['interview/mock','模拟题库与就业实战']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="manual-home-actions"><a class="btn" href="#manual/start">第一次使用：查看手册 ↗</a><a class="btn btn-secondary" href="#courses">进入课程中心</a></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
 function manualVersions28(){
  let extra=[
+  ["V87","2026-12-08","角色原画专项新增意航员2山羊体块、Astro Bot 肢端结构、Spiritfarer 角色身份三篇双语分析及九项图像研读。",[["归档","reports/critical-analysis-v87-2026-12-08.json"]]],
   ["V86","2026-12-08","角色原画专项新增格温设计方向、特里科骨骼比例、ABZÛ动态姿态三篇双语分析与九项图像研读。",[["归档","reports/critical-analysis-v86-2026-12-08.json"]]],
   ["V85","2026-12-08","GDC 视频匹配并配套公开讲稿/原始文件，修复历史链接，新增角色原画分析与图像研读。",[["归档","reports/critical-analysis-v85-2026-12-08.json"],["GDC 链接核验","reports/gdc-slide-link-audit-v85-2026-12-08.json"]]],
   ["V84","2026-12-08","修复 GDC《Recalibrating Our Limits》灯光演讲 PDF 地址，正文来源及6组原始图像链接均使用经验证的加号路径。",[["归档","reports/critical-analysis-v84-2026-12-08.json"]]],

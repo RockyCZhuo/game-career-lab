@@ -1,0 +1,250 @@
+{
+  "version": "V87",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "completed": 177,
+  "remaining": 249,
+  "excluded": 674,
+  "focus": "角色原画：体块透视、头手脚结构、角色身份功能",
+  "newArticles": [
+    {
+      "key": "2|角色原画|2|2",
+      "role": "角色原画",
+      "theme": "验证体块和透视",
+      "game": "Psychonauts 2",
+      "title": "A Goat in the Round: What a Sketch Cannot Settle",
+      "titleZh": "原画没有告诉我们的事：《意航员2》的山羊",
+      "englishWords": 489,
+      "sources": [
+        [
+          "逸之，《灵感创作原点：3A游戏角色概念设计技巧》，第108–110、177页",
+          "https://www.phei.com.cn/module/goods/wssd_content.jsp?bookid=65196"
+        ],
+        [
+          "Double Fine, Episode 5: First Playable Milestone, How a goat gets made",
+          "https://www.doublefine.com/games/psychonauts-2/updates/episode-5-first-playable-milestone"
+        ],
+        [
+          "DigiPen, interview with character artist Zahra Amirabadi",
+          "https://www.digipen.edu/showcase/news/psychonauts-2-digipen-alumni-blow-minds-brain-melting-gameplay-and-art"
+        ],
+        [
+          "Double Fine, Episode 6: The Aquato Family",
+          "https://www.doublefine.com/games/psychonauts-2/updates/episode-6-the-aquato-family"
+        ]
+      ]
+    },
+    {
+      "key": "2|角色原画|2|3",
+      "role": "角色原画",
+      "theme": "修正头手脚结构",
+      "game": "Astro Bot",
+      "title": "Big Head, Small Feet, Believable Intentions",
+      "titleZh": "大头小脚不等于结构错误：Astro 的肢端设计",
+      "englishWords": 504,
+      "sources": [
+        [
+          "逸之，《灵感创作原点：3A游戏角色概念设计技巧》，第57–58、93–95、187页",
+          "https://www.phei.com.cn/module/goods/wssd_content.jsp?bookid=65196"
+        ],
+        [
+          "Nicolas Doucet and Team Asobi, How to draw Astro",
+          "https://blog.playstation.com/2021/11/04/team-asobi-presents-how-to-draw-astro/"
+        ],
+        [
+          "Corey Brotherson, The evolution of Astro Bot’s adorable character design",
+          "https://blog.playstation.com/2024/08/26/the-evolution-of-astro-bots-adorable-character-design/"
+        ],
+        [
+          "Sachie Kobari, Team Asobi’s unified vision for fun",
+          "https://blog.playstation.com/2024/09/09/astro-bot-how-team-asobi-created-a-unified-vision-for-fun/"
+        ]
+      ]
+    },
+    {
+      "key": "2|角色原画|3|0",
+      "role": "角色原画",
+      "theme": "研究身份功能",
+      "game": "Spiritfarer",
+      "title": "The Ferrymaster Who Looks Nothing Like Charon",
+      "titleZh": "不像冥河船夫的船长：《Spiritfarer》的身份设计",
+      "englishWords": 500,
+      "sources": [
+        [
+          "逸之，《灵感创作原点：3A游戏角色概念设计技巧》，第186页",
+          "https://www.phei.com.cn/module/goods/wssd_content.jsp?bookid=65196"
+        ],
+        [
+          "Thunder Lotus, Spiritfarer press kit",
+          "https://thunderlotusgames.com/press-kits/spiritfarer-press-kit/"
+        ],
+        [
+          "Nicolas Guérin, Inside the thoughtful design of Spiritfarer",
+          "https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-"
+        ],
+        [
+          "Nicolas Guérin, The Spirit of Spiritfarer",
+          "https://www.gamespew.com/2021/09/spiritfarer-interview/"
+        ],
+        [
+          "Jordan Ramée, interview with Nicolas Guérin",
+          "https://www.gamespot.com/articles/spiritfarer-creative-director-when-creating-art-you-have-to-be-vulnerable/1100-6494493/"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "0|shared": {
+      "completed": 4,
+      "pending": 0
+    },
+    "1|策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "2|系统策划": {
+      "completed": 22,
+      "pending": 0
+    },
+    "2|数值策划": {
+      "completed": 24,
+      "pending": 0
+    },
+    "2|战斗与玩法策划": {
+      "completed": 45,
+      "pending": 0
+    },
+    "2|关卡策划": {
+      "completed": 23,
+      "pending": 0
+    },
+    "2|任务策划": {
+      "completed": 17,
+      "pending": 0
+    },
+    "2|剧情/文案策划": {
+      "completed": 19,
+      "pending": 0
+    },
+    "2|技术策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "1|美术": {
+      "completed": 3,
+      "pending": 0
+    },
+    "2|角色原画": {
+      "completed": 12,
+      "pending": 16
+    },
+    "2|场景原画": {
+      "completed": 1,
+      "pending": 29
+    },
+    "2|游戏UI/UX": {
+      "completed": 1,
+      "pending": 22
+    },
+    "1|音频": {
+      "completed": 1,
+      "pending": 1
+    },
+    "1|运营数据": {
+      "completed": 1,
+      "pending": 1
+    },
+    "2|3D角色": {
+      "completed": 0,
+      "pending": 16
+    },
+    "2|3D场景/道具": {
+      "completed": 0,
+      "pending": 11
+    },
+    "2|地编": {
+      "completed": 0,
+      "pending": 23
+    },
+    "2|灯光": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|绑定": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|动画": {
+      "completed": 0,
+      "pending": 21
+    },
+    "2|特效": {
+      "completed": 0,
+      "pending": 18
+    },
+    "2|技术美术": {
+      "completed": 0,
+      "pending": 8
+    },
+    "2|客户端开发": {
+      "completed": 0,
+      "pending": 6
+    },
+    "2|服务端开发": {
+      "completed": 0,
+      "pending": 1
+    },
+    "2|游戏音频": {
+      "completed": 0,
+      "pending": 14
+    },
+    "1|CG": {
+      "completed": 0,
+      "pending": 5
+    },
+    "2|CG/过场动画": {
+      "completed": 0,
+      "pending": 24
+    },
+    "2|游戏数据分析": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|运营/发行": {
+      "completed": 0,
+      "pending": 8
+    }
+  },
+  "visualEvidence": {
+    "newGroups": 3,
+    "totalGroups": 14,
+    "newCards": 9,
+    "totalCards": 52
+  },
+  "quality": {
+    "minEnglishWords": 489,
+    "maxEnglishWords": 504,
+    "fullBilingual": true,
+    "sourceReview": "实际读取逸之印刷页57–58、93–95、108–110、177、186–187；核对Double Fine原始项目日志、Team Asobi美术指导访谈、Thunder Lotus公开资料。"
+  },
+  "linkReview": [
+    {
+      "url": "https://tetris.com/news/tetris-effect-connected-is-now-available-on-ps5-and-playstation-vr2",
+      "result": "官方文章通过网页复核打开；原HEAD超时不视为失效"
+    },
+    {
+      "video": "iDqDPsjrz94",
+      "session": "https://gdcvault.com/play/1025049/Art-Direction-Bootcamp-A-No",
+      "result": "已核对2018年Jan-Bart Van Beek GDC官方场次；暂未找到公开原始讲稿，非认定无讲稿"
+    },
+    {
+      "video": "VwFnQVnO8pE",
+      "result": "已核对官方频道说明，2015年GDC Andrew Silver；未找到可验证原始讲稿"
+    },
+    {
+      "video": "kVcBl8MkN-M",
+      "session": "https://gdcvault.com/play/1028157/Psychonauts-2-Bringing-Classic-Characters",
+      "result": "核对2022年GDC官方场次和Adobe视频；未取得公开PDF；新文章未引此视频"
+    }
+  ]
+}
