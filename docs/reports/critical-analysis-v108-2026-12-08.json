@@ -1,0 +1,319 @@
+{
+  "version": "V108",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "totalReviewed": 1100,
+  "completed": 249,
+  "remaining": 177,
+  "excluded": 674,
+  "newArticles": [
+    {
+      "key": "2|3D场景/道具|4|0",
+      "role": "3D场景/道具",
+      "theme": "建立基础材质",
+      "game": "Uncharted 4",
+      "title": "A Material Is a Design Resource, Not a Finished Room",
+      "titleZh": "材质是设计资源，不是成品房间：《神秘海域4》舞厅",
+      "englishWords": 470,
+      "sources": [
+        [
+          "Bradford Smith — Uncharted 4: Ballroom, Materials & Textures",
+          "https://bradfolio.artstation.com/projects/lNPm5"
+        ],
+        [
+          "Bradford Smith — Uncharted 4: Ballroom",
+          "https://bradfolio.artstation.com/projects/m5eGe"
+        ],
+        [
+          "Bradford Smith and Rogelio Olguin — GDC 2016 presentation",
+          "https://bradfolio.artstation.com/projects/G8oA81?album_id=40502"
+        ],
+        [
+          "Epic Games — Physically Based Materials",
+          "https://dev.epicgames.com/documentation/en-us/unreal-engine/physically-based-materials-in-unreal-engine"
+        ]
+      ]
+    },
+    {
+      "key": "2|3D场景/道具|4|1",
+      "role": "3D场景/道具",
+      "theme": "制作磨损层",
+      "game": "Uncharted 4",
+      "title": "Weathering Needs a Reason: The Edge of a Modular Cliff",
+      "titleZh": "磨损要有成因：《神秘海域4》岛屿悬崖的边缘",
+      "englishWords": 466,
+      "sources": [
+        [
+          "Rogelio Olguin — Uncharted 4: Island Cliffs",
+          "https://rogelio.artstation.com/projects/KPkqR"
+        ],
+        [
+          "Brian Recktenwald — Uncharted 4 Environment Art",
+          "https://brianrecktenwald.artstation.com/projects/GzlPB"
+        ],
+        [
+          "Rogelio Olguin — Uncharted 4: City Chase Materials",
+          "https://rogelio.artstation.com/projects/OPwvw"
+        ],
+        [
+          "Adobe Substance 3D Painter — How to bake mesh maps",
+          "https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/baking/how-to-bake-mesh-maps"
+        ]
+      ]
+    },
+    {
+      "key": "2|3D场景/道具|4|3",
+      "role": "3D场景/道具",
+      "theme": "验证多光照",
+      "game": "Uncharted 4",
+      "title": "From Scotland to the Island: Materials Across Lighting Contexts",
+      "titleZh": "从苏格兰到海岛：《神秘海域4》场景材质的多光照检验",
+      "englishWords": 478,
+      "sources": [
+        [
+          "Brian Recktenwald — Uncharted 4 Environment Art",
+          "https://brianrecktenwald.artstation.com/projects/GzlPB"
+        ],
+        [
+          "Rogelio Olguin — Island Cliffs",
+          "https://rogelio.artstation.com/projects/KPkqR"
+        ],
+        [
+          "Matt Morgan — Uncharted 4: Cave Descent",
+          "https://mattmorgan.artstation.com/projects/9eXEER"
+        ],
+        [
+          "Matt Morgan — Uncharted 4: Open Water",
+          "https://mattmorgan.artstation.com/projects/W2zBay"
+        ],
+        [
+          "Epic Games — Physically Based Materials",
+          "https://dev.epicgames.com/documentation/en-us/unreal-engine/physically-based-materials-in-unreal-engine"
+        ]
+      ]
+    },
+    {
+      "key": "2|3D场景/道具|6|0",
+      "role": "3D场景/道具",
+      "theme": "布置功能性道具",
+      "game": "Horizon Zero Dawn",
+      "title": "A Mug Has a Place: Functional Props in a Nora Settlement",
+      "titleZh": "杯子应该放在哪里：《地平线》诺拉聚落的功能道具",
+      "englishWords": 464,
+      "sources": [
+        [
+          "Kim Aava — Horizon Zero Dawn: Highpoly Assets",
+          "https://aava.artstation.com/projects/r425L"
+        ],
+        [
+          "Jeroen Heemskerk — Horizon Zero Dawn: Nora",
+          "https://jeroenheemskerk.artstation.com/projects/5xkGP"
+        ],
+        [
+          "Benjamin Sprout — Nora settlements",
+          "https://benjamin_sprout.artstation.com/projects/e00bXP"
+        ]
+      ]
+    },
+    {
+      "key": "2|3D场景/道具|6|1",
+      "role": "3D场景/道具",
+      "theme": "设计可复用装饰",
+      "game": "Horizon Zero Dawn",
+      "title": "The Same Motif, a Different Arrangement: Nora Decorative Assets",
+      "titleZh": "同一文化符号，不同组合：《地平线》诺拉装饰变体",
+      "englishWords": 476,
+      "sources": [
+        [
+          "karakter / Benjamin Schulte — Horizon Zero Dawn: Nora Hut",
+          "https://karakter.artstation.com/projects/ZB2zZ"
+        ],
+        [
+          "Benjamin Sprout — Nora",
+          "https://benjamin_sprout.artstation.com/projects/e00bXP"
+        ],
+        [
+          "Willem van Lelyveld — Horizon Zero Dawn Building Blocks",
+          "https://wvl.artstation.com/projects/rRBnk2"
+        ],
+        [
+          "Jonathan Benainous — Horizon Zero Dawn Environment Art",
+          "https://jonathan_benainous.artstation.com/projects/xxrQX"
+        ]
+      ]
+    },
+    {
+      "key": "2|3D场景/道具|6|2",
+      "role": "3D场景/道具",
+      "theme": "增加叙事痕迹",
+      "game": "Horizon Zero Dawn",
+      "title": "An Industry Leaves Marks: The Oseram Settlements",
+      "titleZh": "生产活动留下痕迹：《地平线》的欧瑟兰聚落",
+      "englishWords": 465,
+      "sources": [
+        [
+          "Jeroen Heemskerk — Horizon Zero Dawn: Oseram",
+          "https://jeroenheemskerk.artstation.com/projects/6qWdn"
+        ],
+        [
+          "Benjamin Sprout — Nora settlement production responsibilities",
+          "https://benjamin_sprout.artstation.com/projects/e00bXP"
+        ],
+        [
+          "Willem van Lelyveld — Horizon Zero Dawn Building Blocks",
+          "https://wvl.artstation.com/projects/rRBnk2"
+        ]
+      ]
+    },
+    {
+      "key": "2|3D场景/道具|6|3",
+      "role": "3D场景/道具",
+      "theme": "控制重复感",
+      "game": "Horizon Zero Dawn",
+      "title": "Repeat the Building Block, Not the Scene",
+      "titleZh": "重复构件，而非重复整个场景：《地平线》的聚落与遗迹",
+      "englishWords": 458,
+      "sources": [
+        [
+          "Jonathan Benainous — Horizon Zero Dawn Environment Art",
+          "https://jonathan_benainous.artstation.com/projects/xxrQX"
+        ],
+        [
+          "Ryan Spinney — Horizon Zero Dawn",
+          "https://ryanspinney.artstation.com/projects/QqRQE"
+        ],
+        [
+          "Benjamin Sprout — Nora settlements",
+          "https://benjamin_sprout.artstation.com/projects/e00bXP"
+        ],
+        [
+          "霜狼_May，《游戏造梦师：游戏场景开发与设计》（2024），第6章6.4 场景模型制作优化",
+          ""
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "系统策划": {
+      "completed": 28,
+      "remaining": 0
+    },
+    "数值策划": {
+      "completed": 24,
+      "remaining": 0
+    },
+    "战斗与玩法策划": {
+      "completed": 45,
+      "remaining": 0
+    },
+    "关卡策划": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "任务策划": {
+      "completed": 17,
+      "remaining": 0
+    },
+    "剧情/文案策划": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "技术策划": {
+      "completed": 2,
+      "remaining": 0
+    },
+    "角色原画": {
+      "completed": 31,
+      "remaining": 0
+    },
+    "场景原画": {
+      "completed": 30,
+      "remaining": 0
+    },
+    "3D角色": {
+      "completed": 16,
+      "remaining": 0
+    },
+    "3D场景/道具": {
+      "completed": 11,
+      "remaining": 0
+    },
+    "游戏UI/UX": {
+      "completed": 1,
+      "remaining": 22
+    },
+    "游戏音频": {
+      "completed": 1,
+      "remaining": 15
+    },
+    "游戏数据分析": {
+      "completed": 1,
+      "remaining": 4
+    },
+    "地编": {
+      "completed": 0,
+      "remaining": 23
+    },
+    "灯光": {
+      "completed": 0,
+      "remaining": 19
+    },
+    "绑定": {
+      "completed": 0,
+      "remaining": 3
+    },
+    "动画": {
+      "completed": 0,
+      "remaining": 21
+    },
+    "特效": {
+      "completed": 0,
+      "remaining": 18
+    },
+    "技术美术": {
+      "completed": 0,
+      "remaining": 8
+    },
+    "客户端开发": {
+      "completed": 0,
+      "remaining": 6
+    },
+    "服务端开发": {
+      "completed": 0,
+      "remaining": 1
+    },
+    "CG/过场动画": {
+      "completed": 0,
+      "remaining": 29
+    },
+    "运营/发行": {
+      "completed": 0,
+      "remaining": 8
+    }
+  },
+  "figures": {
+    "groups": 119,
+    "cards": 376,
+    "newGroups": 8,
+    "newCards": 24
+  },
+  "quality": {
+    "minEnglishWords": 458,
+    "maxEnglishWords": 478,
+    "fullBilingual": true,
+    "sourceReview": "项目开发者资料、原始作品集及官方文档；书库章节阅读；桌面及移动端渲染通过"
+  },
+  "slideReview": [
+    {
+      "title": "Texturing Uncharted 4: A Matter of Substance",
+      "url": "https://gdcvault.com/play/1023488/Texturing-Uncharted-4-a-matter",
+      "speaker": "Bradford Smith",
+      "result": "已核实官方视频会话及作者作品集；未确认可核验的同场公开讲稿，不挂接其他会话讲稿。"
+    },
+    {
+      "title": "Repopulating the Earth: Character Production",
+      "url": "https://www.gdcvault.com/play/1024992/Repopulating-the-Earth-Character-Production",
+      "result": "相关角色制作会话已复查，非本批环境美术直接证据；未确认同场公开讲稿。"
+    }
+  ]
+}
