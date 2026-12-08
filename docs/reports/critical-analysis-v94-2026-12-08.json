@@ -1,0 +1,218 @@
+{
+  "version": "V94",
+  "date": "2026-12-08",
+  "eligible": 426,
+  "completed": 193,
+  "remaining": 233,
+  "excluded": 674,
+  "focus": "角色原画辨识度和主视觉；系统策划反馈模拟、任务及信息架构、原型观察迭代",
+  "newArticles": [
+    {
+      "key": "2|角色原画|7|3",
+      "role": "角色原画",
+      "theme": "整合角色辨识度",
+      "game": "Overwatch",
+      "title": "How Much of Tracer Can You Change?",
+      "titleZh": "猎空身上哪些地方可以改，哪些不能改？",
+      "englishWords": 505,
+      "sources": [
+        [
+          "逸之，《灵感创作原点：3A游戏角色概念设计技巧》，第101、114、192页",
+          "https://www.phei.com.cn/module/goods/wssd_content.jsp?bookid=65196"
+        ],
+        [
+          "Blizzard, Traces of Tracer: A History of the First Overwatch Hero",
+          "https://news.blizzard.com/en-us/article/23544725/traces-of-tracer-a-history-of-the-first-overwatch-hero"
+        ],
+        [
+          "Arnold Tsang / Blizzard, Comic Book Tracer: Cheers, love! The artist’s here",
+          "https://news.blizzard.com/en-us/article/23524010/comic-book-tracer-cheers-love-the-artists-here"
+        ],
+        [
+          "Arnold Tsang, Blizzard Art Studio – Tracer, BlizzConline 2021",
+          "https://www.youtube.com/watch?v=NSISUK9I7ps"
+        ]
+      ]
+    },
+    {
+      "key": "2|角色原画|9|0",
+      "role": "角色原画",
+      "theme": "绘制主视觉",
+      "game": "Hades",
+      "title": "A Finished Image With an Unfinished Game Behind It",
+      "titleZh": "完成一张主视觉之前：《Hades》的美术方向如何确立",
+      "englishWords": 513,
+      "sources": [
+        [
+          "逸之，《灵感创作原点：3A游戏角色概念设计技巧》，第192–195、197–198页",
+          "https://www.phei.com.cn/module/goods/wssd_content.jsp?bookid=65196"
+        ],
+        [
+          "Jen Zee, Supergiant Games, Behind the art of Hades（MCV/DEVELOP，2021）",
+          "https://mcvuk.com/business-news/behind-the-art-of-hades-we-value-artistic-integrity-and-excellence-in-artistic-craft-at-supergiant-however-were-first-and-foremost-a-game-design-lead-team/"
+        ],
+        [
+          "Supergiant Games, Hades 官方游戏页",
+          "https://www.supergiantgames.com/games/hades/"
+        ],
+        [
+          "Supergiant Games, Hades: Out Now on Xbox and PlayStation!",
+          "https://www.supergiantgames.com/blog/hades-out-now-on-xbox-and-playstation/"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "0|shared": {
+      "completed": 4,
+      "pending": 0
+    },
+    "1|策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "2|系统策划": {
+      "completed": 22,
+      "pending": 0
+    },
+    "2|数值策划": {
+      "completed": 24,
+      "pending": 0
+    },
+    "2|战斗与玩法策划": {
+      "completed": 45,
+      "pending": 0
+    },
+    "2|关卡策划": {
+      "completed": 23,
+      "pending": 0
+    },
+    "2|任务策划": {
+      "completed": 17,
+      "pending": 0
+    },
+    "2|剧情/文案策划": {
+      "completed": 19,
+      "pending": 0
+    },
+    "2|技术策划": {
+      "completed": 2,
+      "pending": 0
+    },
+    "1|美术": {
+      "completed": 3,
+      "pending": 0
+    },
+    "2|角色原画": {
+      "completed": 28,
+      "pending": 0
+    },
+    "2|场景原画": {
+      "completed": 1,
+      "pending": 29
+    },
+    "2|游戏UI/UX": {
+      "completed": 1,
+      "pending": 22
+    },
+    "1|音频": {
+      "completed": 1,
+      "pending": 1
+    },
+    "1|运营数据": {
+      "completed": 1,
+      "pending": 1
+    },
+    "2|3D角色": {
+      "completed": 0,
+      "pending": 16
+    },
+    "2|3D场景/道具": {
+      "completed": 0,
+      "pending": 11
+    },
+    "2|地编": {
+      "completed": 0,
+      "pending": 23
+    },
+    "2|灯光": {
+      "completed": 0,
+      "pending": 19
+    },
+    "2|绑定": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|动画": {
+      "completed": 0,
+      "pending": 21
+    },
+    "2|特效": {
+      "completed": 0,
+      "pending": 18
+    },
+    "2|技术美术": {
+      "completed": 0,
+      "pending": 8
+    },
+    "2|客户端开发": {
+      "completed": 0,
+      "pending": 6
+    },
+    "2|服务端开发": {
+      "completed": 0,
+      "pending": 1
+    },
+    "2|游戏音频": {
+      "completed": 0,
+      "pending": 14
+    },
+    "1|CG": {
+      "completed": 0,
+      "pending": 5
+    },
+    "2|CG/过场动画": {
+      "completed": 0,
+      "pending": 24
+    },
+    "2|游戏数据分析": {
+      "completed": 0,
+      "pending": 3
+    },
+    "2|运营/发行": {
+      "completed": 0,
+      "pending": 8
+    }
+  },
+  "visualEvidence": {
+    "newArtGroups": 2,
+    "newDesignGroups": 3,
+    "totalGroups": 45,
+    "newCards": 15,
+    "totalCards": 152
+  },
+  "quality": {
+    "minEnglishWords": 505,
+    "maxEnglishWords": 513,
+    "fullBilingual": true,
+    "sourceReview": "实际阅读暴雪官方回顾、Arnold Tsang 与 Babs Tarr 服装设计合作说明、Jen Zee 2021 专访和官方实体发售页；Wube 游戏规则迭代日志、Campo Santo GDC 对话事件工具图、Charlie Cleveland GDC 原型清单与开发回顾。Ars Technica 采访的网页索引和采访内容可检索，直接 HEAD 403，不宣称本地打开成功。"
+  },
+  "linkReview": [
+    {
+      "videoId": "wj-2vbiyHnI",
+      "title": "Do You Copy? Dialog System and Tools in Firewatch",
+      "file": "https://media.gdcvault.com/gdc2017/Presentations/Armstrong_Do_you_copy.pdf",
+      "status": 200,
+      "contentType": "application/pdf",
+      "existingMapping": true
+    },
+    {
+      "videoId": "7R-x9NSBS2Y",
+      "title": "The Design of Subnautica",
+      "file": "https://media.gdcvault.com/gdc2019/presentations/Cleveland_Charlie_Design_Of_Subnautica.pdf",
+      "status": 200,
+      "contentType": "application/pdf",
+      "existingMapping": true
+    }
+  ]
+}
