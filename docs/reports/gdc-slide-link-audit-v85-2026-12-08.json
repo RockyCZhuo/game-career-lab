@@ -380,44 +380,20 @@
     }
   ],
   "latestFollowup": {
-    "version": "V130",
+    "version": "V131",
     "date": "2026-12-09",
     "review": [
       {
-        "video": "izZcrG4WqGI",
-        "title": "User Research on Destiny",
-        "file": "https://media.gdcvault.com/gdc2015/presentations/Hopson_John_UserResearchOn.pdf",
-        "http": 200,
-        "type": "application/pdf",
-        "result": "已有映射，核验正常；讲稿亦明确标注部分示例数据不来自游戏。"
+        "video": "z0-ddTqz0XE",
+        "title": "Creating a Deeper Emotional Connection: The Cinematography of God of War",
+        "officialPage": "https://www.gdcvault.com/play/1025986/Creating-a-Deeper-Emotional-Connection",
+        "result": "公开GDC 2019原始会话与视频核验，未确认同场独立讲稿；以Dori Arazi自己发布的逐镜图文、作品集及现场报告为主要证据。"
       },
       {
-        "video": "7rqfbvnO_H0",
-        "title": "Slay the Spire: Metrics Driven Design and Balance",
-        "file": "https://media.gdcvault.com/gdc2019/presentations/Giovannetti_Anthony_SlayTheSpire.pdf",
-        "http": 200,
-        "type": "application/pdf",
-        "result": "已有映射，复验正常。"
-      },
-      {
-        "video": "iqk0I8tO5AI",
-        "title": "Data Informed Decisions with the Champions of League of Legends",
-        "file": "https://media.gdcvault.com/gdc2019/presentations/Blau_Nathan_DataInformedDecisions.pdf",
-        "http": 200,
-        "type": "application/pdf",
-        "result": "已有映射，复验正常。"
-      },
-      {
-        "video": "sCIK78OHrIY",
-        "title": "The TUNIC Audio Talk",
-        "officialPage": "https://www.gdcvault.com/play/1029369/The-TUNIC-Audio",
-        "result": "公开会话与原视频已确认；暂未确认同场独立讲稿。"
-      },
-      {
-        "video": "mA4nZQA2wrs",
-        "title": "Unpacking: The Fun Behind the Foley",
-        "officialPage": "https://www.gdcvault.com/play/1027728",
-        "result": "公开会话已确认；沿用V128记录，独立讲稿待确认。"
+        "video": "gSzOv4e1ej4",
+        "title": "The Cinematics of Horizon Forbidden West",
+        "officialPage": "https://gdcvault.com/play/1029340/The-Cinematics-of-Horizon-Forbidden",
+        "result": "公开GDC 2023会话、视频与Guerrilla官方议程核验，暂未确认独立PDF；引用开发者官方文章与现场报道。"
       }
     ]
   }

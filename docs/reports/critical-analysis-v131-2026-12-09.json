@@ -1,0 +1,277 @@
+{
+  "version": "V131",
+  "date": "2026-12-09",
+  "eligible": 426,
+  "totalReviewed": 1100,
+  "completed": 395,
+  "remaining": 31,
+  "excluded": 674,
+  "newArticles": [
+    {
+      "key": "1|CG|0|0",
+      "role": "CG/过场动画",
+      "theme": "提炼情绪与场景目标",
+      "game": "God of War",
+      "title": "Two People Attend the Same Funeral",
+      "titleZh": "两个人参加同一场葬礼，却经历不同的情绪",
+      "englishWords": 463,
+      "sources": [
+        [
+          "Dori Arazi — The Art of the Scene: Cinematic Challenges in God of War",
+          "https://blog.playstation.com/2018/09/28/the-art-of-the-scene-cinematic-challenges-in-god-of-war/"
+        ],
+        [
+          "Dori Arazi — Creating a Deeper Emotional Connection, GDC 2019",
+          "https://www.youtube.com/watch?v=z0-ddTqz0XE"
+        ],
+        [
+          "Dori Arazi — cinematic portfolio",
+          "https://www.doriarazi.com/index.html"
+        ]
+      ]
+    },
+    {
+      "key": "1|CG|0|1",
+      "role": "CG/过场动画",
+      "theme": "构图与景别",
+      "game": "Horizon Forbidden West",
+      "title": "The Third Person in the Frame",
+      "titleZh": "画面里的第三个人",
+      "englishWords": 475,
+      "sources": [
+        [
+          "Guerrilla — Bringing the characters to life, PlayStation Blog",
+          "https://blog.playstation.com/?p=385039"
+        ],
+        [
+          "Ismaël Auray — The Cinematics of Horizon Forbidden West, GDC 2023",
+          "https://gdcvault.com/play/1029340/The-Cinematics-of-Horizon-Forbidden"
+        ],
+        [
+          "Game Developer — Designing the cinematic theme park of Horizon Forbidden West",
+          "https://www.gamedeveloper.com/marketing/designing-the-cinematic-theme-park-of-horizon-forbidden-west"
+        ]
+      ]
+    },
+    {
+      "key": "1|CG|0|2",
+      "role": "CG/过场动画",
+      "theme": "镜头连续性",
+      "game": "God of War",
+      "title": "Continuity Can Change Whose Eyes We Borrow",
+      "titleZh": "连续镜头并不意味着视点不能改变",
+      "englishWords": 459,
+      "sources": [
+        [
+          "Dori Arazi — Flying Boat Jump, official scene breakdown",
+          "https://blog.playstation.com/2018/09/28/the-art-of-the-scene-cinematic-challenges-in-god-of-war/"
+        ],
+        [
+          "Dori Arazi — GDC 2019 cinematography session",
+          "https://www.youtube.com/watch?v=z0-ddTqz0XE"
+        ],
+        [
+          "CGWORLD — GDC 2019 no-cut camera session report",
+          "https://cgworld.jp/feature/201904-gdc2019-01.html"
+        ]
+      ]
+    },
+    {
+      "key": "1|CG|0|3",
+      "role": "CG/过场动画",
+      "theme": "设置时间与节奏",
+      "game": "Uncharted 4: A Thief's End",
+      "title": "A Pause Worth More Than a Line",
+      "titleZh": "有时，一次停顿比一句台词更重要",
+      "englishWords": 455,
+      "sources": [
+        [
+          "Ryan M. James — Behind the Cinematic interview",
+          "https://www.behindthecinematic.com/people/ryan-m-james/"
+        ],
+        [
+          "Naughty Dog — GDC 2017 talks and production descriptions",
+          "https://www.naughtydog.com/blog/naughty_dog_gdc_2017"
+        ],
+        [
+          "Jonathan Cooper — Uncharted 4 demo reel and breakdown",
+          "https://www.gameanim.com/2016/10/11/uncharted-4-demo-reel/"
+        ]
+      ]
+    },
+    {
+      "key": "1|CG|1|2",
+      "role": "CG/过场动画",
+      "theme": "光色及声音同步",
+      "game": "Journey",
+      "title": "The Light Arrives With the Music, Not the Metronome",
+      "titleZh": "光与音乐相伴而来，而不是听从节拍器",
+      "englishWords": 470,
+      "sources": [
+        [
+          "Austin Wintory — Journey: Apotheosis, As Noted, annotated score",
+          "https://www.youtube.com/watch?v=_e0ubtxtB6U"
+        ],
+        [
+          "Matt Nava — Journey artwork portfolio",
+          "https://mattnava.com/Journey-Description"
+        ],
+        [
+          "University of Illinois Press — Journey audiovisual excerpts, video 5–7",
+          "https://files.press.uillinois.edu/journals/supplemental/mmi/journey/"
+        ],
+        [
+          "Austin Wintory interview — NME, 10th anniversary",
+          "https://www.nme.com/features/journey-anniversary-austin-wintory-traveler-soundtrack-3181421"
+        ]
+      ]
+    },
+    {
+      "key": "2|CG/过场动画|0|0",
+      "role": "CG/过场动画",
+      "theme": "提炼叙事目标",
+      "game": "Horizon Forbidden West",
+      "title": "The Scene Before the Relationship Has a Name",
+      "titleZh": "关系尚未被说出口的那个场景",
+      "englishWords": 466,
+      "sources": [
+        [
+          "Guerrilla — Bringing the characters to life, PlayStation Blog (Burning Shores discussion)",
+          "https://blog.playstation.com/?p=385039"
+        ],
+        [
+          "Ismaël Auray — cinematics director project portfolio",
+          "https://ismaelauray.com/projects/"
+        ],
+        [
+          "Annie Kitain / Guerrilla — Get to know the Quen of Burning Shores",
+          "https://blog.playstation.com/2023/04/06/get-to-know-the-quen-of-horizon-forbidden-west-burning-shores/"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "系统策划": {
+      "completed": 28,
+      "remaining": 0
+    },
+    "数值策划": {
+      "completed": 24,
+      "remaining": 0
+    },
+    "战斗与玩法策划": {
+      "completed": 45,
+      "remaining": 0
+    },
+    "关卡策划": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "任务策划": {
+      "completed": 17,
+      "remaining": 0
+    },
+    "剧情/文案策划": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "技术策划": {
+      "completed": 2,
+      "remaining": 0
+    },
+    "角色原画": {
+      "completed": 31,
+      "remaining": 0
+    },
+    "场景原画": {
+      "completed": 30,
+      "remaining": 0
+    },
+    "3D角色": {
+      "completed": 16,
+      "remaining": 0
+    },
+    "3D场景/道具": {
+      "completed": 11,
+      "remaining": 0
+    },
+    "地编": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "灯光": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "绑定": {
+      "completed": 3,
+      "remaining": 0
+    },
+    "动画": {
+      "completed": 21,
+      "remaining": 0
+    },
+    "特效": {
+      "completed": 18,
+      "remaining": 0
+    },
+    "游戏UI/UX": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "技术美术": {
+      "completed": 8,
+      "remaining": 0
+    },
+    "客户端开发": {
+      "completed": 6,
+      "remaining": 0
+    },
+    "服务端开发": {
+      "completed": 1,
+      "remaining": 0
+    },
+    "游戏音频": {
+      "completed": 16,
+      "remaining": 0
+    },
+    "CG/过场动画": {
+      "completed": 6,
+      "remaining": 23
+    },
+    "游戏数据分析": {
+      "completed": 5,
+      "remaining": 0
+    },
+    "运营/发行": {
+      "completed": 0,
+      "remaining": 8
+    }
+  },
+  "figures": {
+    "groups": 262,
+    "cards": 805,
+    "newGroups": 7,
+    "newCards": 21
+  },
+  "quality": {
+    "minEnglishWords": 455,
+    "maxEnglishWords": 475,
+    "fullBilingual": true,
+    "sourceReview": "原作者逐镜解析、官方工作室访谈、原作者图集、预演及音频谱例；每个新增CG课时附3项真实图像/视频原出处，另补1组数值策划研读。两个GDC官方会话核验，独立讲稿未确认。全1100课时静态与本批本地浏览器检测通过。"
+  },
+  "slideReview": [
+    {
+      "video": "z0-ddTqz0XE",
+      "title": "Creating a Deeper Emotional Connection: The Cinematography of God of War",
+      "officialPage": "https://www.gdcvault.com/play/1025986/Creating-a-Deeper-Emotional-Connection",
+      "result": "公开GDC 2019原始会话与视频核验，未确认同场独立讲稿；以Dori Arazi自己发布的逐镜图文、作品集及现场报告为主要证据。"
+    },
+    {
+      "video": "gSzOv4e1ej4",
+      "title": "The Cinematics of Horizon Forbidden West",
+      "officialPage": "https://gdcvault.com/play/1029340/The-Cinematics-of-Horizon-Forbidden",
+      "result": "公开GDC 2023会话、视频与Guerrilla官方议程核验，暂未确认独立PDF；引用开发者官方文章与现场报道。"
+    }
+  ]
+}

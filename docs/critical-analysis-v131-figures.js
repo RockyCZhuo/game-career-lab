@@ -1,0 +1,20 @@
+Object.assign(gcl82ArtFigures,{
+"1|CG|0|0":[{title:"葬礼：阿特柔斯所在的温暖空间",source:"Dori Arazi / Santa Monica Studio · PlayStation 2018，Funeral Pyre逐镜图",url:"https://blog.playstation.com/2018/09/28/the-art-of-the-scene-cinematic-challenges-in-god-of-war/",note:"定位温暖照明与紧景别画面，观察人物独处时的情绪。"},
+{title:"葬礼：焦外的奎托斯",source:"Dori Arazi / Santa Monica Studio · 同一场景末段的官方拆解",url:"https://blog.playstation.com/2018/09/28/the-art-of-the-scene-cinematic-challenges-in-god-of-war/#",note:"对照文章中阿特柔斯持弓回到画面、奎托斯焦外说话的图组。为何说话者不是视觉重点？"},
+{title:"无剪切语言与导演的镜头选择",source:"Dori Arazi · GDC 2019官方视频",url:"https://www.youtube.com/watch?v=z0-ddTqz0XE",note:"对照导演讲述的情感目标、场面调度和镜头移动；不将无剪切简单当作炫技。"}],
+"1|CG|0|1":[{title:"阿洛伊与Morlund首次见面",source:"Michel Lefèvre / Guerrilla · 2023 Spotlight，官方场景截图",url:"https://www.guerrilla-games.com/read/guerrilla-spotlight-Michel-Lefevre",note:"查看文末Aloy and Morlund实机场景，观察视线、角色距离与动作。"},
+{title:"背景中的Ababund及镜头景别",source:"Michel Lefèvre / Ari Teger · PlayStation Blog，Crafting memorable moments",url:"https://blog.playstation.com/?p=385039",note:"对照两人亲近与第三人物打断的场面描述及图例；识别前景和背景共同表达的冲突。"},
+{title:"从动捕到选镜的制作对照",source:"Guerrilla · Building a Scene，官方2022幕后视频",url:"https://www.youtube.com/watch?v=t2zJ8cdPxAM",note:"比较分镜、动捕画面、最终实机视角；这是同一项目的另一场景参考，不是上述Morlund场景的原始分镜。"}],
+"1|CG|0|2":[{title:"Flying Boat Jump：从幻象出现到第一人称",source:"Dori Arazi / Santa Monica Studio · PlayStation 2018官方逐段拆解",url:"https://blog.playstation.com/2018/09/28/the-art-of-the-scene-cinematic-challenges-in-god-of-war/",note:"查看Flying Boat Jump小节，定位雾、注视及视点移动的画面。记录每一段移动的动机。"},
+{title:"第一人称、观察者及现实空间的切换",source:"Dori Arazi · 同段过场的完整镜头作品集",url:"https://www.doriarazi.com/index.html",note:"打开God of War All Cut Scenes，定位Helheim飞船段落并观察变化前后有没有镜头切断。"},
+{title:"无剪切镜头的早期构思与生产讨论",source:"Dori Arazi · GDC 2019 / CGWORLD现场图文",url:"https://cgworld.jp/feature/201904-gdc2019-01.html",note:"对照会议演示图，理解为何镜头连续性需要提前规划；此为同期会议报道。"}],
+"1|CG|0|3":[{title:"真实动捕与数字分镜四格对照",source:"Ryan M. James / Naughty Dog · Behind the Cinematic，4up图",url:"https://www.behindthecinematic.com/people/ryan-m-james/",note:"定位标题A 4up from an Uncharted 4 cinematic；三路表演参考及一路Maya预览，检查视线、动作与剪辑时机。"},
+{title:"对白时间轴与剪辑参考",source:"Ryan M. James / Naughty Dog · 同一采访中的Pro Tools对话编辑图",url:"https://www.behindthecinematic.com/people/ryan-m-james/#",note:"定位The dialogue edit for an Uncharted 4 cinematic；观察声音时间轴如何服务后续表演和剪辑。"},
+{title:"动态预演与最终过场",source:"Jonathan Cooper / Naughty Dog · Uncharted 4 Demo Reel，2016",url:"https://www.gameanim.com/2016/10/11/uncharted-4-demo-reel/",note:"查看开发者公开的预演、动作捕捉和成品对照，特别关注0:18开始的段落；作为其他过场的制作参考。"}],
+"1|CG|1|2":[{title:"《Journey》艺术设定与颜色脚本",source:"Matt Nava / thatgamecompany · 原作者Journey图集",url:"https://mattnava.com/Journey-1",note:"比较真实概念画及世界色彩变化；观察色调在不同场景阶段中的关系。"},
+{title:"Apotheosis原始配器与循环段的注释谱",source:"Austin Wintory · As Noted，2019原作者视频",url:"https://www.youtube.com/watch?v=_e0ubtxtB6U",note:"查看乐谱、循环与连接提示注释；区别专辑的固定时间和游戏的变动时长。"},
+{title:"从飞升到结尾的真实片段",source:"University of Illinois Press · Journey，Video 5–7",url:"https://files.press.uillinois.edu/journals/supplemental/mmi/journey/",note:"观察飞升、瀑布与最终画面的光色变化，分别观看画面与配乐再对照同步。"}],
+"2|CG/过场动画|0|0":[{title:"阿洛伊与Seyka海滩情绪段落",source:"Ari Teger / Guerrilla · PlayStation Blog，Crafting memorable moments",url:"https://blog.playstation.com/?p=385039",note:"定位Burning Shores海滩场景及角色反应的官方说明。观察从安慰到更亲近表达的关系变化。"},
+{title:"Seyka角色身份与两人同行的视觉设定",source:"Annie Kitain / Guerrilla · PlayStation Blog，Quen角色介绍",url:"https://blog.playstation.com/2023/04/06/get-to-know-the-quen-of-horizon-forbidden-west-burning-shores/",note:"查看Seyka与阿洛伊的官方角色图及背景；用以核对角色身份和叙事前提，不将宣传图当成场景分镜。"},
+{title:"Burning Shores官方美术制作展",source:"Guerrilla · ArtStation Art Blast 2023，Cinematic Animation Demo Reel（Felipe Schreder）",url:"https://magazine.artstation.com/2023/06/guerrilla-horizon-forbidden-west-burning-shores-art-blast/",note:"定位过场动画师作品，比较演员表演意图与最终镜头的具象表现。为同一资料片的制作资料，并非声称每段影像都是这次海滩过场。"}]
+});
