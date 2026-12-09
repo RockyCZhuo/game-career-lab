@@ -210,7 +210,7 @@ const manualTopics28=[
       ],
       [
         "多人游戏服务端",
-        "运行本地虚拟网络并轮流控制多个客户端，在共享地图收集晶体。调整延迟、丢失、快照与服务器 Tick，比较预测与插值，并观察权威状态和事件队列。",
+        "运行本地虚拟网络，在共享地图收集晶体。点击客户端画面选择玩家，WASD首次按键自动开始；暂停后点开始/继续，调参后仍可直接使用WASD。调整延迟、丢失、快照与服务器 Tick，比较预测与插值，并观察权威状态和事件队列。",
         "#experiments/multiplayer-server",
         "多人游戏服务端实验场"
       ],
@@ -391,6 +391,7 @@ const manualTopics28=[
 function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['experiments','互动实验'],['interview/mock','模拟题库与就业实战']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="gcl145-home-first"><h2>第一次使用</h2><div class="manual-home-actions"><a class="btn btn-secondary" href="#manual/start">查看手册 ↗</a><a class="btn gcl145-home-link" href="#trial">职业分流测试 ↗</a></div></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
 function manualVersions28(){
  let extra=[
+  ["V161","2026-12-10","修复多人游戏服务端实验场键盘焦点与手动接管：WASD首次按键启动，点击客户端画面切换，调参后照常操控。",[]],
   ["V160","2026-12-10","新增模块化资产制作与游戏界面交互原型两个实验场；完善经济生态实验的目标、操作条件、即时后果和30天A/B流程。",[]],
   ["V159","2026-12-10","新增服务端开发的多人游戏服务端实验场：本地模拟权威状态、多个客户端、延迟丢失、输入预测、插值和快照。",[]],
   ["V158","2026-12-10","新增客户端开发的游戏运行框架实验场，支持场景编辑、实际试玩、游戏循环、碰撞和事件调试。",[]],
