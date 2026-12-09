@@ -380,47 +380,58 @@
     }
   ],
   "latestFollowup": {
-    "version": "V140",
+    "version": "V141",
     "date": "2026-12-09",
     "review": [
       {
-        "video": "2BjgXfGiJ1A",
-        "title": "Making Tetris Effect-ive",
-        "file": "https://media.gdcvault.com/gdc2019/presentations/Mizuguchi_Tetsuya_MakingTetrisEffect-ive.pdf",
-        "result": "已匹配同场GDC讲稿复核HTTP 200、application/pdf，第46页菜单图。"
+        "video": "HAvS-RwkjdA",
+        "title": "System-Centric Puzzle Design in Patrick’s Parabox",
+        "file": "https://media.gdcvault.com/gdc2024/Slides/GDC+slide+presentations/Traynor_Patrick_SystemCentricPuzzle.pdf",
+        "result": "同场讲稿HTTP 200、application/pdf，保留路径原始加号。"
       },
       {
-        "video": "7rqfbvnO_H0",
-        "title": "Slay the Spire: Metrics Driven Design and Balance",
-        "file": "https://media.gdcvault.com/gdc2019/presentations/Giovannetti_Anthony_SlayTheSpire.pdf",
-        "result": "原同场GDC讲稿复核HTTP 200、application/pdf。"
+        "video": "wj-2vbiyHnI",
+        "title": "Do You Copy? Dialog System and Tools in Firewatch",
+        "file": "https://media.gdcvault.com/gdc2017/Presentations/Armstrong_Do_you_copy.pdf",
+        "result": "同场讲稿HTTP 200、application/pdf，第24、57页。"
       },
       {
-        "title": "Casey Yano: Slay the Spire 2019 marketing lecture",
-        "file": "https://media.gdcvault.com/gdc2019/presentations/Yano_Casey_SlayTheSpire.pdf",
-        "result": "HTTP 200、application/pdf；独立营销讲座，第11页原作实机图，不误绑平衡讲座。"
+        "title": "Building Firewatch",
+        "file": "https://media.gdcvault.com/gdc2016/Presentations/Jake_Rodkin_BuildingFirewatchIn.pdf",
+        "result": "第33页事件编辑器截图，HTTP 200、application/pdf；独立2016会话。"
       },
       {
-        "video": "Jf5O8S5GiOo",
-        "title": "Reading the Rules of Baba Is You",
-        "file": "https://media.gdcvault.com/gdc2020/presentations/Reading%20the%20rules_Teikari_Arvi.pdf",
-        "result": "同场讲稿HTTP 200、application/pdf，第9页规则说明。"
+        "video": "QaGu9tGCNbI",
+        "title": "Sparking Curiosity-Driven Exploration Through Narrative in Outer Wilds",
+        "file": "https://media.gdcvault.com/GDC+2021/beachum_gdc_2021%281%29.pdf",
+        "result": "原同场GDC讲稿HTTP 200、application/pdf，保留加号。"
       },
       {
-        "video": "4RlpMhBKNr0",
-        "title": "Level Design Workshop: Designing Celeste",
-        "officialPage": "https://www.gdcvault.com/play/1024307/Level-Design-Workshop-Designing-Celeste",
-        "result": "同场官方会话HTTP 200，未确认独立公开PDF，暂不绑定。"
+        "title": "Outer Wilds found text breakdown",
+        "file": "https://static1.squarespace.com/static/54ad82b4e4b09209a614c362/t/682bc92229567841984abe38/1747700002451/beachum_foundtext_breakdown.pdf",
+        "result": "作者独立PDF HTTP 200、application/pdf，第2、3页。"
       },
       {
-        "title": "Classic Game Postmortem PAC-MAN",
-        "officialPage": "https://www.gdcvault.com/play/1014631/Classic-Game-Postmortem-ATARI",
-        "result": "官方会话HTTP 200；未确认同场独立公开讲稿。"
+        "title": "80 DAYS Letting the game tell the story",
+        "file": "https://media.gdcvault.com/gdcchina14/presentations/833789_JonIngold_80DAYSPost_EN.pdf",
+        "result": "GDC China 2014讲稿HTTP 200、application/pdf，第11、16页；不误绑2015同主题不同会话。"
       },
       {
-        "title": "Cornell CS5152 Spring 2026 Lecture 14",
-        "file": "https://www.cs.cornell.edu/courses/cs5152/2026sp/lectures/lecture14/slides-14.pdf",
-        "result": "HTTP 200、application/pdf，第33页独立教学图。"
+        "video": "8dinUbg2h70",
+        "title": "The Implementation of Rewind in Braid",
+        "officialPage": "https://www.gdcvault.com/play/1012210/The-Implementation-of-Rewind-inJonathan",
+        "result": "同场官方会话HTTP 200，未确认公开PDF。"
+      },
+      {
+        "title": "Breathing Life into Greek Myth: The Dialogue of Hades",
+        "officialPage": "https://gdcvault.com/play/1026975/",
+        "result": "GDC 2021同场会话HTTP 200，未确认公开独立PDF。"
+      },
+      {
+        "video": "ZW8gWgpptI8",
+        "title": "Crafting A Tiny Open World",
+        "officialPage": "https://www.gdcvault.com/play/1028679/Independent-Games-Summit-Crafting-A",
+        "result": "V139检查的独立公开PDF仍未确认，不误绑。"
       }
     ]
   }
