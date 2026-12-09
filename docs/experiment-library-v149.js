@@ -12,11 +12,17 @@ const gcl150Approved=[
  {id:'quest-network',role:'任务策划',name:'任务网络与条件实验场',mount:q155Mount,description:'创建任务、条件、并行前置、互斥分支和奖励，在原创地图中接取、交互及测试异常。'},
  {id:'event-script',role:'技术策划',name:'事件、状态与脚本实验场',mount:t155Mount,description:'编辑 Actor、变量、事件规则及状态转移，运行可视化原型，用事件队列、断点与单步调试验证。'},
  {id:'animation-state',role:'动画',name:'游戏动画状态机实验场',mount:a156Mount,description:'操控原创骨骼角色，实时比较运动、状态切换、过渡混合、动画曲线与姿态。'},
- {id:'particle-material',role:'特效',name:'实时粒子与材质实验场',mount:p156Mount,description:'自由创建多个发射器、塑造粒子效果、调整生命周期与混合，实时预览与预算监测。'}
+ {id:'particle-material',role:'特效',name:'实时粒子与材质实验场',mount:p156Mount,description:'自由创建多个发射器、塑造粒子效果、调整生命周期与混合，实时预览与预算监测。'},
+ {id:'lighting-studio',role:'灯光',name:'实时灯光摄影棚实验场',mount:r157LightMount,description:'真实WebGL三维灯光，创建多光源、拖动灯位、调整颜色、衰减、曝光、阴影及镜头。'},
+ {id:'shader-studio',role:'技术美术',name:'实时 Shader 与渲染实验场',mount:r157ShaderMount,description:'真实三维材质预览，编辑基础色、程序纹理、法线、金属度、粗糙度和风格化节点，诊断渲染通道。'}
 ];
 const gcl150URL=id=>'#experiments/'+id;
 function gcl149ExperimentsPage(){return '<section class="page-heading"><div class="eyebrow">GAME CAREER LAB · INTERACTIVE EXPERIMENTS</div><h1>互动实验</h1><p>可实时操作、自由调整参数的岗位实验场。</p></section><div id="gcl149-experiments"></div>'}
-function gcl150List(root){root.innerHTML=[...new Set(gcl150Approved.map(r=>r.role))].map(role=>'<section class="gcl149-filters block"><h2>'+esc(role)+'</h2></section><div class="gcl149-grid">'+gcl150Approved.filter(r=>r.role===role).map(r=>'<article class="gcl149-card card"><div class="gcl149-tags"><span>'+esc(role)+'</span><span>实时互动</span></div><h3>'+esc(r.name)+'</h3><p>'+esc(r.description)+'</p><a class="btn" href="'+gcl150URL(r.id)+'">进入实验场 ↗</a></article>').join('')+'</div>').join('')}
+function gcl150List(root){
+ const groups=new Map();
+ for(const r of gcl150Approved){let g=cV2.tracks.find(t=>t.name===r.role)?.group||'其他研发';if(!groups.has(g))groups.set(g,new Map());let roles=groups.get(g);if(!roles.has(r.role))roles.set(r.role,[]);roles.get(r.role).push(r)}
+ root.innerHTML=[...groups].map(([g,roles])=>'<section class="gcl157-discipline"><div class="gcl157-discipline-head"><span>专业方向</span><h2>'+esc(g)+'</h2></div>'+[...roles].map(([role,items])=>'<section class="gcl157-role-section"><h3>'+esc(role)+'</h3><div class="gcl149-grid">'+items.map(r=>'<article class="gcl149-card card"><div class="gcl149-tags"><span>实时互动</span></div><h4>'+esc(r.name)+'</h4><p>'+esc(r.description)+'</p><a class="btn" href="'+gcl150URL(r.id)+'">进入实验场 ↗</a></article>').join('')+'</div></section>').join('')+'</section>').join('');
+}
 function gcl150Mode(pref){if(pref.startsWith('native/'))pref=pref.slice(7).replace(/^feel\//,'');return gcl150Approved.find(r=>r.id===pref)}
 function gcl149ExperimentsInit(pref=''){
  const root=document.querySelector('#gcl149-experiments');if(!root)return;
