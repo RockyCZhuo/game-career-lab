@@ -255,6 +255,7 @@ const manualTopics28=[
 function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['interview/mock','模拟题库与就业实战']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="manual-home-actions"><a class="btn" href="#manual/start">第一次使用：查看手册 ↗</a><a class="btn btn-secondary" href="#courses">进入课程中心</a></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
 function manualVersions28(){
  let extra=[
+  ["V140","2026-12-09","战斗与玩法策划新增15组图像研读，覆盖资源、界面反馈、属性、计时、声音、虚构角色、解谜及难度。",[["策划图像研读","reports/design-visual-v140-2026-12-09.json"]]],
   ["V139","2026-12-09","战斗与玩法策划新增12组图像研读，覆盖信息负担、机制原型、重置、移动和镜头、动作状态、能力及资源反馈。",[["策划图像研读","reports/design-visual-v139-2026-12-09.json"]]],
   ["V138","2026-12-09","战斗与玩法策划新增12组图像研读，覆盖玩法循环、操作、反馈、规则、随机及胜负条件。",[["策划图像研读","reports/design-visual-v138-2026-12-09.json"]]],
   ["V137","2026-12-09","数值策划新增9组图像研读：经济结构、货币钱包、边际成本、养成价格、玩法产出、公平性、随机奖励、日模拟和三重复盘。",[["策划图像研读","reports/design-visual-v137-2026-12-09.json"]]],

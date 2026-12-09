@@ -380,26 +380,47 @@
     }
   ],
   "latestFollowup": {
-    "version": "V139",
+    "version": "V140",
     "date": "2026-12-09",
     "review": [
       {
-        "video": "rZrGoUhcSNo",
-        "title": "Gorogoa: The Design of a Cosmic Acrostic",
-        "file": "https://media.gdcvault.com/gdc2018/presentations/Roberts_Jason_Gorogoa_design_of.pdf",
-        "result": "原有对应GDC同场讲稿复核 HTTP 200、application/pdf，第31页原图。"
+        "video": "2BjgXfGiJ1A",
+        "title": "Making Tetris Effect-ive",
+        "file": "https://media.gdcvault.com/gdc2019/presentations/Mizuguchi_Tetsuya_MakingTetrisEffect-ive.pdf",
+        "result": "已匹配同场GDC讲稿复核HTTP 200、application/pdf，第46页菜单图。"
       },
       {
-        "video": "OEaGEaCUq3g",
-        "title": "Concrete Jungle Gym: Building Traversal in Marvel’s Spider-Man",
-        "file": "https://media.gdcvault.com/gdc2019/presentations/Sheahan_Doug_ConcreteJungleGym.pdf",
-        "result": "原有对应GDC同场讲稿复核 HTTP 200、application/pdf。"
+        "video": "7rqfbvnO_H0",
+        "title": "Slay the Spire: Metrics Driven Design and Balance",
+        "file": "https://media.gdcvault.com/gdc2019/presentations/Giovannetti_Anthony_SlayTheSpire.pdf",
+        "result": "原同场GDC讲稿复核HTTP 200、application/pdf。"
       },
       {
-        "video": "ZW8gWgpptI8",
-        "title": "Crafting A Tiny Open World: A Short Hike Postmortem",
-        "officialPage": "https://www.gdcvault.com/play/1028679/Independent-Games-Summit-Crafting-A",
-        "result": "官方会话页HTTP 200，匹配作者与会议；未确认独立公开讲稿，暂不绑定PDF。"
+        "title": "Casey Yano: Slay the Spire 2019 marketing lecture",
+        "file": "https://media.gdcvault.com/gdc2019/presentations/Yano_Casey_SlayTheSpire.pdf",
+        "result": "HTTP 200、application/pdf；独立营销讲座，第11页原作实机图，不误绑平衡讲座。"
+      },
+      {
+        "video": "Jf5O8S5GiOo",
+        "title": "Reading the Rules of Baba Is You",
+        "file": "https://media.gdcvault.com/gdc2020/presentations/Reading%20the%20rules_Teikari_Arvi.pdf",
+        "result": "同场讲稿HTTP 200、application/pdf，第9页规则说明。"
+      },
+      {
+        "video": "4RlpMhBKNr0",
+        "title": "Level Design Workshop: Designing Celeste",
+        "officialPage": "https://www.gdcvault.com/play/1024307/Level-Design-Workshop-Designing-Celeste",
+        "result": "同场官方会话HTTP 200，未确认独立公开PDF，暂不绑定。"
+      },
+      {
+        "title": "Classic Game Postmortem PAC-MAN",
+        "officialPage": "https://www.gdcvault.com/play/1014631/Classic-Game-Postmortem-ATARI",
+        "result": "官方会话HTTP 200；未确认同场独立公开讲稿。"
+      },
+      {
+        "title": "Cornell CS5152 Spring 2026 Lecture 14",
+        "file": "https://www.cs.cornell.edu/courses/cs5152/2026sp/lectures/lecture14/slides-14.pdf",
+        "result": "HTTP 200、application/pdf，第33页独立教学图。"
       }
     ]
   }
