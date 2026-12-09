@@ -215,6 +215,18 @@ const manualTopics28=[
         "多人游戏服务端实验场"
       ],
       [
+        "模块化资产制作",
+        "编辑建筑模块库、尺寸和 Pivot，实时检查实例引用、网格吸附、拼接冲突和楼梯 LOD；导出资产规格与组装记录。",
+        "#experiments/modular-assets",
+        "模块化资产制作实验场"
+      ],
+      [
+        "游戏界面与交互原型",
+        "在营地、背包、装备、设置四个页面内自由编辑组件和动作，切换手机或 PC 预览，再以玩家模式完成装备任务，比较触控目标、导航与操作数。",
+        "#experiments/ui-prototype",
+        "游戏界面与交互原型实验场"
+      ],
+      [
         "保存可解释的结果",
         "尽量保持测试环境一致，先记录默认方案 A，再修改一个变量形成 B。实验结果是简化教学模型，不是正式引擎工程或具体商业游戏内部数据；可将支持的 JSON、CSV 或实验报告导出到本地。",
         "#experiments",
@@ -379,6 +391,7 @@ const manualTopics28=[
 function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['experiments','互动实验'],['interview/mock','模拟题库与就业实战']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="gcl145-home-first"><h2>第一次使用</h2><div class="manual-home-actions"><a class="btn btn-secondary" href="#manual/start">查看手册 ↗</a><a class="btn gcl145-home-link" href="#trial">职业分流测试 ↗</a></div></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
 function manualVersions28(){
  let extra=[
+  ["V160","2026-12-10","新增模块化资产制作与游戏界面交互原型两个实验场；完善经济生态实验的目标、操作条件、即时后果和30天A/B流程。",[]],
   ["V159","2026-12-10","新增服务端开发的多人游戏服务端实验场：本地模拟权威状态、多个客户端、延迟丢失、输入预测、插值和快照。",[]],
   ["V158","2026-12-10","新增客户端开发的游戏运行框架实验场，支持场景编辑、实际试玩、游戏循环、碰撞和事件调试。",[]],
   ["V157","2026-12-10","新增实时灯光摄影棚实验场和实时Shader与渲染实验场；互动实验目录按专业方向和岗位分区，增加层级与留白。",[]],
