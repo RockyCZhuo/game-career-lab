@@ -28,7 +28,8 @@ const gcl150Approved=[
  {id:'prop-optimization',role:'3D场景/道具',name:'道具材质与资产优化实验场',mount:p168Mount,description:'实时编辑共享道具几何与材质、距离LOD、复用、碰撞代理与场景预算，通过A/B审查交付资产。'},
  {id:'terrain-sculpt',role:'地编',name:'地形雕刻与可通行性实验场',mount:t169Mount,description:'自由雕刻、平滑、定高、侵蚀与材质涂刷，实时三维预览坡度、水域、可达路线和角色步测，导出高度图及网格。'},
  {id:'foliage-world',role:'地编',name:'植被布置与开放世界环境实验场',mount:f170Mount,description:'编辑程序植被密度、地表、种子和手工实例，保留动线；实时巡查、检测分区加载、LOD、碰撞及预算并导出交付。'},
- {id:'rig-controls',role:'绑定',name:'骨骼绑定与 FK / IK 控制器实验场',mount:r171Mount,description:'驱动原创机器人骨骼，拖动FK关节、IK目标和Root，编辑骨长、弯曲方向、坐标空间及限位，播放姿态回归并导出Rig。'}
+ {id:'rig-controls',role:'绑定',name:'骨骼绑定与 FK / IK 控制器实验场',mount:r171Mount,description:'驱动原创机器人骨骼，拖动FK关节、IK目标和Root，编辑骨长、弯曲方向、坐标空间及限位，播放姿态回归并导出Rig。'},
+ {id:'skin-weights',role:'绑定',name:'蒙皮权重与角色变形实验场',mount:w172Mount,description:'逐顶点涂绘三骨权重，实时查看 WebGL 蒙皮、弯曲与扭转，诊断归一化、边长异常及极限姿态，导出权重和网格。'}
 ];
 const gcl150URL=id=>'#experiments/'+id;
 function gcl149ExperimentsPage(){return '<section class="page-heading"><div class="eyebrow">GAME CAREER LAB · INTERACTIVE EXPERIMENTS</div><h1>互动实验</h1><p>可实时操作、自由调整参数的岗位实验场。</p></section><div id="gcl149-experiments"></div>'}
