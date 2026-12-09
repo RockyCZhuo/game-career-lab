@@ -380,32 +380,26 @@
     }
   ],
   "latestFollowup": {
-    "version": "V135",
+    "version": "V136",
     "date": "2026-12-09",
     "review": [
       {
-        "video": "7dVv6XwkLbM",
-        "title": "The Lighting Technology of Detroit: Become Human",
-        "file": "https://media.gdcvault.com/gdc2018/presentations/CAURANT_GUILLAUME_The_Lighting_Technology.pdf",
+        "video": "ZLbvMWEAoyY",
+        "title": "From Box Products to Live Service: How Destiny 2 Transformed Bungie",
+        "file": "https://media.gdcvault.com/GDC+2022/Speaker+Slides/From+Box+Products_Truman_Justin.pdf",
         "result": "原匹配复核，HTTP 200，application/pdf。"
       },
       {
-        "video": "geErfczxwjc",
-        "title": "Recalibrating Our Limits: Lighting on Ratchet and Clank: Rift Apart",
-        "file": "https://media.gdcvault.com/GDC+2022/Speaker+Slides/RecalibratingOurLimits_Mullen_Brian.pdf",
-        "result": "原匹配复核，HTTP 200，application/pdf；保留路径加号。"
+        "video": "jl9JCmaF9Y0",
+        "title": "Clash of Clans: Bigger, Better, Battle Pass",
+        "officialPage": "https://gdcvault.com/play/1026741/-Clash-of-Clans-Bigger",
+        "result": "Eino Joas GDC 2020 Virtual Talk及Supercell原公开视频确认；未确认同场独立公开PDF。"
       },
       {
-        "video": "j-5BaEoSU8Y",
-        "title": "Slay the Spire: Success through Marketability",
-        "file": "https://media.gdcvault.com/gdc2019/presentations/Yano_Casey_SlayTheSpire.pdf",
-        "result": "原匹配复核，HTTP 200，application/pdf。"
-      },
-      {
-        "video": "mA4nZQA2wrs",
-        "title": "Unpacking: The Fun Behind the Foley",
-        "officialPage": "https://www.gdcvault.com/play/1027728",
-        "result": "GDC官方会话与同期采访核验；未确认同场独立公开PDF。"
+        "video": "7rqfbvnO_H0",
+        "title": "Slay the Spire: Metrics Driven Design and Balance",
+        "file": "https://media.gdcvault.com/gdc2019/presentations/Giovannetti_Anthony_SlayTheSpire.pdf",
+        "result": "原匹配复核，HTTP 200，application/pdf。第16页支持数值策划Ascension研读。"
       }
     ]
   }

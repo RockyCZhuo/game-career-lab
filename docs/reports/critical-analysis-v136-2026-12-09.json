@@ -1,0 +1,327 @@
+{
+  "version": "V136",
+  "date": "2026-12-09",
+  "eligible": 426,
+  "totalReviewed": 1100,
+  "completed": 426,
+  "remaining": 0,
+  "excluded": 674,
+  "newArticles": [
+    {
+      "key": "2|运营/发行|0|1",
+      "role": "运营/发行",
+      "theme": "拆解竞品卖点",
+      "game": "Destiny 2",
+      "title": "The Similar Calendar Hides a Different Promise",
+      "titleZh": "相似的活动日历，许诺不同的体验",
+      "englishWords": 461,
+      "sources": [
+        [
+          "Bungie — From Box Products to Live Service, Justin Truman, GDC 2022",
+          "https://www.youtube.com/watch?v=ZLbvMWEAoyY"
+        ],
+        [
+          "Justin Truman — GDC 2022 original presentation",
+          "https://media.gdcvault.com/GDC+2022/Speaker+Slides/From+Box+Products_Truman_Justin.pdf"
+        ],
+        [
+          "Bungie — Destiny 2: Into the Light and The Final Shape Gameplay Preview Recap, 2024",
+          "https://www.bungie.net/7/en/News/Article/d2_intothelight_tfs_recap"
+        ],
+        [
+          "Supercell — Clan Games Are On The Way, 2017",
+          "https://supercell.com/en/games/clashofclans/blog/news/clan-games-are-on-the-way/"
+        ],
+        [
+          "Supercell — About Clan Games",
+          "https://support.supercell.com/clash-of-clans/en/articles/clan-games.html"
+        ]
+      ]
+    },
+    {
+      "key": "2|运营/发行|0|2",
+      "role": "运营/发行",
+      "theme": "划分用户需求",
+      "game": "Destiny 2",
+      "title": "A Rank Is Evidence of One Kind of Need",
+      "titleZh": "等级只说明了一种需求",
+      "englishWords": 485,
+      "sources": [
+        [
+          "Bungie — Destiny 2: New and Returning Player Guide, 2023",
+          "https://www.bungie.net/7/en/News/Article/official-destiny-2-guide-new"
+        ],
+        [
+          "Bungie — Reflecting on Lightfall: Launch and Beyond, 2023",
+          "https://www.bungie.net/7/en/News/Article/reflecting-on-lightfall"
+        ],
+        [
+          "Bungie Help — Guardian Ranks",
+          "https://help.bungie.net/hc/en-us/articles/19985032189972-Guardian-Ranks"
+        ]
+      ]
+    },
+    {
+      "key": "2|运营/发行|1|1",
+      "role": "运营/发行",
+      "theme": "设计回访与反馈",
+      "game": "Destiny 2",
+      "title": "Feedback Starts Before a Feature Is Fully Released",
+      "titleZh": "反馈在功能正式上线之前就开始了",
+      "englishWords": 508,
+      "sources": [
+        [
+          "Bungie — Dev Insights: Fireteam Finder Beta First Look, Nov 22 2023",
+          "https://www.bungie.net/7/en/News/article/fireteam_finder_beta_preview"
+        ],
+        [
+          "Bungie — This Week in Destiny, Dec 14 2023",
+          "https://www.bungie.net/7/en/News/article/this-week-in-destiny-12-14-23"
+        ],
+        [
+          "Bungie — This Week in Destiny, Apr 18 2024",
+          "https://www.bungie.net/7/en/News/article/twid-04-18-2024"
+        ]
+      ]
+    },
+    {
+      "key": "2|运营/发行|2|1",
+      "role": "运营/发行",
+      "theme": "设计活动循环",
+      "game": "Clash of Clans",
+      "title": "A Community Event Is More Than Individual Progress Bars",
+      "titleZh": "部落活动不只是个人进度条的相加",
+      "englishWords": 490,
+      "sources": [
+        [
+          "Supercell — Clan Games Are On The Way, December 2017",
+          "https://supercell.com/en/games/clashofclans/blog/news/clan-games-are-on-the-way/"
+        ],
+        [
+          "Supercell Support — About Clan Games",
+          "https://support.supercell.com/clash-of-clans/en/articles/clan-games.html"
+        ],
+        [
+          "Supercell Support — Clan Games Rewards",
+          "https://support.supercell.com/clash-of-clans/en/articles/clan-games-rewards.html"
+        ],
+        [
+          "Eino Joas — Clash of Clans: Bigger, Better, Battle Pass, GDC 2020",
+          "https://www.youtube.com/watch?v=jl9JCmaF9Y0"
+        ]
+      ]
+    },
+    {
+      "key": "2|运营/发行|2|2",
+      "role": "运营/发行",
+      "theme": "编制活动规则与奖励",
+      "game": "Destiny 2",
+      "title": "When a Festival's Currency Becomes Homework",
+      "titleZh": "当节日的货币变成了作业",
+      "englishWords": 471,
+      "sources": [
+        [
+          "Bungie — Destiny 2 Update 8.1.0.3, October 29 2024",
+          "https://www.bungie.net/7/en/News/article/destiny_update_8_1_0_3"
+        ],
+        [
+          "Bungie Help — Festival of the Lost Guide",
+          "https://help.bungie.net/hc/en-us/articles/19719182426516-Destiny-2-Festival-of-the-Lost-Guide"
+        ],
+        [
+          "Bungie — This Week in Destiny, November 14 2024",
+          "https://www.bungie.net/7/en/News/article/twid-11-14-24"
+        ]
+      ]
+    },
+    {
+      "key": "2|运营/发行|2|3",
+      "role": "运营/发行",
+      "theme": "验证资源及边界",
+      "game": "Clash of Clans",
+      "title": "The Reserve Member Is Part of the Event Too",
+      "titleZh": "没有上场的成员，也是活动的一部分",
+      "englishWords": 492,
+      "sources": [
+        [
+          "Supercell Support — About Clan War Leagues",
+          "https://support.supercell.com/clash-of-clans/en/articles/about-cwl-3.html"
+        ],
+        [
+          "Supercell Support — Clan War Leagues Rewards",
+          "https://support.supercell.com/clash-of-clans/en/articles/clan-war-leagues-rewards-3.html"
+        ],
+        [
+          "Supercell Support — Matchmaking & Groups",
+          "https://support.supercell.com/clash-of-clans/en/articles/cwl-matchmaking-and-groups.html"
+        ]
+      ]
+    },
+    {
+      "key": "2|运营/发行|5|2",
+      "role": "运营/发行",
+      "theme": "提出版本改进",
+      "game": "Destiny 2",
+      "title": "A Corrected Curve Is Not a Broken Promise",
+      "titleZh": "修正成长曲线，并不意味着背弃承诺",
+      "englishWords": 492,
+      "sources": [
+        [
+          "Bungie — This Week in Destiny, August 28 2025",
+          "https://origin-static01.bungie.net/7/en/News/Article/twid_08_28_2025"
+        ],
+        [
+          "Bungie — This Week in Destiny, April 18 2024 (earlier example of feedback-driven iteration)",
+          "https://www.bungie.net/7/en/News/article/twid-04-18-2024"
+        ],
+        [
+          "Justin Truman — From Box Products to Live Service: How Destiny 2 Transformed Bungie, GDC 2022",
+          "https://www.youtube.com/watch?v=ZLbvMWEAoyY"
+        ],
+        [
+          "Justin Truman — GDC original presentation",
+          "https://media.gdcvault.com/GDC+2022/Speaker+Slides/From+Box+Products_Truman_Justin.pdf"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "系统策划": {
+      "completed": 28,
+      "remaining": 0
+    },
+    "数值策划": {
+      "completed": 24,
+      "remaining": 0
+    },
+    "战斗与玩法策划": {
+      "completed": 45,
+      "remaining": 0
+    },
+    "关卡策划": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "任务策划": {
+      "completed": 17,
+      "remaining": 0
+    },
+    "剧情/文案策划": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "技术策划": {
+      "completed": 2,
+      "remaining": 0
+    },
+    "角色原画": {
+      "completed": 31,
+      "remaining": 0
+    },
+    "场景原画": {
+      "completed": 30,
+      "remaining": 0
+    },
+    "3D角色": {
+      "completed": 16,
+      "remaining": 0
+    },
+    "3D场景/道具": {
+      "completed": 11,
+      "remaining": 0
+    },
+    "地编": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "灯光": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "绑定": {
+      "completed": 3,
+      "remaining": 0
+    },
+    "动画": {
+      "completed": 21,
+      "remaining": 0
+    },
+    "特效": {
+      "completed": 18,
+      "remaining": 0
+    },
+    "游戏UI/UX": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "技术美术": {
+      "completed": 8,
+      "remaining": 0
+    },
+    "客户端开发": {
+      "completed": 6,
+      "remaining": 0
+    },
+    "服务端开发": {
+      "completed": 1,
+      "remaining": 0
+    },
+    "游戏音频": {
+      "completed": 16,
+      "remaining": 0
+    },
+    "CG/过场动画": {
+      "completed": 29,
+      "remaining": 0
+    },
+    "游戏数据分析": {
+      "completed": 5,
+      "remaining": 0
+    },
+    "运营/发行": {
+      "completed": 8,
+      "remaining": 0
+    }
+  },
+  "allArticlesQuality": {
+    "fullBilingual": true,
+    "minEnglishWords": 420,
+    "maxEnglishWords": 530,
+    "uniqueKeys": 426
+  },
+  "figures": {
+    "groups": 293,
+    "cards": 898,
+    "newGroups": 4,
+    "newCards": 12,
+    "plannerCompleted": 64,
+    "plannerTarget": 154,
+    "plannerRemaining": 90
+  },
+  "quality": {
+    "minEnglishWords": 461,
+    "maxEnglishWords": 508,
+    "fullBilingual": true,
+    "sourceReview": "Bungie 2023–2025官方更新、公开测试、玩家指南；Supercell原发布和维护规则；原始GDC讲稿；补充四组策划研读。全部1100课时静态与本批本地浏览器检测通过。"
+  },
+  "slideReview": [
+    {
+      "video": "ZLbvMWEAoyY",
+      "title": "From Box Products to Live Service: How Destiny 2 Transformed Bungie",
+      "file": "https://media.gdcvault.com/GDC+2022/Speaker+Slides/From+Box+Products_Truman_Justin.pdf",
+      "result": "原匹配复核，HTTP 200，application/pdf。"
+    },
+    {
+      "video": "jl9JCmaF9Y0",
+      "title": "Clash of Clans: Bigger, Better, Battle Pass",
+      "officialPage": "https://gdcvault.com/play/1026741/-Clash-of-Clans-Bigger",
+      "result": "Eino Joas GDC 2020 Virtual Talk及Supercell原公开视频确认；未确认同场独立公开PDF。"
+    },
+    {
+      "video": "7rqfbvnO_H0",
+      "title": "Slay the Spire: Metrics Driven Design and Balance",
+      "file": "https://media.gdcvault.com/gdc2019/presentations/Giovannetti_Anthony_SlayTheSpire.pdf",
+      "result": "原匹配复核，HTTP 200，application/pdf。第16页支持数值策划Ascension研读。"
+    }
+  ]
+}
