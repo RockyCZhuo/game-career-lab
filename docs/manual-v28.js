@@ -255,6 +255,7 @@ const manualTopics28=[
 function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['interview/mock','模拟题库与就业实战']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="gcl145-home-first"><h2>第一次使用</h2><div class="manual-home-actions"><a class="btn btn-secondary" href="#manual/start">查看手册 ↗</a><a class="btn gcl145-home-link" href="#trial">职业分流测试 ↗</a></div></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
 function manualVersions28(){
  let extra=[
+  ["V147","2026-12-09","系统策划32个岗位专项课时新增案例驱动互动实验，衔接实操流程、原始图像研读与课时交付，加入可重复运行的A/B用例及数据记录。",[]],
   ["V146","2026-12-09","职业分流测试扩展为56题，调整复合型岗位匹配方式，增加双侧倾向依据；原有答题记录可继续使用。",[]],
   ["V145","2026-12-09","首页第一次使用分为查看手册和职业分流测试，移除标题下的课程快捷按钮。职业分流试炼：32道多选情境题覆盖27个研发岗位，根据回答给出五个探索方向、逐项解释及课程和CRA入口。",[]],
   ["V144","2026-12-09","职业路径移除招聘网站与企业官方招聘来源区块；企业和第三方招聘平台仍统一在招聘JD中查看。",[]],
