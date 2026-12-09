@@ -1,0 +1,284 @@
+{
+  "version": "V133",
+  "date": "2026-12-09",
+  "eligible": 426,
+  "totalReviewed": 1100,
+  "completed": 407,
+  "remaining": 19,
+  "excluded": 674,
+  "newArticles": [
+    {
+      "key": "2|CG/过场动画|1|3",
+      "role": "CG/过场动画",
+      "theme": "确认连续性",
+      "game": "Uncharted 4: A Thief's End",
+      "title": "A Seam That Should Not Become the Story",
+      "titleZh": "接缝不该抢走故事",
+      "englishWords": 498,
+      "sources": [
+        [
+          "Ryan M. James — Realistic Performances in Games, GDC 2017 video",
+          "https://www.youtube.com/watch?v=Q966gyPcnrc"
+        ],
+        [
+          "Ryan M. James — Realistic Performances in Games, GDC 2017 PDF",
+          "https://media.gdcvault.com/gdc2017/Presentations/James_Ryan_Realistic-Performances-In-Games.pdf"
+        ],
+        [
+          "Ryan M. James — Behind the Cinematic interview",
+          "https://www.behindthecinematic.com/people/ryan-m-james/"
+        ],
+        [
+          "Naughty Dog — GDC 2017 sessions",
+          "https://www.naughtydog.com/blog/naughty_dog_gdc_2017"
+        ]
+      ]
+    },
+    {
+      "key": "2|CG/过场动画|2|1",
+      "role": "CG/过场动画",
+      "theme": "设置镜头节奏",
+      "game": "Horizon Forbidden West",
+      "title": "The Running Time of an Unfinished Scene",
+      "titleZh": "一段尚未完成的过场，究竟该多长",
+      "englishWords": 495,
+      "sources": [
+        [
+          "The Third Floor — Horizon Forbidden West previs case study",
+          "https://thethirdfloorinc.com/5053/horizon-forbidden-west/"
+        ],
+        [
+          "Guerrilla — Bringing the characters to life",
+          "https://blog.playstation.com/?p=385039"
+        ],
+        [
+          "Ismaël Auray — The Cinematics of Horizon Forbidden West, GDC 2023",
+          "https://www.youtube.com/watch?v=gSzOv4e1ej4"
+        ]
+      ]
+    },
+    {
+      "key": "2|CG/过场动画|2|3",
+      "role": "CG/过场动画",
+      "theme": "测试叙事清晰",
+      "game": "The Last of Us Part II",
+      "title": "Looking at a Painting Is Also a Line of Dialogue",
+      "titleZh": "望向一幅画，也是一句台词",
+      "englishWords": 492,
+      "sources": [
+        [
+          "PlayStation Blog — The story behind The Last of Us Part II's in-game character facial animation",
+          "https://blog.playstation.com/?p=334953"
+        ],
+        [
+          "Naughty Dog — The Official The Last of Us Podcast",
+          "https://www.naughtydog.com/podcasts/thelastofus/en/ep-06"
+        ]
+      ]
+    },
+    {
+      "key": "2|CG/过场动画|3|1",
+      "role": "CG/过场动画",
+      "theme": "设置相机位",
+      "game": "Horizon Forbidden West",
+      "title": "The Third Person in a Two-Person Frame",
+      "titleZh": "两人构图中的第三个人",
+      "englishWords": 473,
+      "sources": [
+        [
+          "Guerrilla — Bringing the characters to life",
+          "https://blog.playstation.com/?p=385039"
+        ],
+        [
+          "Game Developer — Designing the cinematic theme park of Horizon Forbidden West",
+          "https://www.gamedeveloper.com/marketing/designing-the-cinematic-theme-park-of-horizon-forbidden-west"
+        ],
+        [
+          "Ismaël Auray — The Cinematics of Horizon Forbidden West, GDC 2023",
+          "https://www.youtube.com/watch?v=gSzOv4e1ej4"
+        ]
+      ]
+    },
+    {
+      "key": "2|CG/过场动画|3|2",
+      "role": "CG/过场动画",
+      "theme": "规划镜头切换",
+      "game": "Hellblade: Senua's Sacrifice",
+      "title": "From Being Addressed to Accompanying Senua",
+      "titleZh": "从被苏娜注视，到陪她前行",
+      "englishWords": 478,
+      "sources": [
+        [
+          "Embracing the Darkness — Trauma and Psychosis in Hellblade, game analysis",
+          "https://www.academia.edu/129445410/Embracing_the_Darkness_Trauma_and_Psychosis_in_Hellblade_Senua_s_Sacrifice"
+        ],
+        [
+          "Ninja Theory / Epic — Hellblade and the Future of Real-Time, SIGGRAPH",
+          "https://blog.siggraph.org/2016/10/ninja-theory-epic-games-talk-hellblade-future-real-time.html/"
+        ],
+        [
+          "Ninja Theory — Unique approach to performance capture",
+          "https://blog.playstation.com/archive/2015/04/27/new-hellblade-video-shows-unique-approach-performance-capture/"
+        ]
+      ]
+    },
+    {
+      "key": "2|CG/过场动画|4|0",
+      "role": "CG/过场动画",
+      "theme": "摆设关键Pose",
+      "game": "Ori and the Blind Forest",
+      "title": "A Pose Must Still Read When It Becomes Small",
+      "titleZh": "缩小以后，姿势还认得出吗？",
+      "englishWords": 473,
+      "sources": [
+        [
+          "Johannes Figlhuber — Art behind Ori and the Blind Forest",
+          "https://www.voxgroovy.is/archives/11788"
+        ],
+        [
+          "James Benson — The Animation Process Of Ori & The Blind Forest, GDC 2015",
+          "https://www.youtube.com/watch?v=m8lOwrWNbEY"
+        ],
+        [
+          "James Benson — Ori Animation Reel",
+          "https://www.youtube.com/watch?v=gPWsk8N-EfE"
+        ],
+        [
+          "Moon Studios — Ori and the Blind Forest postmortem",
+          "https://www.gamedeveloper.com/audio/postmortem-moon-studios-heartfelt-i-ori-and-the-blind-forest-i-"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "系统策划": {
+      "completed": 28,
+      "remaining": 0
+    },
+    "数值策划": {
+      "completed": 24,
+      "remaining": 0
+    },
+    "战斗与玩法策划": {
+      "completed": 45,
+      "remaining": 0
+    },
+    "关卡策划": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "任务策划": {
+      "completed": 17,
+      "remaining": 0
+    },
+    "剧情/文案策划": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "技术策划": {
+      "completed": 2,
+      "remaining": 0
+    },
+    "角色原画": {
+      "completed": 31,
+      "remaining": 0
+    },
+    "场景原画": {
+      "completed": 30,
+      "remaining": 0
+    },
+    "3D角色": {
+      "completed": 16,
+      "remaining": 0
+    },
+    "3D场景/道具": {
+      "completed": 11,
+      "remaining": 0
+    },
+    "地编": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "灯光": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "绑定": {
+      "completed": 3,
+      "remaining": 0
+    },
+    "动画": {
+      "completed": 21,
+      "remaining": 0
+    },
+    "特效": {
+      "completed": 18,
+      "remaining": 0
+    },
+    "游戏UI/UX": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "技术美术": {
+      "completed": 8,
+      "remaining": 0
+    },
+    "客户端开发": {
+      "completed": 6,
+      "remaining": 0
+    },
+    "服务端开发": {
+      "completed": 1,
+      "remaining": 0
+    },
+    "游戏音频": {
+      "completed": 16,
+      "remaining": 0
+    },
+    "CG/过场动画": {
+      "completed": 18,
+      "remaining": 11
+    },
+    "游戏数据分析": {
+      "completed": 5,
+      "remaining": 0
+    },
+    "运营/发行": {
+      "completed": 0,
+      "remaining": 8
+    }
+  },
+  "figures": {
+    "groups": 276,
+    "cards": 847,
+    "newGroups": 7,
+    "newCards": 21
+  },
+  "quality": {
+    "minEnglishWords": 473,
+    "maxEnglishWords": 498,
+    "fullBilingual": true,
+    "sourceReview": "原作者动画样片、原始讲稿、工作室复盘、预演及角色草图；每课三项图像及制作证据索引，另补暗黑破坏神III装备系统研读。全1100课时静态检测及本地浏览器通过。"
+  },
+  "slideReview": [
+    {
+      "video": "Q966gyPcnrc",
+      "title": "Realistic Performances in Games",
+      "officialPage": "https://www.gdcvault.com/play/1023954/Realistic-Performances-in",
+      "file": "https://media.gdcvault.com/gdc2017/Presentations/James_Ryan_Realistic-Performances-In-Games.pdf",
+      "result": "此前已匹配，本次重新核验HTTP 200，application/pdf。"
+    },
+    {
+      "video": "gSzOv4e1ej4",
+      "title": "The Cinematics of Horizon Forbidden West",
+      "officialPage": "https://gdcvault.com/play/1029340/The-Cinematics-of-Horizon-Forbidden",
+      "result": "原始会话与同期现场报道核验；未确认独立同场PDF。"
+    },
+    {
+      "video": "m8lOwrWNbEY",
+      "title": "The Animation Process Of Ori & The Blind Forest",
+      "officialPage": "https://gdcvault.com/play/1021791/Animation-Bootcamp-The-Animation-Process",
+      "result": "原始GDC 2015会话及作者动画样片核验；未确认独立同场PDF。"
+    }
+  ]
+}

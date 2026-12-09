@@ -380,27 +380,27 @@
     }
   ],
   "latestFollowup": {
-    "version": "V132",
+    "version": "V133",
     "date": "2026-12-09",
     "review": [
       {
-        "video": "bE_WP56XUF4",
-        "title": "Interactive Pacing Design Ft. The Last of Us Part II",
-        "officialPage": "https://gdcvault.com/play/1027629/Game-Narrative-Summit-Interactive-Pacing",
-        "file": "https://media.gdcvault.com/GDC+2022/Speaker+Slides/Interactive+Pacing+Design_Hill_Evan.pdf",
-        "result": "HTTP 200 application/pdf; official talk and file matched."
-      },
-      {
-        "video": "z0-ddTqz0XE",
-        "title": "Creating a Deeper Emotional Connection: The Cinematography of God of War",
-        "officialPage": "https://www.gdcvault.com/play/1025986/Creating-a-Deeper-Emotional-Connection",
-        "result": "公开GDC 2019原始会话与视频核验，未确认同场独立讲稿；以Dori Arazi自己发布的逐镜图文、作品集及现场报告为主要证据。"
+        "video": "Q966gyPcnrc",
+        "title": "Realistic Performances in Games",
+        "officialPage": "https://www.gdcvault.com/play/1023954/Realistic-Performances-in",
+        "file": "https://media.gdcvault.com/gdc2017/Presentations/James_Ryan_Realistic-Performances-In-Games.pdf",
+        "result": "此前已匹配，本次重新核验HTTP 200，application/pdf。"
       },
       {
         "video": "gSzOv4e1ej4",
         "title": "The Cinematics of Horizon Forbidden West",
         "officialPage": "https://gdcvault.com/play/1029340/The-Cinematics-of-Horizon-Forbidden",
-        "result": "公开GDC 2023会话、视频与Guerrilla官方议程核验，暂未确认独立PDF；引用开发者官方文章与现场报道。"
+        "result": "原始会话与同期现场报道核验；未确认独立同场PDF。"
+      },
+      {
+        "video": "m8lOwrWNbEY",
+        "title": "The Animation Process Of Ori & The Blind Forest",
+        "officialPage": "https://gdcvault.com/play/1021791/Animation-Bootcamp-The-Animation-Process",
+        "result": "原始GDC 2015会话及作者动画样片核验；未确认独立同场PDF。"
       }
     ]
   }
