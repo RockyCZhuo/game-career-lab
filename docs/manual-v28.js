@@ -51,7 +51,7 @@ const manualTopics28=[
       ],
       [
         "动手验证",
-        "打开本课互动实验，先阅读课堂起点和观察材料。可运行的小样先按原始条件试一次；专业实操任务先准备自己的源件或课堂样件，在指定软件中完成后记录实际证据。观察结果，写下为什么这样改；实验通过并不等于正式项目已完成。",
+        "打开顶部导航的互动实验栏目，按岗位或主题挑选练习。先阅读实验说明和起始材料。可运行的小样先按原始条件试一次；专业实操任务先准备自己的源件或课堂样件，在指定软件中完成后记录实际证据。观察结果，写下为什么这样改；实验通过并不等于正式项目已完成。",
         "#courses",
         "打开互动与课堂"
       ],
@@ -208,7 +208,7 @@ const manualTopics28=[
       ],
       [
         "组织课堂",
-        "先用知识讲解中的真实案例和课堂展开解释开发问题，再切换互动实验示范操作。让学生修改一个条件、运行并比较，接着说明判断依据。游戏感和打击感适合控制变量逐项比较。",
+        "先用知识讲解中的真实案例和课堂展开解释开发问题，再前往独立的互动实验栏目示范操作。让学生修改一个条件、运行并比较，接着说明判断依据。游戏感和打击感适合控制变量逐项比较。",
         "#courses",
         "课程互动"
       ],
@@ -252,9 +252,10 @@ const manualTopics28=[
     ]
   }
 ];
-function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['interview/mock','模拟题库与就业实战']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="gcl145-home-first"><h2>第一次使用</h2><div class="manual-home-actions"><a class="btn btn-secondary" href="#manual/start">查看手册 ↗</a><a class="btn gcl145-home-link" href="#trial">职业分流测试 ↗</a></div></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
+function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['experiments','互动实验'],['interview/mock','模拟题库与就业实战']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="gcl145-home-first"><h2>第一次使用</h2><div class="manual-home-actions"><a class="btn btn-secondary" href="#manual/start">查看手册 ↗</a><a class="btn gcl145-home-link" href="#trial">职业分流测试 ↗</a></div></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
 function manualVersions28(){
  let extra=[
+  ["V149","2026-12-09","从课程中心移除互动实验标签、入口及链接，全部历史实验迁入独立互动实验栏目，按课程方向、岗位及实验类型检索，保留原有操作与数据导出。",[]],
   ["V148","2026-12-09","数值策划32个专项课时新增数学模型互动实验，连接课时图像、实操流程和计算关系；可调参运行、A/B复测、导出CSV工作数据与实验报告。",[]],
   ["V147","2026-12-09","系统策划32个岗位专项课时新增案例驱动互动实验，衔接实操流程、原始图像研读与课时交付，加入可重复运行的A/B用例及数据记录。",[]],
   ["V146","2026-12-09","职业分流测试扩展为56题，调整复合型岗位匹配方式，增加双侧倾向依据；原有答题记录可继续使用。",[]],
