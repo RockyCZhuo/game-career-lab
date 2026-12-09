@@ -380,25 +380,32 @@
     }
   ],
   "latestFollowup": {
-    "version": "V134",
+    "version": "V135",
     "date": "2026-12-09",
     "review": [
       {
-        "video": "6bOfLEVy5Qo",
-        "title": "The Facial Animation Pipeline of Marvel Guardians of the Galaxy",
-        "officialPage": "https://www.gdcvault.com/play/1027687/Animation-Summit-The-Facial-Animation",
-        "result": "确认Simon Habib的GDC演讲和Faceware独立演示；未确认同场独立PDF。"
+        "video": "7dVv6XwkLbM",
+        "title": "The Lighting Technology of Detroit: Become Human",
+        "file": "https://media.gdcvault.com/gdc2018/presentations/CAURANT_GUILLAUME_The_Lighting_Technology.pdf",
+        "result": "原匹配复核，HTTP 200，application/pdf。"
       },
       {
-        "title": "Emotion Detection for Expressive Characters in Marvel Guardians of the Galaxy",
-        "officialPage": "https://gdcvault.com/play/1027591/Machine-Learning-Summit-Emotion-Detection",
-        "file": "https://media.gdcvault.com/GDC+2022/Speaker+Slides/EmotionDetectionExpressiveCharactersMarvelGotG_Trachel_Romain.pdf",
-        "result": "Romain Trachel独立关联讲演，HTTP 200，application/pdf；不是Habib同场讲稿，不误绑定到Habib视频。"
+        "video": "geErfczxwjc",
+        "title": "Recalibrating Our Limits: Lighting on Ratchet and Clank: Rift Apart",
+        "file": "https://media.gdcvault.com/GDC+2022/Speaker+Slides/RecalibratingOurLimits_Mullen_Brian.pdf",
+        "result": "原匹配复核，HTTP 200，application/pdf；保留路径加号。"
       },
       {
-        "video": "5lNDq5yZKJE",
-        "title": "260 Hours of MoCap: Baldur Gate 3 Karlach Actor on Game Performance",
-        "result": "GDC Side Quest采访，未确认同题独立幻灯片；演员原访谈及动捕照片另有引用。"
+        "video": "j-5BaEoSU8Y",
+        "title": "Slay the Spire: Success through Marketability",
+        "file": "https://media.gdcvault.com/gdc2019/presentations/Yano_Casey_SlayTheSpire.pdf",
+        "result": "原匹配复核，HTTP 200，application/pdf。"
+      },
+      {
+        "video": "mA4nZQA2wrs",
+        "title": "Unpacking: The Fun Behind the Foley",
+        "officialPage": "https://www.gdcvault.com/play/1027728",
+        "result": "GDC官方会话与同期采访核验；未确认同场独立公开PDF。"
       }
     ]
   }

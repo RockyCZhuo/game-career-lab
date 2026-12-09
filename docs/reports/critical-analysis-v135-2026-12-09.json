@@ -1,0 +1,297 @@
+{
+  "version": "V135",
+  "date": "2026-12-09",
+  "eligible": 426,
+  "totalReviewed": 1100,
+  "completed": 419,
+  "remaining": 7,
+  "excluded": 674,
+  "newArticles": [
+    {
+      "key": "2|CG/过场动画|6|0",
+      "role": "CG/过场动画",
+      "theme": "布置主辅光",
+      "game": "Detroit: Become Human",
+      "title": "The Light That Belongs to a Room, the Light That Belongs to a Face",
+      "titleZh": "房间的光与人物的光",
+      "englishWords": 514,
+      "sources": [
+        [
+          "Quantic Dream — Aymeric Montouchet, Director of Photography",
+          "https://blog.quanticdream.com/quantic-dream-me-interview-with-aymeric-director-of-photography/"
+        ],
+        [
+          "Rémi Grabisch — Detroit: Become Human cinematic lighting",
+          "https://remi_grabisch.artstation.com/projects/qgJPz"
+        ],
+        [
+          "Guillaume Caurant — The Lighting Technology of Detroit: Become Human, GDC 2018 PDF",
+          "https://media.gdcvault.com/gdc2018/presentations/CAURANT_GUILLAUME_The_Lighting_Technology.pdf"
+        ]
+      ]
+    },
+    {
+      "key": "2|CG/过场动画|6|1",
+      "role": "CG/过场动画",
+      "theme": "调节氛围颜色",
+      "game": "Detroit: Become Human",
+      "title": "Three Colours Are Not Three Personalities",
+      "titleZh": "三种色彩不等于三种性格",
+      "englishWords": 481,
+      "sources": [
+        [
+          "American Cinematographer, August 2018 — Detroit: Become Human, printed pp. 58–59, official issue record",
+          "https://store.ascmag.com/products/2018-08-august-issue-of-american-cinematographer"
+        ],
+        [
+          "Geek Culture — contemporary preview and developer description of the palettes",
+          "https://geekculture.co/becoming-androids-the-first-hours-of-detroit-become-human/"
+        ],
+        [
+          "Quantic Dream — QD&ME with Aymeric Montouchet",
+          "https://blog.quanticdream.com/quantic-dream-me-interview-with-aymeric-director-of-photography/"
+        ],
+        [
+          "Rémi Grabisch — cinematic lighting, actual shots",
+          "https://remi_grabisch.artstation.com/projects/qgJPz"
+        ]
+      ]
+    },
+    {
+      "key": "2|CG/过场动画|6|2",
+      "role": "CG/过场动画",
+      "theme": "制作重点材质",
+      "game": "Ratchet and Clank: Rift Apart",
+      "title": "Metal That Can Still Behave Like a Character",
+      "titleZh": "金属也要能够成为人物",
+      "englishWords": 484,
+      "sources": [
+        [
+          "Jayson Fitch — Clank character art, Ratchet & Clank: Rift Apart",
+          "https://www.jaysonfitch.com/rcra-clank"
+        ],
+        [
+          "Mike Fitzgerald — Insomniac core technology interview",
+          "https://mobilesyrup.com/2021/05/12/insomniac-core-tech-director-mike-fitzgerald-ratchet-and-clank-rift-apart-ps5-interview/"
+        ],
+        [
+          "Insomniac — Deconstructing the impeccable animation of Rift Apart",
+          "https://blog.playstation.com/2021/09/02/deconstructing-the-impeccable-animation-of-ratchet-clank-rift-apart/"
+        ],
+        [
+          "Anna Roan and Brian Mullen — GDC 2022 lighting PDF",
+          "https://media.gdcvault.com/GDC+2022/Speaker+Slides/RecalibratingOurLimits_Mullen_Brian.pdf"
+        ]
+      ]
+    },
+    {
+      "key": "2|CG/过场动画|7|0",
+      "role": "CG/过场动画",
+      "theme": "镜头剪辑",
+      "game": "Ratchet and Clank: Rift Apart",
+      "title": "A Journey That Need Not Take Any Time at All",
+      "titleZh": "一段其实不必耗时的旅程",
+      "englishWords": 492,
+      "sources": [
+        [
+          "Giovanni Colantonio — Rift Apart developer breaks down the most impressive tech feats",
+          "https://www.digitaltrends.com/gaming/ratchet-and-clank-rift-apart-interview/"
+        ],
+        [
+          "Insomniac — Deconstructing the animation of Rift Apart",
+          "https://blog.playstation.com/2021/09/02/deconstructing-the-impeccable-animation-of-ratchet-clank-rift-apart/"
+        ],
+        [
+          "J Tuason — Rift Apart planet shader and cinematic examples",
+          "https://jtuason.artstation.com/projects/NxOdmP"
+        ]
+      ]
+    },
+    {
+      "key": "2|CG/过场动画|7|2",
+      "role": "CG/过场动画",
+      "theme": "调整音画对位",
+      "game": "Unpacking",
+      "title": "A Sound Can Make a Single Frame Feel Late",
+      "titleZh": "声音可以让单帧动作显得迟缓",
+      "englishWords": 490,
+      "sources": [
+        [
+          "Jeff van Dyck — Unpacking: The Fun Behind the Foley, GDC 2022",
+          "https://www.youtube.com/watch?v=mA4nZQA2wrs"
+        ],
+        [
+          "Chris Kerr — Auditory tales from the making of Unpacking, GDC 2022 report",
+          "https://www.gamedeveloper.com/marketing/auditory-tales-from-the-making-of-zen-puzzler-unpacking"
+        ],
+        [
+          "Wren Brier and Jeff van Dyck — Intimacy from the inanimate, developer interview",
+          "https://www.gamedeveloper.com/design/intimacy-from-the-inanimate-in-house-moving-puzzler-unpacking"
+        ]
+      ]
+    },
+    {
+      "key": "2|运营/发行|0|0",
+      "role": "运营/发行",
+      "theme": "明确产品品类和受众",
+      "game": "Slay the Spire",
+      "title": "A Genre Label Is Not Yet an Audience",
+      "titleZh": "有了品类标签，还没有找到受众",
+      "englishWords": 474,
+      "sources": [
+        [
+          "Casey Yano — Slay the Spire: Success through Marketability, GDC 2019",
+          "https://www.youtube.com/watch?v=j-5BaEoSU8Y"
+        ],
+        [
+          "Casey Yano — official presentation PDF",
+          "https://media.gdcvault.com/gdc2019/presentations/Yano_Casey_SlayTheSpire.pdf"
+        ],
+        [
+          "Ars Technica — Why there are 861 roguelike deckbuilders on Steam all of a sudden",
+          "https://arstechnica.com/gaming/2024/04/why-there-are-861-roguelike-deckbuilders-on-steam-all-of-a-sudden/"
+        ],
+        [
+          "Steam — original Slay the Spire product page",
+          "https://store.steampowered.com/app/646570/Slay_the_Spire/"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "系统策划": {
+      "completed": 28,
+      "remaining": 0
+    },
+    "数值策划": {
+      "completed": 24,
+      "remaining": 0
+    },
+    "战斗与玩法策划": {
+      "completed": 45,
+      "remaining": 0
+    },
+    "关卡策划": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "任务策划": {
+      "completed": 17,
+      "remaining": 0
+    },
+    "剧情/文案策划": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "技术策划": {
+      "completed": 2,
+      "remaining": 0
+    },
+    "角色原画": {
+      "completed": 31,
+      "remaining": 0
+    },
+    "场景原画": {
+      "completed": 30,
+      "remaining": 0
+    },
+    "3D角色": {
+      "completed": 16,
+      "remaining": 0
+    },
+    "3D场景/道具": {
+      "completed": 11,
+      "remaining": 0
+    },
+    "地编": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "灯光": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "绑定": {
+      "completed": 3,
+      "remaining": 0
+    },
+    "动画": {
+      "completed": 21,
+      "remaining": 0
+    },
+    "特效": {
+      "completed": 18,
+      "remaining": 0
+    },
+    "游戏UI/UX": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "技术美术": {
+      "completed": 8,
+      "remaining": 0
+    },
+    "客户端开发": {
+      "completed": 6,
+      "remaining": 0
+    },
+    "服务端开发": {
+      "completed": 1,
+      "remaining": 0
+    },
+    "游戏音频": {
+      "completed": 16,
+      "remaining": 0
+    },
+    "CG/过场动画": {
+      "completed": 29,
+      "remaining": 0
+    },
+    "游戏数据分析": {
+      "completed": 5,
+      "remaining": 0
+    },
+    "运营/发行": {
+      "completed": 1,
+      "remaining": 7
+    }
+  },
+  "figures": {
+    "groups": 289,
+    "cards": 886,
+    "newGroups": 6,
+    "newCards": 18
+  },
+  "quality": {
+    "minEnglishWords": 474,
+    "maxEnglishWords": 514,
+    "fullBilingual": true,
+    "sourceReview": "摄影指导、过场灯光师、角色及技术美术原始记录、GDC讲稿、拟音制作访谈、发行复盘；CG五篇每课三项研读证据；另补宝可梦命中、暴击规则及例外。全1100课时静态与本地浏览器检查通过。"
+  },
+  "slideReview": [
+    {
+      "video": "7dVv6XwkLbM",
+      "title": "The Lighting Technology of Detroit: Become Human",
+      "file": "https://media.gdcvault.com/gdc2018/presentations/CAURANT_GUILLAUME_The_Lighting_Technology.pdf",
+      "result": "原匹配复核，HTTP 200，application/pdf。"
+    },
+    {
+      "video": "geErfczxwjc",
+      "title": "Recalibrating Our Limits: Lighting on Ratchet and Clank: Rift Apart",
+      "file": "https://media.gdcvault.com/GDC+2022/Speaker+Slides/RecalibratingOurLimits_Mullen_Brian.pdf",
+      "result": "原匹配复核，HTTP 200，application/pdf；保留路径加号。"
+    },
+    {
+      "video": "j-5BaEoSU8Y",
+      "title": "Slay the Spire: Success through Marketability",
+      "file": "https://media.gdcvault.com/gdc2019/presentations/Yano_Casey_SlayTheSpire.pdf",
+      "result": "原匹配复核，HTTP 200，application/pdf。"
+    },
+    {
+      "video": "mA4nZQA2wrs",
+      "title": "Unpacking: The Fun Behind the Foley",
+      "officialPage": "https://www.gdcvault.com/play/1027728",
+      "result": "GDC官方会话与同期采访核验；未确认同场独立公开PDF。"
+    }
+  ]
+}
