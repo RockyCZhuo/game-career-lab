@@ -257,6 +257,12 @@ const manualTopics28=[
         "角色建模与拓扑实验场"
       ],
       [
+        "角色资产制作",
+        "拖动和调整各部位 UV 岛，检查重叠与图集、材质及通道；切换 LOD 与贴图分辨率，保存 A/B 并导出 OBJ 和 PNG。",
+        "#experiments/character-asset",
+        "角色资产制作实验场"
+      ],
+      [
         "保存可解释的结果",
         "尽量保持测试环境一致，先记录默认方案 A，再修改一个变量形成 B。实验结果是简化教学模型，不是正式引擎工程或具体商业游戏内部数据；可将支持的 JSON、CSV 或实验报告导出到本地。",
         "#experiments",
@@ -421,6 +427,7 @@ const manualTopics28=[
 function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['experiments','互动实验'],['interview/mock','模拟题库与就业实战']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="gcl145-home-first"><h2>第一次使用</h2><div class="manual-home-actions"><a class="btn btn-secondary" href="#manual/start">查看手册 ↗</a><a class="btn gcl145-home-link" href="#trial">职业分流测试 ↗</a></div></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
 function manualVersions28(){
  let extra=[
+  ["V167","2026-12-10","新增角色资产制作实验场：真实 UV 图集、程序纹理、WebGL 材质预览、LOD 与纹素密度检查。",[]],
   ["V166","2026-12-10","新增角色建模与拓扑实验场：实际网格、局部环线密度、关节变形、边长诊断、OBJ导出。",[]],
   ["V165","2026-12-10","新增场景氛围与视觉叙事实验场：建筑风格、天气和道具线索编辑，实时探索与发现记录。",[]],
   ["V164","2026-12-10","新增角色色彩与风格实验场：颜色分区、材质、明度与色面积、环境模式、面部草图与识别挑战。",[]],
