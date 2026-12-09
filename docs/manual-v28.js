@@ -269,6 +269,12 @@ const manualTopics28=[
         "道具材质与资产优化实验场"
       ],
       [
+        "地形雕刻与可通行性",
+        "从地形底图开始抬升、定高、平滑和涂材质，设置起终点并检查高度/坡度/水位；用WASD步测验证交付，导出高度图和网格。",
+        "#experiments/terrain-sculpt",
+        "地形雕刻与可通行性实验场"
+      ],
+      [
         "保存可解释的结果",
         "尽量保持测试环境一致，先记录默认方案 A，再修改一个变量形成 B。实验结果是简化教学模型，不是正式引擎工程或具体商业游戏内部数据；可将支持的 JSON、CSV 或实验报告导出到本地。",
         "#experiments",
@@ -433,6 +439,7 @@ const manualTopics28=[
 function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['experiments','互动实验'],['interview/mock','模拟题库与就业实战']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="gcl145-home-first"><h2>第一次使用</h2><div class="manual-home-actions"><a class="btn btn-secondary" href="#manual/start">查看手册 ↗</a><a class="btn gcl145-home-link" href="#trial">职业分流测试 ↗</a></div></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
 function manualVersions28(){
  let extra=[
+  ["V169","2026-12-10","新增地形雕刻与可通行性实验场：地形笔刷、材质、坡度水域、步测、A/B 与高度图导出。",[]],
   ["V168","2026-12-10","新增道具材质与资产优化实验场：共享资产编辑、3D 预览、场景布置、距离 LOD、碰撞代理和资产预算。",[]],
   ["V167","2026-12-10","新增角色资产制作实验场：真实 UV 图集、程序纹理、WebGL 材质预览、LOD 与纹素密度检查。",[]],
   ["V166","2026-12-10","新增角色建模与拓扑实验场：实际网格、局部环线密度、关节变形、边长诊断、OBJ导出。",[]],
