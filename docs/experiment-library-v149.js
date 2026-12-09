@@ -5,7 +5,9 @@ const gcl150Approved=[
  {id:'enemy-ai',role:'战斗与玩法策划',name:'敌人 AI 试验场',mount:a151Mount,description:'自由编辑场景和虚拟AI角色，调整感知、状态机、路径与恢复，实时试玩和 A/B 比较。'},
  {id:'blockout',role:'关卡策划',name:'3D关卡白盒实验场',mount:g151Mount,description:'可编辑3D白盒、实时第一／第三人称试玩、门锁与机关、路径热区、回环可达性和 A/B 验证。'},
  {id:'system-graph',role:'系统策划',name:'游戏系统架构实验场',mount:s153Mount,description:'自由创建、拖动与连接系统节点，定义资源、事件、条件、延时和反馈，运行自制原型并监控事件。'},
- {id:'numeric-arena',role:'数值策划',name:'战斗数值平衡实验场',mount:n153Mount,description:'可操作回合制数值原型，自由调整属性、成长、技能、概率、资源，使用固定种子批量模拟和对局矩阵。'}
+ {id:'numeric-arena',role:'数值策划',name:'战斗数值平衡实验场',mount:n153Mount,description:'可操作回合制数值原型，自由调整属性、成长、技能、概率、资源，使用固定种子批量模拟和对局矩阵。'},
+ {id:'character-form',role:'角色原画',name:'角色造型设计实验场',mount:c154Mount,description:'自由结合比例、形状语言、服饰、配件与配色，实时生成原创角色正侧背造型、剪影及明度分析。'},
+ {id:'economy',role:'数值策划',name:'游戏经济生态实验场',mount:e154Mount,description:'可自由参与虚拟居民经济，调整生产、加工、交易、投放与回收，模拟长期供需、价格及资源库存变化。'}
 ];
 const gcl150URL=id=>'#experiments/'+id;
 function gcl149ExperimentsPage(){return '<section class="page-heading"><div class="eyebrow">GAME CAREER LAB · INTERACTIVE EXPERIMENTS</div><h1>互动实验</h1><p>可实时操作、自由调整参数的岗位实验场。</p></section><div id="gcl149-experiments"></div>'}

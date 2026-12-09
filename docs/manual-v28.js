@@ -149,6 +149,18 @@ const manualTopics28=[
         "战斗数值平衡实验场"
       ],
       [
+        "角色造型设计",
+        "选择原创职业造型，调整头身比、肩宽、腿长、形状语言、服装和配件。用正侧背、剪影及明度模式检查轮廓，保存 A/B 并导出专属配置。",
+        "#experiments/character-form",
+        "角色造型设计实验场"
+      ],
+      [
+        "游戏经济生态",
+        "选择虚构小镇经济预设，通过手动生产、加工与交易理解循环，再改变日常投放、回收和价格规则，观察长期库存、供需、收支守恒与 A/B 方案。",
+        "#experiments/economy",
+        "游戏经济生态实验场"
+      ],
+      [
         "保存可解释的结果",
         "尽量保持测试环境一致，先记录默认方案 A，再修改一个变量形成 B。实验结果是简化教学模型，不是正式引擎工程或具体商业游戏内部数据；可将支持的 JSON、CSV 或实验报告导出到本地。",
         "#experiments",
@@ -313,6 +325,7 @@ const manualTopics28=[
 function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['experiments','互动实验'],['interview/mock','模拟题库与就业实战']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="gcl145-home-first"><h2>第一次使用</h2><div class="manual-home-actions"><a class="btn btn-secondary" href="#manual/start">查看手册 ↗</a><a class="btn gcl145-home-link" href="#trial">职业分流测试 ↗</a></div></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
 function manualVersions28(){
  let extra=[
+  ["V154","2026-12-10","新增角色造型设计实验场、游戏经济生态实验场，并同步更新使用手册的互动实验指引。",[]],
   ["V153","2026-12-10","新增游戏系统架构实验场与战斗数值平衡实验场，支持图谱编辑、运行原型、真实回合操作、固定种子批量模拟及A/B对照；发布前完成现有实验实玩回归。",[]],
   ["V152","2026-12-10","修正3D关卡白盒实验场的镜头相对左右移动、转向及触屏控制方向，逐项完成现有四个试验场实玩回归。",[]],
   ["V151","2026-12-10","新增3D关卡白盒实验场与敌人AI试验场，支持真实网页实时操作、布局编辑和A/B验证；课程中心移除各课时案例与操作区块。",[]],
