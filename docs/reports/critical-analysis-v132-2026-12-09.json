@@ -1,0 +1,284 @@
+{
+  "version": "V132",
+  "date": "2026-12-09",
+  "eligible": 426,
+  "totalReviewed": 1100,
+  "completed": 401,
+  "remaining": 25,
+  "excluded": 674,
+  "newArticles": [
+    {
+      "key": "2|CG/过场动画|0|1",
+      "role": "CG/过场动画",
+      "theme": "拆解场景冲突",
+      "game": "Horizon Forbidden West",
+      "title": "The Host's Story, the Guest's Questions",
+      "titleZh": "主人想讲什么，客人又想知道什么",
+      "englishWords": 467,
+      "sources": [
+        [
+          "Angie Smets / Guerrilla — Preserving art through Tilda’s Vault",
+          "https://blog.playstation.com/?p=363458"
+        ],
+        [
+          "Ismaël Auray — The Cinematics of Horizon Forbidden West, GDC 2023",
+          "https://gdcvault.com/play/1029340/The-Cinematics-of-Horizon-Forbidden"
+        ],
+        [
+          "Geoffrey Grandseigne — Tilda / Aloy wake-up scene camera layout and edit",
+          "https://geoffreygrandseigne.artstation.com/projects/o2Rq9k"
+        ]
+      ]
+    },
+    {
+      "key": "2|CG/过场动画|0|2",
+      "role": "CG/过场动画",
+      "theme": "规划角色行动",
+      "game": "Marvel's Spider-Man 2",
+      "title": "The Hands Are Speaking, Not Illustrating",
+      "titleZh": "双手正在说话，而不只是在做动作",
+      "englishWords": 448,
+      "sources": [
+        [
+          "Insomniac Animation Summit — Thwips and Hugs, GDC 2024",
+          "https://www.youtube.com/watch?v=WMlEyfqVZLk"
+        ],
+        [
+          "4Gamer — GDC 2024 ASL animation production report",
+          "https://www.4gamer.net/games/594/G059408/20240324008/"
+        ],
+        [
+          "Bryan Intihar launch interview — PlayStation Blog",
+          "https://blog.playstation.com/?p=385660"
+        ]
+      ]
+    },
+    {
+      "key": "2|CG/过场动画|0|3",
+      "role": "CG/过场动画",
+      "theme": "控制镜头时长",
+      "game": "The Last of Us Part II",
+      "title": "The Time Required to Hear the Gift",
+      "titleZh": "一份礼物，需要留出被听见的时间",
+      "englishWords": 462,
+      "sources": [
+        [
+          "Naughty Dog — The Official The Last of Us Podcast, Episode 6",
+          "https://www.naughtydog.com/podcasts/thelastofus/en/ep-06"
+        ],
+        [
+          "Evan Hill — Interactive Pacing from the Museum Flashback, GDC 2022",
+          "https://www.youtube.com/watch?v=bE_WP56XUF4"
+        ],
+        [
+          "Evan Hill — official GDC slides",
+          "https://media.gdcvault.com/GDC+2022/Speaker+Slides/Interactive+Pacing+Design_Hill_Evan.pdf"
+        ],
+        [
+          "Game Developer — museum flashback development",
+          "https://www.gamedeveloper.com/marketing/how-improv-acting-and-classic-asian-storytelling-influenced-the-last-of-us-part-ii"
+        ]
+      ]
+    },
+    {
+      "key": "2|CG/过场动画|1|0",
+      "role": "CG/过场动画",
+      "theme": "绘制镜头草图",
+      "game": "God of War",
+      "title": "A Drawing That Can Survive Rehearsal",
+      "titleZh": "让一张镜头草图经得起排练",
+      "englishWords": 485,
+      "sources": [
+        [
+          "Dori Arazi — The Art of the Scene: Cinematic Challenges in God of War",
+          "https://blog.playstation.com/2018/09/28/the-art-of-the-scene-cinematic-challenges-in-god-of-war/"
+        ],
+        [
+          "Dori Arazi — Animatics & Previs",
+          "https://www.doriarazi.com/animatics--previs.html"
+        ],
+        [
+          "GDC 2019 — Creating a Deeper Emotional Connection: The Cinematography of God of War",
+          "https://www.youtube.com/watch?v=z0-ddTqz0XE"
+        ]
+      ]
+    },
+    {
+      "key": "2|CG/过场动画|1|1",
+      "role": "CG/过场动画",
+      "theme": "安排景别",
+      "game": "Horizon Forbidden West",
+      "title": "A View Worth Giving Back to the Player",
+      "titleZh": "有些景色值得交还玩家",
+      "englishWords": 497,
+      "sources": [
+        [
+          "Geoffrey Grandseigne — Aloy First Flight scene camera layout and edit",
+          "https://geoffreygrandseigne.artstation.com/projects/NGVNkD"
+        ],
+        [
+          "Guerrilla — Bringing the world of Horizon Forbidden West to life",
+          "https://blog.playstation.com/?p=385039"
+        ],
+        [
+          "Geoffrey Grandseigne — First Flight video",
+          "https://www.youtube.com/watch?v=NLQRU6hz6rw"
+        ]
+      ]
+    },
+    {
+      "key": "2|CG/过场动画|1|2",
+      "role": "CG/过场动画",
+      "theme": "设置构图和轴线",
+      "game": "Horizon Forbidden West",
+      "title": "Whose Direction Is This?",
+      "titleZh": "画面方向属于谁？",
+      "englishWords": 494,
+      "sources": [
+        [
+          "Geoffrey Grandseigne — Tilda / Aloy Wake up scene camera layout and edit",
+          "https://geoffreygrandseigne.artstation.com/projects/o2Rq9k"
+        ],
+        [
+          "Brian Hawkins — Creating an Event-Driven Cinematic Camera, Part One",
+          "https://www.gamedeveloper.com/programming/creating-an-event-driven-cinematic-camera-part-one"
+        ],
+        [
+          "Guerrilla — Tilda’s Vault and art preservation",
+          "https://blog.playstation.com/?p=363458"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "系统策划": {
+      "completed": 28,
+      "remaining": 0
+    },
+    "数值策划": {
+      "completed": 24,
+      "remaining": 0
+    },
+    "战斗与玩法策划": {
+      "completed": 45,
+      "remaining": 0
+    },
+    "关卡策划": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "任务策划": {
+      "completed": 17,
+      "remaining": 0
+    },
+    "剧情/文案策划": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "技术策划": {
+      "completed": 2,
+      "remaining": 0
+    },
+    "角色原画": {
+      "completed": 31,
+      "remaining": 0
+    },
+    "场景原画": {
+      "completed": 30,
+      "remaining": 0
+    },
+    "3D角色": {
+      "completed": 16,
+      "remaining": 0
+    },
+    "3D场景/道具": {
+      "completed": 11,
+      "remaining": 0
+    },
+    "地编": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "灯光": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "绑定": {
+      "completed": 3,
+      "remaining": 0
+    },
+    "动画": {
+      "completed": 21,
+      "remaining": 0
+    },
+    "特效": {
+      "completed": 18,
+      "remaining": 0
+    },
+    "游戏UI/UX": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "技术美术": {
+      "completed": 8,
+      "remaining": 0
+    },
+    "客户端开发": {
+      "completed": 6,
+      "remaining": 0
+    },
+    "服务端开发": {
+      "completed": 1,
+      "remaining": 0
+    },
+    "游戏音频": {
+      "completed": 16,
+      "remaining": 0
+    },
+    "CG/过场动画": {
+      "completed": 12,
+      "remaining": 17
+    },
+    "游戏数据分析": {
+      "completed": 5,
+      "remaining": 0
+    },
+    "运营/发行": {
+      "completed": 0,
+      "remaining": 8
+    }
+  },
+  "figures": {
+    "groups": 269,
+    "cards": 826,
+    "newGroups": 7,
+    "newCards": 21
+  },
+  "quality": {
+    "minEnglishWords": 448,
+    "maxEnglishWords": 497,
+    "fullBilingual": true,
+    "sourceReview": "原作者逐镜解析、官方工作室访谈、原作者图集、预演及音频谱例；每个新增CG课时附3项真实图像/视频原出处，另补1组数值策划研读。核验Evan Hill GDC 2022公开PDF，HTTP 200，application/pdf。全1100课时静态与本批本地浏览器检测通过。"
+  },
+  "slideReview": [
+    {
+      "video": "bE_WP56XUF4",
+      "title": "Interactive Pacing Design Ft. The Last of Us Part II",
+      "officialPage": "https://gdcvault.com/play/1027629/Game-Narrative-Summit-Interactive-Pacing",
+      "file": "https://media.gdcvault.com/GDC+2022/Speaker+Slides/Interactive+Pacing+Design_Hill_Evan.pdf",
+      "result": "HTTP 200 application/pdf; official talk and file matched."
+    },
+    {
+      "video": "z0-ddTqz0XE",
+      "title": "Creating a Deeper Emotional Connection: The Cinematography of God of War",
+      "officialPage": "https://www.gdcvault.com/play/1025986/Creating-a-Deeper-Emotional-Connection",
+      "result": "公开GDC 2019原始会话与视频核验，未确认同场独立讲稿；以Dori Arazi自己发布的逐镜图文、作品集及现场报告为主要证据。"
+    },
+    {
+      "video": "gSzOv4e1ej4",
+      "title": "The Cinematics of Horizon Forbidden West",
+      "officialPage": "https://gdcvault.com/play/1029340/The-Cinematics-of-Horizon-Forbidden",
+      "result": "公开GDC 2023会话、视频与Guerrilla官方议程核验，暂未确认独立PDF；引用开发者官方文章与现场报道。"
+    }
+  ]
+}

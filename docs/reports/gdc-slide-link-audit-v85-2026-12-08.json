@@ -380,9 +380,16 @@
     }
   ],
   "latestFollowup": {
-    "version": "V131",
+    "version": "V132",
     "date": "2026-12-09",
     "review": [
+      {
+        "video": "bE_WP56XUF4",
+        "title": "Interactive Pacing Design Ft. The Last of Us Part II",
+        "officialPage": "https://gdcvault.com/play/1027629/Game-Narrative-Summit-Interactive-Pacing",
+        "file": "https://media.gdcvault.com/GDC+2022/Speaker+Slides/Interactive+Pacing+Design_Hill_Evan.pdf",
+        "result": "HTTP 200 application/pdf; official talk and file matched."
+      },
       {
         "video": "z0-ddTqz0XE",
         "title": "Creating a Deeper Emotional Connection: The Cinematography of God of War",
