@@ -380,58 +380,64 @@
     }
   ],
   "latestFollowup": {
-    "version": "V141",
+    "version": "V142",
     "date": "2026-12-09",
     "review": [
+      {
+        "title": "The Stanley Parable: A Negotiation",
+        "file": "https://media.gdcvault.com/GDC2014/Presentations/Wreden_Davey_The_Stanley_Parable.pdf",
+        "result": "GDC 2014 Wreden/Pugh原讲稿 HTTP 200、application/pdf；第15页，官方会话1020637。"
+      },
       {
         "video": "HAvS-RwkjdA",
         "title": "System-Centric Puzzle Design in Patrick’s Parabox",
         "file": "https://media.gdcvault.com/gdc2024/Slides/GDC+slide+presentations/Traynor_Patrick_SystemCentricPuzzle.pdf",
-        "result": "同场讲稿HTTP 200、application/pdf，保留路径原始加号。"
+        "result": "原有同场GDC讲稿HTTP 200、application/pdf，第21页。"
+      },
+      {
+        "title": "Pentiment GNR",
+        "file": "https://media.gdcvault.com/gdc2025/GNR/Papers/CrisseyNoah_DIGIPEN_GNR2024.pdf",
+        "result": "学生研究非开发者讲稿，HTTP 200、application/pdf，第4页。"
+      },
+      {
+        "title": "Myst Macintosh printed manual",
+        "file": "https://www.mocagh.org/broderbund/myst-manual-mac.pdf",
+        "result": "历史原始手册公开馆藏 HTTP 200、application/pdf，第9页。"
+      },
+      {
+        "title": "Majora’s Mask 3D EU official electronic manual",
+        "file": "https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_3ds_2/the_legend_of_zelda__majora_s_mask_3d/ElectronicManual_Nintendo3DS_TheLegendOfZeldaMajorasMask3D_EN.pdf",
+        "result": "官方手册HTTP 200、application/pdf，第13、23页。"
       },
       {
         "video": "wj-2vbiyHnI",
         "title": "Do You Copy? Dialog System and Tools in Firewatch",
         "file": "https://media.gdcvault.com/gdc2017/Presentations/Armstrong_Do_you_copy.pdf",
-        "result": "同场讲稿HTTP 200、application/pdf，第24、57页。"
+        "result": "已匹配原讲稿HTTP 200、application/pdf，第23页。"
       },
       {
-        "title": "Building Firewatch",
-        "file": "https://media.gdcvault.com/gdc2016/Presentations/Jake_Rodkin_BuildingFirewatchIn.pdf",
-        "result": "第33页事件编辑器截图，HTTP 200、application/pdf；独立2016会话。"
+        "title": "Getting the Best Bang for Your Voiceover Buck",
+        "file": "https://media.gdcvault.com/gdc2017/Presentations/Barlow_Stephen_GettingTheBest.pdf",
+        "result": "2017独立讲稿HTTP 200、application/pdf，第14页Firewatch截图，不误绑Campo Santo会话。"
       },
       {
-        "video": "QaGu9tGCNbI",
-        "title": "Sparking Curiosity-Driven Exploration Through Narrative in Outer Wilds",
-        "file": "https://media.gdcvault.com/GDC+2021/beachum_gdc_2021%281%29.pdf",
-        "result": "原同场GDC讲稿HTTP 200、application/pdf，保留加号。"
+        "title": "Unpacking a Narrative Through 1,000 Household Items",
+        "officialPage": "https://gdcvault.com/play/1027934/Independent-Games-Summit-Unpacking-a",
+        "result": "官方会话HTTP 200；暂未确认同场独立PDF。"
       },
       {
-        "title": "Outer Wilds found text breakdown",
-        "file": "https://static1.squarespace.com/static/54ad82b4e4b09209a614c362/t/682bc92229567841984abe38/1747700002451/beachum_foundtext_breakdown.pdf",
-        "result": "作者独立PDF HTTP 200、application/pdf，第2、3页。"
+        "title": "Unpacking Zen: Designing a Game Without Fail States or Scores",
+        "officialPage": "https://gdcvault.com/play/1029400/-Unpacking-Zen-Designing-a",
+        "result": "官方会话HTTP 200；暂未确认同场独立PDF。"
       },
       {
-        "title": "80 DAYS Letting the game tell the story",
-        "file": "https://media.gdcvault.com/gdcchina14/presentations/833789_JonIngold_80DAYSPost_EN.pdf",
-        "result": "GDC China 2014讲稿HTTP 200、application/pdf，第11、16页；不误绑2015同主题不同会话。"
+        "title": "Exploring Female Preferences Within Game Design",
+        "file": "https://vbn.aau.dk/ws/files/281138550/ExploringFemalePreferencesWithinGameDesign.pdf",
+        "result": "独立论文HTTP 200、application/pdf，第38页。"
       },
       {
-        "video": "8dinUbg2h70",
-        "title": "The Implementation of Rewind in Braid",
-        "officialPage": "https://www.gdcvault.com/play/1012210/The-Implementation-of-Rewind-inJonathan",
-        "result": "同场官方会话HTTP 200，未确认公开PDF。"
-      },
-      {
-        "title": "Breathing Life into Greek Myth: The Dialogue of Hades",
-        "officialPage": "https://gdcvault.com/play/1026975/",
-        "result": "GDC 2021同场会话HTTP 200，未确认公开独立PDF。"
-      },
-      {
-        "video": "ZW8gWgpptI8",
-        "title": "Crafting A Tiny Open World",
-        "officialPage": "https://www.gdcvault.com/play/1028679/Independent-Games-Summit-Crafting-A",
-        "result": "V139检查的独立公开PDF仍未确认，不误绑。"
+        "title": "Stanley Parable choice image",
+        "result": "JHU论文URL HEAD 403，改为已索引MobyGames原作实机截图，不把失败链接作为研读材料。"
       }
     ]
   }

@@ -1,0 +1,3652 @@
+{
+  "version": "V142",
+  "date": "2026-12-09",
+  "total": 154,
+  "completed": 142,
+  "remaining": 12,
+  "newLessons": [
+    "2|任务策划|3|1",
+    "2|任务策划|3|2",
+    "2|任务策划|4|0",
+    "2|任务策划|4|1",
+    "2|任务策划|4|2",
+    "2|任务策划|4|3",
+    "2|剧情/文案策划|0|0",
+    "2|剧情/文案策划|0|1",
+    "2|剧情/文案策划|0|2",
+    "2|剧情/文案策划|0|3",
+    "2|剧情/文案策划|1|1",
+    "2|剧情/文案策划|1|2",
+    "2|剧情/文案策划|2|0",
+    "2|剧情/文案策划|2|1",
+    "2|剧情/文案策划|2|2"
+  ],
+  "lessons": [
+    {
+      "key": "1|策划|0|0",
+      "theme": "制作体验与规则简报",
+      "game": "The Witness",
+      "figures": [
+        {
+          "title": "早期谜题体验目标的手绘记录",
+          "source": "Jonathan Blow / Thekla，2015 PlayStation Blog开发访谈的笔记草图",
+          "url": "https://blog.playstation.com/archive/2015/09/21/the-witness-creator-jonathan-blow-on-creating-one-of-2016s-most-intriguing-games/",
+          "note": "找到设计师现场手绘谜题思路的图片；讨论体验简报如何写出发现规律的过程，而不直接给出答案。"
+        },
+        {
+          "title": "谜题面板：第一轮探索到可试玩原型",
+          "source": "Luis Antonio / Thekla，2012 Panel Art Update 官方开发记录",
+          "url": "https://the-witness.net/news/2012/04/panel-art-update/",
+          "note": "并读最初面板方案、反馈后的第二组、低精度模型及场景中原型的图组。区分交互对象的设计与具体解题规则。"
+        },
+        {
+          "title": "全岛布局与探索流向的开发阶段",
+          "source": "Jonathan Blow / Thekla，2012 Island Update 官方开发记录",
+          "url": "https://the-witness.net/news/2012/04/island-update-2/",
+          "note": "看岛屿阶段图，联系作者当时希望审视探索流向的说明。把局部谜题、探索动机与整体体验目标写入简报，不能把图当最终地图。"
+        }
+      ]
+    },
+    {
+      "key": "1|策划|0|1",
+      "theme": "梳理流程及状态条件",
+      "game": "Patrick's Parabox",
+      "figures": [
+        {
+          "title": "规则简化前后：蓝色递归谜题对照",
+          "source": "Patrick Traynor，GDC 2024《System-Centric Puzzle Design in Patrick’s Parabox》简化谜题图组",
+          "url": "https://media.gdcvault.com/gdc2024/Slides/GDC+slide+presentations/Traynor_Patrick_SystemCentricPuzzle.pdf#page=8",
+          "note": "在 Approachable difficulty 后的蓝色谜题左右对照中，观察可移动方块、通道及目标状态的差异；保留规则含义但删去无关步骤。"
+        },
+        {
+          "title": "规则简化的设计决策",
+          "source": "Patrick Traynor，GDC 2024 第11页 How I made approachable puzzles",
+          "url": "https://media.gdcvault.com/gdc2024/Slides/GDC+slide+presentations/Traynor_Patrick_SystemCentricPuzzle.pdf#page=11",
+          "note": "把作者列出的简化目的与此前图组对应。整理玩家输入、前置条件、状态变化、解决判定，而非只画一个房间形状。"
+        },
+        {
+          "title": "规则变化的原始机制迭代演示",
+          "source": "Patrick Traynor，GDC 2024 原始讲座视频，Iterating on mechanics 段",
+          "url": "https://www.youtube.com/watch?v=HAvS-RwkjdA",
+          "note": "在演讲后段对照机制迭代演示。记录方块的进入、离开、方向或位置变化等具体状态，比较何时需要新增规则条件。"
+        }
+      ]
+    },
+    {
+      "key": "2|系统策划|0|0",
+      "theme": "从整体体验定义系统目标",
+      "game": "Papers, Please",
+      "figures": [
+        {
+          "title": "桌面版操作区域与手机版叠放结构",
+          "source": "Lucas Pope，Papers, Please 官方开发日志 Cramming onto Phones; layout 图组（2022）",
+          "url": "https://dukope.com/devlogs/papers-please/mobile/",
+          "note": "比较原版桌面、iPad与手机布局；注意同一审查体验目标在屏幕尺寸变化时怎样调整交互。"
+        },
+        {
+          "title": "被放弃的盖章概念及保留下来的手感",
+          "source": "Lucas Pope，Papers, Please 移植日志 Stamping，Mobile-StampConcepts、Mobile-Stampdesk 图组",
+          "url": "https://dukope.com/devlogs/papers-please/mobile/#stamping",
+          "note": "对照吊臂、拆分印章条等被试过的方案和最终临时桌面。根据作者解释，讨论体验目标如何作为取舍标准。"
+        },
+        {
+          "title": "拒绝理由印章作为规则反馈的新增项",
+          "source": "Lucas Pope，2013年11月开发复盘，Reason for Denial Stamp 段",
+          "url": "https://dukope.com/devlogs/papers-please/tig-10/",
+          "note": "阅读作者对测试阶段询问证件差异不具必要性的反思和后来增加的盖章规则，了解如何从测试问题确定真正需要的机制，而非扩写文档。"
+        }
+      ]
+    },
+    {
+      "key": "2|系统策划|0|1",
+      "theme": "拆解产品层级与系统边界",
+      "game": "Frostpunk",
+      "figures": [
+        {
+          "title": "城市环状布局：系统依赖与物理空间",
+          "source": "Kuba Stokalski / 11 bit studios，Xbox Wire 2019，第2幅正文示意图（环形城市）",
+          "url": "https://news.xbox.com/en-us/2019/09/20/frostpunk-console-edition-radial-driven-design-of-gameplay-and-controls/",
+          "note": "看正文圆形坑地和中央发电机的插图，将供热、建设空间、道路写成相互依赖的子系统；不要把环形形状本身当作逻辑关系。"
+        },
+        {
+          "title": "从城市俯视到 Command Hub：平台适配方案",
+          "source": "Kuba Stokalski / 11 bit studios，Xbox Wire，Command Hub 段及图（2019）",
+          "url": "https://news.xbox.com/en-us/2019/09/20/frostpunk-console-edition-radial-driven-design-of-gameplay-and-controls/",
+          "note": "观察新设计的圆形命令中枢与外围入口，分别标记读状态、执行命令和跨菜单导航。它们反映主机界面结构，而非游戏模拟的全部边界。"
+        },
+        {
+          "title": "建设分类子菜单：对接的模块接口",
+          "source": "Kuba Stokalski / 11 bit studios，Xbox Wire，building categories 最后一组插图（2019）",
+          "url": "https://news.xbox.com/en-us/2019/09/20/frostpunk-console-edition-radial-driven-design-of-gameplay-and-controls/",
+          "note": "把医疗、能源、居住等类别映射回系统图。区分为手柄重新设计的操作层和保留的城市建设规则。此为设计师发布的主机改版记录，不是假想早期草图。"
+        }
+      ]
+    },
+    {
+      "key": "2|系统策划|0|2",
+      "theme": "玩家需求和心智模型",
+      "game": "Return of the Obra Dinn",
+      "figures": [
+        {
+          "title": "纸质书隐喻：信息检索方式的取舍",
+          "source": "Lucas Pope，《Animating the Book》，2019-06-09 #848，最终翻页 GIF",
+          "url": "https://dukope.com/devlogs/obra-dinn/tig-37/",
+          "note": "读作者放弃短日志和时间轴的说明，再看最终书页翻转演示。逐项找出书页、索引和记录这些隐喻如何对应玩家的信息检索行为。"
+        },
+        {
+          "title": "书页呈现的真实前后版本",
+          "source": "Lucas Pope，开发日志 #848，Original book presentation filling the game's 640×360 resolution 与 800×450 新展示图",
+          "url": "https://dukope.com/devlogs/obra-dinn/tig-37/",
+          "note": "并读原始满屏布局与新增封里、黑色边缘的对照，讨论布局改动对密集信息的分组作用。作者明确说明书签受边界裁剪的代价，记录为未完全解决的问题。"
+        },
+        {
+          "title": "交互结果的表意一致性",
+          "source": "Lucas Pope，开发日志 #848，Unity 2D book scene、Result in-game and in-editor 图组",
+          "url": "https://dukope.com/devlogs/obra-dinn/tig-37/",
+          "note": "把平面界面与游戏内呈现联系起来：翻页前后信息如何对应？重点是玩家对书这一物体的预期，不是动画实现步骤。"
+        }
+      ]
+    },
+    {
+      "key": "2|系统策划|0|3",
+      "theme": "确定最小范围和可验证成功标准",
+      "game": "Uncharted 4",
+      "figures": [
+        {
+          "title": "独立的绳索横越测试空间",
+          "source": "Rod Reece / Naughty Dog，Pirate Colony，开发者作品集",
+          "url": "https://rodreece.com/portfolio/pirate-colony/",
+          "note": "阅读新横越机制尚未完成时的测试关卡记录，仅研读移动、场景空间和机制验证；区分问题范围与成品内容。"
+        },
+        {
+          "title": "泳池式原型到正式地图",
+          "source": "Rod Reece / Naughty Dog，River，开发者作品集",
+          "url": "https://rodreece.com/portfolio/river/",
+          "note": "对照原型目的与后续游戏空间成品记录，以游泳、滑行这两项虚构游戏移动机制为例，列出不需要等待完整美术的验证项。"
+        },
+        {
+          "title": "制作组讲解游戏绳索动作原型",
+          "source": "Kurt Margenau（Naughty Dog 联合首席设计师），CouchSoup 访谈，2022-07-14",
+          "url": "https://www.youtube.com/watch?v=J7wNOONMblo",
+          "note": "观察讲者对虚构角色横越动画与交互原型的说明，辨认最小的可操作验证和后续呈现工作；不作为现实动作教程。"
+        }
+      ]
+    },
+    {
+      "key": "2|系统策划|1|0",
+      "theme": "玩家交互循环与核心循环",
+      "game": "Slay the Spire",
+      "figures": [
+        {
+          "title": "2015年早期可玩原型：核心操作的起点",
+          "source": "Mega Crit，Steam 2019-01-23 官方发布日志 Slay the Spire 1.0: Farewell Early Access，Early Prototype footage from August 25, 2015",
+          "url": "https://store.steampowered.com/news/posts/?appids=646570&enddate=1569615679&feed=steam_community_announcements",
+          "note": "在1.0公告末段查看带日期的原型动图，区分较早的可玩操作与最终版本的每轮选择、反馈和长期进度。"
+        },
+        {
+          "title": "地图节点如何组织不同循环",
+          "source": "Mahsa Bazzaz、Seth Cooper，FDG 2025论文，Figure 1（第2页），发布版实机研究截图",
+          "url": "https://pcgworkshop.com/archive/bazzaz2025uncertainty.pdf#page=2",
+          "note": "沿图中路线找休息、商店、事件等选择节点，说明局部选择改变未来循环。这是学术研究，非官方原型。"
+        },
+        {
+          "title": "玩家选择与核心流程的研发行证",
+          "source": "Anthony Giovannetti / Mega Crit，GDC 2019 Slay the Spire: Metrics Driven Design and Balance，Tools/metrics 数据图及迭代环示意",
+          "url": "https://media.gdcvault.com/gdc2019/presentations/Giovannetti_Anthony_SlayTheSpire.pdf",
+          "note": "在 Metrics 相关图表中观察选牌数据与设计调整的关系。将玩家的一次游戏内互动循环与开发者的测试、学习、调整循环分开，不能混为同一种循环。"
+        }
+      ]
+    },
+    {
+      "key": "2|系统策划|1|1",
+      "theme": "四种循环与不同时间尺度",
+      "game": "Frostpunk",
+      "figures": [
+        {
+          "title": "每种游戏事件的触发时机",
+          "source": "11 bit studios，GDC 2019 Content fuelled gameplay programming in Frostpunk，第30页",
+          "url": "https://media.gdcvault.com/gdc2019/presentations/Content%20fuelled%20gameplay%20programming%20in%20Frostpunk.pdf#page=30",
+          "note": "区分游戏时段、建造完成、新技术等事件触发尺度。学生另绘不同周期的时间轴，不把事件表误称为完整循环设计文档。"
+        },
+        {
+          "title": "跨游戏日的条件与状态",
+          "source": "11 bit studios，同演讲第41页 Game events system - scale，配置工具实例",
+          "url": "https://media.gdcvault.com/gdc2019/presentations/Content%20fuelled%20gameplay%20programming%20in%20Frostpunk.pdf#page=41",
+          "note": "观察配置图中的时间条件与事件状态，思考瞬时动作、日循环和持续多个游戏日的叙事事件怎样区分。"
+        },
+        {
+          "title": "建筑外观反馈随世界状态和时间变化",
+          "source": "11 bit studios，同演讲第44页 Appearance system",
+          "url": "https://media.gdcvault.com/gdc2019/presentations/Content%20fuelled%20gameplay%20programming%20in%20Frostpunk.pdf#page=44",
+          "note": "对照建筑冷热两种实际表现。识别同一模拟状态在当前一帧的视觉反馈与较长尺度上的资源管理之间的联系。"
+        }
+      ]
+    },
+    {
+      "key": "2|系统策划|1|2",
+      "theme": "引擎型、经济型与生态型循环",
+      "game": "Astroneer",
+      "figures": [
+        {
+          "title": "早期核心制作循环的结构图",
+          "source": "Aaron Biddlecom、Elijah O'Rear / System Era，GDC Summer 2020《Mining Your Own Design》第12页（Crafting Loop – The Core）",
+          "url": "https://media.gdcvault.com/gdcsummer2020/presentations/Biddlecom-Aaron-MiningYourOwnDesign.pdf#page=12",
+          "note": "沿蓝色箭头观察资源与设备的依赖关系，区分收集、加工、制造，并找出实际回到下一轮生产的输出。"
+        },
+        {
+          "title": "早期系统旁支与主循环连接",
+          "source": "Aaron Biddlecom、Elijah O'Rear / System Era，GDC Summer 2020 第15页（Crafting Loop – The Spur）",
+          "url": "https://media.gdcvault.com/gdcsummer2020/presentations/Biddlecom-Aaron-MiningYourOwnDesign.pdf#page=15",
+          "note": "与第12页对照，识别额外设备与资源路径。考察哪些只能走一次，哪些扩大下一轮选择；这是研发复盘中的真实结构图。"
+        },
+        {
+          "title": "改版：化学实验室的多资源路径",
+          "source": "Aaron Biddlecom、Elijah O'Rear / System Era，GDC Summer 2020 第29页（The Chem Lab）",
+          "url": "https://media.gdcvault.com/gdcsummer2020/presentations/Biddlecom-Aaron-MiningYourOwnDesign.pdf#page=29",
+          "note": "观察多条资源线汇聚到机器加工的关系，联系文章主题讨论经济流、生产能力和原先孤立的环节。以设计图分析虚构游戏系统，不把它解释为现实生产流程。"
+        }
+      ]
+    },
+    {
+      "key": "2|系统策划|1|3",
+      "theme": "强化、平衡、延迟与涌现",
+      "game": "Oxygen Not Included",
+      "figures": [
+        {
+          "title": "2017年自动化升级：基础反馈组件",
+          "source": "Klei Entertainment，Oxygen Not Included Automation Upgrade #242372，研发发布记录",
+          "url": "https://kleiforums.com/game-updates/oni-alpha/242372-r334/",
+          "note": "读功能列表及官方发布视频，辨认游戏传感器、逻辑与机器状态，区分玩家搭建的反馈环路与游戏自带的规则。"
+        },
+        {
+          "title": "2020年开发者实机演示",
+          "source": "Klei Entertainment，Banhi’s Automation Innovation Pack，Rhymes with Play Dev Cast（2020）",
+          "url": "https://www.youtube.com/watch?v=a5gmxJXbF5Y",
+          "note": "看开发者在虚拟殖民地实际演示新部件。针对游戏规则记录虚拟信号与状态变化的关系，不把它当现实控制工程方案。"
+        },
+        {
+          "title": "自动化面板刷新节奏的版本修改",
+          "source": "Klei Entertainment，Banhi’s Automation Innovation Pack #398142，2020-03-05 正式发布日志",
+          "url": "https://kleiforums.com/game-updates/oni-alpha/398142-r1051/",
+          "note": "对照2017年版增加的逻辑节点、2020年版新功能及面板显示周期的修订说明。讨论虚拟状态更新与玩家所见反馈延迟的区别。原文是研发日志，不是原始流程图。"
+        }
+      ]
+    },
+    {
+      "key": "2|系统策划|2|0",
+      "theme": "对象、属性、行为与关系",
+      "game": "Baba Is You",
+      "figures": [
+        {
+          "title": "第一轮规则结构：最小三元组",
+          "source": "Arvi Teikari / Hempuli，GDC 2020《Reading the Rules of Baba Is You》，第16页 First iteration",
+          "url": "https://media.gdcvault.com/gdc2020/presentations/Reading%20the%20rules_Teikari_Arvi.pdf#page=16",
+          "note": "读全局规则列表的嵌套图，先区分对象、动词和性质。图为开发者对第一轮实现的回顾，不是发布版规则表。"
+        },
+        {
+          "title": "第二轮：条件与多个对象的结构变化",
+          "source": "Arvi Teikari / Hempuli，GDC 2020，第17页 Second iteration",
+          "url": "https://media.gdcvault.com/gdc2020/presentations/Reading%20the%20rules_Teikari_Arvi.pdf#page=17",
+          "note": "对照图中普通规则与条件规则的元素数量，理解对象关系如何影响一个规则是否生效；不要将条件本身误列为对象属性。"
+        },
+        {
+          "title": "演进后的规则数据关系图",
+          "source": "Arvi Teikari / Hempuli，GDC 2020，第19页 Current iteration",
+          "url": "https://media.gdcvault.com/gdc2020/presentations/Reading%20the%20rules_Teikari_Arvi.pdf#page=19",
+          "note": "最终展示结构将规则基础、条件与参数、词块标识分组。与前两版比较，讨论扩展规则时需要明确的数据关系，而不是从一开始搭无限复杂的模型。"
+        }
+      ]
+    },
+    {
+      "key": "2|系统策划|2|1",
+      "theme": "来源、库存、消耗、转换与判定",
+      "game": "Astroneer",
+      "figures": [
+        {
+          "title": "早期资源规则：研究物与一次性解锁",
+          "source": "Samantha / System Era，Astroneer 官方日志《Making Research More Fun》，OLD SYSTEM，unlock-system-old_1024",
+          "url": "https://blog.astroneer.space/p/making-research-more-fun/",
+          "note": "把原图中宝箱、解锁列表、已移除条目与重复奖励标为来源、库存和判定，解释为什么同类型研究物的价值会突然降低。"
+        },
+        {
+          "title": "新规则：类别及权重过滤的过程图",
+          "source": "Samantha / System Era，Astroneer 官方日志 NEW SYSTEM，unlock-system-new_1024",
+          "url": "https://blog.astroneer.space/p/making-research-more-fun/",
+          "note": "沿图比较两级随机选择与原来的一次性列表，明确类别、权重、已解锁的状态以及输出不是同一个变量。原文为早期访问版本改版，不适用于所有后续版本。"
+        },
+        {
+          "title": "加工规则与库存连接的游戏演示",
+          "source": "Aaron Biddlecom、Elijah O'Rear / System Era，GDC Summer 2020《Mining Your Own Design》第17页 Soil Centrifuge Demo（Early Access Alpha 0.9.2.0）",
+          "url": "https://media.gdcvault.com/gdcsummer2020/presentations/Biddlecom-Aaron-MiningYourOwnDesign.pdf#page=17",
+          "note": "看设备的样本需求提示、资源平台中的槽位与物品，区分输入门槛、库存位置与虚构游戏里的转换结果。"
+        }
+      ]
+    },
+    {
+      "key": "2|系统策划|2|2",
+      "theme": "规则决策表与状态迁移",
+      "game": "Firewatch",
+      "figures": [
+        {
+          "title": "原始系统的规则输入条件",
+          "source": "William Armstrong、Patrick Ewing / Campo Santo；GDC 2017《Do You Copy?》第24页",
+          "url": "https://media.gdcvault.com/gdc2017/Presentations/Armstrong_Do_you_copy.pdf#page=24",
+          "note": "观察 Dialog Tree Responses 编辑器，分析事件、条件与可用回答如何关联。"
+        },
+        {
+          "title": "先按条件具体程度排序",
+          "source": "Campo Santo；GDC 2017，第53页 Keeping your facts straight",
+          "url": "https://media.gdcvault.com/gdc2017/Presentations/Armstrong_Do_you_copy.pdf#page=53",
+          "note": "查看实际事件列表及顺序选择说明。讨论多条规则同时满足时，怎样产生确定的响应。"
+        },
+        {
+          "title": "黛利拉对Julia一无所知",
+          "source": "Campo Santo；GDC 2017，第54页",
+          "url": "https://media.gdcvault.com/gdc2017/Presentations/Armstrong_Do_you_copy.pdf#page=54",
+          "note": "检查作者展示的 Event Details 与对应台词；辨析规则条件和对话内容的关系。"
+        },
+        {
+          "title": "黛利拉知道Julia生病但不知道原因",
+          "source": "Campo Santo；GDC 2017，第55页",
+          "url": "https://media.gdcvault.com/gdc2017/Presentations/Armstrong_Do_you_copy.pdf#page=55",
+          "note": "与第54页对照同一个事件的不同行为条件，说明玩家先前选择如何改变有效回答。"
+        }
+      ]
+    },
+    {
+      "key": "2|系统策划|2|3",
+      "theme": "局部规则、复合变化及异常",
+      "game": "Patrick's Parabox",
+      "figures": [
+        {
+          "title": "机制迭代：边界入口与候选位置",
+          "source": "Patrick Traynor，GDC 2024《System-Centric Puzzle Design in Patrick’s Parabox》第32页 Iterating on mechanics",
+          "url": "https://media.gdcvault.com/gdc2024/Slides/GDC+slide+presentations/Traynor_Patrick_SystemCentricPuzzle.pdf#page=32",
+          "note": "观察开发者对相邻对象和开口位置的可视化比较，把单对象规则写清楚后再讨论多个对象相邻时的例外。"
+        },
+        {
+          "title": "机制迭代：方向改变后的复合状态",
+          "source": "Patrick Traynor，GDC 2024 同讲稿第33页 Iterating on mechanics（双图对照）",
+          "url": "https://media.gdcvault.com/gdc2024/Slides/GDC+slide+presentations/Traynor_Patrick_SystemCentricPuzzle.pdf#page=33",
+          "note": "比较旋转示意的两个相邻彩色物件在房间中前后位置。记录方向和相对位置变化，判断规则对整体形态的影响。"
+        },
+        {
+          "title": "规则扩展：加重、屏蔽和黏连方块",
+          "source": "Patrick Traynor，GDC 2024 同讲稿第34页 Natural extensions",
+          "url": "https://media.gdcvault.com/gdc2024/Slides/GDC+slide+presentations/Traynor_Patrick_SystemCentricPuzzle.pdf#page=34",
+          "note": "并读加重、屏蔽与黏连三个示例的图。逐项区分基础规则、额外限制与多个规则合用的边界；原作者的扩展探索不能全部当作主关卡的最终规则。"
+        }
+      ]
+    },
+    {
+      "key": "2|系统策划|3|0",
+      "theme": "资源流量、存量和经济瓶颈",
+      "game": "Astroneer",
+      "figures": [
+        {
+          "title": "虚构资源流与储存节点的游戏示意",
+          "source": "System Era，Megatech Automation Guide（2025），Automated Resource Relay 段第1幅图",
+          "url": "https://blog.astroneer.space/p/megatech-automation-guide/",
+          "note": "识别游戏里的采集节点、储存设备与运输位置，从图上标出流量和存量的区别。该文为正式更新前开发者展示，不是现实自动化操作说明。"
+        },
+        {
+          "title": "产出积压与储存容量的反馈",
+          "source": "System Era，Megatech Automation Guide，Automated Resource Relay 段第2幅图及 Storage Sensors 说明",
+          "url": "https://blog.astroneer.space/p/megatech-automation-guide/",
+          "note": "结合开发者示例中的库存状态，讨论一个节点停止工作的多种原因：出货空间、虚构电力与储存上限；不把有货等同于有可用流量。"
+        },
+        {
+          "title": "版本扩展新容器的容量变化",
+          "source": "System Era，Megatech Automation Guide，New Large Canisters 末尾配图",
+          "url": "https://blog.astroneer.space/p/megatech-automation-guide/",
+          "note": "比较更新引入的大容量容器与旧容量的说明。思考增加库存是否同时解决各环节的产出速率问题，不将预告作为全部版本通用规则。"
+        }
+      ]
+    },
+    {
+      "key": "2|系统策划|3|2",
+      "theme": "多策略模拟：强化、平衡与延迟",
+      "game": "Factorio",
+      "figures": [
+        {
+          "title": "新版统计界面：蓄能状态曲线",
+          "source": "Klonan / Wube，Friday Facts #408（2024-04-26），Accumulator graph",
+          "url": "https://factorio.com/blog/post/fff-408",
+          "note": "读原作者关于为2.0改善积累与消耗可见性的说明，找到新增蓄能曲线演示。将曲线判断与课堂的延迟反馈讨论直接联系。"
+        },
+        {
+          "title": "时间与虚拟发电输出的图示",
+          "source": "Factorio Wiki，Solar panel，Solar efficiency graph over time（发布版社区规则资料）",
+          "url": "https://wiki.factorio.com/Solar_panel",
+          "note": "观察游戏世界中随昼夜变化的输出走势，用抽象时间线区分流量和库存。说明该图不是官方早期迭代草案。"
+        },
+        {
+          "title": "系统状态与玩家观察界面",
+          "source": "Factorio Wiki，Electric system，Electric network info / Accumulator graph",
+          "url": "https://wiki.factorio.com/Electric_system",
+          "note": "比较游戏中生产、满足度和库存曲线的统计含义，思考从不同时间窗观察同一系统时怎样发现延迟变化。只用于虚构游戏的数值建模讨论。"
+        }
+      ]
+    },
+    {
+      "key": "2|系统策划|3|3",
+      "theme": "识别套利、通胀、停滞与支配策略",
+      "game": "Animal Crossing: New Horizons",
+      "figures": [
+        {
+          "title": "萝卜价格变化与一周失效规则",
+          "source": "GameWith / Nintendo官网 · Beginner Basics（官方刊载新手指南）",
+          "url": "https://www.nintendo.com/jp/ichikara/acbaa/03_en.html",
+          "note": "找到Gaming on chance and turnips一节，确认周日购买与下一周腐坏的限制。比较允许无限囤积和设置失效边界的设计后果。"
+        },
+        {
+          "title": "萝卜价格曲线的玩家观察图",
+          "source": "GameWith · New Horizons公开攻略中的价格变化图",
+          "url": "https://gamewith.net/animal-crossing-new-horizons/article/show/17008",
+          "note": "查阅价格形状与交易界面，观察不同走势如何改变玩家对等待的理解。第三方攻略观察，不是任天堂内部模型。"
+        },
+        {
+          "title": "跨岛交易真实参与者截图",
+          "source": "Xin Tong等 · ACM CHI PLAY 2021，Fig. 3D（PDF第11页）",
+          "url": "https://clab.iat.sfu.ca/pubs/Tong-AnimalCrossing-CHIPLAY2021.pdf#page=11",
+          "note": "查看图3D中参与者到他人岛屿出售萝卜的截图；与单岛经济比较，讨论跨岛规则和社交协作如何改变潜在收益。研究者调查，非内部迭代。"
+        }
+      ]
+    },
+    {
+      "key": "2|系统策划|4|0",
+      "theme": "从规则映射玩家任务与信息架构",
+      "game": "Firewatch",
+      "figures": [
+        {
+          "title": "玩家行为触发事件：发现对象",
+          "source": "Patrick Ewing、William Armstrong / Campo Santo，GDC 2017《Do You Copy?》第19页 Gameplay Event Triggers",
+          "url": "https://media.gdcvault.com/gdc2017/Presentations/Armstrong_Do_you_copy.pdf#page=19",
+          "note": "从看到虚构小龟的示例读取对象、玩家行为与事件的映射，说明系统怎样接收玩家动作，而非让玩家在界面直接编辑规则。"
+        },
+        {
+          "title": "行为后的信息状态：事实表与作用域",
+          "source": "Patrick Ewing、William Armstrong，GDC 2017，Blackboards / Game Object, Player, Day Specific, Global 四类状态表图组",
+          "url": "https://media.gdcvault.com/gdc2017/Presentations/Armstrong_Do_you_copy.pdf",
+          "note": "在 What we built 的四种 Blackboards 表格中划分对象、角色、当日与全局状态。推导哪些记录影响玩家看到的下一条信息，避免把全部内部状态都展示在界面中。"
+        },
+        {
+          "title": "真实事件编辑器：对象到对话提示",
+          "source": "Patrick Ewing、William Armstrong，GDC 2017，Case Study: Turtle，OnRadio / Report turtle 编辑器画面",
+          "url": "https://media.gdcvault.com/gdc2017/Presentations/Armstrong_Do_you_copy.pdf",
+          "note": "观察触发条件、对话响应和选择提示的字段。和前面事实表关联，画出动作—条件—可用选择—反馈的简图，区分玩家任务与研发工具。"
+        }
+      ]
+    },
+    {
+      "key": "2|系统策划|4|1",
+      "theme": "核心操作、反馈和认知负荷",
+      "game": "Subnautica",
+      "figures": [
+        {
+          "title": "早期版本核心状态显示",
+          "source": "Jonas Bötel / Unknown Worlds，GDC 2019 Subnautica Postmortem，第67页 Early Development Build",
+          "url": "https://media.gdcvault.com/gdc2019/presentations/Boetel_Jonas_Subnautica_Postmortem.pdf#page=67",
+          "note": "观察早期游戏界面中的虚拟氧气与生命状态位置，区分需要持续看见的核心反馈和暂时不需要呈现的内容。"
+        },
+        {
+          "title": "进一步开发后的任务和状态界面",
+          "source": "Jonas Bötel，GDC 2019 同讲稿，第104页 Early Development Build（2016年5月）",
+          "url": "https://media.gdcvault.com/gdc2019/presentations/Boetel_Jonas_Subnautica_Postmortem.pdf#page=104",
+          "note": "比较后续建造界面、虚拟氧气状态及其他信息显示。思考信息增加时怎样不让玩家同时阅读所有系统，注意这是历史版本，并非当前界面。"
+        },
+        {
+          "title": "由系统目标到玩家自主目标的转换图",
+          "source": "Charlie Cleveland / Unknown Worlds，GDC 2019 The Design of Subnautica，DIRECTED GOALS / PLAYER CREATING OWN GOALS 流程图",
+          "url": "https://media.gdcvault.com/gdc2019/presentations/Cleveland_Charlie_Design_Of_Subnautica.pdf",
+          "note": "在目标结构部分看制作、探索与自主目标的关系，比较系统提供信息的时机和玩家可选动作。重点是虚构游戏的任务节奏与界面认知负荷。"
+        }
+      ]
+    },
+    {
+      "key": "2|系统策划|4|2",
+      "theme": "状态组件、异常反馈及非强迫选择",
+      "game": "A Short Hike",
+      "figures": [
+        {
+          "title": "自主探索与场景暗示的设计",
+          "source": "Adam Robinson-Yu，Game Developer 2020 访谈，Encouraging players to wander / Creating activities 图组",
+          "url": "https://www.gamedeveloper.com/business/road-to-the-igf-adam-robinson-yu-s-i-a-short-hike-i-",
+          "note": "阅读作者如何利用地标和收集物鼓励自主探索，以及首版、更新后的活动差异。对照发布图，判断哪些选择是可选而非强迫。"
+        },
+        {
+          "title": "非强迫路线设计的开发复盘",
+          "source": "Adam Robinson-Yu，GDC 2020 Crafting A Tiny Open World（官方视频）",
+          "url": "https://www.youtube.com/watch?v=ZW8gWgpptI8",
+          "note": "在讲座有关地图与小游戏的设计展示中，比较可选目标的提示与空间布局。记录同一目标有几种反馈方式，不把全部行动变成硬性任务。"
+        },
+        {
+          "title": "小尺寸画面中的对象可读性和反馈",
+          "source": "Adam Robinson-Yu，PlayStation Blog 2021 Crafting a tiny open world，像素风格与可读性段",
+          "url": "https://blog.playstation.com/?p=351732",
+          "note": "查看开发者文章与随文游戏演示中有关视觉边缘、像素尺寸和动态音效的说明，讨论状态反馈是否必须依赖任务面板。旧Gfycat媒体若不可播，使用前两条原始资料。"
+        }
+      ]
+    },
+    {
+      "key": "2|系统策划|4|3",
+      "theme": "玩家观察与低保真迭代",
+      "game": "Subnautica",
+      "figures": [
+        {
+          "title": "前期探索：题材及原型转向",
+          "source": "Charlie Cleveland / Unknown Worlds，Xbox Wire 2018《Subnautica’s Journey from Idea to Version 1.0》，前期原型段及配图",
+          "url": "https://news.xbox.com/en-us/2018/12/04/subnautica-journey-version-1-0-xbox-one/",
+          "note": "读从太空概念转向水下原型的记录，并检查页面相应图组。作者解释了测试后保留或削减哪些内容；配图是回顾文章的游戏展示，未确认是每次原型的截屏。"
+        },
+        {
+          "title": "用可玩时间为原型确定测试范围",
+          "source": "Charlie Cleveland，GDC 2019《The Design of Subnautica》，第13页 Minutes of Fun",
+          "url": "https://media.gdcvault.com/gdc2019/presentations/Cleveland_Charlie_Design_Of_Subnautica.pdf#page=13",
+          "note": "观察原始演讲中从短时间体验到更完整循环的分段清单，区分实验目标、学生自行设定的验证方法和未来版本最终内容。"
+        },
+        {
+          "title": "开发原型的原始演示与测试反思",
+          "source": "Charlie Cleveland / Unknown Worlds，Ars Technica Extended Interview（2020），含早期原型画面",
+          "url": "https://arstechnica.com/video/watch/subnautica-director-charlie-cleveland-extended-interview/",
+          "note": "在受访者讲述原型及逐次延长可玩体验的段落找出开发画面，联系测试观察与取舍。避免把视频中仍很粗糙的状态视为发布版功能。"
+        }
+      ]
+    },
+    {
+      "key": "2|系统策划|6|0",
+      "theme": "将系统目标转成测试指标与假设",
+      "game": "Celeste",
+      "figures": [
+        {
+          "title": "宽容窗口测试：离开平台的输入",
+          "source": "Maddy Thorson，《Celeste & Forgiveness》，第1节 Coyote Time 原始动图",
+          "url": "https://www.maddymakesgames.com/articles/celeste_and_forgiveness/index.html",
+          "note": "逐帧观察横向移动与跳跃的输入边界。把设计目标变成可观察的游戏测试情形，并区分作者演示和自行提出的测试指标。"
+        },
+        {
+          "title": "输入缓冲：提前输入的响应",
+          "source": "Maddy Thorson，《Celeste & Forgiveness》，第2节 Jump Buffering 原始动图",
+          "url": "https://www.maddymakesgames.com/articles/celeste_and_forgiveness/index.html",
+          "note": "对照落地前后输入及角色反应，制定两组测试情形，讨论如何判断玩家意图有没有被游戏接收。不虚构内部测试数据。"
+        },
+        {
+          "title": "碰撞边界变化的研发说明",
+          "source": "Maddy Thorson，《Celeste & Forgiveness》，第4、5节 Jump Corner Correction / Dash Corner Correction 原始动图",
+          "url": "https://www.maddymakesgames.com/articles/celeste_and_forgiveness/index.html",
+          "note": "对照边缘位置及游戏中角色的运动变化，记录允许误差的条件，并区分测试假设、输入和实际观察结果。"
+        }
+      ]
+    },
+    {
+      "key": "2|系统策划|7|2",
+      "theme": "可玩演示：两个循环及异常恢复",
+      "game": "Hades",
+      "figures": [
+        {
+          "title": "早期体验版本的实际运行流程",
+          "source": "Supergiant Games，Hades Early Access Showcase，2019-12",
+          "url": "https://www.youtube.com/watch?v=KzsUsry-O3E",
+          "note": "观察官方早期试玩所呈现的局内选择与后续场景变化，列出需要清除的局内状态；不推定未出现在画面中的功能。"
+        },
+        {
+          "title": "抢先体验阶段的开发与更新流程",
+          "source": "Noclip / Supergiant Games，The Chaos of Patching Hades — Developing Hell #02，2019-02",
+          "url": "https://www.youtube.com/watch?v=rNaTxFf7McU",
+          "note": "看片中实际开发与补丁迭代过程，联系官方 Welcome to Hell 更新说明所记录的系统引入条件修订。区分局内状态、永久记录和发生版本变更后的兼容性验证。"
+        },
+        {
+          "title": "正式版循环的可玩展示",
+          "source": "Supergiant Games，Hades v1.0 Gameplay Showcase，2020-09",
+          "url": "https://www.youtube.com/watch?v=YZZFlcE0fWE",
+          "note": "将官方正式版演示与2019年素材对照，分析短程循环与局间成长能否由不同界面状态辨认。仅指出可见差异，不把差异擅自归因于某次测试反馈。"
+        }
+      ]
+    },
+    {
+      "key": "2|数值策划|0|2",
+      "theme": "绘制数值模型依赖与资源流向",
+      "game": "Stardew Valley",
+      "figures": [
+        {
+          "title": "社区中心的交付结构与早期界面",
+          "source": "ConcernedApe，Dev Update #20，2014-09-09",
+          "url": "https://www.stardewvalley.net/dev-update-20/",
+          "note": "阅读开发者对房间、收集包和分层奖励的介绍，结合文中实物界面，标出物品交付、完成状态和奖励的关系。早期实现不等于当前版本所有细节。"
+        },
+        {
+          "title": "社区中心的早期房间关系与收集包设想",
+          "source": "Eric Barone / ConcernedApe，原始手写设计笔记，Game Developer 于2023-04-24报道",
+          "url": "https://www.gamedeveloper.com/business/stardew-valley-creator-shares-early-concept-sketches-from-old-notebook",
+          "note": "观察草稿中社区中心的房间和 Junimo 设想，与2014年已完成的收集包菜单比较。原始设计未全部进入正式版；用自己的依赖图标出交付和章节奖励。"
+        },
+        {
+          "title": "从种子到作物的真实资源表",
+          "source": "Stardew Valley Wiki，Parsnip 条目，游戏资料表及生长阶段图片",
+          "url": "https://stardewvalleywiki.com/Parsnip",
+          "note": "核对购买价、生长时间、产物数量及各生长阶段的图示。将成熟前的等待作为资源模型中的时间条件。"
+        }
+      ]
+    },
+    {
+      "key": "2|数值策划|1|0",
+      "theme": "定义属性层级、攻防关系和数据单位",
+      "game": "League of Legends",
+      "figures": [
+        {
+          "title": "Riot 的分玩家层级数值平衡判定表",
+          "source": "Riot Games，2019 /dev: Life of a Patch，State of the Game 数据阈值与9.13候选图表",
+          "url": "https://www.leagueoflegends.com/en-us/news/dev/dev-life-of-a-patch/",
+          "note": "比较 Average、Skilled、Elite、Pro 使用的不同指标单位；胜率百分比、禁用率与属性点不要作为同一数量计算。"
+        },
+        {
+          "title": "全英雄基础属性与成长属性修订",
+          "source": "Riot Games，Patch 12.10 Notes，Champion Durability Update 条目",
+          "url": "https://www.leagueoflegends.com/en-us/news/game-updates/patch-12-10-notes/",
+          "note": "阅读2022年5月的该版本记录：区分基础生命值与每级成长、护甲与魔抗的单位。作为历史版本的数值变化，不代表当前版本。"
+        },
+        {
+          "title": "改动前的属性体系目标",
+          "source": "Riot Games，Quick Gameplay Thoughts 5/6（2022），Champion Durability Update 的预告",
+          "url": "https://www.leagueoflegends.com/en-us/news/dev/quick-gameplay-thoughts-5-6/",
+          "note": "和正式更新日志对读：从设计目标到全局属性修改再到个别英雄重新平衡，识别设计意图与正式数值的区别。原文为开发说明，不是伪造内部工作表。"
+        }
+      ]
+    },
+    {
+      "key": "2|数值策划|1|1",
+      "theme": "从目标时间反推经验与等级曲线",
+      "game": "League of Legends",
+      "figures": [
+        {
+          "title": "英雄等级经验阈值表",
+          "source": "League of Legends Wiki · 社区维护的游戏数据",
+          "url": "https://wiki.leagueoflegends.com/en-us/Experience_%28champion%29",
+          "note": "查阅等级及累计经验表，将累计量和本级所需增量分开。数值随版本变化；维基不是Riot内部设计表。"
+        },
+        {
+          "title": "2023季前赛的单人兵线经验调整",
+          "source": "Riot Games · 12.22版本公告（2022-11-15），Lane Gold and Experience Changes",
+          "url": "https://www.leagueoflegends.com/en-gb/news/game-updates/patch-12-22-notes/",
+          "note": "查看兵线经验的修改前后数值；如果升级阈值不变，输入速率变化会怎样影响到达等级的时间？真实开发调整记录。"
+        },
+        {
+          "title": "不同来源经验的阶段化调节",
+          "source": "Riot Games · 14.10版本公告（2024-05-14），Experience and Gold",
+          "url": "https://www.leagueoflegends.com/en-us/news/game-updates/patch-14-10-notes/",
+          "note": "查阅双人经验与河蟹等野怪不同等级的经验调整数据。辨别目标等级节奏与各位置经验来源之间的关系。历史版本，不替代当前数据。"
+        }
+      ]
+    },
+    {
+      "key": "2|数值策划|1|2",
+      "theme": "比较线性、幂和分段的属性成长",
+      "game": "League of Legends",
+      "figures": [
+        {
+          "title": "4.20版：从每级固定属性到成长属性",
+          "source": "Riot Pwyff · 2014年4.20版本说明（Nerfplz存档）",
+          "url": "https://www.nerfplz.com/2014/11/official-patch-420-notes-released.html",
+          "note": "查看Stats Gained Per Level小节的前后数值及设计目的；注意改变成长形状和降低前期等级差的区别。非现行版本，第三方保存的官方公告。"
+        },
+        {
+          "title": "等级增量与累计成长公式",
+          "source": "League of Legends Wiki · Champion statistic，Growth by level",
+          "url": "https://wiki.leagueoflegends.com/en-us/Champion_statistics",
+          "note": "比较从1到2与后续等级的增量公式，将每级增长和累计属性分开。社区维护数据，不是Riot内部表。"
+        },
+        {
+          "title": "12.10耐久度改版的基础值与成长值",
+          "source": "Riot Games · Patch 12.10，2022-05-24",
+          "url": "https://www.leagueoflegends.com/en-us/news/game-updates/patch-12-10-notes/",
+          "note": "查看Base Stats Durability Package中的基础生命值、生命及双抗成长数值，区分调整截距、增长系数和成长公式。观察版本后续修正记录。"
+        }
+      ]
+    },
+    {
+      "key": "2|数值策划|1|3",
+      "theme": "分配总属性预算、校验等级档位",
+      "game": "Pokémon",
+      "figures": [
+        {
+          "title": "水伊布：生命值倾向的数据条与等级区间",
+          "source": "Pokémon Database · Vaporeon Base stats",
+          "url": "https://pokemondb.net/pokedex/vaporeon",
+          "note": "观察六维数据条和基础总和；核对同一等级的最小最大值，区分种族值与实际个体数值。社区整理的游戏数据，不是官方内部设计表。"
+        },
+        {
+          "title": "雷伊布：速度倾向的同总量数据条",
+          "source": "Pokémon Database · Jolteon Base stats",
+          "url": "https://pokemondb.net/pokedex/jolteon",
+          "note": "对照水伊布的六维配置。在总量相同条件下，哪一维的预算发生转移？"
+        },
+        {
+          "title": "火伊布：物攻倾向及同族演化对比",
+          "source": "Pokémon Database · Flareon Base stats",
+          "url": "https://pokemondb.net/pokedex/flareon",
+          "note": "比较第三种同总和分配。区分游戏中的真实基础数值与由玩家训练、版本和规则决定的实际表现。"
+        }
+      ]
+    },
+    {
+      "key": "2|数值策划|2|0",
+      "theme": "绘制战斗、技能与伤害结算顺序",
+      "game": "Slay the Spire",
+      "figures": [
+        {
+          "title": "卡牌结算与虚拟回合资源的界面实例",
+          "source": "Casey Yano / Mega Crit，GDC 2019 Slay the Spire: Success through Marketability，第25页 User Experience (UX) Design",
+          "url": "https://media.gdcvault.com/gdc2019/presentations/Yano_Casey_SlayTheSpire.pdf#page=25",
+          "note": "用原始开发者演讲截图区分卡牌执行、能量消耗、虚拟生命值和回合结束；勿从一张截图推断游戏内部完整算法。"
+        },
+        {
+          "title": "从下一动作表到意图显示的前后迭代",
+          "source": "Anthony Giovannetti 与 Casey Yano，Ars Technica War Stories（2019），开发者访谈及对应版本画面",
+          "url": "https://arstechnica.com/video/watch/war-stories-slay-the-spire-war-stories/?c=series",
+          "note": "比较旧版信息显示与最终意图图标。明确回合预测、当前状态及实际结算是不同时间点。"
+        },
+        {
+          "title": "基于格挡的卡牌组合例",
+          "source": "Cornell Game Design Initiative，2026春 Design Elements，第26页 Slay the Spire",
+          "url": "https://www.cs.cornell.edu/courses/cs5152/2026sp/lectures/lecture15/slides-15.pdf#page=26",
+          "note": "教学案例使用真实游戏界面解释格挡与卡牌效果的关系，不是Mega Crit内部设计稿；结合前两项，梳理虚拟数值状态改变后才读取的结算值。"
+        }
+      ]
+    },
+    {
+      "key": "2|数值策划|2|1",
+      "theme": "比较减法和比例减伤公式及极端输入",
+      "game": "Slay the Spire",
+      "figures": [
+        {
+          "title": "防御牌Defend的基础与升级数值",
+          "source": "Slay the Spire Wiki · 实际卡牌及规则",
+          "url": "https://slaythespire.wiki.gg/wiki/Defend_R",
+          "note": "比较基础防御牌与升级卡；记录能量消耗和格挡数值。"
+        },
+        {
+          "title": "Weak减益规则",
+          "source": "Game Design Lab · Combat系统拆解及状态图标",
+          "url": "https://teemo.dev/game-design/slay-the-spire/systems/combat-energy-block-and-enemy/",
+          "note": "观察虚弱的伤害修正，区分比例修正和固定格挡。"
+        },
+        {
+          "title": "格挡和攻击结算规则",
+          "source": "SlaySpireDB · 伤害与格挡计算",
+          "url": "https://slayspiredb.com/guides/how-attack-damage-is-calculated-in-slay-the-spire",
+          "note": "玩家维护规则记录，不是开发团队内部表格；按游戏版本对照。"
+        }
+      ]
+    },
+    {
+      "key": "2|数值策划|2|2",
+      "theme": "设计命中/暴击独立判定与单次圆桌概率",
+      "game": "Pokémon",
+      "figures": [
+        {
+          "title": "命中率及回避率的历代规则",
+          "source": "Bulbapedia · Accuracy，真实游戏数据整理及阶段数值表",
+          "url": "https://bulbapedia.bulbagarden.net/wiki/Accuracy",
+          "note": "比较不同世代的命中修正表，不将现代版本与初代公式混用。维基为社区研究，非开发组内部表。"
+        },
+        {
+          "title": "暴击概率及历代规则对照",
+          "source": "Bulbapedia · Critical hit，历史版本概率表及实机图",
+          "url": "https://bulbapedia.bulbagarden.net/wiki/Critical_hit",
+          "note": "区分暴击阶段和独立命中判定；阅读各世代表。"
+        },
+        {
+          "title": "Swift例外：招式参数及动画",
+          "source": "Bulbapedia · Swift move，历代招式资料与动图",
+          "url": "https://bulbapedia.bulbagarden.net/wiki/Swift_%28move%29",
+          "note": "对照招式的命中规则及不同世代的例外，思考概率系统是否允许跳过某些判定。"
+        }
+      ]
+    },
+    {
+      "key": "2|数值策划|2|3",
+      "theme": "建立攻击间隔、技能频率和战斗时长TTK",
+      "game": "League of Legends",
+      "figures": [
+        {
+          "title": "冷却缩减与技能急速的设计转换",
+          "source": "Riot Games · 2020 Preseason 2021 Champion Class Item Goals，Cooldown Reduction Rework",
+          "url": "https://www.leagueoflegends.com/en-us/news/riot-games/preseason-2021-champion-class-item-goals/",
+          "note": "原始版本研发说明；对照旧CDR与新技能急速对单位时间施放次数的计算。"
+        },
+        {
+          "title": "基础频率、倍率与英雄参数",
+          "source": "League of Legends Wiki · Attack Speed / List of Champions，社区规则及数据表",
+          "url": "https://wiki.leagueoflegends.com/en-us/List_of_champions/Attack_speed",
+          "note": "记录英雄初始攻击速度、倍率与成长参数；数据随版本修改，不当作内部平衡表。"
+        },
+        {
+          "title": "技能急速换算与实际装备数据",
+          "source": "League of Legends Wiki · Haste，社区公式及装备表",
+          "url": "https://wiki.leagueoflegends.com/en-us/Haste",
+          "note": "理解技能间隔、实际施放频率与装备属性之间的区别，按对应版本验证。"
+        }
+      ]
+    },
+    {
+      "key": "2|数值策划|3|0",
+      "theme": "量化职业职责与技能预算",
+      "game": "League of Legends",
+      "figures": [
+        {
+          "title": "辅助专属任务升级的设计目标",
+          "source": "Riot Endstep / Riot Rose7ea · /dev: 2024 Item Changes，Support Exclusive Upgrades",
+          "url": "https://www.leagueoflegends.com/en-us/news/dev/dev-2024-item-changes/",
+          "note": "比较设计者所述五种升级选择、相同基础属性及不同被动的目的；原始研发日志。"
+        },
+        {
+          "title": "14.1辅助装备图标及实际数值",
+          "source": "Riot Games · Patch 14.1 Notes，Support Items",
+          "url": "https://www.leagueoflegends.com/en-gb/news/game-updates/patch-14-1-notes/",
+          "note": "对照Dream Maker和Solstice Sleigh等装备图标及上线数据；记录不同触发条件和收益。"
+        },
+        {
+          "title": "14.4辅助经济与成长曲线修订",
+          "source": "Riot Games · Patch 14.4 Notes，Support Items",
+          "url": "https://www.leagueoflegends.com/en-us/news/game-updates/patch-14-4-notes/",
+          "note": "对照World Atlas、Bounty of Worlds等图标和正式版本前后数值；观察早期强势向后期曲线调整的理由。"
+        }
+      ]
+    },
+    {
+      "key": "2|数值策划|3|1",
+      "theme": "搭建装备、强化、随机属性的子模型",
+      "game": "Diablo III",
+      "figures": [
+        {
+          "title": "秘士工坊的成长概念图与附魔界面规则",
+          "source": "Blizzard · Reaper of Souls First Look: The Mystic，早期Cart概念及Enchanting章节",
+          "url": "https://news.blizzard.com/en-gb/article/11337855/reaper-of-souls-first-look-the-mystic",
+          "note": "结合早期工坊概念图与官方操作规则，记录附魔所选词条被锁定与可反复随机的关系。"
+        },
+        {
+          "title": "装备搭配预设",
+          "source": "Blizzard · Patch 2.5.0 原始截图，The Armory",
+          "url": "https://news.blizzard.com/en-us/article/20597130/first-look-patch-2-5-0",
+          "note": "观察整套装备与宝石在独立搭配界面管理的方式；区别于单件附魔的词条变化。"
+        },
+        {
+          "title": "材料分类与独立储存界面",
+          "source": "Blizzard · Patch 2.5.0 原始截图，Crafting Materials UI",
+          "url": "https://news.blizzard.com/en-us/article/20597130/first-look-patch-2-5-0",
+          "note": "观察制作消耗品在独立账户材料界面中的集中管理，联系装备改造的长期材料消耗。"
+        }
+      ]
+    },
+    {
+      "key": "2|数值策划|3|2",
+      "theme": "基于成长标杆生成敌人强度和PVE难度",
+      "game": "Slay the Spire",
+      "figures": [
+        {
+          "title": "进阶难度的玩家分层",
+          "source": "Anthony Giovannetti / Mega Crit · GDC 2019 原始讲稿，第16页 Ascension: Player Skill Stratification",
+          "url": "https://media.gdcvault.com/gdc2019/presentations/Giovannetti_Anthony_SlayTheSpire.pdf#page=16",
+          "note": "查看开发者关于20个进阶难度与玩家差异的图示；该课使用初代规则。"
+        },
+        {
+          "title": "累积进阶难度实际修改表",
+          "source": "Slay the Spire 1 Wiki · Ascension，社区版本规则表",
+          "url": "https://slaythespire.wiki.gg/wiki/Ascension",
+          "note": "观察难度的累积、敌人数量和资源变化，而不是全部参数乘一个系数。"
+        },
+        {
+          "title": "进阶难度1–20的分层对照",
+          "source": "GameSaveLab · 初代Ascension全阶段规则与数值整理",
+          "url": "https://gamesavelab.com/slay-the-spire/guides/ascension-levels/",
+          "note": "以表格对照最大生命、治疗、事件与商店的独立修改；此为第三方整理，并非设计者文档。"
+        }
+      ]
+    },
+    {
+      "key": "2|数值策划|3|3",
+      "theme": "构建对局矩阵、相克与敏感性分析",
+      "game": "Pokémon",
+      "figures": [
+        {
+          "title": "第六世代起属性相克矩阵",
+          "source": "Bulbapedia · Type/Type chart，Generation VI onward数据表",
+          "url": "https://bulbapedia.bulbagarden.net/wiki/Type/Type_chart#Generation_VI_onward",
+          "note": "观察相性并非对称且同时包含无效、减半和加倍。社区规则整理。"
+        },
+        {
+          "title": "旧世代到新世代相克变化",
+          "source": "Bulbapedia · Type/Type chart，Changes章节及Generations II-V数据表",
+          "url": "https://bulbapedia.bulbagarden.net/wiki/Type/Type_chart#Changes",
+          "note": "比较新增类型前后的矩阵单元变化；不要把不同世代混成同一张表。"
+        },
+        {
+          "title": "双属性相乘及角色类型",
+          "source": "Bulbapedia · Type，类型标识及规则说明",
+          "url": "https://bulbapedia.bulbagarden.net/wiki/Type_effectiveness",
+          "note": "检查合并两种防守属性时倍率和无效情况，作为矩阵敏感性研究依据。"
+        }
+      ]
+    },
+    {
+      "key": "2|数值策划|4|0",
+      "theme": "区分封闭、市场/计划经济与I/O(B)结构",
+      "game": "Albion Online",
+      "figures": [
+        {
+          "title": "玩家生产与掉落之间的黑市",
+          "source": "Robin Henkys / Sandbox Interactive · 2017官方视频 The Black Market",
+          "url": "https://www.youtube.com/watch?v=0K56Suhauc8",
+          "note": "对照开发者展示，区分玩家产出的装备、系统采购以及掉落需求三类流向；这是首发版本的设计说明。"
+        },
+        {
+          "title": "Hector版本的物品回收设计",
+          "source": "Sandbox Interactive · 2017 Hector Update公开研发公告",
+          "url": "https://albiononline.com/news/may-update-hector-announcement",
+          "note": "定位Black Market章节，核对新增掉落与玩家生产经济如何共存、低级物品回收的设计目的。"
+        },
+        {
+          "title": "真实市场交易界面",
+          "source": "David Salz / Sandbox Interactive · Albion Online devcom Cologne 2018讲稿，第22页",
+          "url": "https://davidsalz.de/wp-content/uploads/2019/01/Albion-Online-devcom-Cologne-2018.pdf#page=22",
+          "note": "查看Market Buy Dialog截图，识别市场买单及可见物品数据；这是独立技术演讲中的实机界面，不是2017 GDC讲稿。"
+        }
+      ]
+    },
+    {
+      "key": "2|数值策划|4|1",
+      "theme": "设计货币层级、绑定与兑换的套利检查",
+      "game": "Guild Wars 2",
+      "figures": [
+        {
+          "title": "账户钱包与货币归属",
+          "source": "ArenaNet Support · FAQ: In-Game Currency Wallet，wallet-full.png官方截图",
+          "url": "https://help.guildwars2.com/hc/en-us/articles/230429967-FAQ-In-Game-Currency-Wallet",
+          "note": "观察不同货币在账户统一显示，又保持各自用途；区分账户绑定与跨账户交易。"
+        },
+        {
+          "title": "2013年统一钱包改造",
+          "source": "Rob Thody / ArenaNet · Introducing The Wallet官方设计日志",
+          "url": "https://www.guildwars2.com/en/news/introducing-the-wallet/",
+          "note": "阅读旧角色独立存量到统一账户余额的迁移规则和官方货币清单，检查合并状态。"
+        },
+        {
+          "title": "2015年钱包界面与用途分类",
+          "source": "Matt Pennebaker / ArenaNet · Updating Your Wallet官方研发日志",
+          "url": "https://www.guildwars2.com/en/news/updating-your-wallet/",
+          "note": "核对旧网格到分类列表、更换货币用途及转移的规则，避免把可见于钱包等同于可任意兑换。"
+        }
+      ]
+    },
+    {
+      "key": "2|数值策划|4|2",
+      "theme": "建立相对价值锚与边际性价比",
+      "game": "Stardew Valley",
+      "figures": [
+        {
+          "title": "背包容量与升级成本",
+          "source": "Stardew Valley Wiki · Inventory，Inventory Screen及Upgrades表（社区整理）",
+          "url": "https://stardewvalleywiki.com/Inventory#Upgrades",
+          "note": "对照容量增量和成本，不只比较升级总价；UI图示与规则表来自实际游戏。"
+        },
+        {
+          "title": "种子与作物价格对照",
+          "source": "Stardew Valley Wiki · Crops，Spring/Summer/Fall Crops数据表",
+          "url": "https://stardewvalleywiki.com/Crops",
+          "note": "用同一季节的一般作物比较购入成本、售价和生长时间，区分一次性投入与跨天收益。"
+        },
+        {
+          "title": "初始作物的生长、售价与质量",
+          "source": "Stardew Valley Wiki · Parsnip，价格及Stages/Calendar表",
+          "url": "https://stardewvalleywiki.com/Parsnip",
+          "note": "以初始作物实际数据作为相对价值锚，再讨论不同质量、时间及背包投资的机会成本。"
+        }
+      ]
+    },
+    {
+      "key": "2|数值策划|4|3",
+      "theme": "设计经济反馈、币量风险与回收方案",
+      "game": "Guild Wars 2",
+      "figures": [
+        {
+          "title": "经济状态的官方数据图",
+          "source": "John Smith / ArenaNet · On the State of the Guild Wars 2 Economy，Supply and Demand配图",
+          "url": "https://www.guildwars2.com/en-gb/news/john-smith-on-the-state-of-the-guild-wars-2-economy/",
+          "note": "查看开发组关于供需偏离、过剩物品和相应回收机制的发布图，不研究或复现任何漏洞。"
+        },
+        {
+          "title": "新交易所与交付状态",
+          "source": "ArenaNet · Introducing the New Trading Post，Delivery Box章节",
+          "url": "https://www.guildwars2.com/en/news/introducing-the-new-trading-post/",
+          "note": "观察金币和物品的待领取状态及界面设计，区分交易完成与物品交付。"
+        },
+        {
+          "title": "交易所筛选和搜索的正式迭代",
+          "source": "ArenaNet · 同一官方研发日志，Browsing, Searching and Filtering章节",
+          "url": "https://www.guildwars2.com/en/news/introducing-the-new-trading-post/",
+          "note": "比较前后分类、供给可见性与交易信息如何影响需求判断，而非把价格变化当成唯一指标。"
+        }
+      ]
+    },
+    {
+      "key": "2|数值策划|5|0",
+      "theme": "从养成目标反推消耗模型和价格曲线",
+      "game": "Animal Crossing: New Horizons",
+      "figures": [
+        {
+          "title": "新地平线历次房屋贷款与空间",
+          "source": "Nookipedia · Home loan，In New Horizons表（社区规则整理）",
+          "url": "https://nookipedia.com/wiki/Home_loan#In_New_Horizons",
+          "note": "对照每次房屋扩建的贷款数值和功能收益，仅使用新地平线版本的数据。"
+        },
+        {
+          "title": "房屋外形与房间阶段",
+          "source": "Nookipedia · Player house，New Horizons房屋扩建图表",
+          "url": "https://nookipedia.com/wiki/Player_house",
+          "note": "查看房屋阶段及新增房间；比较价格变化与实际可用空间，而非只看累计支出。"
+        },
+        {
+          "title": "外观功能的阶段解锁",
+          "source": "Nookipedia · House customization，新地平线外观示例",
+          "url": "https://nookipedia.com/wiki/House_customization",
+          "note": "观察屋顶、外墙、邮箱等自定义随扩建开放的条件，区分空间收益与装饰性成长目标。"
+        }
+      ]
+    },
+    {
+      "key": "2|数值策划|5|1",
+      "theme": "设计一次性/重复玩法产出与掉落预算",
+      "game": "Hades",
+      "figures": [
+        {
+          "title": "2019年Pact与奖励重构",
+          "source": "Supergiant Games · The Superstar Update，Early Access Patch 028",
+          "url": "https://www.supergiantgames.com/blog/hades-superstar-update-patch-notes/",
+          "note": "定位Pact of Punishment部分，查证首次完成奖励与旧Heat资源规则的版本差异。"
+        },
+        {
+          "title": "正式游戏Pact界面与奖励条件",
+          "source": "Hades Wiki · Pact of Punishment，Bounties说明及实机画面（社区整理）",
+          "url": "https://hades.fandom.com/wiki/Pact_of_Punishment",
+          "note": "区分已领取与未领取的挑战奖励，明确匹配难度的状态，而非把一次性收入计入每次稳定产出。"
+        },
+        {
+          "title": "奖励范围的版本扩展",
+          "source": "Supergiant Games · Welcome to Hell Update正式补丁日志",
+          "url": "https://www.supergiantgames.com/blog/hades-welcome-to-hell-update-patch-notes/",
+          "note": "对照Bounties上限调整及关卡奖励预览的改动，记录变更时间，不混用不同测试版。"
+        }
+      ]
+    },
+    {
+      "key": "2|数值策划|5|3",
+      "theme": "设定运营活动、商业化与公平性护栏",
+      "game": "Fortnite",
+      "figures": [
+        {
+          "title": "服装不影响游戏竞争表现",
+          "source": "Epic Games Support · Do Fortnite outfits provide a gameplay advantage? 官方支持规则",
+          "url": "https://www.epicgames.com/help/c-34254770/c-33726977/a13997117",
+          "note": "区分外观大小与实际碰撞体、竞争优势；作为公平性边界，不将付费体验等同于能力。"
+        },
+        {
+          "title": "2024年通行证道具排他性调整",
+          "source": "Epic Games · Change to Item Exclusivity in Future Fortnite Battle Passes，官方FAQ及标识",
+          "url": "https://www.fortnite.com/news/change-to-item-exclusivity-in-future-fortnite-battle-passes?lang=en-US",
+          "note": "观察过期道具未来可用政策、非保证条款和时间边界；考察玩家是否得到清楚、可信的告知。"
+        },
+        {
+          "title": "跨玩法统一成长进度",
+          "source": "Epic Games · 2024-10-28 Progress Your Fortnite Passes，Fortnite Pass Progression XP官方示意图",
+          "url": "https://www.fortnite.com/news/coming-soon-progress-your-fortnite-passes-by-playing-any-experience",
+          "note": "对照经验值共用及各通行证独立领取的界面说明，讨论让玩家自由选择玩法的设计取舍。"
+        }
+      ]
+    },
+    {
+      "key": "2|数值策划|6|0",
+      "theme": "构建随机掉落的权重、期望与方差",
+      "game": "Slay the Spire",
+      "figures": [
+        {
+          "title": "遗物与宝箱的条件分布",
+          "source": "Game Design Lab · Slay the Spire原版PC V2.3 Relics Reference（第三方数据整理）",
+          "url": "https://teemo.dev/game-design/slay-the-spire/systems/relics-reference/",
+          "note": "查看宝箱大小与遗物稀有度的条件权重表，避免直接用基础遗物池代替宝箱条件概率。"
+        },
+        {
+          "title": "宝箱类型及奖励组成",
+          "source": "Slay the Spire 1 Wiki · Mechanics，Chests章节（社区规则与图示）",
+          "url": "https://slaythespire.wiki.gg/wiki/Mechanics",
+          "note": "对照宝箱图及奖励数据，区分金币与遗物的共同事件；是原版资料，不是续作。"
+        },
+        {
+          "title": "随机奖励池的大学课程拆解",
+          "source": "Cornell University · CS5152 2025 lecture 14，第39页 Other Considerations in Slay the Spire",
+          "url": "https://www.cs.cornell.edu/courses/cs5152/2025sp/lectures/lecture14/slides-14.pdf#page=39",
+          "note": "独立教学材料：区分卡牌、遗物和药水的随机生成，联系期望与离散程度。"
+        }
+      ]
+    },
+    {
+      "key": "2|数值策划|6|3",
+      "theme": "联动RPG行为、策略选择和资源日模拟",
+      "game": "Stardew Valley",
+      "figures": [
+        {
+          "title": "一天内的时间流转",
+          "source": "Stardew Valley Wiki · Day Cycle，Passage of time与日程规则（社区整理）",
+          "url": "https://stardewvalleywiki.com/Day_Cycle",
+          "note": "对照时间推进及不同界面时钟状态，记录游戏日的有限时间约束。"
+        },
+        {
+          "title": "防风草生长阶段与日历",
+          "source": "Stardew Valley Wiki · Parsnip，Stages/Crop Growth Calendar表",
+          "url": "https://stardewvalleywiki.com/Parsnip#Crop_Growth_Calendar",
+          "note": "以日历检查种植、照料至成熟的离散天数及季末边界，作为任务排程的实际依据。"
+        },
+        {
+          "title": "每日携带与储存容量",
+          "source": "Stardew Valley Wiki · Inventory，实际物品栏及升级表",
+          "url": "https://stardewvalleywiki.com/Inventory",
+          "note": "观察资源日模拟中的背包容量与物品操作约束，明确何时需要返回储存或交易。"
+        }
+      ]
+    },
+    {
+      "key": "2|数值策划|7|0",
+      "theme": "执行经济、成长和战斗的三重复盘",
+      "game": "Diablo III",
+      "figures": [
+        {
+          "title": "2.3.0工艺成本前后配方对照",
+          "source": "Nevalistis / Blizzard · Patch 2.3.0 Preview: Adventure Mode，Crafterpiece Theater官方对照图",
+          "url": "https://news.blizzard.com/en-gb/article/19842936/patch-2-3-0-preview-adventure-mode",
+          "note": "查看原配方与改版配方的材料项目及数量，区分制作成本、回收与资源来源变化。"
+        },
+        {
+          "title": "2.3.0冒险模式奖励与难度边界",
+          "source": "Blizzard · 同一正式预览，Bountiful Bounties及Rifting It Forward章节",
+          "url": "https://news.blizzard.com/en-gb/article/19842936/patch-2-3-0-preview-adventure-mode",
+          "note": "对照悬赏、材料与秘境的奖励分工，观察由限制钥匙到进入规则简化的设计意图。"
+        },
+        {
+          "title": "2.5.0装备养成与系统界面改版",
+          "source": "Blizzard · First Look - Patch 2.5.0，Armory与Crafting Materials UI原始截图",
+          "url": "https://news.blizzard.com/en-us/article/20597130/first-look-patch-2-5-0",
+          "note": "比较装备预设、材料独立存储及成长目标调整；把经济、成长与实际操作联系起来，而非拼成一张无版本的表。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|0|0",
+      "theme": "拆解现有战斗循环",
+      "game": "Slay the Spire",
+      "figures": [
+        {
+          "title": "从早期界面到下一步意图提示",
+          "source": "Mega Crit / Ars Technica · War Stories: Slay the Spire，开发者展示原型及敌方意图",
+          "url": "https://arstechnica.com/video/watch/war-stories-slay-the-spire-war-stories/?c=series",
+          "note": "暂停早期版本与成熟界面的对照片段，注意玩家此前需要猜测的信息何时变成可见信息。"
+        },
+        {
+          "title": "正式版回合界面",
+          "source": "Mega Crit · Steam官方商店实机截图",
+          "url": "https://store.steampowered.com/app/646570/Slay_the_Spire/",
+          "note": "在同一张实机画面中定位手牌、能量、意图和结束回合按钮，理解它们如何串起一次选择与反馈。"
+        },
+        {
+          "title": "选牌与胜率研究",
+          "source": "Anthony Giovannetti / Mega Crit · Slay the Spire: Metrics Driven Design and Balance，GDC 2019原始讲稿",
+          "url": "https://media.gdcvault.com/gdc2019/presentations/Giovannetti_Anthony_SlayTheSpire.pdf",
+          "note": "阅读开发者的卡牌选择和结果统计，区分循环设计的假设与玩家实际做出的选择。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|0|1",
+      "theme": "操作和策略空间",
+      "game": "Tetris",
+      "figures": [
+        {
+          "title": "七种方块与即时操作反馈",
+          "source": "Tetris官方网页版 · Play Tetris",
+          "url": "https://tetris.com/play-tetris",
+          "note": "对照方块位移、旋转、落点预览和当前棋盘；观察同一个方块在不同位置所形成的可行摆放空间。"
+        },
+        {
+          "title": "移动、旋转与锁定",
+          "source": "TetrisWiki · Gameplay overview，社区机制说明",
+          "url": "https://www.tetris.wiki/Gameplay_overview",
+          "note": "区分操作输入、棋盘状态与方块锁定的规则；并非所有版本都实现完全相同的行为。"
+        },
+        {
+          "title": "历史版本的控制表",
+          "source": "SEGA · Mega Drive Mini官方 Tetris 操作手册",
+          "url": "https://manuals.sega.com/megadrivemini/pdf/TETRIS.pdf#page=2",
+          "note": "对照历史版本控制说明和现代官方网页版，不把后来的机制直接归入早期版本。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|0|2",
+      "theme": "对比敌我攻防",
+      "game": "Tetris 99",
+      "figures": [
+        {
+          "title": "消行、目标选择与垃圾行预警",
+          "source": "Nintendo · Boost your block-dropping abilities with our TETRIS 99 tips，官方图文",
+          "url": "https://www.nintendo.com/en-gb/News/2019/March/Boost-your-block-dropping-abilities-with-our-TETRIS-99-tips--1526705.html",
+          "note": "观察目标选择栏、即将到来的垃圾行提示和棋盘边界，区分本地消行与多人游戏中的反馈。"
+        },
+        {
+          "title": "99人棋盘与自己的棋盘",
+          "source": "Ars Technica · Tetris 99评测及实机截图（第三方）",
+          "url": "https://arstechnica.com/gaming/2019/02/tetris-99-isnt-just-a-great-twist-on-a-classic-its-a-gameplay-revolution/",
+          "note": "对比中央可操作棋盘与外围状态信息的视觉权重，辨别玩家此刻能做的事和仅供观察的状态。"
+        },
+        {
+          "title": "目标规则的开发取舍",
+          "source": "Nintendo Everything · Tetris 99开发者访谈",
+          "url": "https://nintendoeverything.com/tetris-99-devs-on-how-the-game-came-to-be-scrapped-targeting-mechanics-future-plans-much-more/",
+          "note": "阅读被舍弃的目标选择设计与最终方案的来历，作为规则迭代的开发证据，而非实机操作指南。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|0|3",
+      "theme": "定义体验目标",
+      "game": "Celeste",
+      "figures": [
+        {
+          "title": "容错的动作演示",
+          "source": "Maddy Thorson / GameSpot · Celeste Dev Explains How They Made Their Game Feel So Good，开发者GIF",
+          "url": "https://www.gamespot.com/articles/celeste-dev-explains-how-they-made-their-game-feel/1100-6474775/",
+          "note": "逐个观察土狼时间、跳跃输入缓存及边角修正的动画，区分玩家预期动作和程序边界。"
+        },
+        {
+          "title": "平台跳跃的实测比较",
+          "source": "Game Maker’s Toolkit · Why Does Celeste Feel So Good? 视频",
+          "url": "https://www.youtube.com/watch?v=yorTG9at90g",
+          "note": "关注跳跃轨迹和时序比较；它是第三方分析，与开发者的具体实现说明相互印证。"
+        },
+        {
+          "title": "底层移动与像素碰撞",
+          "source": "Maddy Thorson · Celeste & TowerFall Physics开发者技术文章",
+          "url": "https://www.mattmakesgames.com/articles/celeste_and_towerfall_physics/index.html",
+          "note": "结合整数坐标移动与碰撞示例，理解实现约束；不要把底层物理细节等同于全部游戏感。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|1|0",
+      "theme": "提炼最小玩法动词",
+      "game": "Untitled Goose Game",
+      "figures": [
+        {
+          "title": "鹅可以做什么",
+          "source": "House House / Panic · Untitled Goose Game官方发布视频",
+          "url": "https://www.youtube.com/watch?v=5OrLdnOUEkY",
+          "note": "从画面中分别记录鸣叫、抓取、移动与低头等可观察动作，不把多步目标误写为一个基础动词。"
+        },
+        {
+          "title": "游戏空间里的行动组合",
+          "source": "ACMI澳大利亚国家银幕文化博物馆 · The world of Untitled Goose Game，作品馆藏",
+          "url": "https://www.acmi.net.au/works/122683--the-world-of-untitled-goose-game/",
+          "note": "观察场景中对象的位置与鹅的活动空间，将动作和作用对象放在同一语境里。"
+        },
+        {
+          "title": "原始制作材料",
+          "source": "Powerhouse Museum · Untitled Goose Game相关设计馆藏，object 665044",
+          "url": "https://collection.powerhouse.com.au/object/665044",
+          "note": "核对机构登记的制作资料，再同发布版动作比较；历史材料和最终游戏并非必然一一对应。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|1|1",
+      "theme": "组织奖励与风险",
+      "game": "Hollow Knight",
+      "figures": [
+        {
+          "title": "暗影回收与Jiji",
+          "source": "Team Cherry · October Update: The Mystic Jiji，2016官方开发日志",
+          "url": "https://www.teamcherry.com.au/blog/a-hrefhttpteamcherrycomauoctober-update-the-mystic-jiji-titlelink-to-october-update-the-mystic-jijioctober-update-the-mystic-jijia",
+          "note": "观察开发日志中的角色与场景图，辨认Jiji的功能如何提供另一种找回遗失资源的途径。"
+        },
+        {
+          "title": "生命与资源的HUD",
+          "source": "Team Cherry · Hollow Knight官方印刷手册英文版，公开存档，第4页",
+          "url": "https://cdn.pidgi.net/images/5/51/Manual_EN_-_Hollow_Knight.pdf#page=4",
+          "note": "核对原版界面图示、面具、灵魂与Geo的状态展示，避免将不同资源混成一条风险指标。"
+        },
+        {
+          "title": "暗影与遗失资源状态",
+          "source": "Hollow Knight Wiki · Shade，社区实机资料",
+          "url": "https://hollowknight.wiki/w/Shade",
+          "note": "对照暗影图像及Geo遗失和恢复的条件，区分可恢复状态、失败状态与最终永久损失。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|1|2",
+      "theme": "连接次级机制",
+      "game": "Super Mario Odyssey",
+      "figures": [
+        {
+          "title": "帽子动作与附身展示",
+          "source": "Nintendo · Super Mario Odyssey官方游戏页面，视频及截图",
+          "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html?pp=1",
+          "note": "观察丢帽动作怎样连接到对象交互与移动，通过实机画面辨认主要机制和次级用途。"
+        },
+        {
+          "title": "不同对象改变动词集合",
+          "source": "Super Mario Wiki · Capture，附身对象图表（社区资料）",
+          "url": "https://www.mariowiki.com/Capture",
+          "note": "对照对象图片和能力列表，注意并非所有对象都拥有相同移动方式、控制条件和退出状态。"
+        },
+        {
+          "title": "帽子概念的研发来历",
+          "source": "TIME · Nintendo开发成员对Super Mario Odyssey的访谈",
+          "url": "https://time.com/4997917/super-mario-odyssey-nintendo-switch/",
+          "note": "阅读机制构思与试验的过程，区分原型探索阶段的功能想法和发布版形成的具体组合。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|1|3",
+      "theme": "检查循环死角",
+      "game": "Baba Is You",
+      "figures": [
+        {
+          "title": "同一墙体的两个规则状态",
+          "source": "Arvi Teikari · Reading the Rules: Designing Baba Is You，GDC 2020原始讲稿，第6页",
+          "url": "https://media.gdcvault.com/gdc2020/presentations/Reading%20the%20rules_Teikari_Arvi.pdf#page=6",
+          "note": "比较Wall Is Stop规则是否成立时的两幅实机画面，观察一个规则变化如何令原先无法通行的空间发生变化。"
+        },
+        {
+          "title": "从原型到可重写规则的课堂演示",
+          "source": "Arvi Teikari / GDC · Reading the Rules视频讲解",
+          "url": "https://www.youtube.com/watch?v=Jf5O8S5GiOo",
+          "note": "关注演讲中实际关卡示例及规则文字的位置；与讲稿对照找出变化的前提和可见结果。"
+        },
+        {
+          "title": "游戏原型与撤销功能",
+          "source": "Game Developer · Designing Baba Is You’s delightfully innovative rule-writing system，原开发者访谈",
+          "url": "https://www.gamedeveloper.com/design/designing-i-baba-is-you-i-s-delightfully-innovative-rule-writing-system",
+          "note": "阅读Jam原型、规则改写及撤销设计的演变，讨论是否给玩家留下纠正错误的空间。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|2|0",
+      "theme": "编制基础规则",
+      "game": "Mini Metro",
+      "figures": [
+        {
+          "title": "路线编辑由复杂变简单",
+          "source": "Dinosaur Polo Club · Code Complexity，2014开发日志",
+          "url": "https://dinopoloclub.com/2014/01/03/code-complexity/",
+          "note": "阅读由早期Mind the Gap路线编辑到改造方案的过程，分清玩家需要掌握的约束和程序内部的附带复杂度。"
+        },
+        {
+          "title": "旅客选路行为的调整",
+          "source": "Dinosaur Polo Club · Passenger AI Improvements，2017开发日志",
+          "url": "https://dinopoloclub.com/2017/08/15/passenger-ai-improvements/",
+          "note": "对照原有及改进后的寻路行为，了解换乘、可达目的地和路径选择为何需要明确规范。"
+        },
+        {
+          "title": "正式版线路、站点和旅客图示",
+          "source": "Dinosaur Polo Club · Mini Metro官方新闻资料包",
+          "url": "https://old.dinopoloclub.com/press/sheet.php?p=mini_metro",
+          "note": "在官方实机截图上标识线路和站点形状，从可观察对象写出运行规则与状态变化。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|2|1",
+      "theme": "设计约束和冲突",
+      "game": "Overcooked! 2",
+      "figures": [
+        {
+          "title": "动态厨房与共同操作",
+          "source": "Team17 · Overcooked! 2 FAQ官方图文",
+          "url": "https://www.team17.com/news/overcooked-2-faq",
+          "note": "观察移动的厨房空间和支持的游戏人数，区分场景变化、操作限制和协作需求。"
+        },
+        {
+          "title": "厨房约束的不同来源",
+          "source": "Team17 · The A–Z of Overcooked! 2官方图文",
+          "url": "https://www.team17.com/news/the-a-z-of-overcooked-2",
+          "note": "从动态厨房、食谱与计分介绍中挑选实际例子，将共享资源和空间变化分别讨论。"
+        },
+        {
+          "title": "正式版厨房的空间关系",
+          "source": "Team17 · Overcooked! 2官方游戏页实机截图",
+          "url": "https://www.team17.com/games/overcooked-2",
+          "note": "在截图中辨认工作台、通路和交付位置，检查约束来自任务顺序还是空间布置。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|2|2",
+      "theme": "处理随机与选择",
+      "game": "Dicey Dungeons",
+      "figures": [
+        {
+          "title": "女巫技能书迭代",
+          "source": "Terry Cavanagh / Game Developer · Witch Craft: How Dicey Dungeons balances chance and predictability",
+          "url": "https://www.gamedeveloper.com/design/witch-craft-how-i-dicey-dungeons-i-balances-chance-and-predictability",
+          "note": "观察开发者展示的技能书界面与版本改动，区分随机输入和玩家保留的选择权。"
+        },
+        {
+          "title": "正式版骰子和能力界面",
+          "source": "Terry Cavanagh Games · Dicey Dungeons Switch官方媒体包",
+          "url": "https://terrycavanaghgames.com/dice/presskit/switch/",
+          "note": "核对实际角色及能力界面，观察数字、槽位和颜色如何帮助玩家理解选择的范围。"
+        },
+        {
+          "title": "不同角色对随机的应对",
+          "source": "Wireframe / Film Stories · Dicey Dungeons: Terry Cavanagh interview",
+          "url": "https://filmstories.co.uk/gaming/dicey-dungeons-terry-cavanagh-interview/",
+          "note": "阅读开发者对女巫及其他角色平衡的说明，比较同一骰子机制怎样支持不同的决策风格。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|2|3",
+      "theme": "校验获胜条件",
+      "game": "Rocket League",
+      "figures": [
+        {
+          "title": "正式比赛的终局规则",
+          "source": "Epic Games / Rocket League · RLCS 2026官方竞赛规则，第6页",
+          "url": "https://us-west-2-epicgames.graphassets.com/cmkr1i7c9047e07n0es5291ez/cmossrx9k14cn07oh32kssz7g#page=6",
+          "note": "定位常规时间、加时及胜负判定，区分比赛结束的条件和游戏呈现结果的界面。"
+        },
+        {
+          "title": "比赛历史与加时状态",
+          "source": "Psyonix · Rocket League官方 v2.45补丁说明",
+          "url": "https://www.rocketleague.com/news/patch-notes-v2-45?lang=en",
+          "note": "查阅新版比赛历史展示，观察赛后记录如何区分常规比赛和加时赛。"
+        },
+        {
+          "title": "记分牌与结束界面",
+          "source": "MobyGames · Rocket League历年实机截图（第三方档案）",
+          "url": "https://www.mobygames.com/game/73767/rocket-league/screenshots/",
+          "note": "查找带有计时器、比分及结果信息的截图，并核对截图版本；将可见反馈同官方规则说明分开记录。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|3|2",
+      "theme": "记录信息负担",
+      "game": "Overcooked! 2",
+      "figures": [
+        {
+          "title": "订单序列与信息位置",
+          "source": "Team17 Support · Overcooked! 2 & All You Can Eat: Stuck on Level 6-6，官方支持示例",
+          "url": "https://support.team17.com/en/articles/319386-overcooked-2-all-you-can-eat-stuck-on-level-6-6",
+          "note": "关注顶部订单、先后关系与得分规则。这里的特殊关卡要求不是全游戏通用的订单规则。"
+        },
+        {
+          "title": "厨房的信息层次",
+          "source": "Ghost Town Games / Team17 · The A-Z of Overcooked! 2，官方图文",
+          "url": "https://www.team17.com/news/the-a-z-of-overcooked-2",
+          "note": "对照食谱、动态厨房与协作信息的画面，区分任务提示与即时操作反馈；考虑角色附近的信息是否足够清晰。"
+        },
+        {
+          "title": "练习与正式计分条件",
+          "source": "Team17 · Overcooked! 2 FAQ，官方实机资料",
+          "url": "https://www.team17.com/news/overcooked-2-faq",
+          "note": "把练习模式和正常游玩的信息要求分开，观察计时压力、空间变化与操作学习之间的关系。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|4|1",
+      "theme": "实现核心机制",
+      "game": "Gorogoa",
+      "figures": [
+        {
+          "title": "图框组合与场景线索",
+          "source": "Jason Roberts / Buried Signal · Gorogoa: The Design of a Cosmic Acrostic，GDC 2018讲稿第31页",
+          "url": "https://media.gdcvault.com/gdc2018/presentations/Roberts_Jason_Gorogoa_design_of.pdf#page=31",
+          "note": "观察鸟、树枝、果实与蓝色碗分别位于哪些画框，识别线索内容和图框排列之间的区别。"
+        },
+        {
+          "title": "机制从原型走向发布版本",
+          "source": "Jason Roberts · Road to the IGF: Gorogoa，2014开发者访谈及早期演示",
+          "url": "https://www.gamedeveloper.com/design/road-to-the-igf-jason-roberts-i-gorogoa-i-",
+          "note": "早期开发材料中对交互漫画、卡片和原型工具的描述可与发布版对照，不把原型的全部设想当成最终功能。"
+        },
+        {
+          "title": "图框作为可操作对象",
+          "source": "PC Gamer · Gorogoa review，2017实机图文（第三方）",
+          "url": "https://www.pcgamer.com/goragoa-review/",
+          "note": "对照实际界面，记录拼接、移位与进入画面所产生的可见结果；分清画面内部的线索和画框层级。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|4|2",
+      "theme": "配置胜负与重置",
+      "game": "Celeste",
+      "figures": [
+        {
+          "title": "检查点与重置边界的版本记录",
+          "source": "Celeste官方 Changelog，Checkpoint icons、Quick Restart及Spawn修订",
+          "url": "https://www.celestegame.com/changelog.html",
+          "note": "定位检查点标识改进、异常入口复活点修正与快速重启选项，区分自动重置和主动复位。"
+        },
+        {
+          "title": "旗帜亮起与复活位置",
+          "source": "Celeste Wiki · Objects的Checkpoints图示与规则（社区资料）",
+          "url": "https://celestegame.fandom.com/wiki/Objects",
+          "note": "比较旗帜检查点与多数房间边缘的复活位置，注意特殊章节的检查点不是统一规则。"
+        },
+        {
+          "title": "辅助模式的边界选择",
+          "source": "Game Accessibility Guidelines · Celeste assist mode，Matthew Rowland实机截图",
+          "url": "https://gameaccessibilityguidelines.com/celeste-assist-mode/",
+          "note": "在真实选项界面中区分游戏速度与失败条件的改变；对照普通模式和辅助模式保留的游玩目标。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|5|1",
+      "theme": "角色移动和转向",
+      "game": "Marvel's Spider-Man",
+      "figures": [
+        {
+          "title": "城市移动设计的迭代",
+          "source": "Doug Sheahan / Insomniac Games · Concrete Jungle Gym: Building Traversal，GDC 2019官方会话",
+          "url": "https://gdcvault.com/play/1026422/Concrete-Jungle-Gym-Building-Traversal",
+          "note": "关注演示中角色运动、环境连接和方向变化的可见表现。原讲稿亦已收录在视频配套资料。"
+        },
+        {
+          "title": "移动控制的玩家预期",
+          "source": "Game Developer · Ryan Smith访谈：Don’t mean a thing if you ain’t got that swing…，2018",
+          "url": "https://www.gamedeveloper.com/design/don-t-mean-a-thing-if-you-ain-t-got-that-swing-in-i-spider-man-i-",
+          "note": "阅读开发者关于玩家预期与可用性的讨论，分清动作的视觉表现、输入意图和空间约束。"
+        },
+        {
+          "title": "移动系统与城市环境",
+          "source": "PlayStation Blog · Insomniac Interview: The Tech Behind Marvel’s Spider-Man，2018官方访谈",
+          "url": "https://blog.playstation.com/2018/09/06/insomniac-interview-the-tech-behind-marvels-spider-man/",
+          "note": "结合实机画面观察移动角色与城市环境的关系；从设计和技术协作角度理解大型世界中的连续移动。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|5|2",
+      "theme": "镜头随动与遮挡",
+      "game": "Marvel's Spider-Man",
+      "figures": [
+        {
+          "title": "转向中的镜头滚转",
+          "source": "Doug Sheahan / Insomniac Games · Concrete Jungle Gym，GDC 2019讲稿第182页",
+          "url": "https://media.gdcvault.com/gdc2019/presentations/Sheahan_Doug_ConcreteJungleGym.pdf#page=182",
+          "note": "观察镜头随方向变化而产生的滚转表现，将角色运动与屏幕画面的变化区分开。"
+        },
+        {
+          "title": "运动镜头的项目目标",
+          "source": "Doug Sheahan · Concrete Jungle Gym，GDC官方视频",
+          "url": "https://www.youtube.com/watch?v=OEaGEaCUq3g",
+          "note": "结合演讲中的镜头演示，关注移动时能否持续看到角色及前进方向，而不是只评价画面是否有冲击力。"
+        },
+        {
+          "title": "镜头演示的独立研究",
+          "source": "JB Siraudin · The almost unintentional dolly of Insomniac’s Spidercam，独立技术分析",
+          "url": "https://jbsiraudin.github.io/blog/spiderman-dolly/",
+          "note": "文章结合实机与演讲讨论镜头视角、距离及视觉感受；其解释属于第三方研究，不是制作组原始规范。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|5|3",
+      "theme": "试玩移动手感",
+      "game": "A Short Hike",
+      "figures": [
+        {
+          "title": "飞行、攀登与地形试验",
+          "source": "Adam Robinson-Yu · Crafting a Tiny Open World: A Short Hike Postmortem，GDC 2020官方视频",
+          "url": "https://www.youtube.com/watch?v=ZW8gWgpptI8",
+          "note": "在开发复盘的游戏演示中区分探索地形、移动方式和玩家获得的新能力；目前未确认公开独立讲稿。"
+        },
+        {
+          "title": "同一移动能力的不同场景",
+          "source": "MobyGames · A Short Hike screenshots，第三方实机存档",
+          "url": "https://www.mobygames.com/game/125707/a-short-hike/screenshots/",
+          "note": "比较气流飞行练习、攀登教学和获得金色羽毛的截图，检查可见目标、地形与能力反馈是否一致。"
+        },
+        {
+          "title": "移动的反馈与资源显示",
+          "source": "University of Skövde · 2025学生研究论文中A Short Hike示例，第13页（独立研究）",
+          "url": "https://his.diva-portal.org/smash/get/diva2%3A1950837/FULLTEXT01.pdf#page=13",
+          "note": "观察角色在山崖附近的移动画面以及羽毛显示，讨论身体运动表现和可见资源提示如何共同影响手感。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|6|0",
+      "theme": "绘制状态机",
+      "game": "Celeste",
+      "figures": [
+        {
+          "title": "程序中的角色状态集合",
+          "source": "Noel Berry · Celeste公开开发者代码 Player.cs",
+          "url": "https://github.com/NoelFB/Celeste/blob/master/Source/Player/Player.cs",
+          "note": "查看状态名称及初始化注册的位置；这是实现参考，不是开发者公开发布的状态机图。学生可据此核对自己对状态的理解。"
+        },
+        {
+          "title": "常规和冲刺状态的版本变化",
+          "source": "Celeste官方 Changelog",
+          "url": "https://www.celestegame.com/changelog.html",
+          "note": "定位Dash、Normal等条目，区分状态切换、控制输入与角色视觉表现，按版本记录而非混用规则。"
+        },
+        {
+          "title": "跳跃和冲刺的实机反馈",
+          "source": "Game Maker’s Toolkit · Why Does Celeste Feel So Good to Play?，独立视频分析",
+          "url": "https://www.youtube.com/watch?v=yorTG9at90g",
+          "note": "观察实机中的空中、落地和短时间移动变化，用实际画面辅助辨认状态，不把视频中的分析称作原始设计图。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|6|1",
+      "theme": "设置前摇后摇",
+      "game": "Mario Kart 8 Deluxe",
+      "figures": [
+        {
+          "title": "漂移蓄积阶段的颜色信号",
+          "source": "GameWith编辑部 / Nintendo官方站 · Beginner Basics for Mario Kart 8 Deluxe",
+          "url": "https://www.nintendo.com/jp/ichikara/aabpa/index_en.html",
+          "note": "比较图中的不同火花颜色与漂移、加速反馈；从可见状态理解蓄积阶段，而非把赛车机制类比成现实攻击动作。"
+        },
+        {
+          "title": "Mini-Turbo官方操作演示",
+          "source": "Nintendo · Mario Kart 8 Deluxe Mini-Turbo官方视频",
+          "url": "https://www.youtube.com/watch?v=yeju5WcQr8A",
+          "note": "辨认实机中蓄积与释放的先后关系及反馈持续阶段，注意颜色比文字提示更接近操作焦点。"
+        },
+        {
+          "title": "漂移、尾流、加速反馈的对比",
+          "source": "Nintendo Life · Mario Kart 8 Deluxe Drifting Guide，第三方图文",
+          "url": "https://www.nintendolife.com/guides/mario-kart-8-deluxe-drifting-guide-how-to-drift-slipstream-and-boost",
+          "note": "区分几种加速反馈的触发条件；观察视觉信号是否足以帮助玩家理解当前行为是否完成。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|6|2",
+      "theme": "处理取消窗口",
+      "game": "Celeste",
+      "figures": [
+        {
+          "title": "输入先后关系的动态示例",
+          "source": "Maddy Thorson / GameSpot · Celeste Dev Explains How They Made Their Game Feel So Good，开发者动图",
+          "url": "https://www.gamespot.com/articles/celeste-dev-explains-how-they-made-their-game-feel/1100-6474775/",
+          "note": "比较土狼时间、输入缓存及边角修正的动态示例，区分容错规则和动作状态切换。"
+        },
+        {
+          "title": "冲刺规则的实际版本修订",
+          "source": "Celeste官方 Changelog，v1.4.0.0与早期变化",
+          "url": "https://www.celestegame.com/changelog.html",
+          "note": "跟踪Crouch Dash输入绑定与边角修正规则的修改，记录是哪一个输入或状态发生变化。"
+        },
+        {
+          "title": "操作反馈的可视化测量",
+          "source": "Game Maker’s Toolkit · Why Does Celeste Feel So Good to Play?，独立视频分析",
+          "url": "https://www.youtube.com/watch?v=yorTG9at90g",
+          "note": "比较演示中的动作轨迹、角色接触平台和玩家输入的关系，以实际可见状态讨论可操作时机。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|6|3",
+      "theme": "测试打断和优先级",
+      "game": "Super Mario Odyssey",
+      "figures": [
+        {
+          "title": "帽子离开角色后的动作限制",
+          "source": "Super Mario Wiki · Cap Throw，社区实机规则与插图",
+          "url": "https://www.mariowiki.com/Cap_Throw",
+          "note": "比较帽子在角色身上、空中及稻草人处的表现，说明同一输入为何在不同状态下不一定对应同一种动作。"
+        },
+        {
+          "title": "不同对象的控制交接",
+          "source": "Super Mario Wiki · Capture，社区机制示意与对象表",
+          "url": "https://www.mariowiki.com/Capture",
+          "note": "对照控制对象发生改变前后的图像，区分角色拥有的动作集合与当前可用动作。"
+        },
+        {
+          "title": "单人与双人控制方式",
+          "source": "Nintendo · Super Mario Odyssey官方游戏介绍",
+          "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Super-Mario-Odyssey-1173332.html?pp=1",
+          "note": "比较实机演示中主角色与帽子的控制关系；记录单人、双人模式的差异，避免将不同模式的限制合并。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|7|0",
+      "theme": "设定技能角色定位",
+      "game": "Kirby and the Forgotten Land",
+      "figures": [
+        {
+          "title": "复制能力在3D游戏中的作用",
+          "source": "HAL Laboratory / Nintendo · Ask the Developer Vol.4 Kirby and the Forgotten Land，Part 1",
+          "url": "https://www.nintendo.com/us/whatsnew/ask-the-developer-vol-4-kirby-and-the-forgotten-land-part-1/",
+          "note": "关注开发团队在从二维到三维平台游戏时讨论的操作和角色能力变化，并对照当中公开的画面。"
+        },
+        {
+          "title": "不同能力与外观进化",
+          "source": "Nintendo · Kirby and the Forgotten Land: Copy Ability，官方能力图鉴",
+          "url": "https://www.nintendo.com/my/switch/arzg/copy/index.html",
+          "note": "优先比较钻地与冰雪人等虚构平台动作的图示，辨认独特外观、移动方式与适用场景，不只把成长当作数值增加。"
+        },
+        {
+          "title": "关卡动作与吞吸模式",
+          "source": "Nintendo UK · Ask the Developer Vol.4: Kirby and the Forgotten Land，完整公开访谈",
+          "url": "https://www.nintendo.com/en-gb/News/2022/March/Ask-the-Developer-Vol-4-Kirby-and-the-Forgotten-Land-2187039.html",
+          "note": "在访谈图片与Mouthful Mode的功能介绍中对照形态、控制能力、关卡需求三者的关系。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|7|1",
+      "theme": "配置范围与冷却",
+      "game": "Rocket League",
+      "figures": [
+        {
+          "title": "补给点重生的可见反馈",
+          "source": "Psyonix · Rocket League Patch Notes v2.66，Boost Timer Visualization官方动图",
+          "url": "https://www.rocketleague.com/news/rocket-league-patch-notes-v2-66?lang=en",
+          "note": "查看大补给点逐渐恢复的画面，比较状态不可用、恢复中和再次可用；明确补给点与车辆资源不是同一对象。"
+        },
+        {
+          "title": "版本更新的运动场反馈",
+          "source": "Psyonix · Rocket League Season 22: Training, Rivalries & Rewards官方公告",
+          "url": "https://www.rocketleague.com/news/rocket-league-season-22-training-rivalries-and-rewards",
+          "note": "对照改版预告中对补给点可见信息的说明与后续实际补丁，记录设计如何帮助玩家理解场内状态。"
+        },
+        {
+          "title": "球场中的资源位置",
+          "source": "MobyGames · Rocket League实机截图档案（第三方）",
+          "url": "https://www.mobygames.com/game/73767/rocket-league/screenshots/",
+          "note": "在实机画面里辨认车辆、球场补给点及车辆BOOST显示，区分空间位置与个人资源反馈的用途。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|7|2",
+      "theme": "实现资源消费",
+      "game": "Slay the Spire",
+      "figures": [
+        {
+          "title": "卡牌与剩余能量位于何处",
+          "source": "Casey Yano / Mega Crit · GDC 2019演讲 Slay the Spire，第11页实机画面",
+          "url": "https://media.gdcvault.com/gdc2019/presentations/Yano_Casey_SlayTheSpire.pdf#page=11",
+          "note": "观察手牌、回合按钮及左侧剩余能量，区分资源余额与每张卡的独立费用。这是市场传播演讲中的实机截图，不是平衡演讲。"
+        },
+        {
+          "title": "同一资源在卡面与HUD中使用",
+          "source": "Cornell University · CS5152 Spring 2026 Lecture 14，第33页独立课堂分析",
+          "url": "https://www.cs.cornell.edu/courses/cs5152/2026sp/lectures/lecture14/slides-14.pdf#page=33",
+          "note": "对照学术课程中的第24层游戏截图，查看卡牌费用和余额如何同时呈现，讨论资源不足时应如何告知玩家。"
+        },
+        {
+          "title": "能量费用与特殊卡牌",
+          "source": "Slay the Spire 1 Wiki · Energy，社区机制与卡牌资料",
+          "url": "https://slay-the-spire.fandom.com/wiki/Energy",
+          "note": "阅读能量图标及卡牌费用案例，区分固定费用、变化费用和恢复资源，不把原作和续作数据混用。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|7|3",
+      "theme": "验证技能释放与反馈",
+      "game": "Tetris Effect",
+      "figures": [
+        {
+          "title": "Zone槽与积累状态",
+          "source": "Enhance · Tetris Effect: Connected，官方 New Mechanic: Zone 图示",
+          "url": "https://www.tetriseffect.game/connected/",
+          "note": "定位Zone量表及激活后的棋盘图，比较普通落块、能力可用与能力作用期间的视觉状态。"
+        },
+        {
+          "title": "方块消除与能力进度的示意",
+          "source": "Enhance · Beginner’s Community Guide，Tetris Effect-Specific Mechanics章节",
+          "url": "https://www.tetriseffect.game/beginners-community-guide/",
+          "note": "对照具体模式中的Zone规则、消行和量表状态，区分一次动作反馈和累计资源状态。"
+        },
+        {
+          "title": "不同平台的能力输入与感官呈现",
+          "source": "The Tetris Company / Enhance · 2023 PS5、PS VR2发布公告及截图",
+          "url": "https://tetris.com/news/tetris-effect-connected-is-now-available-on-ps5-and-playstation-vr2",
+          "note": "观察不同平台中的Zone呈现及特定设备的输入方式；眼动功能不是所有平台共有。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|8|0",
+      "theme": "确定属性与公式",
+      "game": "Mario Kart 8 Deluxe",
+      "figures": [
+        {
+          "title": "车型面板与属性的含义",
+          "source": "Super Mario Wiki · Mario Kart 8 Deluxe in-game statistics，社区数据表",
+          "url": "https://www.mariowiki.com/Mario_Kart_8_Deluxe_in-game_statistics",
+          "note": "查看驾驶员、车辆部件及界面属性栏的换算表，辨认内部属性与玩家可见的统计字段；这是社区整理而非Nintendo公开代码。"
+        },
+        {
+          "title": "车辆组合的交互式属性对照",
+          "source": "Mario Kart Tools · Optimal Vehicle Selector，独立社区可视化工具",
+          "url": "https://mk8d.mariokart.tools/",
+          "note": "利用不同部件选择所形成的属性图表观察取舍，注意工具版本和数据来源，不把单一最高数值当作完整评价。"
+        },
+        {
+          "title": "同一属性在实际路线中的表现",
+          "source": "GameWith / Nintendo · Beginner Basics for Mario Kart 8 Deluxe官方站图文",
+          "url": "https://www.nintendo.com/jp/ichikara/aabpa/index_en.html",
+          "note": "对照路面与赛道外区域示意，将属性表和实际行驶条件对应起来，区分界面显示与实际游戏效果。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|8|1",
+      "theme": "设定敌人血量与伤害",
+      "game": "Slay the Spire",
+      "figures": [
+        {
+          "title": "原作怪物数据的版本差异",
+          "source": "The Spire Database · STS1 Jaw Worm，社区数据档案",
+          "url": "https://slayspiredb.com/sts1/monsters/jawworm",
+          "note": "核对原作中的角色数值资料、版本及难度分类，辨认基础值和难度变化条件。避免跨版本直接比较。"
+        },
+        {
+          "title": "难度阶梯与规则差异",
+          "source": "The Spire Database · STS1 Progression，社区资料",
+          "url": "https://slayspiredb.com/sts1/progression",
+          "note": "查看Ascension难度列表，分清单一怪物数值调整与全局规则变化；同一等级的总体变化可能不止一种。"
+        },
+        {
+          "title": "数据驱动的设计平衡原始材料",
+          "source": "Anthony Giovannetti / Mega Crit · GDC 2019 Metrics Driven Design and Balance",
+          "url": "https://media.gdcvault.com/gdc2019/presentations/Giovannetti_Anthony_SlayTheSpire.pdf",
+          "note": "研读团队实际记录的卡牌选择与游戏结果图表，理解为什么设计调整应有可核对的数据，而不是单凭数值表猜测难度。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|8|2",
+      "theme": "比较击杀时长",
+      "game": "Tetris Effect: Connected",
+      "figures": [
+        {
+          "title": "模式菜单中的Sprint计时目标",
+          "source": "Tetsuya Mizuguchi、Mark MacDonald、Takashi Ishihara / Enhance · GDC 2019 Making Tetris Effect-ive，第46页",
+          "url": "https://media.gdcvault.com/gdc2019/presentations/Mizuguchi_Tetsuya_MakingTetrisEffect-ive.pdf#page=46",
+          "note": "查看四种Effect Modes菜单的对比，尤其CLASSIC菜单中Sprint的BEST TIME，区分耗时目标和得分目标。"
+        },
+        {
+          "title": "40行的明确完成条件",
+          "source": "Enhance · Beginner’s Community Guide，Effect Modes / Sprint教程",
+          "url": "https://www.tetriseffect.game/beginners-community-guide/",
+          "note": "对照Sprint的规定目标与Marathon等模式，明确比较时长必须采用相同的完成条件。"
+        },
+        {
+          "title": "相同玩法的不同时间制度",
+          "source": "Enhance · Tetris Effect: Connected，官方 Effect Modes图示",
+          "url": "https://www.tetriseffect.game/connected/",
+          "note": "结合Relax、Focus、Classic、Adventurous四类模式的目标与图示，区别计时挑战、持续游玩和体验目标。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|8|3",
+      "theme": "调整技能收益",
+      "game": "Slay the Spire",
+      "figures": [
+        {
+          "title": "单张卡与大量组合的平衡难题",
+          "source": "Anthony Giovannetti / Mega Crit，GDC 2019，第9页 Balance - The Challenge",
+          "url": "https://media.gdcvault.com/gdc2019/presentations/Giovannetti_Anthony_SlayTheSpire.pdf#page=9",
+          "note": "以演讲中的卡片例子认识卡牌价值涉及使用条件、费用和牌组关联，不是仅调整一个数值。此页并非Adrenaline的改动记录。"
+        },
+        {
+          "title": "内部反馈工具与测试迭代",
+          "source": "Anthony Giovannetti / Mega Crit，GDC 2019，第10页 Tools - Slack",
+          "url": "https://media.gdcvault.com/gdc2019/presentations/Giovannetti_Anthony_SlayTheSpire.pdf#page=10",
+          "note": "阅读内部反馈工具和近每日测试版本的记录，说明调整收益前如何收集定性反馈。"
+        },
+        {
+          "title": "卡牌被选择及事件结果的指标图",
+          "source": "Anthony Giovannetti / Mega Crit，GDC 2019，第11页 Tools - In-House Metrics Server",
+          "url": "https://media.gdcvault.com/gdc2019/presentations/Giovannetti_Anthony_SlayTheSpire.pdf#page=11",
+          "note": "观察角色卡牌出现、选择、跳过次数，以及置信区间；将实际开发数据和课堂中的收益分析区分开。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|9|0",
+      "theme": "定义命中与防御反馈",
+      "game": "Super Smash Bros. Ultimate",
+      "figures": [
+        {
+          "title": "远景中的视觉事件标记",
+          "source": "Masahiro Sakurai · Hit Marks [Effects]，创作者官方视频",
+          "url": "https://www.youtube.com/watch?v=B-P4ysHSjCg",
+          "note": "观察虚构角色动作反馈在远景画面中是否可辨识；关注色彩、图形及视觉层次，而非真实攻击动作。"
+        },
+        {
+          "title": "游戏内防护状态的画面",
+          "source": "Nintendo · Super Smash Bros. Ultimate官方Advanced Techniques图示",
+          "url": "https://www.smashbros.com/en_US/howtoplay/technique.html",
+          "note": "查看Perfect Shield对应的开发中画面，只辨识其可见视觉提示；官方页面明确这些是开发阶段截图，不能作为最终版操作规则依据。"
+        },
+        {
+          "title": "系列版本的视觉差异",
+          "source": "SmashWiki · Perfect shield，社区图像存档",
+          "url": "https://www.ssbwiki.com/Power_shield",
+          "note": "比较系列不同版本的动画及视觉提示，重点辨识Ultimate对应画面，避免旧版本效果混入课程案例。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|9|1",
+      "theme": "实现命中停顿和镜头",
+      "game": "Super Smash Bros. Ultimate",
+      "figures": [
+        {
+          "title": "画面中的短暂停留",
+          "source": "Masahiro Sakurai · Stop for Big Moments! [Design Specifics]，创作者教学视频",
+          "url": "https://www.youtube.com/watch?v=OdVkEOzdCPw",
+          "note": "观察视频中暂停视觉事件前后的差异，从观看节奏与事件识别角度理解短暂静止，不推导真实行动技巧。"
+        },
+        {
+          "title": "远景与特效可见性",
+          "source": "Masahiro Sakurai · Hit Marks [Effects]，创作者教学视频",
+          "url": "https://www.youtube.com/watch?v=B-P4ysHSjCg",
+          "note": "比较不同镜头距离下视觉事件标记占据画面的比例；重点是屏幕阅读性和夸张动画风格。"
+        },
+        {
+          "title": "多人场景中的镜头表现",
+          "source": "Nintendo · Super Smash Bros. Ultimate官方游戏介绍及截图",
+          "url": "https://www.smashbros.com/en_US/",
+          "note": "从公开游戏画面观察同屏角色、场景边界和反馈标记的可见范围，分清镜头构图与单个角色的表现。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|9|2",
+      "theme": "配置特效及音效时序",
+      "game": "Forza Horizon 5",
+      "figures": [
+        {
+          "title": "录音至界面声音反馈",
+          "source": "Playground Games / Jacob Norwood · Forza Horizon 5 The Road to Mexico July Update，官方幕后影片",
+          "url": "https://forza.net/news/forza-horizon-5-road-to-mexico-july-update",
+          "note": "比较真实车辆录音、游戏内声音演示和升级菜单预听三段材料，理解玩家输入与声音反馈之间的关系。"
+        },
+        {
+          "title": "车声与环境声的制作过程",
+          "source": "A Sound Effect · Fraser Strachan原开发团队深度音频访谈",
+          "url": "https://www.asoundeffect.com/forza-5-game-audio/",
+          "note": "关注制作图、采访中的声源和游戏场景，区分录制素材、引擎内播放以及最终混音。"
+        },
+        {
+          "title": "空间音频和画面方向",
+          "source": "Dolby Professional · Forza Horizon 5开发者采访",
+          "url": "https://professional.dolby.com/gaming/gaming-blog/forza-horizon-5/",
+          "note": "对照赛车和开放世界场景图示，关注空间声音如何与屏幕内外的场景建立联系，而不是只追求音量。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|9|3",
+      "theme": "验证反馈强弱",
+      "game": "Tetris Effect",
+      "figures": [
+        {
+          "title": "同步感的原始设计复盘",
+          "source": "Enhance · GDC 2019 Talk: Making Tetris Effect-ive，开发团队发布",
+          "url": "https://enhance-experience.com/1328",
+          "note": "从演讲的原型与测试讨论了解怎样把方块移动、音乐、色彩和视觉特效联系起来；GDC讲稿已有全站自动关联。"
+        },
+        {
+          "title": "主题关卡中的多感官变化",
+          "source": "Enhance · Tetris Effect: Connected官方Journey图示",
+          "url": "https://www.tetriseffect.game/connected/",
+          "note": "比较官方画面的不同色彩与主题，辨认玩法信号、环境装饰与音乐同步的不同作用。"
+        },
+        {
+          "title": "可访问性选项的实际效果",
+          "source": "SpecialEffect / GameAccess · Tetris Effect Controls Walkthrough，PS4版实机演示",
+          "url": "https://gameaccess.info/tetris-effect-controls-walkthrough/",
+          "note": "观察落点预览、控制以及视觉设置对信息清晰度的影响；这是无障碍机构的第三方展示，不是开发者设计文件。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|10|0",
+      "theme": "分析敌人职责",
+      "game": "Pac-Man",
+      "figures": [
+        {
+          "title": "四个幽灵的形象和颜色",
+          "source": "Toru Iwatani / Namco · 2005 Game Developer Magazine经典复盘（2015重刊）",
+          "url": "https://www.gamedeveloper.com/audio/postmortem-i-pac-man-i-iwatani-s-rhapsody-in-yellow",
+          "note": "阅读作者对角色造型与独特性的说明，观察每个角色的视觉识别关系；区分设计意图与后来玩家复盘。"
+        },
+        {
+          "title": "原始演讲中的研发史料",
+          "source": "GAME Watch · GDC 2011 Classic Post Mortem PAC-MAN现场报告及幻灯片照片",
+          "url": "https://game.watch.impress.co.jp/docs/news/430844.html",
+          "note": "对照会议现场展示的设计材料和原始游戏画面，关注角色形象如何使不同游戏对象容易识别。"
+        },
+        {
+          "title": "迷宫作为角色行为的可见空间",
+          "source": "MoMA · Toru Iwatani. Pac-Man. 1980，馆藏作品",
+          "url": "https://www.moma.org/collection/works/164917?locale=en",
+          "note": "辨认馆藏的经典迷宫、彩色幽灵和黄色玩家角色；讨论辨识度、角色差异及同一空间中并存的游戏对象。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|10|1",
+      "theme": "设计感知条件",
+      "game": "Untitled Goose Game",
+      "figures": [
+        {
+          "title": "鹅的动作与虚构角色回应",
+          "source": "House House · Untitled Goose Game官网，实机及宣传影片",
+          "url": "https://goose.game/",
+          "note": "在实际游戏画面中观察鸣叫、物件移动等事件与村民动画的反馈，区分可见事件和角色反应。"
+        },
+        {
+          "title": "行为设计的开发者说明",
+          "source": "Nico Disseldorp / House House · Behind the HONK，原程序员访谈",
+          "url": "https://www.gamedeveloper.com/design/behind-the-honk-an-i-untitled-goose-game-i-q-a",
+          "note": "对照访谈关于游戏角色和物件的设计说明，明白这是虚构游戏中可观察的趣味反馈，并非现实人物的感知模型。"
+        },
+        {
+          "title": "相连的村庄与日常行为",
+          "source": "ACMI · The world of Untitled Goose Game，House House引擎录屏",
+          "url": "https://www.acmi.net.au/works/122683--the-world-of-untitled-goose-game/",
+          "note": "查看馆方公开的村庄空间记录，辨认角色生活场景与可交互物件，理解为何游戏动作需要上下文。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|11|0",
+      "theme": "设计单敌人遭遇",
+      "game": "The Witness",
+      "figures": [
+        {
+          "title": "早期谜题构思手绘",
+          "source": "Jonathan Blow / PlayStation Blog · The Witness creator on creating one of 2016’s most intriguing games，采访中的手绘草图",
+          "url": "https://blog.playstation.com/archive/2015/09/21/the-witness-creator-jonathan-blow-on-creating-one-of-2016s-most-intriguing-games",
+          "note": "定位记者笔记本中的开发者草图，体会一组谜题背后的判断条件和逐步展示方式，区别原型推演与正式版画面。"
+        },
+        {
+          "title": "第一组面板的原型试玩",
+          "source": "GameSpot · E3 2014: Catching Up With Jonathan Blow and The Witness，展会预览",
+          "url": "https://www.gamespot.com/articles/e3-2014-catching-up-with-jonathan-blow-and-the-witness/1100-6420422/",
+          "note": "结合早期试玩描述找出最初理解的面板起点、终点与交互反馈；分析单一挑战如何使规则清楚。"
+        },
+        {
+          "title": "正式游戏的场景与谜题",
+          "source": "Thekla · The Witness官方网站",
+          "url": "https://the-witness.net/",
+          "note": "从官方游戏资料中比较不同面板与环境的视觉组织，联系先建立一个可理解的设计问题再扩展变化的课程主题。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|11|1",
+      "theme": "组合多类敌人",
+      "game": "Baba Is You",
+      "figures": [
+        {
+          "title": "规则的三个组成部分",
+          "source": "Arvi Teikari / Hempuli · Reading the Rules of Baba Is You，GDC 2020原始讲稿第9页",
+          "url": "https://media.gdcvault.com/gdc2020/presentations/Reading%20the%20rules_Teikari_Arvi.pdf#page=9",
+          "note": "区分对象、关系词与属性的作用；研读规则系统如何表达多个游戏对象的组合关系。"
+        },
+        {
+          "title": "同一场景中多条规则的画面",
+          "source": "Hempuli · Baba Is You官方游戏网站及截图",
+          "url": "https://hempuli.com/baba/",
+          "note": "观察同一棋盘中的文字块、游戏对象与边界，辨认可见规则怎样同时影响不同对象。"
+        },
+        {
+          "title": "组合系统的原型与迭代",
+          "source": "Game Developer · Designing Baba Is You’s delightfully innovative rule-writing system，原开发者访谈",
+          "url": "https://www.gamedeveloper.com/design/designing-i-baba-is-you-i-s-delightfully-innovative-rule-writing-system",
+          "note": "对照Jam原型和后续开发，关注多项规则相互作用带来的设计测试问题，不把结果归因给某一件对象。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|11|2",
+      "theme": "布置掩体与逃生空间",
+      "game": "Captain Toad: Treasure Tracker",
+      "figures": [
+        {
+          "title": "旋转视角下的立体谜题",
+          "source": "Nintendo · Captain Toad: Treasure Tracker Switch官方游戏页",
+          "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Captain-Toad-Treasure-Tracker-1348071.html",
+          "note": "比较立方体谜题的不同视角，区分屏幕遮挡、真实关卡结构和可操作物件。仅讨论非真实场景的解谜观察。"
+        },
+        {
+          "title": "Wii U版的视角操作示意",
+          "source": "Nintendo · Captain Toad: Treasure Tracker Wii U官方数字手册，第7页",
+          "url": "https://csassets.nintendo.com/noaext/image/private/t_KA_PDF/manual-WiiU-Captain_Toad_Treasure_Tracker_en?_a=DATC1RAAZAA0#page=7",
+          "note": "查看镜头旋转、缩放和位置复位的界面控制，注意这里是Wii U版本，不与Switch按键混用。"
+        },
+        {
+          "title": "同一空间的多个观察角度",
+          "source": "Meristation · Captain Toad: Treasure Tracker 2018 Switch实机评测图集",
+          "url": "https://as.com/meristation/2018/07/11/analisis/1531314000_182525.html",
+          "note": "在实机图示中观察路径、层级和隐藏的视觉线索，讨论玩家是否能通过转动视角理解谜题。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|11|3",
+      "theme": "试玩难度梯度",
+      "game": "Celeste",
+      "figures": [
+        {
+          "title": "山体章节与关卡地图组织",
+          "source": "Maddy Thorson · Level Design Workshop: Designing Celeste，GDC 2017官方视频",
+          "url": "https://www.youtube.com/watch?v=4RlpMhBKNr0",
+          "note": "关注演示的多房间地图与关卡设计工具，辨认同一机制在不同房间被逐步引入及改变的方式；未确认同场独立讲稿。"
+        },
+        {
+          "title": "开发中版本的实际试玩",
+          "source": "Maddy Thorson / Noel Berry · Celeste Developer Commentary Livestream，原开发者视频",
+          "url": "https://www.youtube.com/watch?v=u-nSjhIgmXc",
+          "note": "比较早期开发版本与正式版的可见变化，关注开发者怎样通过游戏体验观察问题。"
+        },
+        {
+          "title": "辅助模式的实机设置",
+          "source": "Game Accessibility Guidelines · Celeste Assist Mode，Matthew Rowland实机画面",
+          "url": "https://gameaccessibilityguidelines.com/celeste-assist-mode/",
+          "note": "区分关卡原始难度与可调的辅助条件，考虑不同玩家的可访问性，而不是仅凭通关失败次数判断关卡是否合理。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|12|0",
+      "theme": "设计三种局面",
+      "game": "Overcooked! 2",
+      "figures": [
+        {
+          "title": "订单与场景的三种变化",
+          "source": "Team17 · The A-Z of Overcooked! 2官方图文",
+          "url": "https://www.team17.com/news/the-a-z-of-overcooked-2",
+          "note": "从食谱变化、动态厨房和多人协作的公开示例分别辨认变化来源，不把三种局面都归结为时间压力。"
+        },
+        {
+          "title": "练习厨房与动态厨房",
+          "source": "Team17 · Overcooked! 2 FAQ官方说明与画面",
+          "url": "https://www.team17.com/news/overcooked-2-faq",
+          "note": "比较实际厨房的空间与练习模式说明，区分学习环境和正式关卡的额外条件。"
+        },
+        {
+          "title": "续作新增功能的原始介绍",
+          "source": "Phil Duncan / Ghost Town Games · Overcooked 2 Out Today，PlayStation Blog官方发布视频",
+          "url": "https://blog.playstation.com/?p=203390",
+          "note": "查看续作公布的实际场景与新增功能，比较不同局面对原有烹饪循环的改变，注意这是2018年发布版本。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|12|1",
+      "theme": "引入新的约束",
+      "game": "Mini Metro",
+      "figures": [
+        {
+          "title": "线路、站点与资源边界",
+          "source": "Dinosaur Polo Club · Mini Metro官方游戏页与截图",
+          "url": "https://dinopoloclub.com/games/mini-metro/",
+          "note": "观察新增站点与既有线路，区分需求变化、线路资源以及玩家能够修改的对象。"
+        },
+        {
+          "title": "原型地图到正式地图",
+          "source": "Dinosaur Polo Club · Mini Metro Presskit，History与Images",
+          "url": "https://dinopoloclub.com/press/mini-metro/",
+          "note": "对照早期Mind the Gap开发史与不同地图的实机图片，关注同一种抽象规则在不同空间条件下的变化。"
+        },
+        {
+          "title": "新增约束前后的设计复盘",
+          "source": "Dinosaur Polo Club · Postmortem: Mini Metro，原团队复盘与开发图片",
+          "url": "https://www.gamedeveloper.com/audio/postmortem-dinosaur-polo-club-s-i-mini-metro-i-",
+          "note": "阅读原作者关于最初版本、界面灵感与迭代的说明，分清游戏中的约束和实际城市交通知识。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|12|2",
+      "theme": "测试策略差异",
+      "game": "Dorfromantik",
+      "figures": [
+        {
+          "title": "同样的拼块循环，不同的玩法模式",
+          "source": "Toukana Interactive · Dorfromantik Presskit官方图片及模式说明",
+          "url": "https://www.toukana.com/dorfromantik/presskit",
+          "note": "比较Creative、Quick、Hard及Custom模式的公开说明与实机素材，区分共同操作和不同评价标准。"
+        },
+        {
+          "title": "测试版与正式版的模式变化",
+          "source": "Toukana Interactive · Steam 2022年4月11日开发公告",
+          "url": "https://store.steampowered.com/news/posts/?enddate=1649696491&feed=steam_community_announcements",
+          "note": "定位Dorfromantik的公开测试模式说明，记录尚未平衡的状态以及正式版前排行榜重置的安排。"
+        },
+        {
+          "title": "正式版的新增模式和调整",
+          "source": "Toukana Interactive · Dorfromantik Full Release Teaser 1.0，原开发者影片",
+          "url": "https://www.youtube.com/watch?v=aHzaY6TLKik",
+          "note": "与前一项的测试说明对照，观察正式发行宣传中保留的拼块玩法和新增内容，避免把测试期规则当成最终版。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|12|3",
+      "theme": "选出有效变体",
+      "game": "A Little to the Left",
+      "figures": [
+        {
+          "title": "同类生活物件的不同整理方式",
+          "source": "Max Inferno · A Little to the Left官方新闻媒体资料包",
+          "url": "https://www.maxinferno.com/press/",
+          "note": "比较物件类别、排列方向和尺度关系的实机图，辨认有意义的规则变体和纯外观变化。"
+        },
+        {
+          "title": "整理玩法从灵感到筛选",
+          "source": "Chris Kerr / Game Developer · The methodical catharsis of tidying in A Little to the Left，Max Inferno访谈",
+          "url": "https://www.gamedeveloper.com/design/the-methodical-catharsis-of-tidying-in-a-little-to-the-left",
+          "note": "对照开发者讨论的结构、隐藏关系及图像例子，观察同一物件是否能提供多种可理解的答案。"
+        },
+        {
+          "title": "从Jam版本走向正式产品",
+          "source": "Vince Pavey / MCV DEVELOP · When We Made… A Little to the Left，Annie Macmillan访谈",
+          "url": "https://mcvuk.com/business-news/when-we-made-a-little-to-the-left/",
+          "note": "浏览发布后的开发复盘和配图，思考题目选择需要怎样的反馈与辨识线索；不把多解本身视为质量保证。"
+        }
+      ]
+    },
+    {
+      "key": "2|战斗与玩法策划|13|2",
+      "theme": "诊断手感痛点",
+      "game": "A Short Hike",
+      "figures": [
+        {
+          "title": "登山、滑翔、行走的可见差异",
+          "source": "Adam Robinson-Yu · A Short Hike官方网站，实机画面与宣传片",
+          "url": "https://www.ashorthike.com/",
+          "note": "对照不同移动场景，看山径、山崖和空中视野怎样影响方向感与操作预期。"
+        },
+        {
+          "title": "移动原型的研发过程",
+          "source": "Adam Robinson-Yu · Crafting A Tiny Open World: A Short Hike Postmortem，GDC 2020官方视频",
+          "url": "https://www.youtube.com/watch?v=ZW8gWgpptI8",
+          "note": "关注开发者对原型、地形和玩家体验的测试过程，分清操作手感、目标布局和探索动机；尚未确认同场独立PDF。"
+        },
+        {
+          "title": "玩家从能力教学到实际场景",
+          "source": "MobyGames · A Short Hike截图档案（第三方）",
+          "url": "https://www.mobygames.com/game/125707/a-short-hike/screenshots/",
+          "note": "比较气流练习、攀登教学与羽毛资源界面，检查手感问题是否来自反馈不足而非单纯速度。"
+        }
+      ]
+    },
+    {
+      "key": "2|关卡策划|0|0",
+      "theme": "提炼玩法动词与目标",
+      "game": "Celeste",
+      "figures": [
+        {
+          "title": "跳跃：土狼时间",
+          "source": "Maddy Thorson，Celeste & Forgiveness，第1项动图",
+          "url": "https://maddymakesgames.com/articles/celeste_and_forgiveness/index.html",
+          "note": "在图中观察离开平台与实际允许跳跃的关系；按键动作与规则容错不是同一件事。"
+        },
+        {
+          "title": "跳跃：输入缓冲",
+          "source": "Maddy Thorson，同文第2项动图",
+          "url": "https://maddymakesgames.com/articles/celeste_and_forgiveness/index.html",
+          "note": "观察提前按键与着地时触发之间的关系，描述可验证条件。"
+        },
+        {
+          "title": "冲刺：边角修正",
+          "source": "Maddy Thorson，同文第5项动图",
+          "url": "https://maddymakesgames.com/articles/celeste_and_forgiveness/index.html",
+          "note": "观察实际冲刺擦到边缘时自动修正；与纯移动动作和障碍物关系联系。"
+        }
+      ]
+    },
+    {
+      "key": "2|关卡策划|0|1",
+      "theme": "研究品类和空间类型",
+      "game": "Super Mario Odyssey",
+      "figures": [
+        {
+          "title": "王国整体旅行地图与空间主题",
+          "source": "Nintendo · Super Mario Odyssey 官方网站",
+          "url": "https://supermario.nintendo.com/explore/",
+          "note": "查看官方王国地图以及 Sand、Metro 等不同地点的画面，比较整体探索空间结构，不称为开发灰盒。"
+        },
+        {
+          "title": "Luncheon Kingdom 发售前开发者演示",
+          "source": "Yoshiaki Koizumi · Nintendo / gamescom 2017",
+          "url": "https://www.nintendo.com/en-gb/News/2017/August/Producer-Yoshiaki-Koizumi-leaps-into-the-Luncheon-Kingdom-in-Super-Mario-Odyssey-1255041.html",
+          "note": "观察游戏制作人在发售前展示的火山与 Lava Bubble 实机画面，研究空间主题如何支持特定运动规则。"
+        },
+        {
+          "title": "Sand Kingdom 服装及建筑概念设定",
+          "source": "Nintendo 原始公开概念稿，NintendoSoup 2018 报道",
+          "url": "https://nintendosoup.com/heres-concept-art-super-mario-odysseys-sand-kingdom/",
+          "note": "核对公开的沙之国建筑外观设计图，与官方最终王国画面对照，区分美术探索和关卡拓扑，不推定未公开的灰盒迭代。"
+        }
+      ]
+    },
+    {
+      "key": "2|关卡策划|0|2",
+      "theme": "定义关卡节奏节点",
+      "game": "Journey",
+      "figures": [
+        {
+          "title": "沙漠坡面和滑行段编辑器",
+          "source": "Matt Nava / thatgamecompany，Journey 10th Anniversary Retrospective，surfing level",
+          "url": "https://mattnava.com/Journey-10th-Anniversary-Behind-the-Scenes-Retrospective",
+          "note": "观察原始编辑器坡面、位置和成品，分析移动加速与视野变化的节奏。"
+        },
+        {
+          "title": "仪式塔从冷色变暖色",
+          "source": "Matt Nava，同一研发回顾，ceremonial tower 概念与最终游戏对照",
+          "url": "https://mattnava.com/Journey-10th-Anniversary-Behind-the-Scenes-Retrospective",
+          "note": "作者说明在寒冷雪山前安排暖色，分析两个连续关卡节点的对比。"
+        },
+        {
+          "title": "终段原型和发布版本",
+          "source": "Matt Nava，同一研发回顾，final level mockups vs final",
+          "url": "https://mattnava.com/Journey-10th-Anniversary-Behind-the-Scenes-Retrospective",
+          "note": "区分早期原型和改为可玩的最终版本，说明情绪节点还依靠玩家控制而非单独颜色。"
+        }
+      ]
+    },
+    {
+      "key": "2|关卡策划|1|0",
+      "theme": "绘制节点与连接",
+      "game": "Hollow Knight",
+      "figures": [
+        {
+          "title": "圣巢早期布局图",
+          "source": "Team Cherry / ACMI 馆藏展览档案，Early map of Hallownest",
+          "url": "https://www.acmi.net.au/it/works/100544--hollow-knight-a2-map/",
+          "note": "这是开发中的地图原稿，不是攻略全图。先观察区域块、邻接关系及连接位置；找出可独立分析的节点与边。"
+        },
+        {
+          "title": "圣巢另一版开发地图",
+          "source": "Team Cherry / ACMI，Development map of Hallownest",
+          "url": "https://www.acmi.net.au/works/100545--hollow-knight-a3-map/",
+          "note": "与早期图放在一起，选取能对应的区域，观察布局演变和连接变化；不要将材料未标注的细节归因于某一特定反馈。"
+        },
+        {
+          "title": "从布局到房间内部",
+          "source": "Ari Gibson、William Pellen / Team Cherry；Wes Fenlon 的原始开发采访与地图图组",
+          "url": "https://www.pcgamer.com/how-to-design-a-great-metroidvania-map/",
+          "note": "查看开发者在基本布局上草拟内部结构的图组；概括粗略拓扑如何继续被展开为可移动的房间。"
+        },
+        {
+          "title": "King's Pass 教学区域前后版本",
+          "source": "Team Cherry 官方开发日志，OLD / NEW 对照",
+          "url": "https://www.teamcherry.com.au/blog/kings-pass-gameplay-playtests-conventions-team-cherrys-working-hard",
+          "note": "对照原Stencyl版本和后来扩展的教学区域，区分拓扑关系与单纯扩大地图规模。这是公开开发阶段记录，不视为最终精确地图。"
+        }
+      ]
+    },
+    {
+      "key": "2|关卡策划|1|1",
+      "theme": "标记主路支路回环",
+      "game": "A Short Hike",
+      "figures": [
+        {
+          "title": "Hawk Peak 原始分区草图与高度门槛",
+          "source": "Adam Robinson-Yu · PlayStation Blog 2021",
+          "url": "https://blog.playstation.com/?p=356716",
+          "note": "阅读 drafted a quick map 段落，找区域草图，把海岸、家、山顶和羽毛需求按高度关系标注；作者强调不是强制唯一主路。"
+        },
+        {
+          "title": "制作复盘｜地图、地标与路线试错",
+          "source": "Adam Robinson-Yu · GDC 2020",
+          "url": "https://www.youtube.com/watch?v=ZW8gWgpptI8",
+          "note": "查看作者在关卡设计部分的地图与开发画面，比较原型探索与最终分区；公开会话为 Crafting a Tiny Open World，未找到可核验的独立 PDF。"
+        },
+        {
+          "title": "最终路线可见地标与环境分区",
+          "source": "Adam Robinson-Yu · A Short Hike 官方网站",
+          "url": "https://ashorthike.com/",
+          "note": "在公开实机图中寻找高低地形、海岸和路径开口，对照开发者关于后山洞穴让玩家回到预期路线的记录；此卡是最终游戏观察，不是早期迭代图。"
+        }
+      ]
+    },
+    {
+      "key": "2|关卡策划|1|2",
+      "theme": "确定地标与视线",
+      "game": "Outer Wilds",
+      "figures": [
+        {
+          "title": "跨天体线索组织的设计演讲",
+          "source": "Kelsey Beachum / Mobius Digital，GDC 2021，Sparking Curiosity-Driven Exploration Through Narrative in Outer Wilds",
+          "url": "https://media.gdcvault.com/GDC+2021/beachum_gdc_2021%281%29.pdf",
+          "note": "阅读作者的探索结构图与实际游戏示意，将眼前可见地点及尚未知晓的叙事线索分别标注。"
+        },
+        {
+          "title": "木炉星地形形状与兴趣点的开发修订",
+          "source": "Mobius Digital，Taking On Timber Hearth，2018，greybox crater and final art",
+          "url": "https://www.mobiusdigitalgames.com/news/taking-on-timber-hearth",
+          "note": "对比灰盒岩石和最终轮廓，分析路径、岩壁和建筑作为兴趣点时应具有不同形态。"
+        },
+        {
+          "title": "原始美术风格调整记录",
+          "source": "Wesley Martin / Mobius Digital，Our New Style，2018-03-30",
+          "url": "https://www.mobiusdigitalgames.com/news/our-new-style",
+          "note": "查看从 Alpha 到新风格的真实图与团队说明，区别从太空看见的整体地标与近距离所需空间信息。"
+        }
+      ]
+    },
+    {
+      "key": "2|关卡策划|1|3",
+      "theme": "检查迷路及阻塞",
+      "game": "Outer Wilds",
+      "figures": [
+        {
+          "title": "2017年无提示试玩记录",
+          "source": "Mobius Digital，Development Update（2017-10-06），Playtests",
+          "url": "https://www.mobiusdigitalgames.com/news/development-update",
+          "note": "阅读开发组定期试玩、观察探索顺序及难度调整的原始工作记录和测试照片；不从照片推断具体玩家行为。"
+        },
+        {
+          "title": "灰盒洞穴与后续美术对照",
+          "source": "Mobius Digital，Assembling The Hourglass Twins（2018-05-11），Ember Twin greybox caves",
+          "url": "https://www.mobiusdigitalgames.com/news/archives/05-2018",
+          "note": "仅针对虚构关卡的灰盒与后续场景空间辨识，判断何处属于测试中的可达性、何处是视觉反馈。"
+        },
+        {
+          "title": "好奇心驱动探索的原始设计讲解",
+          "source": "Kelsey Beachum，GDC 2021，Sparking Curiosity-Driven Exploration Through Narrative in Outer Wilds",
+          "url": "https://media.gdcvault.com/GDC+2021/beachum_gdc_2021%281%29.pdf",
+          "note": "辨认开发者讨论的非线性信息与玩家选择；区分玩家暂时不知道答案和空间机制中无法继续两类问题。"
+        }
+      ]
+    },
+    {
+      "key": "2|关卡策划|2|0",
+      "theme": "建立角色尺度基准",
+      "game": "It Takes Two",
+      "figures": [
+        {
+          "title": "Rose 房间 Hopscotch：从块模到关卡美术",
+          "source": "Beatrice Tisander / Hazelight",
+          "url": "https://beatisander.artstation.com/projects/q9lo0P",
+          "note": "观察玩具与道路的尺度参照；作者参与从块模到成品，不据截图虚构尺寸。"
+        },
+        {
+          "title": "钟表关卡与大型运动构件",
+          "source": "Karl Löwenberg / Hazelight",
+          "url": "https://gizmotomten.artstation.com/projects/lxYPkV",
+          "note": "观察不同尺度的构件怎样组织可通行空间；精确跳跃距离未公开。"
+        },
+        {
+          "title": "可乘坐玩具火车与青蛙玩具",
+          "source": "Hanna Stenow / Hazelight",
+          "url": "https://stenow.artstation.com/projects/v2KLJx",
+          "note": "游戏资产图及作者对块模来源的说明，比较角色与可交互物体的比例。"
+        }
+      ]
+    },
+    {
+      "key": "2|关卡策划|2|1",
+      "theme": "测量门距跳距和掩体",
+      "game": "Super Mario Maker 2",
+      "figures": [
+        {
+          "title": "编辑器网格、地形与组件",
+          "source": "Nintendo · Super Mario Maker 2 官方 Make 页面",
+          "url": "https://supermariomaker.nintendo.com/make/",
+          "note": "通过官方编辑界面演示观察方格与可放置物体的关系；不是任天堂其他商业关卡的内部灰盒。"
+        },
+        {
+          "title": "Mario's Trail 的实际游戏工具",
+          "source": "Super Mario Wiki · Course Maker 界面图解",
+          "url": "https://www.mariowiki.com/Course_Maker",
+          "note": "查阅编辑器截图及 Small Mario 图标的说明，它能显示上一次测试的最近运动轨迹；社区文档，并非内部开发手册。"
+        },
+        {
+          "title": "试做关卡、跑动和跳跃实测",
+          "source": "Nintendo · Play Nintendo 官方编辑器演示 2023",
+          "url": "https://www.youtube.com/watch?v=yKLfaVC0zzU",
+          "note": "观察视频里布置素材、进入测试及另一人尝试通过的过程。公开的实际教学关卡试做，不是任天堂内部项目素材。"
+        }
+      ]
+    },
+    {
+      "key": "2|关卡策划|2|3",
+      "theme": "进入游戏实测动线",
+      "game": "Super Mario Maker 2",
+      "figures": [
+        {
+          "title": "编辑器关卡与实际试玩画面",
+          "source": "Nintendo · Super Mario Maker 2 Australia官方页面",
+          "url": "https://www.nintendo.com/au/games/nintendo-switch/super-mario-maker-2/",
+          "note": "对照 Bring your ideas to life! 和 Play your way! 下真实编辑和游玩截图；区分关卡布置与动态路径。"
+        },
+        {
+          "title": "完整测试与上传流程的游戏界面",
+          "source": "Kevin Tucker · Shacknews 2019",
+          "url": "https://www.shacknews.com/article/112641/how-to-upload-levels-in-super-mario-maker-2-course-maker",
+          "note": "查看Save/Load、Upload相关图示及清关确认的说明；是正式版工具的第三方图解，不是任天堂内部评审表。"
+        },
+        {
+          "title": "关卡制作者及第二位玩家的试做录像",
+          "source": "Nintendo · Play Nintendo官方教学视频 2023",
+          "url": "https://www.youtube.com/watch?v=yKLfaVC0zzU",
+          "note": "跟随布置、尝试、修改及另一位玩家测试的过程，识别课时要求的实测动线。与上一课的距离测量关注点不同。"
+        }
+      ]
+    },
+    {
+      "key": "2|关卡策划|3|0",
+      "theme": "用体块制造方向感",
+      "game": "Monument Valley",
+      "figures": [
+        {
+          "title": "早期等距体块概念",
+          "source": "Ken Wong / ustwo，2013年原始开发博客",
+          "url": "https://monumentvalleygame.squarespace.com/blog/2013/11/27/first-concept-art",
+          "note": "实际项目诞生的第一张概念图，不是最终游戏的准确路径图。"
+        },
+        {
+          "title": "新增关卡的制作现场",
+          "source": "Ken Wong / ustwo，2014年开发博客",
+          "url": "https://monumentvalleygame.squarespace.com/blog/2014/8/3/why-does-it-take-so-long-to-make-new-levels",
+          "note": "定位 New monuments under construction by David，查制作中的几何及测试阶段；不同于首发关卡。"
+        },
+        {
+          "title": "首发 Monument Valley 的实机画面",
+          "source": "ustwo 官方项目页",
+          "url": "https://ustwo.com/work/monument-valley/",
+          "note": "定位第一作实例，观察旋转体块与路径；不要误用续作作为首发版本证据。"
+        }
+      ]
+    },
+    {
+      "key": "2|关卡策划|3|1",
+      "theme": "布置地标视线",
+      "game": "The Legend of Zelda: Breath of the Wild",
+      "figures": [
+        {
+          "title": "远似岩石、近似龙形的地点",
+          "source": "Nintendo Dream 对任天堂 CEDEC 2017 同期报道",
+          "url": "https://www.ndw.jp/post-1121/",
+          "note": "报道游戏图展示对象从远处到近处的识别变化。"
+        },
+        {
+          "title": "导视前后版本中的塔与崖体",
+          "source": "Nintendo Dream 对任天堂 CEDEC 2017 同期报道",
+          "url": "https://www.ndw.jp/post-1121/",
+          "note": "同场演讲的前后视频由记者转述；此处是记录的开发迭代，不宣称记者保留了原始视频。"
+        },
+        {
+          "title": "海拉鲁地标不互相重叠的实机图",
+          "source": "David Shaver / GDC 2018 第75页",
+          "url": "https://media.gdcvault.com/gdc2018/presentations/DShaver_Invisible_Intuition_GDC2018.pdf#page=75",
+          "note": "这是独立开发者在演讲中分析的任天堂游戏截图，不是任天堂内部草图。"
+        }
+      ]
+    },
+    {
+      "key": "2|关卡策划|3|2",
+      "theme": "调整光照和色彩提示",
+      "game": "Portal 2",
+      "figures": [
+        {
+          "title": "初代与第二版涂料的游戏图",
+          "source": "Valve，Making and Using Non-Standard Textures，GDC 2011 PDF第68页",
+          "url": "https://steamcdn-a.akamaihd.net/apps/valve/2011/gdc_2011_grimes_nonstandard_textures.pdf#page=68",
+          "note": "早期实现的原图及遮挡可传送表面的实际问题。"
+        },
+        {
+          "title": "半透明材料物理参考",
+          "source": "Valve，GDC 2011",
+          "url": "https://steamcdn-a.akamaihd.net/apps/valve/2011/gdc_2011_grimes_nonstandard_textures.pdf",
+          "note": "定位 Inspiration：比较原始参考用于解释改善可读性的技术选择。"
+        },
+        {
+          "title": "最终蓝色与橙色凝胶的实机图",
+          "source": "Valve，GDC 2011",
+          "url": "https://steamcdn-a.akamaihd.net/apps/valve/2011/gdc_2011_grimes_nonstandard_textures.pdf",
+          "note": "定位 Portal 2’s Gels（The application of surface-embedded sprites in-game），与早期涂料并读。"
+        }
+      ]
+    },
+    {
+      "key": "2|关卡策划|3|3",
+      "theme": "测试第一次进入",
+      "game": "Super Mario 3D World",
+      "figures": [
+        {
+          "title": "Double Cherry 道具与同步运动的官方画面",
+          "source": "Nintendo · Wii U 原版官方游戏资料",
+          "url": "https://www.nintendo.com/en-gb/Games/Wii-U-games/SUPER-MARIO-3D-WORLD-765385.html",
+          "note": "从官方道具和原版游戏图片辨认克隆机制的可见特征；不是开发灰盒或首测记录。"
+        },
+        {
+          "title": "初次出现时的玩法介绍至应用｜Double Cherry Pass",
+          "source": "Wii U 实机通关录像（非开发者测试）",
+          "url": "https://www.youtube.com/watch?v=qdNW501yZmw&t=2262s",
+          "note": "从37:42查看2-5开始区域，分析第一次获得道具后，场景如何让玩家判断同步移动以及如何过渡到更复杂的地形；是实际游玩记录，非官方测试数据。"
+        },
+        {
+          "title": "关卡教学四阶段的实机画面解析",
+          "source": "Mark Brown · Game Maker's Toolkit 2015",
+          "url": "https://www.youtube.com/watch?v=dBmIkEvEBtA",
+          "note": "对照实际游戏截图中的介绍、发展、转折与结尾；系独立作者解析，不将其图像当作任天堂原型。"
+        }
+      ]
+    },
+    {
+      "key": "2|关卡策划|4|0",
+      "theme": "设计战斗区域与安全区",
+      "game": "Celeste",
+      "figures": [
+        {
+          "title": "Celeste实际关卡组织与迭代",
+          "source": "Maddy Thorson · GDC 2017 Level Design Workshop",
+          "url": "https://www.youtube.com/watch?v=4RlpMhBKNr0",
+          "note": "原始设计演讲中的工具和区域编排画面，理解剧烈挑战与叙事间隔如何成为整体节奏；不将制作中演示称为第六章正式关卡。"
+        },
+        {
+          "title": "第六章 Reflection 的正式版房间地图",
+          "source": "Berrycamp · 社区地图资料",
+          "url": "https://berrycamp.github.io/celeste/reflection",
+          "note": "A Side 下Level Map和64个房间的参考；用于观察挑战区域与停顿空间的相邻位置。不是项目组原始地图。"
+        },
+        {
+          "title": "实际营火段落及宏观过渡",
+          "source": "正式版完整游戏录像 · Chapter 6 02:48:15",
+          "url": "https://www.youtube.com/watch?v=cX9NJPwseIQ&t=10095s",
+          "note": "定位Reflection开头的营火及后续动作场景，核对章节地图中实际发生的叙事停顿。"
+        }
+      ]
+    },
+    {
+      "key": "2|关卡策划|4|2",
+      "theme": "规划资源与战斗节奏",
+      "game": "Overcooked! 2",
+      "figures": [
+        {
+          "title": "Practice Mode 的节奏改变",
+          "source": "Team17 · Kevin's Christmas Cracker 官方更新 2018",
+          "url": "https://www.team17.com/news/overcooked-2-kevins-christmas-cracker-free-update-available-now",
+          "note": "定位 Practice Mode 与节日厨房官方图/视频，了解无限时间和订单如何改变同样的厨房资源。"
+        },
+        {
+          "title": "Survival Mode 的计时规则与场景",
+          "source": "Team17 · Chinese New Year 官方更新 2019",
+          "url": "https://www.team17.com/news/overcooked-2-chinese-new-year-free-update-available-now",
+          "note": "定位 New Game Mode及官方画面。对照每次完成订单增加时间的规则与原版计时，注意不是内部关卡数据。"
+        },
+        {
+          "title": "生存模式发布后的官方游戏演示",
+          "source": "Team17 · Chinese New Year Update Livestream 2019",
+          "url": "https://www.youtube.com/watch?v=eO4-qeQO75U",
+          "note": "观看官方直播的真实多人厨房、订单和计时，比较现场协作与任务顺序；并非项目内部设计表。"
+        }
+      ]
+    },
+    {
+      "key": "2|关卡策划|4|3",
+      "theme": "试玩并校验难度",
+      "game": "Kirby and the Forgotten Land",
+      "figures": [
+        {
+          "title": "难度选项及正式界面",
+          "source": "Nintendo · 官方游戏技巧，2022",
+          "url": "https://play.nintendo.com/news-tips/tips-tricks/kirby-and-forgotten-land-gameplay-tips/",
+          "note": "查看 Wild 与 Spring-Breeze 的正式选择界面及说明；区别生命值、奖励和操作地图是否改变。"
+        },
+        {
+          "title": "3D交互与镜头的可用性迭代",
+          "source": "HAL Laboratory / Nintendo · Ask the Developer 第2部分",
+          "url": "https://www.nintendo.com/us/whatsnew/ask-the-developer-vol-4-kirby-and-the-forgotten-land-part-2/",
+          "note": "观察自动镜头调整和落地、命中判断的开发例图；这属于不同于难度选项的手感改进。"
+        },
+        {
+          "title": "城镇设施与难度选项的开发理由",
+          "source": "HAL Laboratory / Nintendo · Ask the Developer 第4部分",
+          "url": "https://www.nintendo.com/us/whatsnew/ask-the-developer-vol-4-kirby-and-the-forgotten-land-part-4/",
+          "note": "定位城镇、道具和难度选项，区别玩家主动选择、准备资源和额外奖励的不同影响。"
+        }
+      ]
+    },
+    {
+      "key": "2|关卡策划|5|0",
+      "theme": "定义教学目标与条件",
+      "game": "Celeste",
+      "figures": [
+        {
+          "title": "序章第二屏｜明确攀爬教学",
+          "source": "David Torres · Point’n Think（实机截图，评论）",
+          "url": "https://www.pointnthink.fr/en/celeste-philosophy/",
+          "note": "定位 The game’s second screen teaches Madeline a climbing technique 图，明确攀爬目标、必须的障碍以及输入提示。"
+        },
+        {
+          "title": "坍塌桥面与 Dash 教学对照",
+          "source": "David Torres · Point’n Think（实机截图，评论）",
+          "url": "https://www.pointnthink.fr/en/celeste-philosophy/",
+          "note": "连看 collapsing bridge 与 Madeline learns about the dash 两张实机图；对照教学触发、冻结时间及成功条件，不称为官方迭代。"
+        },
+        {
+          "title": "开发中的关卡地图与工具｜Designing Celeste",
+          "source": "Maddy Thorson · GDC 2017 开发者演讲",
+          "url": "https://www.youtube.com/watch?v=4RlpMhBKNr0",
+          "note": "开发者分享关于关卡制作和隐式教学的开发材料，结合实机图分析如何在空间中安排技能练习；暂未发现独立原始PDF。"
+        }
+      ]
+    },
+    {
+      "key": "2|关卡策划|5|1",
+      "theme": "设计门锁钥匙",
+      "game": "The Legend of Zelda: A Link to the Past",
+      "figures": [
+        {
+          "title": "大钥匙与两种宝箱的官方规则图",
+          "source": "Nintendo · A Link to the Past SNES官方手册，PDF第33页",
+          "url": "https://www.nintendo.co.jp/clvs/manuals/common/pdf/CLV-P-SAAEE.pdf#page=33",
+          "note": "查看 Big Key 和大宝箱图示，区别可持续使用的大钥匙与单次小钥匙；这是正式规则。"
+        },
+        {
+          "title": "地牢房间、宝箱标记与楼层图例",
+          "source": "Nintendo · 同手册 Dungeon Map Screen，PDF第35页",
+          "url": "https://www.nintendo.co.jp/clvs/manuals/common/pdf/CLV-P-SAAEE.pdf#page=35",
+          "note": "观察地图如何显示已探索房间、楼层及关键宝箱；注意手册图是规则示例，不是东方宫殿全部白盒。"
+        },
+        {
+          "title": "东方宫殿大宝箱的返回路径",
+          "source": "Zelda Universe · 社区实机攻略",
+          "url": "https://zeldauniverse.net/guides/a-link-to-the-past/walkthrough/chapter-2-eastern-palace/",
+          "note": "定位取得 Big Key 后返回大宝箱领取弓的实际画面，按路线标明先后关系；这是玩家实录整理，不是官方迭代。"
+        }
+      ]
+    },
+    {
+      "key": "2|关卡策划|5|2",
+      "theme": "实现任务状态与失败重置",
+      "game": "Baba Is You",
+      "figures": [
+        {
+          "title": "Jam原型中的Undo与Restart",
+          "source": "Arvi Teikari / Hempuli · 原作者公开Jam Build，2017",
+          "url": "https://hempuli.itch.io/baba-is-you",
+          "note": "查看原型实机图及Z、R操作，确认撤销和重启在原型阶段已存在；非2019正式版完整规则。"
+        },
+        {
+          "title": "正式规则系统的迭代",
+          "source": "Arvi Teikari · GDC 2020原始讲稿",
+          "url": "https://media.gdcvault.com/gdc2020/presentations/Reading%20the%20rules_Teikari_Arvi.pdf",
+          "note": "观察开发者的规则系统图示和设计演化，解释规则变化导致状态变化；不从截图推测未公开存档实现。"
+        },
+        {
+          "title": "失去YOU规则与恢复操作",
+          "source": "Arvi Teikari · Game Developer采访，2019",
+          "url": "https://www.gamedeveloper.com/design/designing-i-baba-is-you-i-s-delightfully-innovative-rule-writing-system",
+          "note": "定位打破YOU规则后必须undo或restart的原开发者说明及真实游戏图示，区分逐步回退与重新开始。"
+        }
+      ]
+    },
+    {
+      "key": "2|关卡策划|6|1",
+      "theme": "规划事件和过场",
+      "game": "Florence",
+      "figures": [
+        {
+          "title": "Florence 原始制作记录与设计草图档案",
+          "source": "Mountains Studio · Powerhouse Collection，藏品2020/20/1",
+          "url": "https://collection.powerhouse.com.au/object/574415",
+          "note": "查阅馆藏图片与真实原型、草图、设计文件的档案说明；馆藏未公开的原件不冒称已看到。"
+        },
+        {
+          "title": "3D拼图原型、2D交互与章节结构的变迁",
+          "source": "Ken Wong · GDC 2019 复盘",
+          "url": "https://media.gdcvault.com/gdc2019/presentations/Wong_Ken_Letting_Go_A.pdf",
+          "note": "原始讲稿中的开发历程与游戏画面，用来比较为何从3D拼图转向一章容纳多个操作的结构。"
+        },
+        {
+          "title": "制作过程与正式版触屏事件录像",
+          "source": "Mountains Studio · The Making of Florence（Powerhouse收录的制作纪录片第1集）",
+          "url": "https://www.youtube.com/watch?v=xeeGa6a706c",
+          "note": "观察制作纪录片与公开的游戏演示，追踪一连串小互动怎样构成事件；不将正式版画面称为早期原型。"
+        }
+      ]
+    },
+    {
+      "key": "2|关卡策划|6|2",
+      "theme": "整合提示和音效",
+      "game": "Unpacking",
+      "figures": [
+        {
+          "title": "物件与不同台面材质的声音制作",
+          "source": "Jeff / Angela van Dyck · Witch Beam官方研发资料",
+          "url": "https://witchbeam.com.au/2022/07/28/taking-a-deep-dive-into-unpackings-sound-design/",
+          "note": "查看Save & Sound公开幕后录像，追踪一个物件落在不同表面时的声音及环境氛围。"
+        },
+        {
+          "title": "可放置表面网格与物件音效的制作过程",
+          "source": "Wren Brier / Jeff van Dyck · Game Developer访谈，2021",
+          "url": "https://www.gamedeveloper.com/design/intimacy-from-the-inanimate-in-house-moving-puzzler-unpacking",
+          "note": "定位物件放置网格和拟音录制，区别合法放置规则与材质声音反馈。"
+        },
+        {
+          "title": "拟音生产复盘与场景反馈",
+          "source": "Jeff van Dyck · GDC 2022官方演讲",
+          "url": "https://www.youtube.com/watch?v=mA4nZQA2wrs",
+          "note": "观察真实拟音生产、物件及材质组合，并理解资产数量如何服务玩家的可观察体验；未确认同场独立PDF。"
+        }
+      ]
+    },
+    {
+      "key": "2|关卡策划|7|2",
+      "theme": "分析热区与迷路点",
+      "game": "Super Mario Maker 2",
+      "figures": [
+        {
+          "title": "通关率与关卡属性：回归结果",
+          "source": "Carlo A. Furia / Andrea Mocci · IEEE CoG 2025，图1–2（PDF第4页）",
+          "url": "https://bugcounting.net/pubs/cog25-smm2.pdf#page=4",
+          "note": "比较整体样本与热门关卡中属性和通关率的关系。统计相关性不能单独定位迷路或死亡原因；需另结合位置记录和实地试玩。独立学术分析，不是内部数据。"
+        },
+        {
+          "title": "移动轨迹如何帮助改关",
+          "source": "James Burns · SUPERJUMP，2019年关卡实践教程",
+          "url": "https://www.superjumpmagazine.com/creating-better-courses-in-super-mario-maker-2/",
+          "note": "阅读配图及试玩、编辑间切换的实践建议；观察轨迹如何帮助判断障碍布置。属于作者关卡制作经验，并非任天堂内部数据。"
+        },
+        {
+          "title": "真实关卡试玩与设计反馈",
+          "source": "Nintendo Treehouse / Ars Technica · 2019年公开关卡评审",
+          "url": "https://arstechnica.com/gaming/2019/11/a-nintendo-designer-reviews-your-super-mario-maker-2-levels/",
+          "note": "观察开发人员对玩家关卡的公开评审录像及比赛关卡的试玩反馈；区分玩家没读懂设计与实际操作失败。"
+        }
+      ]
+    },
+    {
+      "key": "2|任务策划|0|0",
+      "theme": "确定任务定位",
+      "game": "The Witcher 3: Wild Hunt",
+      "figures": [
+        {
+          "title": "白果园中的任务位置",
+          "source": "GameBanshee · White Orchard地图及地点说明（第三方游戏攻略）",
+          "url": "https://www.gamebanshee.com/thewitcher3/walkthrough/location-whiteorchard.php",
+          "note": "在区域地图上定位发起小任务的河边房屋，区分主线地点、可选任务与空间接触点；这是攻略地图，不是原始设计文档。"
+        },
+        {
+          "title": "小任务的起点与交付物",
+          "source": "GameBanshee · A Frying Pan, Spick and Span，具体任务地图与流程",
+          "url": "https://www.gamebanshee.com/thewitcher3/walkthrough/afryingpanspickandspan.php",
+          "note": "观察任务发起者、地点和交付物的关系，理解短支线如何在主线区域补充人物和世界信息。"
+        },
+        {
+          "title": "开局区域与任务追踪界面",
+          "source": "Ohio State University · 2022研究论文，第105页White Orchard实机地图（独立研究）",
+          "url": "https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=osu1651856895186519&disposition=inline#page=105",
+          "note": "查看实机世界地图与当前目标字段，联系任务定位和玩家在世界中的行动方向，而非把整个区域看成一个独立任务。"
+        }
+      ]
+    },
+    {
+      "key": "2|任务策划|0|1",
+      "theme": "设计目标与奖励",
+      "game": "Hades",
+      "figures": [
+        {
+          "title": "纪念物奖励的真实界面",
+          "source": "Interface In Game · Hades Keepsakes原作界面截图，第三方UI档案",
+          "url": "https://interfaceingame.com/screenshots/hades-keepsakes/",
+          "note": "查看不同奖励的图标、选中物品名称和效果说明，观察一次关系互动后的奖励如何被保存与再次使用。"
+        },
+        {
+          "title": "家园、对话与收藏信息",
+          "source": "MobyGames · Hades原作实机截图，House of Hades、Codex及Keepsakes",
+          "url": "https://www.mobygames.com/game/122190/hades/screenshots/",
+          "note": "对比三个不同界面在同一长期循环中的作用，区分目标、领取奖励和后续查看奖励三类信息。"
+        },
+        {
+          "title": "奖励及人物关系的版本迭代",
+          "source": "Supergiant Games · Hades: The Welcome to Hell Update Patch Notes，2019早期访问官方日志",
+          "url": "https://www.supergiantgames.com/blog/hades-welcome-to-hell-update-patch-notes/",
+          "note": "核对新增Keepsakes、Affinity Gauge外观变化和赠礼问题修正；避免把早期界面规则误记为正式版本。"
+        }
+      ]
+    },
+    {
+      "key": "2|任务策划|0|2",
+      "theme": "拆解叙事节点",
+      "game": "Firewatch",
+      "figures": [
+        {
+          "title": "开场文字互动的 Twine 原形",
+          "source": "Sean Vanaman / Campo Santo；Antony de Fault 2020报道",
+          "url": "https://filmstories.co.uk/features/firewatchs-henry-and-tutorialising-narrative/",
+          "note": "在 Internal Comms 节查看原 Twine 截图及其从内部人物资料变成可玩开场的说明。"
+        },
+        {
+          "title": "开场分支与三维间隔节点分析",
+          "source": "Antony de Fault / Wireframe，2020",
+          "url": "https://filmstories.co.uk/features/firewatchs-henry-and-tutorialising-narrative/",
+          "note": "文章作者绘制的分析图（非工作室内部图），区分短暂分支、汇合和最终节点。"
+        },
+        {
+          "title": "开场徒步位置与叙事交错说明",
+          "source": "Sean Vanaman、Jake Rodkin / Campo Santo，Audio Tour 1.0",
+          "url": "https://www.firewatchgame.com/media/Firewatch%20Audio%20Tour%201.0.pdf#page=8",
+          "note": "对应 Designing the Firewatch Prologue，开发者回忆从 Henry 生平到步行的交替；结合成品画面。"
+        }
+      ]
+    },
+    {
+      "key": "2|任务策划|0|3",
+      "theme": "设置推进边界",
+      "game": "Animal Crossing: New Horizons",
+      "figures": [
+        {
+          "title": "岛屿阶段与后续设施",
+          "source": "GameWith / Nintendo · Beginner Basics for Animal Crossing: New Horizons: Growing your island，官方站图文",
+          "url": "https://www.nintendo.com/jp/ichikara/acbaa/02_en.html",
+          "note": "观察博物馆、商店和露营地的图示，区分各设施的推进条件以及岛屿阶段的变化。"
+        },
+        {
+          "title": "博物馆帐篷和正式馆的对比",
+          "source": "GamesRadar · How to build the museum in Animal Crossing: New Horizons，第三方实机截图",
+          "url": "https://www.gamesradar.com/animal-crossing-new-horizons-museum/",
+          "note": "比较Blathers帐篷和后续博物馆的画面，辨认已经完成的条件、设施建设中的等待与最终可访问状态。"
+        },
+        {
+          "title": "收藏活动的长期目标",
+          "source": "Nintendo · Explore your island官方图文",
+          "url": "https://animalcrossing.nintendo.com/new-horizons/explore/",
+          "note": "对照收集与捐赠、岛上探索和博物馆设施的素材，理解推进边界开放后仍保留长期循环。"
+        }
+      ]
+    },
+    {
+      "key": "2|任务策划|1|0",
+      "theme": "定义状态及字段",
+      "game": "Patrick's Parabox",
+      "figures": [
+        {
+          "title": "递归空间中的可观察对象",
+          "source": "Patrick Traynor · Patrick’s Parabox官方Presskit截图",
+          "url": "https://www.patricksparabox.com/press/",
+          "note": "从方块、容器、玩家和目标位置等画面对象记录可判定状态，分清空间嵌套与表面的图像重复。"
+        },
+        {
+          "title": "系统迭代和状态字段的研发实例",
+          "source": "Patrick Traynor · System-Centric Puzzle Design in Patrick’s Parabox，GDC 2024原始讲稿",
+          "url": "https://media.gdcvault.com/gdc2024/Slides/GDC+slide+presentations/Traynor_Patrick_SystemCentricPuzzle.pdf",
+          "note": "结合讲稿中的谜题设计示例，观察机制如何带来不同的状态组合；不要把学生自拟的字段表当作开发者实现。"
+        },
+        {
+          "title": "可验证的关卡选择与原型",
+          "source": "Patrick Traynor · GDC 2024同场公开视频",
+          "url": "https://www.youtube.com/watch?v=HAvS-RwkjdA",
+          "note": "定位设计者演示系统、关卡创建及测试的部分，观察有哪些变量实际影响某一谜题是否完成。"
+        }
+      ]
+    },
+    {
+      "key": "2|任务策划|1|1",
+      "theme": "制定触发与解锁",
+      "game": "The Witness",
+      "figures": [
+        {
+          "title": "谜题条件的研发草图",
+          "source": "Jonathan Blow / PlayStation Blog · The Witness 2015开发者访谈，笔记本草图",
+          "url": "https://blog.playstation.com/archive/2015/09/21/the-witness-creator-jonathan-blow-on-creating-one-of-2016s-most-intriguing-games",
+          "note": "比较一组谜题的概念草图与可见条件，观察解锁不必等同于复杂任务菜单。"
+        },
+        {
+          "title": "场景线索与面板的叠合",
+          "source": "The Paris Review · Jonathan Blow Discusses His New Game, The Witness，2016访谈",
+          "url": "https://www.theparisreview.org/blog/2016/01/07/ready-player-none/",
+          "note": "对照透视面板与周围景观的描述，理解玩家观察到的提示为何能构成实际谜题条件。"
+        },
+        {
+          "title": "面板完成后的环境变化",
+          "source": "GameSpot · The Witness review，正式版评测及实机图（第三方）",
+          "url": "https://www.gamespot.com/reviews/the-witness-review/1900-6416336/",
+          "note": "查看面板与环境场景的关系，区分玩家理解规则、提交结果以及后续可访问状态。"
+        }
+      ]
+    },
+    {
+      "key": "2|任务策划|1|2",
+      "theme": "处理失败和回滚",
+      "game": "Braid",
+      "figures": [
+        {
+          "title": "时间回退的开发者演示",
+          "source": "Jonathan Blow · The Implementation of Rewind in Braid，GDC 2010官方视频",
+          "url": "https://www.youtube.com/watch?v=8dinUbg2h70",
+          "note": "观察回退前后同一关卡中的对象状态，区分撤销局部变化与恢复整个游戏世界；未确认同场独立公开PDF。"
+        },
+        {
+          "title": "原作实机中的时间变化对照",
+          "source": "MobyGames · Braid (2008) Windows及Xbox 360实机截图（第三方档案）",
+          "url": "https://www.mobygames.com/game/35529/braid/screenshots/",
+          "note": "比较截图档案中原作正常、加速和回退的画面，观察显示状态与游戏时间状态的区别。"
+        },
+        {
+          "title": "重置机制的设计来历",
+          "source": "Jonathan Blow · The Path to Braid，2008 Game Developer原设计者访谈",
+          "url": "https://www.gamedeveloper.com/design/jonathan-blow-the-path-to-i-braid-i-",
+          "note": "结合原型创作过程阅读回退机制的设计选择，区分技术保存历史与玩家感知的重试体验。"
+        }
+      ]
+    },
+    {
+      "key": "2|任务策划|2|0",
+      "theme": "编排对白和选择",
+      "game": "Firewatch",
+      "figures": [
+        {
+          "title": "对白选项与状态条件",
+          "source": "William Armstrong、Patrick Ewing / Campo Santo · Do You Copy? The dialog system in Firewatch，GDC 2017第24页",
+          "url": "https://media.gdcvault.com/gdc2017/Presentations/Armstrong_Do_you_copy.pdf#page=24",
+          "note": "查看开发者的Dialog Tree Responses及选项预览，区分显示给玩家的选择与后台状态判断。"
+        },
+        {
+          "title": "对话选择与中断的流程图",
+          "source": "同场GDC 2017原始讲稿，第57页 The Conversation Problem",
+          "url": "https://media.gdcvault.com/gdc2017/Presentations/Armstrong_Do_you_copy.pdf#page=57",
+          "note": "阅读条件分支与对话流程图，理解不同开始、选择及离开节点为何需要一致的状态处理。"
+        },
+        {
+          "title": "剧情事件编辑器的实际界面",
+          "source": "Jake Rodkin / Campo Santo · Building Firewatch，GDC 2016独立讲稿第33页",
+          "url": "https://media.gdcvault.com/gdc2016/Presentations/Jake_Rodkin_BuildingFirewatchIn.pdf#page=33",
+          "note": "查看事件编辑器中的对白、事实、选择与任务类别，理解策划交给工具及程序的内容字段；这不是2017同场讲稿。"
+        }
+      ]
+    },
+    {
+      "key": "2|任务策划|2|1",
+      "theme": "设置NPC与交互",
+      "game": "Hades",
+      "figures": [
+        {
+          "title": "对白制作与角色关系的整体复盘",
+          "source": "Greg Kasavin、Darren Korb / Supergiant Games · Breathing Life into Greek Myth: The Dialogue of Hades，GDC 2021官方会话",
+          "url": "https://gdcvault.com/play/1026975/",
+          "note": "关注角色互动与对白制作的公开演示，区分不同游戏状态下出现的对话；暂未确认独立同场PDF。"
+        },
+        {
+          "title": "人物关系表与信息回看",
+          "source": "Interface In Game · Hades原作界面资料集，第三方实机UI截图",
+          "url": "https://interfaceingame.com/games/hades/",
+          "note": "观察原作Codex、Keepsakes等界面，核对NPC互动结果如何以可回看的信息保存，不混入续作界面。"
+        },
+        {
+          "title": "赠礼条件与关系界面的实际修订",
+          "source": "Supergiant Games · The Welcome to Hell Update，早期访问官方补丁",
+          "url": "https://www.supergiantgames.com/blog/hades-welcome-to-hell-update-patch-notes/",
+          "note": "定位Affinity Gauge、人物对话和赠礼修复条目，理解NPC互动除了文本之外还依赖状态、反馈和测试。"
+        }
+      ]
+    },
+    {
+      "key": "2|任务策划|2|2",
+      "theme": "设计环境提示",
+      "game": "Outer Wilds",
+      "figures": [
+        {
+          "title": "一段环境文本的线索图",
+          "source": "Kelsey Beachum / Mobius Digital · Outer Wilds found text breakdown，作者原始资料第2页",
+          "url": "https://static1.squarespace.com/static/54ad82b4e4b09209a614c362/t/682bc92229567841984abe38/1747700002451/beachum_foundtext_breakdown.pdf#page=2",
+          "note": "查看颜色区分的文本导向与Text Map，辨认哪部分交代前因、提供后续目的地或建立人物关系。"
+        },
+        {
+          "title": "环境中的入口、中层及隐藏线索",
+          "source": "同一作者原始文档第3页 In-game placement",
+          "url": "https://static1.squarespace.com/static/54ad82b4e4b09209a614c362/t/682bc92229567841984abe38/1747700002451/beachum_foundtext_breakdown.pdf#page=3",
+          "note": "对照三类文本的发现位置和叙事职责，理解不同发现顺序可以提供同一故事脉络。"
+        },
+        {
+          "title": "从好奇心到游戏内的探索线索",
+          "source": "Kelsey Beachum · Sparking Curiosity-Driven Exploration Through Narrative in Outer Wilds，GDC 2021原始讲稿第14页",
+          "url": "https://media.gdcvault.com/GDC+2021/beachum_gdc_2021%281%29.pdf#page=14",
+          "note": "比较创作者给出的现实好奇心与游戏内场景对应图，区分有信息价值的环境提示和单纯的景观装饰。"
+        }
+      ]
+    },
+    {
+      "key": "2|任务策划|2|3",
+      "theme": "预演任务阶段",
+      "game": "80 Days",
+      "figures": [
+        {
+          "title": "原始旅程流程与设计问题",
+          "source": "Jon Ingold / inkle · 80 DAYS Letting the game tell the story，GDC China 2014讲稿第11页",
+          "url": "https://media.gdcvault.com/gdcchina14/presentations/833789_JonIngold_80DAYSPost_EN.pdf#page=11",
+          "note": "查看最初按天、城市、旅程顺序展开的流程图，辨认哪些叙事阶段与旅程选择被绑定。"
+        },
+        {
+          "title": "改版后的城市中心",
+          "source": "同一GDC China 2014开发者讲稿第16页 Second Design",
+          "url": "https://media.gdcvault.com/gdcchina14/presentations/833789_JonIngold_80DAYSPost_EN.pdf#page=16",
+          "note": "与早期流程对照，比较作为中心的城市菜单、可选探索、市场及路线选择如何组织顺序。"
+        },
+        {
+          "title": "最终旅程与文本内容的复盘",
+          "source": "Jon Ingold、Joseph Humfrey / inkle · Postmortem: Inkle’s 80 Days，Game Developer",
+          "url": "https://www.gamedeveloper.com/business/postmortem-inkle-s-i-80-days-i-",
+          "note": "结合正式版素材和原团队关于叙事工具及生产过程的说明，理解预演阶段必须同时检查内容和系统结果。"
+        }
+      ]
+    },
+    {
+      "key": "2|任务策划|3|1",
+      "theme": "实现关键条件",
+      "game": "A Little to the Left",
+      "figures": [
+        {
+          "title": "物件排序的实际判定线索",
+          "source": "Max Inferno · A Little to the Left官方媒体包实机图片",
+          "url": "https://www.maxinferno.com/press/",
+          "note": "比较按尺寸、形状和排列方式整理的图示，区分玩家操作的过程状态与可判定的完成状态。"
+        },
+        {
+          "title": "设计者对隐藏关系和多解的解释",
+          "source": "Chris Kerr / Game Developer · The methodical catharsis of tidying in A Little to the Left，原开发者访谈",
+          "url": "https://www.gamedeveloper.com/design/the-methodical-catharsis-of-tidying-in-a-little-to-the-left",
+          "note": "观察开发者提供的画面及访谈里的设计取舍，理解多解谜题为何不能把唯一坐标等同于完成条件。"
+        },
+        {
+          "title": "实际版本中判定与提示的修正",
+          "source": "Max Inferno · Steam官方更新记录，v3.7.3及后续维护",
+          "url": "https://steamcommunity.com/app/1629520/allnews/?l=english",
+          "note": "定位对齐、碰撞、提示图与完成状态修正条目，例如Books in the Mirror的判定问题；明确设计条件与界面提示应一致。"
+        }
+      ]
+    },
+    {
+      "key": "2|任务策划|3|2",
+      "theme": "实现奖励与保存",
+      "game": "Unpacking",
+      "figures": [
+        {
+          "title": "完成后的房间照片与相册",
+          "source": "Wren Brier、Tim Dawson / Witch Beam · GamesRadar The making of Unpacking开发者访谈",
+          "url": "https://www.gamesradar.com/the-making-of-unpacking-developer-witch-beam-on-bringing-the-moving-indie-hit-to-life/",
+          "note": "查看完成关卡后生成的房间照片如何进入相册及解锁拍照功能的说明，区分记忆记录、任务完成与奖励。"
+        },
+        {
+          "title": "无分数设计的原始复盘",
+          "source": "Wren Brier / Witch Beam · Unpacking Zen: Designing a Game Without Fail States or Scores，GDC官方会话",
+          "url": "https://gdcvault.com/play/1029400/-Unpacking-Zen-Designing-a",
+          "note": "理解没有传统分数和失败惩罚的设计原则，观察系统如何提示进度和正确摆放；暂未确认公开同场独立讲稿。"
+        },
+        {
+          "title": "家庭物件与阶段记录",
+          "source": "Witch Beam · Game Developer Unpacking the design pillars of a chill puzzle game，GDC演讲报道及配图",
+          "url": "https://www.gamedeveloper.com/design/unpacking-the-design-pillars-of-a-chill-puzzle-game",
+          "note": "比较设计支柱与实机画面，检查关卡收尾、玩家保留的成果和不可失败之间是否存在矛盾。"
+        }
+      ]
+    },
+    {
+      "key": "2|任务策划|4|0",
+      "theme": "编排两条分支",
+      "game": "The Stanley Parable",
+      "figures": [
+        {
+          "title": "两道门与两条可表达的选择",
+          "source": "Davey Wreden、William Pugh · The Stanley Parable: A Negotiation，GDC 2014原始讲稿第15页",
+          "url": "https://media.gdcvault.com/GDC2014/Presentations/Wreden_Davey_The_Stanley_Parable.pdf#page=15",
+          "note": "查看两位设计者对可表达选择的阐述，区分玩家选择本身与完成挑战后的奖励；结合讲稿其他实机示例理解分支定位。"
+        },
+        {
+          "title": "选择场景的画面证据",
+          "source": "MobyGames · The Stanley Parable (2013) Windows版实机截图（第三方档案）",
+          "url": "https://www.mobygames.com/game/62249/the-stanley-parable/screenshots/windows/753089/",
+          "note": "观察游戏中两道办公室门的构图与选择入口，理解同一空间中的旁白指示和玩家可选动作是两种不同信息。"
+        },
+        {
+          "title": "原作者如何讨论叙事服从与选择",
+          "source": "Davey Wreden、William Pugh · GDC 2014会话原始录像",
+          "url": "https://www.gdcvault.com/play/1020637/contactUs",
+          "note": "观看开发者对传统选择结构和实际分支的复盘，区分2011原Mod和2013独立版。"
+        }
+      ]
+    },
+    {
+      "key": "2|任务策划|4|1",
+      "theme": "实现选择差异",
+      "game": "Oxenfree",
+      "figures": [
+        {
+          "title": "对话选项与角色位置",
+          "source": "Night School Studio · OXENFREE官方Press Kit，实机图片与宣传片",
+          "url": "https://nightschoolstudio.com/press-kit/oxenfree-press-kit/",
+          "note": "观察对话泡泡与人物在空间中的位置，辨认选项出现、选择及角色反应在同一画面中的联系。"
+        },
+        {
+          "title": "自由流动的对话机制",
+          "source": "Sean Krankel、Adam Hines / Game Developer · How Oxenfree’s narrative unfolds like a free-flowing conversation，原作者采访",
+          "url": "https://www.gamedeveloper.com/design/how-i-oxenfree-i-s-narrative-unfolds-like-a-free-flowing-conversation",
+          "note": "对照实际讨论中的人物争论及多角色场景，理解不同选择并非都要形成新地图或独立剧情关卡。"
+        },
+        {
+          "title": "选择如何影响角色关系",
+          "source": "Netflix / Night School Studio · Oxenfree官方帮助：How do dialogue choices affect the game?",
+          "url": "https://games-netflix.helpshift.com/hc/en/31-oxenfree/faq/1200-how-do-dialogue-choices-affect-the-game/",
+          "note": "用官方规则解释对照前两项实机图，区分对话即时响应、关系变化与后续剧情影响。"
+        }
+      ]
+    },
+    {
+      "key": "2|任务策划|4|2",
+      "theme": "校验状态一致性",
+      "game": "Return of the Obra Dinn",
+      "figures": [
+        {
+          "title": "原作者的记录簿迭代",
+          "source": "Lucas Pope · Return of the Obra Dinn开发日志，Manifest sketchbook与crew list相关图示",
+          "url": "https://obradinn.01101101.fr/",
+          "note": "查看原始记录簿、船员列表、地图和人物关系材料，辨认同一事实在多种视图中的映射与验证关系。"
+        },
+        {
+          "title": "判断结果的原始界面档案",
+          "source": "Lucas Pope / 3909 · Return of the Obra Dinn，Steam宣传图在PlayCraft Gallery的来源档案",
+          "url": "https://playcraft.space/gallery/e/return-of-the-obra-dinn-a-fate-written-as-one-fill-in-sentence/",
+          "note": "从记录簿中的未知字段、肖像及待确认状态判断信息是否完整；只讨论叙事谜题的虚构事实验证。"
+        },
+        {
+          "title": "设计者对非线性信息记录的解释",
+          "source": "Lucas Pope · Road to the IGF: Return of the Obra Dinn，原开发者访谈及图示",
+          "url": "https://www.gamedeveloper.com/business/road-to-the-igf-lucas-pope-s-i-return-of-the-obra-dinn-i-",
+          "note": "结合真实设计复盘理解书册为何能够同时记录不按顺序经历的事件以及玩家提交的判断结果。"
+        }
+      ]
+    },
+    {
+      "key": "2|任务策划|4|3",
+      "theme": "试玩并记录异常",
+      "game": "Patrick's Parabox",
+      "figures": [
+        {
+          "title": "试玩者偏好与顺序测试",
+          "source": "Patrick Traynor · System-Centric Puzzle Design in Patrick’s Parabox，GDC 2024讲稿第21页",
+          "url": "https://media.gdcvault.com/gdc2024/Slides/GDC+slide+presentations/Traynor_Patrick_SystemCentricPuzzle.pdf#page=21",
+          "note": "定位开发者对早期试玩偏好的说明，理解玩家实际体验记录是迭代证据，不是开发者预设答案的替代品。"
+        },
+        {
+          "title": "多轮试玩与谜题顺序修订",
+          "source": "Patrick Traynor · PlayStation Universe 2023开发者访谈",
+          "url": "https://www.psu.com/news/interview-with-patricks-parabox-developer-patrick-traynor-ps5-ps4/",
+          "note": "将采访中不同试玩者和谜题顺序的反复调整与实机图组合阅读，区分规则缺陷、提示不足及难度排序问题。"
+        },
+        {
+          "title": "开发和测试的公开视频实例",
+          "source": "Patrick Traynor · System-Centric Puzzle Design，GDC 2024同场公开视频",
+          "url": "https://www.youtube.com/watch?v=HAvS-RwkjdA",
+          "note": "观看开发者实际解释机制迭代、关卡示例和试玩过程，记录哪些问题可重复观察，避免仅凭主观喜好判定异常。"
+        }
+      ]
+    },
+    {
+      "key": "2|剧情/文案策划|0|0",
+      "theme": "提炼世界规则",
+      "game": "Hades",
+      "figures": [
+        {
+          "title": "反复返回冥界的叙事规则",
+          "source": "Greg Kasavin / Supergiant Games · The origins of Hades，PlayStation Blog官方开发者图文",
+          "url": "https://blog.playstation.com/2021/08/05/the-origins-of-hades-out-next-week-on-ps5-ps4",
+          "note": "结合原设计者说明和公开画面，理解为何反复游玩并非叙事倒退，而是故事继续发生的世界规则。"
+        },
+        {
+          "title": "世界、玩法与玩家选择的边界",
+          "source": "Supergiant Games · Hades FAQ官方图文说明",
+          "url": "https://www.supergiantgames.com/blog/hades-faq/",
+          "note": "对照设定、故事推进及不同游玩模式的说明，区分虚构世界自身的规则和供玩家调节的外部选项。"
+        },
+        {
+          "title": "世界规则的界面呈现",
+          "source": "MobyGames · Hades原作实机截图，冥界房屋、Codex及游戏循环",
+          "url": "https://www.mobygames.com/game/122190/hades/screenshots/",
+          "note": "观察主角回到冥界房屋、人物对话与记录簿画面，找出世界设定怎样通过空间和可见状态被表达。"
+        }
+      ]
+    },
+    {
+      "key": "2|剧情/文案策划|0|1",
+      "theme": "设计角色动机冲突",
+      "game": "Pentiment",
+      "figures": [
+        {
+          "title": "主角既有动机与可选态度",
+          "source": "Josh Sawyer / Obsidian · MMORPG.com开发者访谈，Building Obsidian’s Pentiment",
+          "url": "https://www.mmorpg.com/interviews/the-rpg-files-building-obsidians-pentiment-interview-with-game-director-josh-sawyer-2000126821",
+          "note": "对照角色有既定性格与玩家选择背景的讨论，理解角色动机不能由一句选项任意改变。"
+        },
+        {
+          "title": "人物关系与立场反馈的实机截图",
+          "source": "Noah Crissey / DigiPen · GDC 2025 Game Narrative Review，Pentiment第4页（学生研究）",
+          "url": "https://media.gdcvault.com/gdc2025/GNR/Papers/CrisseyNoah_DIGIPEN_GNR2024.pdf#page=4",
+          "note": "观察说服Mathieu的界面中列出的早期选择与当前目标，区分人物立场、历史行动和当下对白。"
+        },
+        {
+          "title": "关系冲突与叙事方向的原开发者说明",
+          "source": "Alec Frey / Obsidian · Digital Trends访谈，To make every choice matter, Pentiment rewrote the rules of narrative RPGs",
+          "url": "https://www.digitaltrends.com/gaming/pentiment-interview-alec-frey-choice/",
+          "note": "比较访谈中预先定义的历史场景与较晚产生的选择结果，思考人物冲突不能只是善恶标签。"
+        }
+      ]
+    },
+    {
+      "key": "2|剧情/文案策划|0|2",
+      "theme": "规划关系和派系",
+      "game": "Myst",
+      "figures": [
+        {
+          "title": "设计者原始世界构思图",
+          "source": "Cyan / Broderbund · Myst Macintosh原始印刷手册，公开博物馆档案第9页",
+          "url": "https://www.mocagh.org/broderbund/myst-manual-mac.pdf#page=9",
+          "note": "观察世界地图设计草图和作者照片，理解分散场景的空间关系与世界设定是怎样在早期构思的。"
+        },
+        {
+          "title": "两本书及人物信息的叙事呈现",
+          "source": "MobyGames · Myst (1993)原作各平台实机截图档案（第三方）",
+          "url": "https://www.mobygames.com/game/1223/myst/screenshots/",
+          "note": "定位图书馆、连接书与不同世界的画面，区分地点之间的连接、人物信息来源和玩家对人物的判断。"
+        },
+        {
+          "title": "原作者对故事构思的回顾",
+          "source": "Rand Miller、Robyn Miller · Creating the Story of Myst，Field of View原作者访谈",
+          "url": "https://www.youtube.com/watch?v=uhbEgS4qaKE",
+          "note": "结合视频中的故事制作过程与原作资料，注意后续重制版画面不代表1993年的初始制作状态。"
+        }
+      ]
+    },
+    {
+      "key": "2|剧情/文案策划|0|3",
+      "theme": "检查设定一致性",
+      "game": "The Legend of Zelda: Majora's Mask",
+      "figures": [
+        {
+          "title": "三日循环的世界设定与状态",
+          "source": "Nintendo · The Legend of Zelda: Majora’s Mask 3D欧洲官方电子手册第13页",
+          "url": "https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_3ds_2/the_legend_of_zelda__majora_s_mask_3d/ElectronicManual_Nintendo3DS_TheLegendOfZeldaMajorasMask3D_EN.pdf#page=13",
+          "note": "对照Flow of Time说明中的时间、对话暂停和回到第一天后状态变化，区别世界规则和玩家记忆。"
+        },
+        {
+          "title": "日程与事件记录界面",
+          "source": "Nintendo · 同一3DS官方手册第23页，Event Notes Screen",
+          "url": "https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_3ds_2/the_legend_of_zelda__majora_s_mask_3d/ElectronicManual_Nintendo3DS_TheLegendOfZeldaMajorasMask3D_EN.pdf#page=23",
+          "note": "查看Bombers’ Notebook标注的事件信息、人物与时间安排，检验设定是否能被玩家从界面理解。"
+        },
+        {
+          "title": "重制版对事件记录的设计取舍",
+          "source": "Satoru Iwata、Eiji Aonuma等 / Nintendo · Iwata Asks Majora’s Mask 3D，Page 6",
+          "url": "https://iwataasks.nintendo.com/interviews/3ds/majoras-mask-3d/0/5/",
+          "note": "阅读开发者对Notebook改造及回到原版体验的讨论，将重制版提示的调整与原世界规则区分。"
+        }
+      ]
+    },
+    {
+      "key": "2|剧情/文案策划|1|0",
+      "theme": "确定主题与叙事目标",
+      "game": "Journey",
+      "figures": [
+        {
+          "title": "沙漠场景：概念、原型和成品",
+          "source": "Matt Nava / thatgamecompany，2022年制作复盘",
+          "url": "https://threadreaderapp.com/thread/1503152781795889152.html",
+          "note": "定位 desert scene，作者为结尾保留明亮蓝天，该早期场景试用绿色天际。"
+        },
+        {
+          "title": "仪式塔从冷色概念到暖色成品",
+          "source": "Matt Nava / thatgamecompany，2022年制作复盘",
+          "url": "https://threadreaderapp.com/thread/1503152781795889152.html",
+          "note": "定位 ceremonial tower：观察作者调整视觉情绪的原因，而非仅比较风格。"
+        },
+        {
+          "title": "结尾原型及发售场景",
+          "source": "Matt Nava / thatgamecompany，2022年制作复盘",
+          "url": "https://threadreaderapp.com/thread/1503152781795889152.html",
+          "note": "定位 final level 和 final moment：比较改动了预定轨道方案后实际出现的结尾。"
+        }
+      ]
+    },
+    {
+      "key": "2|剧情/文案策划|1|1",
+      "theme": "拆解起承转合",
+      "game": "Unpacking",
+      "figures": [
+        {
+          "title": "物件如何连接个人经历",
+          "source": "Wren Brier、Tim Dawson / Witch Beam · Unpacking a Narrative Through 1,000 Household Items，GDC 2022官方会话",
+          "url": "https://www.gdcvault.com/play/1027934/Independent-Games-Summit-Unpacking-a",
+          "note": "关注开发者展示的物件、房间与人生阶段，观察起承转合不必依靠直接对白；尚未确认同场独立PDF。"
+        },
+        {
+          "title": "删改关卡与情感节奏",
+          "source": "Witch Beam · The making of Unpacking，GamesRadar原开发者访谈",
+          "url": "https://www.gamesradar.com/the-making-of-unpacking-developer-witch-beam-on-bringing-the-moving-indie-hit-to-life/",
+          "note": "对照原设计者讲述的关卡情绪、物件筛除和照片记录，观察为何单个阶段不应承担过多情节功能。"
+        },
+        {
+          "title": "第四阶段的共享空间",
+          "source": "Game Developer · How the developers of Unpacking told a story with 1,000 items，2022 GDC报道",
+          "url": "https://www.gamedeveloper.com/marketing/unpacking-a-narrative-through-1-000-household-items",
+          "note": "观察文中关于房间现有物件和新物件的讨论及配图，理解角色处境的变化如何通过操作限制而非旁白交代。"
+        }
+      ]
+    },
+    {
+      "key": "2|剧情/文案策划|1|2",
+      "theme": "嵌入玩家行动",
+      "game": "Brothers: A Tale of Two Sons",
+      "figures": [
+        {
+          "title": "双角色动作与叙事的原设计流程",
+          "source": "Starbreeze Studios / Epic Games · Brothers: A Tale of Two Sons 2014官方技术访谈",
+          "url": "https://www.unrealengine.com/blog/brothers-a-tale-of-two-sons?lang=en-US",
+          "note": "结合原作开发者说明与画面，观察两位主角具有不同能力、动作及控制方式，理解这些动作如何承担人物关系表达。"
+        },
+        {
+          "title": "动作与关卡叙事的演示",
+          "source": "Josef Fares / IGN · Brothers: A Tale of Two Sons 2013原开发者演示",
+          "url": "https://www.youtube.com/watch?v=7DpV-c3TSbw",
+          "note": "观看两名角色协作、交流和解决场景问题的游戏内演示，区分玩家实际行动和过场动画承担的信息。"
+        },
+        {
+          "title": "同一世界中兄弟的不同反应",
+          "source": "MobyGames · Brothers: A Tale of Two Sons原作实机图集（第三方）",
+          "url": "https://www.mobygames.com/game/61635/brothers-a-tale-of-two-sons/screenshots/",
+          "note": "比较两人与村民互动、观察和操作场景的截图，用动作差异理解人物的个性与关系，不混用2024重制版新增模式。"
+        }
+      ]
+    },
+    {
+      "key": "2|剧情/文案策划|1|3",
+      "theme": "构造环境叙事",
+      "game": "Gone Home",
+      "figures": [
+        {
+          "title": "房屋布局与线性故事的原始示意",
+          "source": "Steve Gaynor / Kate Craig，GDC 2015，Non-Linear 与 Non-Linear Linear 房屋平面图",
+          "url": "https://media.gdcvault.com/gdc2015/presentations/Craig_Kate_LevelDesignOf.pdf",
+          "note": "对照开发组路线标记和房间名称，分离故事信息顺序、空间可达性和玩家自主观察。"
+        },
+        {
+          "title": "电视房在2012与2013年的研发对照",
+          "source": "Fullbright，2013-04-21，Environment comparison，TV room",
+          "url": "https://fullbright.company/2013/04/21/environment-comparison-april-2012-april-2013/",
+          "note": "比较环境比例、家具及可叙事对象的摆放保持项与变化项。"
+        },
+        {
+          "title": "萨姆的卧室：人物生活的线索",
+          "source": "Fullbright，2013-04-21，Environment comparison，Sam’s bedroom",
+          "url": "https://fullbright.company/2013/04/21/environment-comparison-april-2012-april-2013/",
+          "note": "对照前后稿，记录房间形状、家具和个人物件，标注哪些信息需要策划提供、哪些是场景美术的具体表达。"
+        }
+      ]
+    },
+    {
+      "key": "2|剧情/文案策划|2|0",
+      "theme": "建立人物语气表",
+      "game": "Hades",
+      "figures": [
+        {
+          "title": "从演员声音到人物对白",
+          "source": "Greg Kasavin、Darren Korb · Breathing Life into Greek Myth: The Dialogue of Hades，GDC 2021官方会话",
+          "url": "https://www.gdcvault.com/play/1026975/Breathing-Life-into-Greek-Myth",
+          "note": "观察演讲对不同角色的声音设计、台词和制作协作的具体示例，区分角色语气与录制技术；独立同场PDF尚未确认。"
+        },
+        {
+          "title": "角色语言风格的早期测试",
+          "source": "Greg Kasavin · Language and Early Access，Sean Z Writes开发者访谈",
+          "url": "https://seanzwrites.com/posts/supergiant-games-greg-kasavin-interview/",
+          "note": "阅读新人物推出时玩家反馈及对白设计的讨论，了解重复台词和一次性故事台词对角色声音的重要性。"
+        },
+        {
+          "title": "角色肖像与身份信息的界面",
+          "source": "Interface In Game · Hades原作UI实机截图资料集",
+          "url": "https://interfaceingame.com/games/hades/",
+          "note": "查看人物、字幕或记录界面如何保持身份辨识，结合前两项开发资料核对角色语言和图像定位是否相符。"
+        }
+      ]
+    },
+    {
+      "key": "2|剧情/文案策划|2|1",
+      "theme": "编写任务提示",
+      "game": "Firewatch（看火人）",
+      "figures": [
+        {
+          "title": "任务提示与物件名称同屏",
+          "source": "Campo Santo / Panic · Firewatch公开实机预告图，PlayCraft Gallery来源档案",
+          "url": "https://playcraft.space/gallery/firewatch/hands-full-radio-trowel/",
+          "note": "查看屏幕中物件名称、操作提示、当前持有物以及无线电的位置，区分行动提示和故事对话的信息职责。"
+        },
+        {
+          "title": "无线电选择与界面写作",
+          "source": "Stephen Barlow · Getting the Best Bang for Your Voiceover Buck，GDC 2017独立讲稿第14页",
+          "url": "https://media.gdcvault.com/gdc2017/Presentations/Barlow_Stephen_GettingTheBest.pdf#page=14",
+          "note": "查看Firewatch对话选项实机界面，观察短文本是否能清楚表明当前交流对象和内容；这不是Campo Santo对白系统演讲。"
+        },
+        {
+          "title": "从事件事实到提示文本的编辑",
+          "source": "Patrick Ewing、William Armstrong · Do You Copy? The dialog system in Firewatch，GDC 2017第23页",
+          "url": "https://media.gdcvault.com/gdc2017/Presentations/Armstrong_Do_you_copy.pdf#page=23",
+          "note": "辨认Speech、Dialog caption与Fact字段，理解任务策划、文案、UI和语音资产的交接边界。"
+        }
+      ]
+    },
+    {
+      "key": "2|剧情/文案策划|2|2",
+      "theme": "编写三种对白",
+      "game": "Oxenfree",
+      "figures": [
+        {
+          "title": "交谈时可选对白的视图",
+          "source": "Night School Studio · Oxenfree官方Press Kit实机及宣传材料",
+          "url": "https://nightschoolstudio.com/press-kit/oxenfree-press-kit/",
+          "note": "观察不同对白泡泡附着的人物位置与视觉层级，理解选项文案为什么需要短而清晰。"
+        },
+        {
+          "title": "旁白、打断与自然交谈的设计",
+          "source": "Sean Krankel、Adam Hines · How Oxenfree’s narrative unfolds like a free-flowing conversation，Game Developer开发者访谈",
+          "url": "https://www.gamedeveloper.com/design/how-i-oxenfree-i-s-narrative-unfolds-like-a-free-flowing-conversation",
+          "note": "对照游戏对话泡泡及多角色争论示例，辨认主动发言、回应和保持沉默在设计上的区别；不把全部对话写成轮流朗读。"
+        },
+        {
+          "title": "群像对白的实际场面",
+          "source": "Kathrine Stone / Aalborg University · Exploring Female Preferences Within Game Design，论文第38页Oxenfree截图（独立研究）",
+          "url": "https://vbn.aau.dk/ws/files/281138550/ExploringFemalePreferencesWithinGameDesign.pdf#page=38",
+          "note": "观察夜间海滩多人对话的构图及发言指向，联系对白内容、人物关系和场景节奏；明确为外部研究。"
+        }
+      ]
+    }
+  ],
+  "newGroups": 15,
+  "newCards": 45,
+  "totalFigureGroups": 371,
+  "totalFigureCards": 1132,
+  "analysisCompleted": 426,
+  "analysisRemaining": 0,
+  "sourceReview": [
+    {
+      "title": "The Stanley Parable: A Negotiation",
+      "file": "https://media.gdcvault.com/GDC2014/Presentations/Wreden_Davey_The_Stanley_Parable.pdf",
+      "result": "GDC 2014 Wreden/Pugh原讲稿 HTTP 200、application/pdf；第15页，官方会话1020637。"
+    },
+    {
+      "video": "HAvS-RwkjdA",
+      "title": "System-Centric Puzzle Design in Patrick’s Parabox",
+      "file": "https://media.gdcvault.com/gdc2024/Slides/GDC+slide+presentations/Traynor_Patrick_SystemCentricPuzzle.pdf",
+      "result": "原有同场GDC讲稿HTTP 200、application/pdf，第21页。"
+    },
+    {
+      "title": "Pentiment GNR",
+      "file": "https://media.gdcvault.com/gdc2025/GNR/Papers/CrisseyNoah_DIGIPEN_GNR2024.pdf",
+      "result": "学生研究非开发者讲稿，HTTP 200、application/pdf，第4页。"
+    },
+    {
+      "title": "Myst Macintosh printed manual",
+      "file": "https://www.mocagh.org/broderbund/myst-manual-mac.pdf",
+      "result": "历史原始手册公开馆藏 HTTP 200、application/pdf，第9页。"
+    },
+    {
+      "title": "Majora’s Mask 3D EU official electronic manual",
+      "file": "https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_3ds_2/the_legend_of_zelda__majora_s_mask_3d/ElectronicManual_Nintendo3DS_TheLegendOfZeldaMajorasMask3D_EN.pdf",
+      "result": "官方手册HTTP 200、application/pdf，第13、23页。"
+    },
+    {
+      "video": "wj-2vbiyHnI",
+      "title": "Do You Copy? Dialog System and Tools in Firewatch",
+      "file": "https://media.gdcvault.com/gdc2017/Presentations/Armstrong_Do_you_copy.pdf",
+      "result": "已匹配原讲稿HTTP 200、application/pdf，第23页。"
+    },
+    {
+      "title": "Getting the Best Bang for Your Voiceover Buck",
+      "file": "https://media.gdcvault.com/gdc2017/Presentations/Barlow_Stephen_GettingTheBest.pdf",
+      "result": "2017独立讲稿HTTP 200、application/pdf，第14页Firewatch截图，不误绑Campo Santo会话。"
+    },
+    {
+      "title": "Unpacking a Narrative Through 1,000 Household Items",
+      "officialPage": "https://gdcvault.com/play/1027934/Independent-Games-Summit-Unpacking-a",
+      "result": "官方会话HTTP 200；暂未确认同场独立PDF。"
+    },
+    {
+      "title": "Unpacking Zen: Designing a Game Without Fail States or Scores",
+      "officialPage": "https://gdcvault.com/play/1029400/-Unpacking-Zen-Designing-a",
+      "result": "官方会话HTTP 200；暂未确认同场独立PDF。"
+    },
+    {
+      "title": "Exploring Female Preferences Within Game Design",
+      "file": "https://vbn.aau.dk/ws/files/281138550/ExploringFemalePreferencesWithinGameDesign.pdf",
+      "result": "独立论文HTTP 200、application/pdf，第38页。"
+    },
+    {
+      "title": "Stanley Parable choice image",
+      "result": "JHU论文URL HEAD 403，改为已索引MobyGames原作实机截图，不把失败链接作为研读材料。"
+    }
+  ]
+}
