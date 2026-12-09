@@ -3,224 +3,282 @@ const manualLegacyReport28=v7Report;
 const manualTopics28=[
   {
     "id": "start",
-    "title": "先弄清楚自己想做什么",
-    "intro": "刚开始接触游戏开发，不必急着安装所有的软件。先了解你喜欢的游戏，是由哪些岗位一起完成的。",
+    "title": "第一次使用：找到自己的方向",
+    "intro": "如果还不知道想做策划、美术还是程序，先花一点时间认识岗位。不要因为某款软件很流行，就把它当成职业目标。",
     "steps": [
       [
-        "认识岗位",
-        "在职业路径中选两三个感兴趣的岗位，对照校招、实习、初级的要求。试着用一句话说清楚：这个岗位负责什么，需要交付什么？",
+        "先做一次职业分流测试",
+        "从首页「第一次使用」进入。56 道情境题，每题可以选 1–3 项；不熟悉的工作可以选不确定。测试按兴趣、工作偏好和问题处理方式推荐五个岗位，并解释哪些回答影响了推荐。结果是探索方向，不是能力证明。",
+        "#trial",
+        "开始职业分流测试"
+      ],
+      [
+        "看岗位在项目里负责什么",
+        "打开职业路径，展开感兴趣的岗位，依次了解校招、实习、初级、高级和资深的要求。重点看工作职责、交付物、专业细分和上下游岗位。初学者先比较校招和实习要求，不必用资深岗位衡量自己。",
         "#roles",
         "查看职业路径"
       ],
       [
-        "阅读招聘要求",
-        "从招聘JD找到具体职责和技能要求，再到企业官网核实岗位是否仍在招聘。遇到不懂的术语，打开页面右侧的研发术语词典。",
-        "#jd",
-        "查招聘JD"
-      ],
-      [
-        "结合喜欢的游戏",
-        "同样是关卡策划，对抗射击与开放世界的工作重点并不一样。用游戏类型页面比较不同项目中的岗位，再确定一个主要方向。",
+        "选一个主方向，保留备选",
+        "同一个岗位在不同类型的游戏中会承担不同任务。结合游戏类型页面、自己喜欢的项目和岗位要求，先选一个主方向，再保留一两个可以尝试的备选。",
         "#genres",
         "比较游戏类型"
       ],
       [
-        "评估目前的准备程度",
-        "在CRA选择岗位、学习时间与准备阶段，按已有作品和独立操作给自己评分。不确定的项目先选未评估；六项评完后查看建议，把短板对应到课程。",
+        "了解自己现在的准备程度",
+        "选定岗位后进入 CRA。六项能力按 0–5 分自评，实事求是地选择目前能展示证据的水平。查看各项评语及学习建议，先补最影响当前目标的能力。",
         "#cra",
-        "开始CRA自评"
+        "开始 CRA 评估"
+      ]
+    ]
+  },
+  {
+    "id": "roles",
+    "title": "用职业路径与招聘JD核对目标",
+    "intro": "课程和测试帮助你探索方向，但企业实际招聘要求才是就业准备的重要依据。",
+    "steps": [
+      [
+        "看真实岗位与职责",
+        "在职业路径展开岗位和职级，并阅读页面底部的游戏开发进程。理解策划、美术、程序、测试、制作等人员在项目中如何协作，而不是把各岗位当成互不相关的职业。",
+        "#roles",
+        "职业路径"
+      ],
+      [
+        "查招聘JD与企业来源",
+        "在招聘JD中按岗位、公司或关键词寻找招聘记录。企业官网与第三方招聘平台集中在该页面；公开索引可能包含历史职位，投递前到原招聘页核实招聘状态、地点和要求。",
+        "#jd",
+        "招聘JD"
+      ],
+      [
+        "比较游戏类型的工作差异",
+        "在游戏类型页面选择主类型和对照类型，结合示例游戏的项目规模、平台及团队，具体比较同一岗位的工作内容。",
+        "#genres",
+        "游戏类型"
       ]
     ]
   },
   {
     "id": "courses",
-    "title": "开始一条岗位学习路线",
-    "intro": "从公共基础到专业基础，再到岗位专项，课程会逐步把你带到一个可以独立制作的岗位作品。",
+    "title": "课程中心：选岗位，按目录学习",
+    "intro": "进入课程中心先选目标岗位。三个课程阶段对应通识学习、专业基础和专项制作，不要求学习所有岗位。",
     "steps": [
       [
-        "选定目标岗位",
-        "进入课程中心，先选择岗位。左侧目录默认展开，点课时即可切换；随时可以收起目录。只需要完成所选方向的专业基础与专项课。原战斗策划和玩法策划已采用同一教学方向；求职时仍按真实岗位标题筛选。",
+        "选目标岗位与学习阶段",
+        "公共基础课适合第一次接触游戏开发。专业方向基础针对策划、美术等方向；岗位专项围绕所选岗位的具体工作能力。左侧课程目录用于切换课时，可以手动收起与展开。",
         "#courses",
-        "进入课程中心"
+        "打开课程中心"
       ],
       [
-        "读懂本课任务",
-        "先看课时说明与重点概念，再阅读知识讲解。遇到参考文章、书籍或公式，结合课中的例子理解，不必先记住全部术语。",
+        "知识讲解",
+        "阅读课时说明、重点概念和课堂展开。关注知识如何用于开发，结合真实游戏案例、批判性游戏分析及图像研读判断作者的论点。部分纯职业定位、工具协作课没有独立游戏分析。",
         "#courses",
-        "查看课程"
+        "查看知识讲解"
       ],
       [
-        "动手验证",
-        "打开顶部导航的互动实验栏目，选择对应岗位的独立实验场。先阅读实验说明和起始材料。可运行的小样先按原始条件试一次；专业实操任务先准备自己的源件或课堂样件，在指定软件中完成后记录实际证据。观察结果，写下为什么这样改；实验通过并不等于正式项目已完成。",
-        "#courses",
-        "打开互动与课堂"
-      ],
-      [
-        "完成实际作业",
-        "到实践作业查看产出与验收要求。文档、模型、代码和测试结果应在合适的软件中完成；把源文件和依据保留下来，按课时验收要求检查自己的成果。",
+        "实践作业",
+        "每课明确产出和操作要求。按照作业使用实际软件制作文档、表格、白盒、资产或代码，保存源文件，完成自检与修订。课程中心不承担作品项目管理，也不需要登记完成记录。",
         "#courses",
         "查看实践作业"
+      ],
+      [
+        "参考资料",
+        "按课时查阅相关书籍、研发文章、视频和引擎文档。引用与外部链接以原作者发布的版本为准。优先读与当前知识点直接相关的部分，不必一次读完整本书。",
+        "#courses",
+        "查看参考资料"
       ]
     ]
   },
   {
-  "id": "practice",
-  "title": "按实操流程安排练习",
-  "intro": "每个岗位的专项课程都有明确的制作步骤和验收要求。将源文件保存在本地，按照课程顺序练习，不需要在本站建立作品项目。",
-  "steps": [
-    [
-      "查看实操流程",
-      "选定目标岗位，在岗位专项右侧点击实操流程。先确认软件、上下游对接、各阶段的产出和验收。",
-      "#courses",
-      "课程中心"
-    ],
-    [
-      "完成本课练习",
-      "按照实践作业的要求，用合适的软件完成并检查。可下载课堂模板，保存或导出互动学习样件。",
-      "#courses",
-      "查看课时"
-    ],
-    [
-      "整理自己的成果",
-      "在个人电脑按阶段整理源件、过程记录和最后的呈现。选择能证明岗位能力的作品，准备清楚说明自己的贡献和修改依据。",
-      "#courses",
-      "查看实操流程"
-    ],
-    [
-      "就业实战",
-      "从求职真题进入对应岗位的模拟题和实战练习，核对实际招聘要求。",
-      "#interview/mock",
-      "模拟题库与就业实战"
-    ]
-  ]
-},
-  {
-    "id": "tools",
-    "title": "遇到具体问题再查工具",
-    "intro": "学习引擎时，先确定自己在制作什么，再查该功能的官方文档。",
+    "id": "practice",
+    "title": "实操流程：理解真实岗位工作",
+    "intro": "课时学习不是各做一个孤立的小作业。先理解一项研发任务的输入、制作顺序和验收标准，再开始制作。",
     "steps": [
       [
-        "查术语",
-        "右侧词典支持中文、英文、缩写与课时标题。对照定义及开发范例判断术语在本项目中的具体含义。按 Esc 或关闭按钮可以收起词典。",
-        "#glossary",
-        "打开词典"
-      ],
-      [
-        "查引擎功能",
-        "UE、Unity、Godot 手册按研发功能并列整理。搜索寻路、碰撞、材质、动画等关键词，再选择与你项目引擎版本相符的文档。",
-        "#engines",
-        "引擎官方手册"
-      ],
-      [
-        "用小样核对",
-        "先按课程要求制作一个最小的可运行示例，再查官方文档核对设置与接口。不同引擎的实现与术语不总是相同。",
+        "查看岗位实操流程",
+        "在课程中心选择岗位，然后点击「岗位专项」右侧的「实操流程」。阅读上下游对接关系、研发步骤、交付物和验收条件。实际生产中制作、联调、测试及迭代往往并行进行。",
         "#courses",
-        "回到当前课时"
+        "进入课程中心"
+      ],
+      [
+        "在专业软件中制作",
+        "根据所选课时准备工具和素材。策划可使用文档、表格、流程图和引擎；美术用相应制作软件；程序以能运行、可验证的工程为目标。练习不追求形式复杂，而要有明确的设计理由。",
+        "#engines",
+        "查引擎手册"
+      ],
+      [
+        "形成自己的作品和过程材料",
+        "在本地保留原始文件、版本、测试数据和改动原因。每完成一个阶段，检查产出能否被下一环节使用。最后挑选能够证明目标岗位能力的材料，形成自己的作品集，不需要在网站内提交。",
+        "#courses",
+        "查看专项课程"
+      ]
+    ]
+  },
+  {
+    "id": "experiments",
+    "title": "互动实验：用可玩的沙盒验证知识",
+    "intro": "互动实验是独立栏目，与课程中心分开。每个实验场覆盖多个课程知识点，而不是一道题对应一个小练习。",
+    "steps": [
+      [
+        "游戏感与打击感",
+        "先使用默认方案熟悉操作，再按参数组单独开关或改变反馈，试玩同一场景。观察移动、跳跃、响应、命中反馈和表现差别。用 A/B 记录比较改动，不要同时改多个因素。",
+        "#experiments/move",
+        "游戏感实验场"
+      ],
+      [
+        "敌人 AI",
+        "通过原创棋盘编辑障碍、AI角色、巡逻节点和目标。进入试玩后改变感知、延时、记忆、寻路或恢复条件，查看状态机、路径、事件日志和指标，比较不同规则。",
+        "#experiments/enemy-ai",
+        "敌人 AI 试验场"
+      ],
+      [
+        "3D 关卡白盒",
+        "先选一个场景预设，在俯视图绘制墙、高台、门锁、检查点等，再进入实时 3D 试玩。WASD 按镜头方向移动，左右方向键或鼠标转向，空格跳跃；也可用触屏按钮。观察路线、热区及失败次数，修改地图后复测。",
+        "#experiments/blockout",
+        "3D关卡白盒实验场"
+      ],
+      [
+        "系统架构",
+        "添加玩家动作、资源状态、条件、状态修改、延时、事件和反馈节点。连接规则，运行原型，输入动作查看数据变化。先测试正常路径，再尝试资源不足、错误引用和循环等异常情景。",
+        "#experiments/system-graph",
+        "游戏系统架构实验场"
+      ],
+      [
+        "战斗数值平衡",
+        "选择原创虚拟角色、等级和结算模型，实际操作回合。调整属性、技能、概率及冷却，重开对局，用相同随机种子执行批量模拟和对局矩阵，比较参数与节奏。",
+        "#experiments/numeric-arena",
+        "战斗数值平衡实验场"
+      ],
+      [
+        "保存可解释的结果",
+        "尽量保持测试环境一致，先记录默认方案 A，再修改一个变量形成 B。实验结果是简化教学模型，不是正式引擎工程或具体商业游戏内部数据；可将支持的 JSON、CSV 或实验报告导出到本地。",
+        "#experiments",
+        "查看全部现有实验场"
+      ]
+    ],
+    "extras": [
+      [
+        "打击感实验场",
+        "#experiments/impact"
+      ]
+    ]
+  },
+  {
+    "id": "tools",
+    "title": "工具与术语：先找要解决的问题",
+    "intro": "不熟悉软件时，不要从头背手册。先明确当前要完成的功能，再查看对应官方教程。",
+    "steps": [
+      [
+        "研发术语词典",
+        "页面右侧有可展开的词典，支持中文、英文和缩写检索。阅读定义及使用范例，确认同一词在本岗位中的含义。",
+        "#glossary",
+        "打开术语词典"
+      ],
+      [
+        "引擎官方手册",
+        "UE、Unity 和 Godot 的功能资料统一在引擎手册。按寻路、碰撞、UI、材质、动画等功能搜索，再选择正在使用的引擎及相近版本。",
+        "#engines",
+        "打开引擎手册"
+      ],
+      [
+        "在实际工程核对",
+        "浏览器实验不能替代引擎或专业工具。用一个小而可运行的工程核对功能、参数、资源路径和异常情况，再把结果带回课时作业。",
+        "#courses",
+        "回到课程中心"
       ]
     ]
   },
   {
     "id": "resources",
-    "title": "把视频、书籍和案例变成练习",
-    "intro": "资料库不是必刷清单。从当前遇到的问题出发，选一篇文章、一段视频或一个章节，就足以开始一次小练习。",
+    "title": "课外自学：从一个问题出发",
+    "intro": "资料库收录书籍、研发文章、开发者视频和游戏案例。先明确要解决的问题，再选择参考内容。",
     "steps": [
       [
-        "找适合自己的资料",
-        "在课外自学按岗位、来源、关键词筛选。读完后写下一个尚未解决的问题，再试做自己的小样。",
+        "按岗位和关键词查找",
+        "在课外自学选择分类、岗位或输入关键词。数据库采用分页，浏览一页后可用页码切换。优先打开与正在学习的课时直接相关的内容。",
         "#resources",
-        "课外自学资料"
+        "课外自学"
       ],
       [
-        "观看开发者分享",
-        "GDC、GMTK、樱井政博有独立目录。根据关键词和相关岗位缩小范围。导读与目录信息不代替完整视频，以原作者公开内容为准。",
+        "看开发者分享",
+        "GDC、GMTK 与樱井政博的视频分别支持目录检索；若条目有公开讲义或相关材料，可同时查看。视频与讲义以原作者发布内容为准，不是每个视频都有 PDF。",
         "#resources/gdc-all",
-        "GDC官方目录"
+        "GDC 视频目录"
       ],
       [
-        "找书与文章",
-        "按书名、作者、岗位或学习主题搜索。结合课程的阅读位置借阅或购买正规版本；看研发文章时注意作者当时的项目条件。",
+        "查书籍和文章",
+        "按书名、作者、岗位或主题查推荐书籍。借阅或购买正规版本，结合课时中的引用位置研读；文章要注意作者、时间、项目及其适用条件。",
         "#resources/books-all",
         "推荐书籍"
       ],
       [
-        "研究游戏案例",
-        "按游戏名、平台、岗位和来源找案例。先核对引用的文章、视频或书籍，再实际游玩，记录观察到的规则和体验。不要从画面直接断定内部实现。",
+        "读游戏案例",
+        "通过游戏名、平台、岗位或关键词找案例。实际游玩时记录可观察的规则、反馈和体验，再对照公开研发资料。不要只凭画面推断内部算法或生产流程。",
         "#resources/games-all",
         "参考游戏案例"
-      ],
-      [
-        "使用分页和标记",
-        "数据库每页最多40条，可通过页码跳转。更换检索条件后回到第一页；本机的学习标记不会自动同步到另一台设备。",
-        "#resources/sakurai-all",
-        "樱井政博官方目录"
       ]
     ],
     "extras": [
       [
-        "GMTK官方视频",
+        "GMTK视频",
         "#resources/gmtk-all"
       ],
       [
-        "GDC官方视频",
-        "#resources/gdc-all"
-      ],
-      [
-        "樱井政博官方视频",
+        "樱井政博视频",
         "#resources/sakurai-all"
       ]
     ]
   },
   {
     "id": "career",
-    "title": "准备投递和面试",
-    "intro": "招聘方想知道你能做什么。不要只展示最好看的结果，也要保留能说明你工作方法和个人贡献的材料。",
+    "title": "CRA 与求职训练",
+    "intro": "求职准备应从实际工作能力和可验证的作品出发。先评估缺口，再安排具体补练。",
     "steps": [
       [
-        "用JD检查作品",
-        "选取目标岗位近期公开的职责与作品要求，逐项查看你是否已有可以说明这项能力的证据。缺哪项，就针对哪项补练。",
-        "#jd",
-        "查招聘要求"
-      ],
-      [
-        "练真实题与模拟题",
-        "在求职真题按公司、岗位、年份、春秋招和题型筛选。真实记录与原创模拟题分别整理；模拟训练先独立作答，再对照参考思路及验收条件。",
-        "#interview",
-        "开始求职训练"
-      ],
-      [
-        "重新做CRA",
-        "完成一个制作阶段后，用新的作品和独立操作重新评分。对比前后的变化，为下一阶段安排具体学习任务。网站不提供录用概率或企业定级。",
+        "使用 CRA",
+        "选择意向岗位，根据已有作品或独立操作表现对六项能力评分。每个水平对应具体评语；结果提供软件及功能、专业能力、作品表现、游戏和资料建议。优先查看自己尚缺少的能力，不必追求所有项满分。",
         "#cra",
-        "重新自评"
+        "CRA评估"
+      ],
+      [
+        "区分真实题与原创模拟",
+        "求职真题按岗位、公司、题型、时间和招聘批次等信息整理。真实笔试、面试、Demo 记录与原创模拟分开；来源和年份不详的内容不代表当期企业正在使用。",
+        "#interview",
+        "求职真题"
+      ],
+      [
+        "完成模拟与就业实战",
+        "在模拟题库中选择匹配岗位的题目。按照限制时间独立完成，再对照参考思路和验收要求，整理修改记录。面试准备可以使用 STAR 组织真实经历、SWOT 认识优劣势。",
+        "#interview/mock",
+        "模拟题库与就业实战"
+      ],
+      [
+        "再评价与补练",
+        "完成下一阶段训练后重新做 CRA，用新证据修订评分；对照真实招聘 JD 和面试经验，进一步调整学习计划。",
+        "#jd",
+        "核对岗位JD"
       ]
     ]
   },
   {
     "id": "teachers",
     "title": "教师备课与课堂组织",
-    "intro": "课堂的目的不是把网页从头讲到尾，而是让学生理解方法，能够动手验证，并把结果带回自己的项目。",
+    "intro": "先确定学生这一课要解决的问题以及交付形式，再选择讲解、演示、讨论或实操。",
     "steps": [
       [
-        "课前准备",
-        "按岗位选择课时，检查前序材料和软件环境。备好最小示范工程；学生尚未完成前序作业时，允许先用课堂样件练习。",
+        "备课",
+        "选择目标岗位与课时，检查学生前置能力、可用软件、案例来源和作业模板。准备能够在课堂验证的最小示范工程。",
         "#courses",
         "课程中心"
       ],
       [
-        "组织课堂",
-        "先用知识讲解中的真实案例和课堂展开解释开发问题，再前往独立的互动实验栏目示范操作。让学生修改一个条件、运行并比较，接着说明判断依据。游戏感和打击感适合控制变量逐项比较。",
-        "#courses",
-        "课程互动"
+        "课堂演示",
+        "用课时知识讲解和图像研读说明真实研发问题，再根据教学目标选择独立实验场。让学生对默认与修改方案做可复测的对照，并解释结果。",
+        "#experiments",
+        "互动实验"
       ],
       [
-        "检查作业",
-        "课堂验收看实际结果、源文件、过程记录和测试条件。让学生说明修改原因，并指出下一课谁会使用这个交付物。不要把网页打勾当成专业能力的最终结论。",
-        "#courses",
-        "实践作业"
-      ],
-      [
-        "个别指导",
-        "根据CRA弱项、岗位JD和学生作品，选择需要重复的课程或专项任务。阶段末检查作品能否被后续岗位或流程实际使用。",
+        "检查交付",
+        "查看实际源文件、过程记录、测试条件和验收结果，确认成果能否被下游岗位使用。用 CRA 与 JD 进行个别指导，而非只评定实验是否成功。",
         "#cra",
         "CRA评估"
       ]
@@ -228,26 +286,26 @@ const manualTopics28=[
   },
   {
     "id": "records",
-    "title": "保存记录与备份",
-    "intro": "网站不需要账号，部分课程笔记、草稿和附件保存在当前浏览器，并不是云端工程。",
+    "title": "文件保存、来源与反馈",
+    "intro": "网站可以免登录浏览。实验状态、部分表单或笔记使用本机浏览器存储，并非云端作品系统。",
     "steps": [
       [
-        "定期备份",
-        "重要实验可以下载JSON、表格或代码。大型工程请另行保管，源文件和版本记录一起备份。",
-        "#courses",
-        "返回课程中心"
+        "将重要成果保存到电脑",
+        "请下载实验支持的记录或配置文件，将实际文档、代码、资产和工程另行保管。清除浏览器站点数据、换设备或使用隐私模式可能导致本地记录遗失。",
+        "#experiments",
+        "互动实验"
       ],
       [
-        "换设备前先导出",
-        "清除网站数据、使用隐私窗口或更换设备，可能让本机记录无法找回。不要在课堂模拟中填写个人敏感资料或公司的内部数据。",
-        "#courses",
-        "查看本机项目"
-      ],
-      [
-        "核对公开来源",
-        "外部招聘和学习资料可能需要登录、订阅或因地区不可访问。网站保留公开来源，实际内容以原平台为准。",
+        "跟随公开来源",
+        "外部招聘、原文、视频或讲义可能受登录、地区、订阅或版本变更影响。请核对原发布方信息并合法使用资料；实验数据不能当作企业内部真实数据。",
         "#resources",
-        "查看原始资料"
+        "查看自学资料"
+      ],
+      [
+        "遇到问题时记录复现条件",
+        "记录页面地址、设备、浏览器、操作顺序和预期／实际结果，必要时截屏。版本更新记录与历史调研资料在本手册末尾统一归档。",
+        "#manual/versions",
+        "版本更新记录"
       ]
     ]
   }
@@ -255,6 +313,7 @@ const manualTopics28=[
 function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['experiments','互动实验'],['interview/mock','模拟题库与就业实战']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="gcl145-home-first"><h2>第一次使用</h2><div class="manual-home-actions"><a class="btn btn-secondary" href="#manual/start">查看手册 ↗</a><a class="btn gcl145-home-link" href="#trial">职业分流测试 ↗</a></div></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
 function manualVersions28(){
  let extra=[
+  ["V153","2026-12-10","新增游戏系统架构实验场与战斗数值平衡实验场，支持图谱编辑、运行原型、真实回合操作、固定种子批量模拟及A/B对照；发布前完成现有实验实玩回归。",[]],
   ["V152","2026-12-10","修正3D关卡白盒实验场的镜头相对左右移动、转向及触屏控制方向，逐项完成现有四个试验场实玩回归。",[]],
   ["V151","2026-12-10","新增3D关卡白盒实验场与敌人AI试验场，支持真实网页实时操作、布局编辑和A/B验证；课程中心移除各课时案例与操作区块。",[]],
   ["V150","2026-12-09","独立互动实验栏目只保留游戏感实验场和打击感实验场，撤下其余旧实验；课程中心仍独立展示知识讲解、实践作业和参考资料。",[]],
@@ -396,9 +455,9 @@ function manualVersions28(){
 }
 function manualArchive28(){return (window.reports||[]).map(r=>'<details class="manual-archive-row"><summary>'+esc(r.title)+'</summary><p>调研范围：'+esc(r.range||r.date)+'</p>'+Object.entries(r.sections||{}).map(([k,v])=>'<h4>'+esc(k)+'</h4><p>'+esc(v)+'</p>').join('')+'<h4>原始来源</h4><ul>'+((r.sources||[]).map(s=>'<li><a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.url)+' ↗</a> · '+esc(s.confidence||'')+'</li>').join(''))+'</ul></details>').join('')||'<p>暂无已归档研究报告。</p>'}
 function manualLegacyDetails28(){let old=manualLegacyReport28(),head=v3Report();return old.startsWith(head)?old.slice(head.length):''}
-function manualLessonGuides28(){return '<details class="manual-lessons" id="manual-lesson-guides"><summary>公共基础各课时的站内学习指引</summary><p>按课时选择，查看课堂活动与需要使用的网站模块。</p><div class="manual-lesson-grid">'+ccLessons.map(l=>'<article id="manual-lesson-'+l.id+'"><small>第 '+l.number+' 课时</small><h4>'+esc(l.theme)+'</h4><p>'+esc(l.site.how)+'</p><a href="'+esc(l.site.href)+'">打开'+esc(l.site.title)+' ↗</a> · <a href="#classroom/'+l.id+'">返回本课 ↗</a></article>').join('')+'</div></details>'}
+function manualLessonGuides28(){return '<details class="manual-lessons" id="manual-lesson-guides"><summary>公共基础课目录与站内指引</summary><p>从课程中心公共基础课进入。下表指向当前课时和与主题相关的网站模块；旧的逐课互动入口已经撤下。</p><div class="manual-lesson-grid">'+ccLessons.map(l=>'<article id="manual-lesson-'+l.id+'"><small>第 '+l.number+' 课时</small><h4>'+esc(l.theme)+'</h4><p>'+esc(l.output)+'</p><a href="'+esc(v38PublicHref(l.number))+'">打开当前课时 ↗</a> · <a href="'+esc(l.site.href.startsWith('#classroom')||l.site.href.startsWith('#gdd')||l.site.href.startsWith('#labs')||l.site.href.startsWith('#feel')?'#experiments':l.site.href)+'">相关站内资料 ↗</a></article>').join('')+'</div></details>'}
 function manualPage28(){
- return '<section class="page-heading manual-heading"><div class="eyebrow">GAME CAREER LAB</div><h1>网站使用手册</h1><p>刚开始学习的同学，可以从选择岗位开始；已有项目的同学，可以直接查看制作路线。教师可按课时使用课堂展开、互动实验和作业建议。</p></section><div class="manual-layout"><aside class="manual-toc block"><h2>目录</h2>'+manualTopics28.map((x,i)=>'<a href="#manual/'+x.id+'"><small>'+String(i+1).padStart(2,'0')+'</small>'+esc(x.title)+'</a>').join('')+'<a href="#manual/lesson-guides">公共基础课指引</a><a href="#manual/versions">版本更新记录</a><a href="#manual/archives">调研资料归档</a></aside><div class="manual-main">'+manualTopics28.map((x,i)=>'<section class="block manual-section" id="manual-'+x.id+'"><div class="manual-section-label">'+String(i+1).padStart(2,'0')+'</div><h2>'+esc(x.title)+'</h2><p class="manual-intro">'+esc(x.intro)+'</p><ol class="manual-steps">'+x.steps.map(([h,t,url,label])=>'<li><div><h3>'+esc(h)+'</h3><p>'+esc(t)+'</p><a class="manual-link" href="'+esc(url)+'">'+esc(label)+' ↗</a></div></li>').join('')+'</ol>'+(x.extras?'<div class="manual-extra">'+x.extras.map(([name,url])=>'<a href="'+url+'">'+esc(name)+' ↗</a>').join('')+'</div>':'')+'</section>').join('')+manualLessonGuides28()+'<details class="block manual-versions" id="manual-versions"><summary>版本更新记录</summary><p>这里按版本记录网站调整。各页面直接显示当前可用内容，不再分别列出修改历史。</p><ol class="manual-version-list">'+manualVersions28().map(([v,d,t,links])=>'<li><div class="manual-version-head"><b>'+esc(v)+'</b>'+(d?'<time>'+esc(d)+'</time>':'')+'</div><p>'+esc(t)+'</p>'+links.map(([n,u])=>'<a class="manual-link" href="'+esc(u)+'" '+(u.startsWith('#')?'':'target="_blank" rel="noopener noreferrer"')+'>'+esc(n)+' ↗</a>').join(' ')+'</li>').join('')+'</ol><details class="manual-archive-row manual-history-details"><summary>早期调研详情及原始更新附件</summary>'+manualLegacyDetails28()+'</details></details><details class="block manual-research" id="manual-archives"><summary>招聘及行业调研归档</summary><p>原有周报与来源记录保留于此。招聘含历史和公开索引，不等于当前有开放职位；投递请到企业官网核实。</p>'+manualArchive28()+'</details></div></div>'
+ return '<section class="page-heading manual-heading"><div class="eyebrow">GAME CAREER LAB</div><h1>网站使用手册</h1><p>按实际学习流程编排：职业探索、招聘要求、课程、实操、实验、自学与求职。找到自己的阶段，从对应章节开始。</p></section><div class="manual-layout"><aside class="manual-toc block"><h2>目录</h2>'+manualTopics28.map((x,i)=>'<a href="#manual/'+x.id+'"><small>'+String(i+1).padStart(2,'0')+'</small>'+esc(x.title)+'</a>').join('')+'<a href="#manual/lesson-guides">公共基础课指引</a><a href="#manual/versions">版本更新记录</a><a href="#manual/archives">调研资料归档</a></aside><div class="manual-main">'+manualTopics28.map((x,i)=>'<section class="block manual-section" id="manual-'+x.id+'"><div class="manual-section-label">'+String(i+1).padStart(2,'0')+'</div><h2>'+esc(x.title)+'</h2><p class="manual-intro">'+esc(x.intro)+'</p><ol class="manual-steps">'+x.steps.map(([h,t,url,label])=>'<li><div><h3>'+esc(h)+'</h3><p>'+esc(t)+'</p><a class="manual-link" href="'+esc(url)+'">'+esc(label)+' ↗</a></div></li>').join('')+'</ol>'+(x.extras?'<div class="manual-extra">'+x.extras.map(([name,url])=>'<a href="'+url+'">'+esc(name)+' ↗</a>').join('')+'</div>':'')+'</section>').join('')+manualLessonGuides28()+'<details class="block manual-versions" id="manual-versions"><summary>版本更新记录</summary><p>这里按版本记录网站调整。各页面直接显示当前可用内容，不再分别列出修改历史。</p><ol class="manual-version-list">'+manualVersions28().map(([v,d,t,links])=>'<li><div class="manual-version-head"><b>'+esc(v)+'</b>'+(d?'<time>'+esc(d)+'</time>':'')+'</div><p>'+esc(t)+'</p>'+links.map(([n,u])=>'<a class="manual-link" href="'+esc(u)+'" '+(u.startsWith('#')?'':'target="_blank" rel="noopener noreferrer"')+'>'+esc(n)+' ↗</a>').join(' ')+'</li>').join('')+'</ol><details class="manual-archive-row manual-history-details"><summary>早期调研详情及原始更新附件</summary>'+manualLegacyDetails28()+'</details></details><details class="block manual-research" id="manual-archives"><summary>招聘及行业调研归档</summary><p>原有周报与来源记录保留于此。招聘含历史和公开索引，不等于当前有开放职位；投递请到企业官网核实。</p>'+manualArchive28()+'</details></div></div>'
 }
 function manualInit28(pref){if(!pref)return;let target=document.getElementById('manual-'+pref);if(target){if(target.tagName==='DETAILS')target.open=true;let parent=target.closest('details');if(parent)parent.open=true;requestAnimationFrame(()=>target.scrollIntoView({block:'start',behavior:'auto'}))}}
 v7Report=manualPage28;
