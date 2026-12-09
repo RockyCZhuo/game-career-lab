@@ -380,30 +380,30 @@
     }
   ],
   "latestFollowup": {
-    "version": "V137",
+    "version": "V138",
     "date": "2026-12-09",
     "review": [
       {
-        "video": "aX8f1lE09uY",
-        "title": "Balancing the Economy for Albion Online",
-        "officialPage": "https://www.gdcvault.com/play/1024070/contactUs",
-        "result": "2017 Matt Woodward GDC原始会话与视频核验，未确认独立同场PDF；David Salz 2018 devcom PDF属于不同演讲，不绑定。"
+        "video": "Jf5O8S5GiOo",
+        "title": "Reading the Rules: Designing Baba Is You",
+        "file": "https://media.gdcvault.com/gdc2020/presentations/Reading%20the%20rules_Teikari_Arvi.pdf",
+        "result": "原有同场开发者讲稿复核 HTTP 200，application/pdf；第6页前后状态截图。"
       },
       {
         "video": "7rqfbvnO_H0",
         "title": "Slay the Spire: Metrics Driven Design and Balance",
         "file": "https://media.gdcvault.com/gdc2019/presentations/Giovannetti_Anthony_SlayTheSpire.pdf",
-        "result": "原有GDC讲稿复核HTTP 200、application/pdf；Cornell课程是独立教学来源。"
+        "result": "原有对应讲稿复核 HTTP 200，application/pdf。"
       },
       {
-        "title": "Albion Online devcom Cologne 2018",
-        "file": "https://davidsalz.de/wp-content/uploads/2019/01/Albion-Online-devcom-Cologne-2018.pdf",
-        "result": "原作者公开讲稿HTTP 200，application/pdf，第22页实机市场界面。"
+        "title": "Hollow Knight official English manual",
+        "file": "https://cdn.pidgi.net/images/5/51/Manual_EN_-_Hollow_Knight.pdf",
+        "result": "公开手册存档 HTTP 200，application/pdf。"
       },
       {
-        "title": "Cornell CS5152 2025 lecture 14",
-        "file": "https://www.cs.cornell.edu/courses/cs5152/2025sp/lectures/lecture14/slides-14.pdf",
-        "result": "HTTP 200 application/pdf，第39页独立教学资料。"
+        "title": "Rocket League RLCS 2026 official competition rules",
+        "file": "https://us-west-2-epicgames.graphassets.com/cmkr1i7c9047e07n0es5291ez/cmossrx9k14cn07oh32kssz7g",
+        "result": "官方规则 HTTP 200、application/pdf；非GDC讲稿。"
       }
     ]
   }
