@@ -51,7 +51,7 @@ const manualTopics28=[
       ],
       [
         "动手验证",
-        "打开顶部导航的互动实验栏目，选择现有的游戏感或打击感实验场。先阅读实验说明和起始材料。可运行的小样先按原始条件试一次；专业实操任务先准备自己的源件或课堂样件，在指定软件中完成后记录实际证据。观察结果，写下为什么这样改；实验通过并不等于正式项目已完成。",
+        "打开顶部导航的互动实验栏目，选择对应岗位的独立实验场。先阅读实验说明和起始材料。可运行的小样先按原始条件试一次；专业实操任务先准备自己的源件或课堂样件，在指定软件中完成后记录实际证据。观察结果，写下为什么这样改；实验通过并不等于正式项目已完成。",
         "#courses",
         "打开互动与课堂"
       ],
@@ -255,6 +255,7 @@ const manualTopics28=[
 function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['experiments','互动实验'],['interview/mock','模拟题库与就业实战']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="gcl145-home-first"><h2>第一次使用</h2><div class="manual-home-actions"><a class="btn btn-secondary" href="#manual/start">查看手册 ↗</a><a class="btn gcl145-home-link" href="#trial">职业分流测试 ↗</a></div></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
 function manualVersions28(){
  let extra=[
+  ["V151","2026-12-10","新增3D关卡白盒实验场与敌人AI试验场，支持真实网页实时操作、布局编辑和A/B验证；课程中心移除各课时案例与操作区块。",[]],
   ["V150","2026-12-09","独立互动实验栏目只保留游戏感实验场和打击感实验场，撤下其余旧实验；课程中心仍独立展示知识讲解、实践作业和参考资料。",[]],
   ["V149","2026-12-09","从课程中心移除互动实验标签、入口及链接，全部历史实验迁入独立互动实验栏目，按课程方向、岗位及实验类型检索，保留原有操作与数据导出。",[]],
   ["V148","2026-12-09","数值策划32个专项课时新增数学模型互动实验，连接课时图像、实操流程和计算关系；可调参运行、A/B复测、导出CSV工作数据与实验报告。",[]],

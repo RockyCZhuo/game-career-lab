@@ -1,16 +1,19 @@
 /* V150 — retain only the two approved interactive playgrounds. */
 const gcl150Approved=[
- {id:'move',name:'游戏感实验场',route:'#feel/move',description:'实时操控角色，调整移动、加速、制动、跳跃、镜头与反馈参数。'},
- {id:'impact',name:'打击感实验场',route:'#feel/impact',description:'实时操作原创游戏训练场，单独开关并调整命中反馈、停顿、镜头、动画与声音等元素。'}
+ {id:'move',role:'战斗与玩法策划',name:'游戏感实验场',route:'#feel/move',description:'实时操控角色，调整移动、加速、制动、跳跃、镜头与反馈参数。'},
+ {id:'impact',role:'战斗与玩法策划',name:'打击感实验场',route:'#feel/impact',description:'实时操作原创游戏训练场，单独开关并调整命中反馈、停顿、镜头、动画与声音等元素。'},
+ {id:'enemy-ai',role:'战斗与玩法策划',name:'敌人 AI 试验场',mount:a151Mount,description:'自由编辑场景和虚拟AI角色，调整感知、状态机、路径与恢复，实时试玩和 A/B 比较。'},
+ {id:'blockout',role:'关卡策划',name:'3D关卡白盒实验场',mount:g151Mount,description:'可编辑3D白盒、实时第一／第三人称试玩、门锁与机关、路径热区、回环可达性和 A/B 验证。'}
 ];
 const gcl150URL=id=>'#experiments/'+id;
 function gcl149ExperimentsPage(){return '<section class="page-heading"><div class="eyebrow">GAME CAREER LAB · INTERACTIVE EXPERIMENTS</div><h1>互动实验</h1><p>可实时操作、自由调整参数的岗位实验场。</p></section><div id="gcl149-experiments"></div>'}
-function gcl150List(root){root.innerHTML='<section class="gcl149-filters block"><h2>战斗与玩法策划</h2></section><div class="gcl149-grid">'+gcl150Approved.map(r=>'<article class="gcl149-card card"><div class="gcl149-tags"><span>战斗与玩法策划</span><span>实时互动</span></div><h3>'+esc(r.name)+'</h3><p>'+esc(r.description)+'</p><a class="btn" href="'+gcl150URL(r.id)+'">进入实验场 ↗</a></article>').join('')+'</div>'}
+function gcl150List(root){root.innerHTML=[...new Set(gcl150Approved.map(r=>r.role))].map(role=>'<section class="gcl149-filters block"><h2>'+esc(role)+'</h2></section><div class="gcl149-grid">'+gcl150Approved.filter(r=>r.role===role).map(r=>'<article class="gcl149-card card"><div class="gcl149-tags"><span>'+esc(role)+'</span><span>实时互动</span></div><h3>'+esc(r.name)+'</h3><p>'+esc(r.description)+'</p><a class="btn" href="'+gcl150URL(r.id)+'">进入实验场 ↗</a></article>').join('')+'</div>').join('')}
 function gcl150Mode(pref){if(pref.startsWith('native/'))pref=pref.slice(7).replace(/^feel\//,'');return gcl150Approved.find(r=>r.id===pref)}
 function gcl149ExperimentsInit(pref=''){
  const root=document.querySelector('#gcl149-experiments');if(!root)return;
  const r=gcl150Mode(pref);if(!r){gcl150List(root);return}
  root.innerHTML='<div class="gcl149-detail"><a class="btn btn-secondary" href="#experiments">← 返回实验目录</a><h2>'+esc(r.name)+'</h2><div id="gcl149-native-host"></div></div>';
+ if(r.mount){root.querySelector('.gcl149-detail>h2')?.remove();r.mount(root.querySelector('#gcl149-native-host'));return}
  const frame=document.createElement('iframe'),u=new URL(location.href);u.searchParams.set('embed','course');u.searchParams.set('experiment','1');u.hash=r.route;frame.src=u.href;frame.title=r.name;frame.className='v38-activity-frame gcl149-frame';frame.allow='fullscreen';frame.setAttribute('allowfullscreen','');root.querySelector('#gcl149-native-host').append(frame)
 }
 const gcl150SystemMount=gcl147MountSystem,gcl150NumericMount=gcl148Mount;
@@ -19,10 +22,7 @@ gcl148Mount=function(){};
 function gcl149IsExperimentLink(h){return v38ActivityRoute(h)||/^#(?:experiments|classroom|labs|feel|gdd|realtime|courses\/activities)(?:$|\/)/i.test(h||'')}
 function gcl149CleanCourse(root){
  if(!root)return;
- const old=root.querySelector('#gcl-pane-1'),knowledge=root.querySelector('#gcl-pane-0');
- // Case explanations are course reading, not an experiment runner.
- if(old&&knowledge){const guide=old.querySelector('.gcl-operation-guide');if(guide){const next=knowledge.querySelector('.gcl-next-action');if(next)next.before(guide);else knowledge.append(guide)}}
- root.querySelectorAll('#gcl-pane-1,[data-gcl-tab="1"],[data-gcl-go="1"],.v38-activity-panel,.v40-interactivity-destination,.sl-course-shortcut,.cc-inline,.sl-inline,.gf-course-entry,.gd-course-entry,.pg-lesson-entry,.gcl147-experiment,.gcl147-advanced,.gcl44-observation,.gcl-quiz').forEach(e=>e.remove());
+ root.querySelectorAll('#gcl-pane-1,.gcl-operation-guide,[data-gcl-tab="1"],[data-gcl-go="1"],.v38-activity-panel,.v40-interactivity-destination,.sl-course-shortcut,.cc-inline,.sl-inline,.gf-course-entry,.gd-course-entry,.pg-lesson-entry,.gcl147-experiment,.gcl147-advanced,.gcl44-observation,.gcl-quiz').forEach(e=>e.remove());
  root.querySelectorAll('a[href]').forEach(a=>{const raw=a.getAttribute('href');if(gcl149IsExperimentLink(raw)||(/(?:^|\/)#(?:experiments|labs|classroom|gdd|feel|realtime)(?:$|\/)/i.test(raw||'')))a.remove()});
  // Any lesson saved on the removed tab should enter knowledge instead.
  const tabs=[...root.querySelectorAll('[data-gcl-tab]')];if(tabs.length&&!tabs.some(b=>b.getAttribute('aria-selected')==='true'))tabs.find(b=>b.dataset.gclTab==='0')?.click();
@@ -37,7 +37,7 @@ const gcl150LegacyBase=v38LegacyRoute;
 v38LegacyRoute=function(raw,pref){
  if(raw==='experiments'&&pref){const r=gcl150Mode(pref);if(!r)return '#experiments';if(pref!==r.id)return gcl150URL(r.id)}
  if(['classroom','labs','gdd','realtime'].includes(raw))return '#experiments';
- if(raw==='feel'){const mode=pref||'move';if(!gcl150Approved.some(r=>r.id===mode))return '#experiments';return v38IsEmbed()?'':gcl150URL(mode)}
+ if(raw==='feel'){const mode=pref||'move';if(!gcl150Approved.some(r=>r.route==='#feel/'+mode))return '#experiments';return v38IsEmbed()?'':gcl150URL(mode)}
  if(raw==='courses'&&(pref==='activities'||pref.startsWith('activities/')))return '#experiments';
  if(raw==='courses'){const p=v38Parse(pref);if(p.lab){const t=v38RoleBy(p.role)||v38Role();return v38CourseHref(t.name,p.stage,p.module,p.lesson)}}
  if(v38IsEmbed())return '';
