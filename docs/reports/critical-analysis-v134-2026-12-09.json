@@ -1,0 +1,282 @@
+{
+  "version": "V134",
+  "date": "2026-12-09",
+  "eligible": 426,
+  "totalReviewed": 1100,
+  "completed": 413,
+  "remaining": 13,
+  "excluded": 674,
+  "newArticles": [
+    {
+      "key": "2|CG/过场动画|4|1",
+      "role": "CG/过场动画",
+      "theme": "制作角色动作",
+      "game": "Baldur's Gate 3",
+      "title": "A Different Body for the Same Voice",
+      "titleZh": "同一句台词，换一种身体的说法",
+      "englishWords": 499,
+      "sources": [
+        [
+          "Jessica Hoops — Becoming Karlach in Baldur's Gate 3, interview with Samantha Béart",
+          "https://www.escapistmagazine.com/baldurs-gate-3-samantha-beart-karlach-interview/"
+        ],
+        [
+          "Samantha Béart — GDC Side Quest performance interview",
+          "https://www.youtube.com/watch?v=5lNDq5yZKJE"
+        ],
+        [
+          "Radio Times — Samantha Béart on Karlach and developing the performance",
+          "https://www.radiotimes.com/technology/gaming/samantha-beart-arcade-hang-exclusive/"
+        ]
+      ]
+    },
+    {
+      "key": "2|CG/过场动画|4|2",
+      "role": "CG/过场动画",
+      "theme": "调整视线手势",
+      "game": "Marvel's Guardians of the Galaxy",
+      "title": "The Expression Behind a Conversation",
+      "titleZh": "谈话背后还有一层表情",
+      "englishWords": 487,
+      "sources": [
+        [
+          "Simon Habib — The Facial Animation Pipeline of Marvel's Guardians of the Galaxy, GDC 2022",
+          "https://www.youtube.com/watch?v=6bOfLEVy5Qo"
+        ],
+        [
+          "Romain Trachel — Emotion Detection for Expressive Characters, GDC 2022 PDF",
+          "https://media.gdcvault.com/GDC+2022/Speaker+Slides/EmotionDetectionExpressiveCharactersMarvelGotG_Trachel_Romain.pdf"
+        ],
+        [
+          "Simon Habib — Guardians of the Galaxy facial animation reel",
+          "https://www.simonhabib.com/"
+        ],
+        [
+          "Simon Habib — Faceware production webinar",
+          "https://www.youtube.com/watch?v=_jZe3KgO61Q"
+        ]
+      ]
+    },
+    {
+      "key": "2|CG/过场动画|4|3",
+      "role": "CG/过场动画",
+      "theme": "验证表演节奏",
+      "game": "Baldur's Gate 3",
+      "title": "What Remains After the Applause Has Stopped",
+      "titleZh": "欢呼停止之后，还剩下什么",
+      "englishWords": 485,
+      "sources": [
+        [
+          "Samantha Béart — Becoming Karlach, 2023 interview",
+          "https://www.escapistmagazine.com/baldurs-gate-3-samantha-beart-karlach-interview/"
+        ],
+        [
+          "Samantha Béart — conversation on acting and the Gortash aftermath scene",
+          "https://www.dualshockers.com/actor-samantha-beart-interview/"
+        ],
+        [
+          "Samantha Béart — behind the scenes and performance interview",
+          "https://www.youtube.com/watch?v=y350yBaZ7uc"
+        ]
+      ]
+    },
+    {
+      "key": "2|CG/过场动画|5|0",
+      "role": "CG/过场动画",
+      "theme": "制作推拉摇移",
+      "game": "Marvel's Spider-Man 2",
+      "title": "A Moving Camera, a World Held Still",
+      "titleZh": "镜头在移动，世界却静止",
+      "englishWords": 490,
+      "sources": [
+        [
+          "Steve Savalle — Spider-Man 2 End Title Sequence, pitch to production",
+          "https://stevensavalle.com/marvel-spiderman-2-title-sequence"
+        ],
+        [
+          "Perception — Marvel's Spider-Man 2 end title sequence animatic",
+          "https://www.youtube.com/watch?v=O6lHrwkSfls"
+        ],
+        [
+          "Perception — final end credits title sequence",
+          "https://www.youtube.com/watch?v=RvnuaA90Ulg"
+        ],
+        [
+          "Jay Kidd — Creating the end titles, a Perception production interview",
+          "https://blog.frame.io/2023/12/18/moe-end-titles-marvels-spider-man-2/"
+        ]
+      ]
+    },
+    {
+      "key": "2|CG/过场动画|5|1",
+      "role": "CG/过场动画",
+      "theme": "调整焦距景深",
+      "game": "Marvel's Spider-Man 2",
+      "title": "How Much of the City May Remain Unclear?",
+      "titleZh": "城市有多少部分可以不清楚？",
+      "englishWords": 492,
+      "sources": [
+        [
+          "PlayStation Blog — Marvel's Spider-Man 2 Photo Mode features detailed",
+          "https://blog.playstation.com/2023/10/19/marvels-spider-man-2-photo-mode-features-detailed-tips-to-get-started/"
+        ],
+        [
+          "PlayStation Blog — How Marvel's Spider-Man 2 taps into the power of PS5",
+          "https://blog.playstation.com/2023/09/19/how-marvels-spider-man-2-taps-into-the-power-of-ps5/"
+        ]
+      ]
+    },
+    {
+      "key": "2|CG/过场动画|5|2",
+      "role": "CG/过场动画",
+      "theme": "配置镜头过渡",
+      "game": "Marvel's Spider-Man 2",
+      "title": "A Transition That Changes the Person You Are",
+      "titleZh": "一个过渡，改变你正在扮演的人",
+      "englishWords": 496,
+      "sources": [
+        [
+          "PlayStation Blog — How Marvel's Spider-Man 2 taps into the power of PS5, character switching",
+          "https://blog.playstation.com/2023/09/19/how-marvels-spider-man-2-taps-into-the-power-of-ps5/"
+        ],
+        [
+          "Push Square — Insomniac interview on PS5 tech, open world and suits",
+          "https://www.pushsquare.com/features/interview-talking-ps5-tech-the-open-world-and-suits-in-spider-man-2"
+        ],
+        [
+          "Shacknews — Marvel's Spider-Man 2 graphical upgrades and character switch",
+          "https://www.shacknews.com/article/137120/spider-man-2-gets-new-dualsense-features-and-graphical-upgrades"
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "系统策划": {
+      "completed": 28,
+      "remaining": 0
+    },
+    "数值策划": {
+      "completed": 24,
+      "remaining": 0
+    },
+    "战斗与玩法策划": {
+      "completed": 45,
+      "remaining": 0
+    },
+    "关卡策划": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "任务策划": {
+      "completed": 17,
+      "remaining": 0
+    },
+    "剧情/文案策划": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "技术策划": {
+      "completed": 2,
+      "remaining": 0
+    },
+    "角色原画": {
+      "completed": 31,
+      "remaining": 0
+    },
+    "场景原画": {
+      "completed": 30,
+      "remaining": 0
+    },
+    "3D角色": {
+      "completed": 16,
+      "remaining": 0
+    },
+    "3D场景/道具": {
+      "completed": 11,
+      "remaining": 0
+    },
+    "地编": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "灯光": {
+      "completed": 19,
+      "remaining": 0
+    },
+    "绑定": {
+      "completed": 3,
+      "remaining": 0
+    },
+    "动画": {
+      "completed": 21,
+      "remaining": 0
+    },
+    "特效": {
+      "completed": 18,
+      "remaining": 0
+    },
+    "游戏UI/UX": {
+      "completed": 23,
+      "remaining": 0
+    },
+    "技术美术": {
+      "completed": 8,
+      "remaining": 0
+    },
+    "客户端开发": {
+      "completed": 6,
+      "remaining": 0
+    },
+    "服务端开发": {
+      "completed": 1,
+      "remaining": 0
+    },
+    "游戏音频": {
+      "completed": 16,
+      "remaining": 0
+    },
+    "CG/过场动画": {
+      "completed": 24,
+      "remaining": 5
+    },
+    "游戏数据分析": {
+      "completed": 5,
+      "remaining": 0
+    },
+    "运营/发行": {
+      "completed": 0,
+      "remaining": 8
+    }
+  },
+  "figures": {
+    "groups": 283,
+    "cards": 868,
+    "newGroups": 7,
+    "newCards": 21
+  },
+  "quality": {
+    "minEnglishWords": 485,
+    "maxEnglishWords": 499,
+    "fullBilingual": true,
+    "sourceReview": "表演者访谈、官方照片模式、原始动态分镜与成片、GDC情绪检测讲稿；每课三项研读证据，补充Riot辅助装备数值版本演进。全1100课时静态检测及本地浏览器通过。"
+  },
+  "slideReview": [
+    {
+      "video": "6bOfLEVy5Qo",
+      "title": "The Facial Animation Pipeline of Marvel Guardians of the Galaxy",
+      "officialPage": "https://www.gdcvault.com/play/1027687/Animation-Summit-The-Facial-Animation",
+      "result": "确认Simon Habib的GDC演讲和Faceware独立演示；未确认同场独立PDF。"
+    },
+    {
+      "title": "Emotion Detection for Expressive Characters in Marvel Guardians of the Galaxy",
+      "officialPage": "https://gdcvault.com/play/1027591/Machine-Learning-Summit-Emotion-Detection",
+      "file": "https://media.gdcvault.com/GDC+2022/Speaker+Slides/EmotionDetectionExpressiveCharactersMarvelGotG_Trachel_Romain.pdf",
+      "result": "Romain Trachel独立关联讲演，HTTP 200，application/pdf；不是Habib同场讲稿，不误绑定到Habib视频。"
+    },
+    {
+      "video": "5lNDq5yZKJE",
+      "title": "260 Hours of MoCap: Baldur Gate 3 Karlach Actor on Game Performance",
+      "result": "GDC Side Quest采访，未确认同题独立幻灯片；演员原访谈及动捕照片另有引用。"
+    }
+  ]
+}

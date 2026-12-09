@@ -380,27 +380,25 @@
     }
   ],
   "latestFollowup": {
-    "version": "V133",
+    "version": "V134",
     "date": "2026-12-09",
     "review": [
       {
-        "video": "Q966gyPcnrc",
-        "title": "Realistic Performances in Games",
-        "officialPage": "https://www.gdcvault.com/play/1023954/Realistic-Performances-in",
-        "file": "https://media.gdcvault.com/gdc2017/Presentations/James_Ryan_Realistic-Performances-In-Games.pdf",
-        "result": "此前已匹配，本次重新核验HTTP 200，application/pdf。"
+        "video": "6bOfLEVy5Qo",
+        "title": "The Facial Animation Pipeline of Marvel Guardians of the Galaxy",
+        "officialPage": "https://www.gdcvault.com/play/1027687/Animation-Summit-The-Facial-Animation",
+        "result": "确认Simon Habib的GDC演讲和Faceware独立演示；未确认同场独立PDF。"
       },
       {
-        "video": "gSzOv4e1ej4",
-        "title": "The Cinematics of Horizon Forbidden West",
-        "officialPage": "https://gdcvault.com/play/1029340/The-Cinematics-of-Horizon-Forbidden",
-        "result": "原始会话与同期现场报道核验；未确认独立同场PDF。"
+        "title": "Emotion Detection for Expressive Characters in Marvel Guardians of the Galaxy",
+        "officialPage": "https://gdcvault.com/play/1027591/Machine-Learning-Summit-Emotion-Detection",
+        "file": "https://media.gdcvault.com/GDC+2022/Speaker+Slides/EmotionDetectionExpressiveCharactersMarvelGotG_Trachel_Romain.pdf",
+        "result": "Romain Trachel独立关联讲演，HTTP 200，application/pdf；不是Habib同场讲稿，不误绑定到Habib视频。"
       },
       {
-        "video": "m8lOwrWNbEY",
-        "title": "The Animation Process Of Ori & The Blind Forest",
-        "officialPage": "https://gdcvault.com/play/1021791/Animation-Bootcamp-The-Animation-Process",
-        "result": "原始GDC 2015会话及作者动画样片核验；未确认独立同场PDF。"
+        "video": "5lNDq5yZKJE",
+        "title": "260 Hours of MoCap: Baldur Gate 3 Karlach Actor on Game Performance",
+        "result": "GDC Side Quest采访，未确认同题独立幻灯片；演员原访谈及动捕照片另有引用。"
       }
     ]
   }
