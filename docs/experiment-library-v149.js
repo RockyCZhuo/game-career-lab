@@ -22,7 +22,8 @@ const gcl150Approved=[
  {id:'studio-production',role:'项目管理',name:'游戏工作室生产模拟实验场',mount:p162Mount,description:'编辑工作包、依赖、人员与制作品质目标，逐日推进项目；观察里程碑、阻塞、成本、滚动排期与范围变更。'},
  {id:'scene-composition',role:'场景原画',name:'构图与空间概念实验场',mount:s163Mount,description:'布置立体灰模与景深层次，调整机位和焦距、空气透视、色彩与明度构图，导出原创构图方案。'},
  {id:'character-style',role:'角色原画',name:'角色色彩与风格实验场',mount:t164Mount,description:'编辑色彩分区、HSL、主辅色与材质，研究环境照明、面部风格、灰度和小尺寸视觉辨识，并对比设定。'},
- {id:'scene-atmosphere',role:'场景原画',name:'场景氛围与视觉叙事实验场',mount:a165Mount,description:'自由调整建筑、氛围、天气和道具线索，进入原创环境探索，记录发现顺序与叙事信息，比较 A/B 方案。'}
+ {id:'scene-atmosphere',role:'场景原画',name:'场景氛围与视觉叙事实验场',mount:a165Mount,description:'自由调整建筑、氛围、天气和道具线索，进入原创环境探索，记录发现顺序与叙事信息，比较 A/B 方案。'},
+ {id:'character-topology',role:'3D角色',name:'角色建模与拓扑实验场',mount:m166Mount,description:'实时生成可导出的原创角色网格，编辑环线、体块和局部密度，观察肘膝弯折、权重过渡与边长变形诊断。'}
 ];
 const gcl150URL=id=>'#experiments/'+id;
 function gcl149ExperimentsPage(){return '<section class="page-heading"><div class="eyebrow">GAME CAREER LAB · INTERACTIVE EXPERIMENTS</div><h1>互动实验</h1><p>可实时操作、自由调整参数的岗位实验场。</p></section><div id="gcl149-experiments"></div>'}
