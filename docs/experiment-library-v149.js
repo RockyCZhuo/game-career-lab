@@ -18,7 +18,8 @@ const gcl150Approved=[
  {id:'client-runtime',role:'客户端开发',name:'游戏运行框架实验场',mount:c158Mount,description:'编辑实体、输入和组件，运行原创平台原型，拆解游戏循环、物理、碰撞、事件与渲染；观察状态日志和时间步。'},
  {id:'multiplayer-server',role:'服务端开发',name:'多人游戏服务端实验场',mount:n159Mount,description:'浏览器本地模拟多客户端、权威游戏状态、消息往返、延迟丢失、快照、输入预测与插值；玩家可轮换控制。'},
  {id:'modular-assets',role:'3D场景/道具',name:'模块化资产制作实验场',mount:m160Mount,description:'创建共享模块网格，设置规格、枢轴、实例、LOD与材质，实时组装三维建筑并检查重叠、接缝及预算。'},
- {id:'ui-prototype',role:'游戏UI/UX',name:'游戏界面与交互原型实验场',mount:u160Mount,description:'构建可拖放、缩放、配置组件状态与导航的游戏界面，切换设备和玩家模式，验证完整交互流程。'}
+ {id:'ui-prototype',role:'游戏UI/UX',name:'游戏界面与交互原型实验场',mount:u160Mount,description:'构建可拖放、缩放、配置组件状态与导航的游戏界面，切换设备和玩家模式，验证完整交互流程。'},
+ {id:'studio-production',role:'项目管理',name:'游戏工作室生产模拟实验场',mount:p162Mount,description:'编辑工作包、依赖、人员与制作品质目标，逐日推进项目；观察里程碑、阻塞、成本、滚动排期与范围变更。'}
 ];
 const gcl150URL=id=>'#experiments/'+id;
 function gcl149ExperimentsPage(){return '<section class="page-heading"><div class="eyebrow">GAME CAREER LAB · INTERACTIVE EXPERIMENTS</div><h1>互动实验</h1><p>可实时操作、自由调整参数的岗位实验场。</p></section><div id="gcl149-experiments"></div>'}
