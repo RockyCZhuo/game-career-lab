@@ -42,9 +42,9 @@ function g151Can(m,p,x,z){
 }
 function g151Tick(m,p,keys,dt,cfg){
  if(p.done)return; p.time+=dt;
- let turn=(keys.arrowright?1:0)-(keys.arrowleft?1:0);p.yaw+=turn*2.1*dt;
+ let turn=(keys.arrowright?1:0)-(keys.arrowleft?1:0);p.yaw-=turn*2.1*dt;
  let f=((keys.w||keys.arrowup)?1:0)-((keys.s||keys.arrowdown)?1:0),r=(keys.d?1:0)-(keys.a?1:0);
- const len=Math.hypot(f,r)||1,dx=(Math.sin(p.yaw)*f+Math.cos(p.yaw)*r)/len*cfg.speed*dt,dz=(Math.cos(p.yaw)*f-Math.sin(p.yaw)*r)/len*cfg.speed*dt;
+ const len=Math.hypot(f,r)||1,dx=(Math.sin(p.yaw)*f-Math.cos(p.yaw)*r)/len*cfg.speed*dt,dz=(Math.cos(p.yaw)*f+Math.sin(p.yaw)*r)/len*cfg.speed*dt;
  if(keys.jump&&p.ground){p.vy=cfg.jump;p.ground=false;p.jumps++;g151Event(p,'起跳');keys.jump=false}
  let ox=p.x,oz=p.z;if(g151Can(m,p,p.x+dx,p.z))p.x+=dx;if(g151Can(m,p,p.x,p.z+dz))p.z+=dz;
  p.distance+=Math.hypot(p.x-ox,p.z-oz);
