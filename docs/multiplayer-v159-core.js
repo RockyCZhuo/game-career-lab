@@ -1,0 +1,33 @@
+/* V159 - local-only multiplayer state synchronization teaching simulation, no real network. */
+const N159={w:540,h:320,colors:['#91d5ff','#ffd080','#b7eeb0','#e7a9de'],walls:[{x:175,y:0,w:25,h:115},{x:175,y:185,w:25,h:135},{x:355,y:72,w:25,h:176}]};
+const n159Copy=o=>JSON.parse(JSON.stringify(o)),n159Clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+function n159Preset(k='local'){const settings={players:2,delay:45,jitter:15,loss:0,tick:30,snapshot:15,speed:135,prediction:true,interpolation:100};if(k==='mobile')Object.assign(settings,{delay:125,jitter:50,loss:8,snapshot:10});if(k==='bad')Object.assign(settings,{delay:230,jitter:95,loss:18,snapshot:7});if(k==='lan')Object.assign(settings,{delay:5,jitter:2,tick:60,snapshot:30,interpolation:35});return settings}
+function n159Rand(s){s.seed=(Math.imul(1664525,s.seed)+1013904223)>>>0;return s.seed/4294967296}
+function n159State(cfg){let players=Array.from({length:cfg.players},(_,i)=>({id:i,x:36,y:65+i*63,score:0,ack:0,dir:[0,0]}));let tokens=[{id:1,x:93,y:160},{id:2,x:263,y:55},{id:3,x:290,y:255},{id:4,x:440,y:140},{id:5,x:488,y:282},{id:6,x:119,y:277}];return {t:0,seed:159,players,tokens,clients:players.map(p=>({id:p.id,x:p.x,y:p.y,seq:0,pending:[],history:[{t:0,players:n159Copy(players),tokens:n159Copy(tokens)}],ack:0,err:0,maxErr:0,corrections:0,received:0,tx:0})),queue:[],events:[],sent:0,delivered:0,dropped:0,serverSteps:0,snapshots:0,tickAcc:0,snapAcc:0,inputAcc:0,finish:false}}
+function n159Log(s,event,detail){s.events.push({t:s.t,event,detail});if(s.events.length>90)s.events.shift()}
+function n159Packet(s,cfg,type,to,data){s.sent++;if(n159Rand(s)<cfg.loss/100){s.dropped++;n159Log(s,'DROP',type+' · P'+(to+1));return}let d=n159Clamp(cfg.delay+(n159Rand(s)*2-1)*cfg.jitter,0,1000);s.queue.push({type,to,data:n159Copy(data),due:s.t+d/1000});}
+function n159Move(p,dir,dt,speed){let x=dir[0],y=dir[1],len=Math.hypot(x,y)||1;x=x/len*speed*dt;y=y/len*speed*dt;let r=11;for(const [axis,delta] of [['x',x],['y',y]]){const old=p[axis];p[axis]=n159Clamp(old+delta,r,(axis==='x'?N159.w:N159.h)-r);if(N159.walls.some(w=>p.x+r>w.x&&p.x-r<w.x+w.w&&p.y+r>w.y&&p.y-r<w.y+w.h))p[axis]=old;}}
+function n159Dir(keys){return [+!!keys.right-+!!keys.left,+!!keys.down-+!!keys.up]}
+function n159Auto(p,s){if(!s.tokens.length)return [0,0];let tar=s.tokens.reduce((a,b)=>Math.hypot(a.x-p.x,a.y-p.y)<Math.hypot(b.x-p.x,b.y-p.y)?a:b);let tx=tar.x,ty=tar.y;
+ if((p.x<175&&tx>200)||(p.x>200&&tx<175)){if(Math.abs(p.y-150)>12&&Math.abs(p.x-187)<95){tx=p.x;ty=150}else if(Math.abs(p.x-187)<95){ty=150}}
+ if((p.x<355&&tx>380)||(p.x>380&&tx<355)){if(p.y>58&&p.y<262&&Math.abs(p.x-367)<100){tx=p.x;ty=p.y<160?40:280}}
+ return [Math.abs(tx-p.x)>5?Math.sign(tx-p.x):0,Math.abs(ty-p.y)>5?Math.sign(ty-p.y):0]}
+function n159Receive(s,cfg){s.queue.sort((a,b)=>a.due-b.due);while(s.queue.length&&s.queue[0].due<=s.t){let a=s.queue.shift();s.delivered++;
+ if(a.type==='input'){let p=s.players[a.to];if(p&&a.data.seq>p.ack){p.ack=a.data.seq;p.dir=a.data.dir;}continue}
+ let c=s.clients[a.to],data=a.data;if(!c)continue;c.received++;if(data.t<=c.history.at(-1).t)continue;c.history.push(data);while(c.history.length>100)c.history.shift();let p=data.players[c.id];c.ack=p.ack;c.pending=c.pending.filter(x=>x.seq>p.ack);let old={x:c.x,y:c.y};c.x=p.x;c.y=p.y;if(cfg.prediction)for(const x of c.pending)n159Move(c,x.dir,x.dt,cfg.speed);
+ c.err=Math.hypot(old.x-c.x,old.y-c.y);c.maxErr=Math.max(c.maxErr,c.err);if(cfg.prediction&&c.err>3){c.corrections++;if(c.err>15)n159Log(s,'RECONCILE','P'+(c.id+1)+' '+c.err.toFixed(0)+' px')}}
+}
+function n159Step(s,cfg,controls,auto,dt){s.t+=dt;s.tickAcc+=dt;s.snapAcc+=dt;s.inputAcc+=dt;
+ // The fixed 30Hz input stream uses current intent, independent of server tick.
+ while(s.inputAcc>=1/30){s.inputAcc-=1/30;for(let c of s.clients){let d=auto[c.id]?n159Auto(c,s):n159Dir(controls[c.id]||{});let p={seq:++c.seq,dir:d,dt:1/30};c.tx++;if(cfg.prediction){n159Move(c,d,p.dt,cfg.speed);c.pending.push(p);if(c.pending.length>240)c.pending.shift()}n159Packet(s,cfg,'input',c.id,p)}}
+ n159Receive(s,cfg);
+ const st=1/cfg.tick;while(s.tickAcc>=st){s.tickAcc-=st;s.serverSteps++;for(const p of s.players){n159Move(p,p.dir,st,cfg.speed);let hit=s.tokens.find(t=>Math.hypot(t.x-p.x,t.y-p.y)<19);if(hit){p.score++;s.tokens=s.tokens.filter(t=>t.id!==hit.id);n159Log(s,'COLLECT','P'+(p.id+1)+' 获得晶体 #'+hit.id+'，服务器确认')}}if(!s.tokens.length&&!s.finish){s.finish=true;n159Log(s,'ROUND','服务器确认所有晶体已收集')}}
+ const snap=1/cfg.snapshot;while(s.snapAcc>=snap){s.snapAcc-=snap;s.snapshots++;for(let c of s.clients)n159Packet(s,cfg,'snapshot',c.id,{t:s.t,players:s.players,tokens:s.tokens})}n159Receive(s,cfg);
+}
+function n159View(s,cfg,id){let c=s.clients[id],latest=c.history.at(-1),at=s.t-cfg.interpolation/1000-cfg.delay/1000;
+ let upper=c.history.findIndex(x=>x.t>=at),a=upper<=0?c.history[0]:c.history[upper-1],b=upper===-1?latest:c.history[upper];if(upper===-1)a=b;let f=a===b?0:n159Clamp((at-a.t)/(b.t-a.t),0,1);
+ let players=latest.players.map((p,i)=>i===id?{...p,x:cfg.prediction?c.x:p.x,y:cfg.prediction?c.y:p.y}:{...p,x:a.players[i].x+(b.players[i].x-a.players[i].x)*f,y:a.players[i].y+(b.players[i].y-a.players[i].y)*f});return {players,tokens:latest.tokens,age:s.t-latest.t}}
+function n159Draw(ctx,world,s,selected=-1,ghost=false){ctx.clearRect(0,0,N159.w,N159.h);ctx.fillStyle='#172b3e';ctx.fillRect(0,0,N159.w,N159.h);ctx.strokeStyle='#ffffff0d';for(let x=0;x<N159.w;x+=25){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,N159.h);ctx.stroke()}for(let y=0;y<N159.h;y+=25){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(N159.w,y);ctx.stroke()}ctx.fillStyle='#70869a';ctx.strokeStyle='#abbcc7';for(let w of N159.walls){ctx.fillRect(w.x,w.y,w.w,w.h);ctx.strokeRect(w.x,w.y,w.w,w.h)}for(let t of world.tokens){ctx.fillStyle='#ffca72';ctx.beginPath();ctx.moveTo(t.x,t.y-9);ctx.lineTo(t.x+9,t.y);ctx.lineTo(t.x,t.y+9);ctx.lineTo(t.x-9,t.y);ctx.closePath();ctx.fill()}ctx.font='bold 12px system-ui';
+ for(let p of world.players){let cl=N159.colors[p.id];if(ghost&&selected>=0){let real=s.players[p.id];ctx.strokeStyle=cl+'99';ctx.setLineDash([3,3]);ctx.beginPath();ctx.arc(real.x,real.y,15,0,Math.PI*2);ctx.stroke();ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(real.x,real.y);ctx.stroke();ctx.setLineDash([])}ctx.fillStyle=cl;ctx.beginPath();ctx.arc(p.x,p.y,11,0,Math.PI*2);ctx.fill();if(p.id===selected){ctx.strokeStyle='#fff';ctx.lineWidth=2;ctx.stroke();ctx.lineWidth=1}ctx.fillStyle='#102337';ctx.textAlign='center';ctx.fillText('P'+(p.id+1),p.x,p.y+4)}
+ ctx.textAlign='left';ctx.fillStyle='#dceafa';ctx.fillText('晶体剩余 '+world.tokens.length+' / 6',10,18);
+}

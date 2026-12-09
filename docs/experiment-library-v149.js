@@ -15,7 +15,8 @@ const gcl150Approved=[
  {id:'particle-material',role:'特效',name:'实时粒子与材质实验场',mount:p156Mount,description:'自由创建多个发射器、塑造粒子效果、调整生命周期与混合，实时预览与预算监测。'},
  {id:'lighting-studio',role:'灯光',name:'实时灯光摄影棚实验场',mount:r157LightMount,description:'真实WebGL三维灯光，创建多光源、拖动灯位、调整颜色、衰减、曝光、阴影及镜头。'},
  {id:'shader-studio',role:'技术美术',name:'实时 Shader 与渲染实验场',mount:r157ShaderMount,description:'真实三维材质预览，编辑基础色、程序纹理、法线、金属度、粗糙度和风格化节点，诊断渲染通道。'},
- {id:'client-runtime',role:'客户端开发',name:'游戏运行框架实验场',mount:c158Mount,description:'编辑实体、输入和组件，运行原创平台原型，拆解游戏循环、物理、碰撞、事件与渲染；观察状态日志和时间步。'}
+ {id:'client-runtime',role:'客户端开发',name:'游戏运行框架实验场',mount:c158Mount,description:'编辑实体、输入和组件，运行原创平台原型，拆解游戏循环、物理、碰撞、事件与渲染；观察状态日志和时间步。'},
+ {id:'multiplayer-server',role:'服务端开发',name:'多人游戏服务端实验场',mount:n159Mount,description:'浏览器本地模拟多客户端、权威游戏状态、消息往返、延迟丢失、快照、输入预测与插值；玩家可轮换控制。'}
 ];
 const gcl150URL=id=>'#experiments/'+id;
 function gcl149ExperimentsPage(){return '<section class="page-heading"><div class="eyebrow">GAME CAREER LAB · INTERACTIVE EXPERIMENTS</div><h1>互动实验</h1><p>可实时操作、自由调整参数的岗位实验场。</p></section><div id="gcl149-experiments"></div>'}
