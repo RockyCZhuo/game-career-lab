@@ -7,7 +7,10 @@ const gcl150Approved=[
  {id:'system-graph',role:'系统策划',name:'游戏系统架构实验场',mount:s153Mount,description:'自由创建、拖动与连接系统节点，定义资源、事件、条件、延时和反馈，运行自制原型并监控事件。'},
  {id:'numeric-arena',role:'数值策划',name:'战斗数值平衡实验场',mount:n153Mount,description:'可操作回合制数值原型，自由调整属性、成长、技能、概率、资源，使用固定种子批量模拟和对局矩阵。'},
  {id:'character-form',role:'角色原画',name:'角色造型设计实验场',mount:c154Mount,description:'自由结合比例、形状语言、服饰、配件与配色，实时生成原创角色正侧背造型、剪影及明度分析。'},
- {id:'economy',role:'数值策划',name:'游戏经济生态实验场',mount:e154Mount,description:'可自由参与虚拟居民经济，调整生产、加工、交易、投放与回收，模拟长期供需、价格及资源库存变化。'}
+ {id:'economy',role:'数值策划',name:'游戏经济生态实验场',mount:e154Mount,description:'可自由参与虚拟居民经济，调整生产、加工、交易、投放与回收，模拟长期供需、价格及资源库存变化。'},
+ {id:'level-pacing',role:'关卡策划',name:'关卡节奏与遭遇实验场',mount:l155Mount,description:'自由布置关卡区间、周期障碍、资源、休息点和机关，实时试玩、记录分区节奏与路径数据。'},
+ {id:'quest-network',role:'任务策划',name:'任务网络与条件实验场',mount:q155Mount,description:'创建任务、条件、并行前置、互斥分支和奖励，在原创地图中接取、交互及测试异常。'},
+ {id:'event-script',role:'技术策划',name:'事件、状态与脚本实验场',mount:t155Mount,description:'编辑 Actor、变量、事件规则及状态转移，运行可视化原型，用事件队列、断点与单步调试验证。'}
 ];
 const gcl150URL=id=>'#experiments/'+id;
 function gcl149ExperimentsPage(){return '<section class="page-heading"><div class="eyebrow">GAME CAREER LAB · INTERACTIVE EXPERIMENTS</div><h1>互动实验</h1><p>可实时操作、自由调整参数的岗位实验场。</p></section><div id="gcl149-experiments"></div>'}

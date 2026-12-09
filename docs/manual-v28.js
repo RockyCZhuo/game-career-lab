@@ -161,6 +161,24 @@ const manualTopics28=[
         "游戏经济生态实验场"
       ],
       [
+        "关卡节奏与遭遇",
+        "绘制地图，安排引导、练习、挑战、缓冲与综合区间，调节周期障碍、资源和检查点，在原型中运行同一路线并比较分区的实际耗时与失败。",
+        "#experiments/level-pacing",
+        "关卡节奏与遭遇实验场"
+      ],
+      [
+        "任务网络与条件",
+        "配置任务前置、AND/OR、互斥分支、限时、地图对象、事件和奖励。试玩接取与交付，再用事件调试台测试重复事件和失败恢复。",
+        "#experiments/quest-network",
+        "任务网络与条件实验场"
+      ],
+      [
+        "事件、状态与脚本",
+        "配置Actor、变量、事件条件和动作顺序，运行原创交互场景，用事件队列、断点及单步执行检查状态变化。",
+        "#experiments/event-script",
+        "事件、状态与脚本实验场"
+      ],
+      [
         "保存可解释的结果",
         "尽量保持测试环境一致，先记录默认方案 A，再修改一个变量形成 B。实验结果是简化教学模型，不是正式引擎工程或具体商业游戏内部数据；可将支持的 JSON、CSV 或实验报告导出到本地。",
         "#experiments",
@@ -325,6 +343,7 @@ const manualTopics28=[
 function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['experiments','互动实验'],['interview/mock','模拟题库与就业实战']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="gcl145-home-first"><h2>第一次使用</h2><div class="manual-home-actions"><a class="btn btn-secondary" href="#manual/start">查看手册 ↗</a><a class="btn gcl145-home-link" href="#trial">职业分流测试 ↗</a></div></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
 function manualVersions28(){
  let extra=[
+  ["V155","2026-12-10","新增关卡节奏与遭遇、任务网络与条件、事件状态与脚本三个互动实验场，更新手册。",[]],
   ["V154","2026-12-10","新增角色造型设计实验场、游戏经济生态实验场，并同步更新使用手册的互动实验指引。",[]],
   ["V153","2026-12-10","新增游戏系统架构实验场与战斗数值平衡实验场，支持图谱编辑、运行原型、真实回合操作、固定种子批量模拟及A/B对照；发布前完成现有实验实玩回归。",[]],
   ["V152","2026-12-10","修正3D关卡白盒实验场的镜头相对左右移动、转向及触屏控制方向，逐项完成现有四个试验场实玩回归。",[]],
