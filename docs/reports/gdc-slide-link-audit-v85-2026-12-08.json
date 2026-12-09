@@ -380,26 +380,30 @@
     }
   ],
   "latestFollowup": {
-    "version": "V136",
+    "version": "V137",
     "date": "2026-12-09",
     "review": [
       {
-        "video": "ZLbvMWEAoyY",
-        "title": "From Box Products to Live Service: How Destiny 2 Transformed Bungie",
-        "file": "https://media.gdcvault.com/GDC+2022/Speaker+Slides/From+Box+Products_Truman_Justin.pdf",
-        "result": "原匹配复核，HTTP 200，application/pdf。"
-      },
-      {
-        "video": "jl9JCmaF9Y0",
-        "title": "Clash of Clans: Bigger, Better, Battle Pass",
-        "officialPage": "https://gdcvault.com/play/1026741/-Clash-of-Clans-Bigger",
-        "result": "Eino Joas GDC 2020 Virtual Talk及Supercell原公开视频确认；未确认同场独立公开PDF。"
+        "video": "aX8f1lE09uY",
+        "title": "Balancing the Economy for Albion Online",
+        "officialPage": "https://www.gdcvault.com/play/1024070/contactUs",
+        "result": "2017 Matt Woodward GDC原始会话与视频核验，未确认独立同场PDF；David Salz 2018 devcom PDF属于不同演讲，不绑定。"
       },
       {
         "video": "7rqfbvnO_H0",
         "title": "Slay the Spire: Metrics Driven Design and Balance",
         "file": "https://media.gdcvault.com/gdc2019/presentations/Giovannetti_Anthony_SlayTheSpire.pdf",
-        "result": "原匹配复核，HTTP 200，application/pdf。第16页支持数值策划Ascension研读。"
+        "result": "原有GDC讲稿复核HTTP 200、application/pdf；Cornell课程是独立教学来源。"
+      },
+      {
+        "title": "Albion Online devcom Cologne 2018",
+        "file": "https://davidsalz.de/wp-content/uploads/2019/01/Albion-Online-devcom-Cologne-2018.pdf",
+        "result": "原作者公开讲稿HTTP 200，application/pdf，第22页实机市场界面。"
+      },
+      {
+        "title": "Cornell CS5152 2025 lecture 14",
+        "file": "https://www.cs.cornell.edu/courses/cs5152/2025sp/lectures/lecture14/slides-14.pdf",
+        "result": "HTTP 200 application/pdf，第39页独立教学资料。"
       }
     ]
   }
