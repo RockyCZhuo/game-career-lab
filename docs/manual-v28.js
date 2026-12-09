@@ -255,6 +255,7 @@ const manualTopics28=[
 function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['interview/mock','模拟题库与就业实战']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="manual-home-actions"><a class="btn" href="#manual/start">第一次使用：查看手册 ↗</a><a class="btn btn-secondary" href="#courses">进入课程中心</a></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
 function manualVersions28(){
  let extra=[
+  ["V143","2026-12-09","全部426篇中英批判性游戏分析及154个策划设计课时图像研读已齐备；本版补齐系统、数值、剧情文案与技术策划最后12组。",[["策划图像研读完整归档","reports/design-visual-v143-2026-12-09.json"]]],
   ["V142","2026-12-09","任务策划图像研读补齐6组，剧情文案策划新增9组，涉及条件、奖励、分支验证、人物关系、世界规则和对白。",[["策划图像研读","reports/design-visual-v142-2026-12-09.json"]]],
   ["V141","2026-12-09","战斗与玩法策划补齐5组研读，任务策划新增10组，涉及规则变体、任务边界、状态字段、对白和环境线索。",[["策划图像研读","reports/design-visual-v141-2026-12-09.json"]]],
   ["V140","2026-12-09","战斗与玩法策划新增15组图像研读，覆盖资源、界面反馈、属性、计时、声音、虚构角色、解谜及难度。",[["策划图像研读","reports/design-visual-v140-2026-12-09.json"]]],

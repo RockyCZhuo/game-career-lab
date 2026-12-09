@@ -380,64 +380,46 @@
     }
   ],
   "latestFollowup": {
-    "version": "V142",
+    "version": "V143",
     "date": "2026-12-09",
     "review": [
       {
-        "title": "The Stanley Parable: A Negotiation",
-        "file": "https://media.gdcvault.com/GDC2014/Presentations/Wreden_Davey_The_Stanley_Parable.pdf",
-        "result": "GDC 2014 Wreden/Pugh原讲稿 HTTP 200、application/pdf；第15页，官方会话1020637。"
-      },
-      {
-        "video": "HAvS-RwkjdA",
-        "title": "System-Centric Puzzle Design in Patrick’s Parabox",
-        "file": "https://media.gdcvault.com/gdc2024/Slides/GDC+slide+presentations/Traynor_Patrick_SystemCentricPuzzle.pdf",
-        "result": "原有同场GDC讲稿HTTP 200、application/pdf，第21页。"
+        "title": "80 DAYS Letting the game tell the story",
+        "file": "https://media.gdcvault.com/gdcchina14/presentations/833789_JonIngold_80DAYSPost_EN.pdf",
+        "result": "2014 GDC China讲稿HTTP 200、application/pdf；不误绑2015同名官方会话1021665。"
       },
       {
         "title": "Pentiment GNR",
         "file": "https://media.gdcvault.com/gdc2025/GNR/Papers/CrisseyNoah_DIGIPEN_GNR2024.pdf",
-        "result": "学生研究非开发者讲稿，HTTP 200、application/pdf，第4页。"
+        "result": "独立学生论文HTTP 200、application/pdf，第4页。"
       },
       {
-        "title": "Myst Macintosh printed manual",
-        "file": "https://www.mocagh.org/broderbund/myst-manual-mac.pdf",
-        "result": "历史原始手册公开馆藏 HTTP 200、application/pdf，第9页。"
+        "title": "Materiality, Nonlinearity, and Interpretive Openness in Contemporary Archaeogames",
+        "file": "https://septentrio.uit.no/index.php/eludamos/article/download/6618/7156/27901",
+        "result": "独立论文HTTP 200、application/pdf，第7页Heaven’s Vault截图。"
       },
       {
-        "title": "Majora’s Mask 3D EU official electronic manual",
-        "file": "https://www.nintendo.com/eu/media/downloads/games_8/emanuals/nintendo_3ds_2/the_legend_of_zelda__majora_s_mask_3d/ElectronicManual_Nintendo3DS_TheLegendOfZeldaMajorasMask3D_EN.pdf",
-        "result": "官方手册HTTP 200、application/pdf，第13、23页。"
+        "title": "Cognosphere complaint (2025 historical exhibit)",
+        "file": "https://assets.bwbx.io/documents/users/iqjWHBFdfxIU/rEsMjkfwKP3U/v0",
+        "result": "公开法院文件媒体镜像HTTP 200、application/pdf；原FTC地址命令请求403，网页工具可读；引用明确为2025年起诉文件历史证据。"
       },
       {
-        "video": "wj-2vbiyHnI",
-        "title": "Do You Copy? Dialog System and Tools in Firewatch",
-        "file": "https://media.gdcvault.com/gdc2017/Presentations/Armstrong_Do_you_copy.pdf",
-        "result": "已匹配原讲稿HTTP 200、application/pdf，第23页。"
+        "video": "nAkH86__g0o",
+        "title": "10 Key Quest Design Lessons from The Witcher 3 and Cyberpunk 2077",
+        "officialPage": "https://gdcvault.com/play/1028897/10-Key-Quest-Design-Lessons1",
+        "result": "同场官方会议页HTTP 200；尚未确认独立公开讲稿，不误绑其他CDPR讲座。"
       },
       {
-        "title": "Getting the Best Bang for Your Voiceover Buck",
-        "file": "https://media.gdcvault.com/gdc2017/Presentations/Barlow_Stephen_GettingTheBest.pdf",
-        "result": "2017独立讲稿HTTP 200、application/pdf，第14页Firewatch截图，不误绑Campo Santo会话。"
+        "video": "z0-ddTqz0XE",
+        "title": "Creating a Deeper Emotional Connection: The Cinematography of God of War",
+        "officialPage": "https://gdcvault.com/play/1025986/Creating-a-Deeper-Emotional-Connection",
+        "result": "同场官方会议页HTTP 200；尚未确认独立公开PDF，不误绑灯光或测试讲座。"
       },
       {
-        "title": "Unpacking a Narrative Through 1,000 Household Items",
-        "officialPage": "https://gdcvault.com/play/1027934/Independent-Games-Summit-Unpacking-a",
-        "result": "官方会话HTTP 200；暂未确认同场独立PDF。"
-      },
-      {
-        "title": "Unpacking Zen: Designing a Game Without Fail States or Scores",
-        "officialPage": "https://gdcvault.com/play/1029400/-Unpacking-Zen-Designing-a",
-        "result": "官方会话HTTP 200；暂未确认同场独立PDF。"
-      },
-      {
-        "title": "Exploring Female Preferences Within Game Design",
-        "file": "https://vbn.aau.dk/ws/files/281138550/ExploringFemalePreferencesWithinGameDesign.pdf",
-        "result": "独立论文HTTP 200、application/pdf，第38页。"
-      },
-      {
-        "title": "Stanley Parable choice image",
-        "result": "JHU论文URL HEAD 403，改为已索引MobyGames原作实机截图，不把失败链接作为研读材料。"
+        "video": "ZW8gWgpptI8",
+        "title": "Crafting A Tiny Open World: A Short Hike Postmortem",
+        "officialPage": "https://www.gdcvault.com/play/1028679/Independent-Games-Summit-Crafting-A",
+        "result": "V139已核验原官方会话，仍未确认独立同场PDF。"
       }
     ]
   }
