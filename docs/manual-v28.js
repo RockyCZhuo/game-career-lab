@@ -120,7 +120,7 @@ const manualTopics28=[
     "steps": [
       [
         "游戏感与打击感",
-        "进入即可试玩。参数在右侧，诊断与 A/B 快捷记录位于画面下方；也可切换全宽试玩。简明操作要点在工作台下方，按需展开。游戏感测试起停、跳跃与容错；打击感以固定靶逐项测试反馈，再记录对照并导出。",
+        "进入即为全宽游戏画面，键位紧贴画面下方。点「并排调参」显示右侧参数栏；点「调参数」「看指标」可定位对应区域。操作要点按需展开。游戏感比较起停、跳跃和容错；打击感用固定靶逐项对照反馈。",
         "#experiments/move",
         "游戏感实验场"
       ],
@@ -541,6 +541,7 @@ const manualTopics28=[
 function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['experiments','互动实验'],['interview/mock','模拟题库与就业实战']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="gcl145-home-first"><h2>第一次使用</h2><div class="manual-home-actions"><a class="btn btn-secondary" href="#manual/start">查看手册 ↗</a><a class="btn gcl145-home-link" href="#trial">职业分流测试 ↗</a></div></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
 function manualVersions28(){
  let extra=[
+  ["V190","2026-12-10","游戏感和打击感实验场默认全宽试玩，简化说明和标题，参数与诊断后置，支持一键并排调参。",[]],
   ["V189","2026-12-10","新增实时分镜与镜头预演实验场：原创四个3D叙事节拍、镜头轨拖拽和裁切、关键帧机位、FOV、轴线与遮挡审查，导出分镜表和实际帧。",[]],
   ["V188","2026-12-10","新增空间音频与互动音乐混音实验场：原创巡航、声源编辑、距离与朝向、遮挡低通、Bus和压低、实时状态音乐与 WAV/JSON。",[]],
   ["V187","2026-12-10","游戏感与打击感实验场突出试玩视野：画面置顶加宽，参数侧栏、诊断下置，新增全宽试玩，精简并后置操作要点。",[]],
