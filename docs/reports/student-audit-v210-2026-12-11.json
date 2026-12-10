@@ -1,0 +1,23 @@
+{
+  "version": "V210",
+  "date": "2026-12-11",
+  "scope": "V206二次自检后的优先改进",
+  "P0": {
+    "JD": "27个目标岗位归类筛选独立于搜索，按公开证据优先，修复曾错误显示零条的分类。",
+    "startup": "171个批判性文章数据文件改为按需；固定启动脚本次序，限制并发、失败重试及阻断残缺启动。426篇原文章保留；数据副作用文件及必要前置文件留在启动清单。"
+  },
+  "P1": {
+    "course": "27个岗位首节专项课人工撰写项目输入、可读示范、制作与验收；修正系统循环、三点估时及客户端容器案例；所有课时的旧实操记录入口清理。",
+    "limits": "不宣称1,660课时全部完成逐篇书籍和案例来源人工复审。"
+  },
+  "P2": {
+    "CRA": "第一日、第一周、复评条件；四周计划按需展开；本周书籍与视频去重；27岗基础工具复评标准。",
+    "quick": "12题支持不确定；不足4道明确信息不强行推荐五岗。保留56题完整版。",
+    "labs": "目录筛选在本次页面会话内返回保留；55条实验入口和游戏感、打击感布局与交互回归通过。"
+  },
+  "P3": {
+    "sources": "新增16条公开匿名候选人回忆或零散问题索引、6条官方详细JD样本、3份企业招聘或作品集指南。部分记录只有面试题意或公开流程，无完整逐字答案。",
+    "verifiedOfficialSearch": ["https://techland.net/job-offers","https://techland.net/job-offers/quest-designer-28","https://techland.net/job-offers/level-artist-89","https://techland.net/job-offers/senior-cinematic-animator-66","https://jobs.smartrecruiters.com/ubisoft2/744000163399669","https://jobs.smartrecruiters.com/Ubisoft2/744000155799808-senior-technical-animator-march-of-giants-","https://jobs.smartrecruiters.com/Ubisoft2/744000163253566"],
+    "qualification": "不将企业官方作品集建议、相邻岗位或匿名索引冒充完整企业真题；不保证实时在招。仍未找到角色原画及纯游戏绑定岗位的可核验直接面试来源。"
+  }
+}
