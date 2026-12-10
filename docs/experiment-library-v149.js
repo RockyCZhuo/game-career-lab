@@ -53,7 +53,8 @@ const gcl150Approved=[
  {id:'publishing-launch',role:'运营/发行',name:'商店素材、渠道预算与发行上线实验场',mount:p197Mount,description:'试玩原创光路解谜并截取实机画面；编辑商店素材，模拟渠道漏斗、预算审核和上线故障复盘。'},
  {id:'system-release',role:'系统策划',name:'系统规则、配置联调与版本验收实验场',mount:s198Mount,description:'试玩原创信标维修功能，编辑规则规格、资源表、事件与版本；对照客户端和权威状态、重试与验收用例，模拟跨岗位签收。'},
  {id:'quest-handoff',role:'任务策划',name:'任务对白、脚本联调与版本验收实验场',mount:q199Mount,description:'试玩雾港双路线交接任务，编辑中英对白、Actor 与事件绑定，复测目标日志、标记、存档恢复与奖励，再完成任务交付。'},
- {id:'data-toolchain',role:'技术策划',name:'配置数据、工具链与热更新实验场',mount:t200Mount,description:'驾驶原创能量艇；维护模板和实例表、拖动与批处理，校验本地 JSON、兼容热更新、回退与 QA 交付。'}
+ {id:'data-toolchain',role:'技术策划',name:'配置数据、工具链与热更新实验场',mount:t200Mount,description:'驾驶原创能量艇；维护模板和实例表、拖动与批处理，校验本地 JSON、兼容热更新、回退与 QA 交付。'},
+ {id:'release-review',role:'项目管理',name:'版本变更评审与交付验收实验场',mount:p201Mount,description:'操控原创货物分拣，对比基线和带缺陷候选；评审范围与容量、修复工单、复测风险、跨岗验收和模拟发布/回退。'}
 ];
 const gcl150URL=id=>'#experiments/'+id;
 function gcl149ExperimentsPage(){return '<section class="page-heading"><div class="eyebrow">GAME CAREER LAB · INTERACTIVE EXPERIMENTS</div><h1>互动实验</h1><p>可实时操作、自由调整参数的岗位实验场。</p></section><div id="gcl149-experiments"></div>'}

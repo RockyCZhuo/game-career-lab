@@ -437,6 +437,12 @@ const manualTopics28=[
         "配置数据、工具链与热更新实验场"
       ],
       [
+        "版本变更评审与交付验收",
+        "先试玩基线与候选并复现差异，评审变更与容量、明确缺陷责任，生成新候选并复测。准备风险、跨岗交接证据及回退方案，按闸门决定发布或 No-go。",
+        "#experiments/release-review",
+        "版本变更评审与交付验收实验场"
+      ],
+      [
         "保存可解释的结果",
         "尽量保持测试环境一致，先记录默认方案 A，再修改一个变量形成 B。实验结果是简化教学模型，不是正式引擎工程或具体商业游戏内部数据；可将支持的 JSON、CSV 或实验报告导出到本地。",
         "#experiments",
@@ -601,6 +607,7 @@ const manualTopics28=[
 function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['experiments','互动实验'],['interview/mock','模拟题库与就业实战']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="gcl145-home-first"><h2>第一次使用</h2><div class="manual-home-actions"><a class="btn btn-secondary" href="#manual/start">查看手册 ↗</a><a class="btn gcl145-home-link" href="#trial">职业分流测试 ↗</a></div></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
 function manualVersions28(){
  let extra=[
+  ["V201","2026-12-10","新增版本变更评审与交付验收实验场：分拣基线/候选实玩、变更范围及工时、缺陷修订、回归、风险台账、跨岗证据、发布与回退；完成全部规划的岗位综合实验。",[]],
   ["V200","2026-12-10","新增配置数据、工具链与热更新实验场：数据驱动航行试玩、组件模板与实例编辑、拖动与批量预览、JSON 校验、版本兼容热更新、回退和 QA 交付。",[]],
   ["V199","2026-12-10","新增任务对白、脚本联调与版本验收实验场：双路线任务试玩、中英文文本、事件绑定、场景读档、异常复测、交付与 CSV/JSON；统一游戏感与打击感的场地、试玩控制、参数、诊断、操作要点和 A/B 对照布局。",[]],
   ["V198","2026-12-10","新增系统规则、配置联调与版本验收实验场：信标维修试玩、草稿契约与部署、状态对照、八项验收、四方签收与交付报告。",[]],
