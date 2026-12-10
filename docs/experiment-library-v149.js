@@ -49,7 +49,8 @@ const gcl150Approved=[
  {id:'ab-experiment',role:'游戏数据分析',name:'A/B 实验与用户分群分析实验场',mount:a193Mount,description:'实际试玩两版信标校准；设计随机化、样本量、主指标与护栏，运行固定种子虚拟实验、审查偏向分配、区间及分群留存与渠道。'},
  {id:'dialogue-branch',role:'剧情/文案策划',name:'分支对白与叙事后果实验场',mount:n194Mount,description:'原创视觉小说可实时选择、回退并体验多结局；自由编辑双语对白、节点、条件与变量、拖拽分支图，审查可达性与文本版面并导出。'},
  {id:'narrative-beats',role:'剧情/文案策划',name:'世界观、角色与叙事节拍实验场',mount:w195Mount,description:'原创港口探索，编辑世界规则、三位人物目标与拖拽节拍，比较实际转运后果，审查信息前置、节奏时限与制作工时。'},
- {id:'liveops-calendar',role:'运营/发行',name:'活动策划与版本运营实验场',mount:o196Mount,description:'真实可玩校准活动，编辑周排期、时限、参与门槛、纪念章及 QA，模拟分群可达性和值班负载，并演练社区反馈工单。'}
+ {id:'liveops-calendar',role:'运营/发行',name:'活动策划与版本运营实验场',mount:o196Mount,description:'真实可玩校准活动，编辑周排期、时限、参与门槛、纪念章及 QA，模拟分群可达性和值班负载，并演练社区反馈工单。'},
+ {id:'publishing-launch',role:'运营/发行',name:'商店素材、渠道预算与发行上线实验场',mount:p197Mount,description:'试玩原创光路解谜并截取实机画面；编辑商店素材，模拟渠道漏斗、预算审核和上线故障复盘。'}
 ];
 const gcl150URL=id=>'#experiments/'+id;
 function gcl149ExperimentsPage(){return '<section class="page-heading"><div class="eyebrow">GAME CAREER LAB · INTERACTIVE EXPERIMENTS</div><h1>互动实验</h1><p>可实时操作、自由调整参数的岗位实验场。</p></section><div id="gcl149-experiments"></div>'}
