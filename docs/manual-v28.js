@@ -347,6 +347,12 @@ const manualTopics28=[
         "程序化内容生成与约束验证实验场"
       ],
       [
+        "游戏功能测试与缺陷复现",
+        "先按设计要求试玩并录制步骤，再写明预期结果，运行三个构建。把失败证据登记为缺陷，逐步重放并在候选版本确认修复。",
+        "#experiments/qa-reproduction",
+        "游戏功能测试与缺陷复现实验场"
+      ],
+      [
         "保存可解释的结果",
         "尽量保持测试环境一致，先记录默认方案 A，再修改一个变量形成 B。实验结果是简化教学模型，不是正式引擎工程或具体商业游戏内部数据；可将支持的 JSON、CSV 或实验报告导出到本地。",
         "#experiments",
@@ -511,6 +517,7 @@ const manualTopics28=[
 function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['experiments','互动实验'],['interview/mock','模拟题库与就业实战']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="gcl145-home-first"><h2>第一次使用</h2><div class="manual-home-actions"><a class="btn btn-secondary" href="#manual/start">查看手册 ↗</a><a class="btn gcl145-home-link" href="#trial">职业分流测试 ↗</a></div></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
 function manualVersions28(){
  let extra=[
+  ["V182","2026-12-10","新增游戏功能测试与缺陷复现实验场：探索式试玩、操作录制与单步重放、边界断言、缺陷台账和三版本回归。",[]],
   ["V181","2026-12-10","新增程序化内容生成与约束验证实验场：确定性种子、房间与洞穴算法、编辑修补、自动验收、实际试玩及连续种子报告。",[]],
   ["V180","2026-12-10","新增引擎渲染管线与性能诊断实验场：真实 CPU 光栅化、坐标、裁剪、深度、Overdraw 和测量。",[]],
   ["V179","2026-12-10","新增服务端房间管理与数据一致性实验场：匹配、准备、协作、正常重连、会话回收和奖励回执。",[]],
