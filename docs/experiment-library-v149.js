@@ -44,7 +44,8 @@ const gcl150Approved=[
  {id:'audio-effects',role:'游戏音频',name:'互动音效设计与声音编辑实验场',mount:a186Mount,description:'合成原创四类声效，实际波形剪辑、淡化、试听和 WAV 导出；操控维修港触发事件、自定义绑定并执行可选听辨测试。'},
  {id:'spatial-audio',role:'游戏音频',name:'空间音频与互动音乐混音实验场',mount:a188Mount,description:'原创巡航地图中移动侦听器、拖动声源、编辑遮挡与混音总线，实际 Web Audio 试听距离声像、低通与三层状态音乐。'},
  {id:'cinematic-storyboard',role:'CG/过场动画',name:'实时分镜与镜头预演实验场',mount:c189Mount,description:'原创实时三维过场，拖动镜头顺序和时长，设定机位起止、FOV、焦点及道具遮挡，验收关键动作、轴线、取景与节奏。'},
- {id:'cinematic-delivery',role:'CG/过场动画',name:'过场演出与音画联调实验场',mount:d190Mount,description:'原创三维供电演出、姿态/逻辑/音频/字幕/切镜多轨编辑、灯光与真实画布监看；验证正常与跳过后的控制权和逻辑状态。'}
+ {id:'cinematic-delivery',role:'CG/过场动画',name:'过场演出与音画联调实验场',mount:d190Mount,description:'原创三维供电演出、姿态/逻辑/音频/字幕/切镜多轨编辑、灯光与真实画布监看；验证正常与跳过后的控制权和逻辑状态。'},
+ {id:'telemetry-funnel',role:'游戏数据分析',name:'游戏埋点与漏斗分析实验场',mount:d192Mount,description:'原创信标任务实时产生本地事件，编辑埋点方案与合成样本，质检、去重、受限SQL、注册漏斗和次日留存；以A/B及导出数据验证。'}
 ];
 const gcl150URL=id=>'#experiments/'+id;
 function gcl149ExperimentsPage(){return '<section class="page-heading"><div class="eyebrow">GAME CAREER LAB · INTERACTIVE EXPERIMENTS</div><h1>互动实验</h1><p>可实时操作、自由调整参数的岗位实验场。</p></section><div id="gcl149-experiments"></div>'}
