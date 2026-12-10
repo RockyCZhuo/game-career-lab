@@ -43,3 +43,36 @@ function bl185Decorate(root,kind){
 const bl185MoveOriginal=mv35Mount,bl185CombatOriginal=cb34Mount;
 mv35Mount=function(root){bl185MoveOriginal(root);bl185Decorate(root,'move')};
 cb34Mount=function(mode,root){bl185CombatOriginal(mode,root);if(mode==='impact')bl185Decorate(root,'impact')};
+
+
+
+
+
+/* V199 — shared, aligned presentation for the two gameplay labs; gameplay engines untouched. */
+function bl199Polish(root,kind){
+ const q=s=>root.querySelector(s),stage=q('.cb34-stage'),panel=q('.cb34-inspector'),read=q('.cb34-readout'),intro=q('.bl190-toolbar'),top=q('.cb34-top'),task=kind==='move'?q('.mv35-task-choice'):q('#cb34-mission')?.closest('label'),touch=q('.cb34-touch'),canvas=q('.cb34-canvas-frame');
+ if(!stage||!panel||!read||!intro||!canvas||!task||!top||!touch)return;
+ root.classList.add('bl199-aligned');
+ const actions=intro.querySelector('.bl187-top-actions');
+ actions.querySelector(':scope > button.btn')?.remove(); // keep the original start button beneath the field
+ intro.firstElementChild.classList.add('bl199-name');
+ intro.firstElementChild.insertAdjacentHTML('afterbegin','<small class="bl199-kicker">战斗与玩法策划</small>');
+ const ordered=['guide','params','metrics','ab'];for(const k of ordered){const b=actions.querySelector('[data-bl185-jump="'+k+'"]');if(b)actions.append(b)}
+ const sw=actions.querySelector('[data-bl185-expand]');if(sw)actions.append(sw);
+ const bar=document.createElement('div');bar.className='bl199-scene-bar';bar.innerHTML='<div class="bl199-scene-label"><span class="bl199-section-num">01</span><b>实时试玩</b></div>';
+ const taskWrap=document.createElement('div');taskWrap.className='bl199-task';taskWrap.append(task);
+ if(kind==='impact'){let hint=document.createElement('p');hint.className='bl199-mission-hint';const sel=taskWrap.querySelector('#cb34-mission'),hints={training:'固定靶：只改一项反馈，比较同样的出招。',moving:'移动靶：观察攻击时间窗与命中判定。',duel:'单敌：学习闪避、格挡与反击节奏。',pressure:'混合敌人：避开预警与投射物。',hold:'守点：进入绿区累计 12 秒，或击破全部敌人。'},update=()=>hint.textContent=hints[sel.value]||'';taskWrap.append(hint);sel.addEventListener('change',update);update()}
+ const run=document.createElement('div');run.className='bl199-run';run.append(top);const start=q(kind==='move'?'#mv35-start':'#cb34-start'),pause=q(kind==='move'?'#mv35-pause':'#cb34-pause');if(start)run.append(start);if(pause)run.append(pause);bar.append(taskWrap,run);stage.insertBefore(bar,canvas);
+ const controls=stage.querySelector('.cb34-main-controls'),strip=stage.querySelector('.bl190-controls');if(controls&&strip)controls.after(strip);
+ const touchShelf=document.createElement('details');touchShelf.className='bl199-touch-shelf';touchShelf.innerHTML='<summary>屏幕操作键 <small>鼠标 / 触屏</small></summary>';touch.before(touchShelf);touchShelf.append(touch);
+ const mq=window.matchMedia('(max-width: 680px), (pointer: coarse)');touchShelf.open=mq.matches;
+ if(root.bl199Abort)root.bl199Abort.abort();root.bl199Abort=new AbortController();const change=()=>{if(mq.matches)touchShelf.open=true};mq.addEventListener?.('change',change,{signal:root.bl199Abort.signal});
+ const quick=read.querySelector('.bl185-quick-record'),result=q(kind==='move'?'#mv35-metrics':'#cb34-metrics');if(quick&&result)result.after(quick);
+ const heads=[[panel,'02','参数与预设'],[read,'03','实时诊断'],[q('#bl185-guide'),'04','操作要点（按需展开）'],[q('.cb34-compare'),'05','A/B 对照与交付']];
+ for(const [parent,num,title] of heads){const h=parent?.querySelector('.bl185-area-title h3');if(h){h.innerHTML='<span class="bl199-section-num">'+num+'</span>'+title}}
+ const guidance=panel.querySelector('.cb34-inspector-title p');if(guidance)guidance.textContent=kind==='move'?'修改立即生效；进行中的冲刺保持启动时参数。':'修改实时生效；招式时序与判定在下一次出招读取。';
+ const originalTitle=panel.querySelector('.cb34-inspector-title h3');if(originalTitle)originalTitle.textContent=kind==='move'?'手感参数':'打击反馈参数';
+}
+const bl199MoveMount=mv35Mount,bl199ImpactMount=cb34Mount;
+mv35Mount=function(root){bl199MoveMount(root);bl199Polish(root,'move')};
+cb34Mount=function(mode,root){bl199ImpactMount(mode,root);if(mode==='impact')bl199Polish(root,'impact')};
