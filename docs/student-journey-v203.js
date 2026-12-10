@@ -40,3 +40,73 @@ const v203OldDashboard=gclDashboard;
 gclDashboard=function(t){return v203OldDashboard(t).replace(/(<div class="gcl-dashboard">)<div>[\s\S]*?<\/div>/,'$1').replace(/<a class="gcl-resume"[^>]*>[\s\S]*?<\/a>/,'')};
 const v203OldQuestions=v4QuestionInit;
 v4QuestionInit=function(legacy=false,pref=''){v203OldQuestions(legacy,pref);let role=document.querySelector('#v30-q-role');if(!role)return;let info=document.createElement('div');info.className='v203-source-note';role.closest('.v31-filters,.v30-q-filters,.toolbar')?.after(info);if(!info.isConnected)document.querySelector('#q-body')?.prepend(info);const draw=()=>{let r=role.value;if(!r){info.innerHTML='<p>按实际报考岗位与相邻岗位可迁移考点区分。选择目标岗位，查看是否已有直接公开面试记录。</p>';return}let rows=v30QRecords(),direct=rows.filter(x=>v30QDirect(x,r));info.innerHTML='<p><b>'+esc(r)+'：</b>'+(direct.length?'本库有直接报考该方向的公开记录。相邻岗位记录仅作可迁移考点。':'暂未收录可核实的直接报考该方向的公开记录；不要把其他岗位的题目当作本岗真题。')+' <a href="#interview/mock/'+encodeURIComponent(r)+'">查看本岗原创模拟题 ↗</a></p>'};role.addEventListener('change',draw);draw()};
+/* V204 supplementary public candidate records, selected because they directly name the role. */
+const v204CandidateRecords=[
+ {company:'网龙网络',role:'游戏引擎开发',roles:['引擎/工具开发','客户端开发'],recruit:'校招',batch:'2023届春招',date:'2023-03-01',published:'页面显示5月15日编辑；年份未注明',rounds:'技术一面、HR面；后续测评',kind:'多轮流程与题目回顾',url:'https://www.nowcoder.com/discuss/491916091225128960',qa:[
+ {question:'比较曾使用过的自研引擎、Unity 与 Unreal，各自适用什么开发条件？',answer:null},{question:'选一个自己贡献明确的项目，讲解技术难点、实现方式和玩法。',answer:null},{question:'如何诊断游戏性能？如何考虑渲染合批与绘制调用？',answer:null},{question:'讲解 GPU 渲染管线，以及顶点阶段和片元阶段各承担什么工作。',answer:null}],note:'候选人回顾的3月1日技术面约40分钟、HR面约10分钟；3月7日完成测评。此处只摘录公开考点，未提供的答复不补写。'},
+ {company:'FunPlus 趣加',role:'游戏引擎开发',roles:['引擎/工具开发','客户端开发'],recruit:'校招',batch:'2023届春招',date:'2023-05-12',published:'页面显示5月15日编辑；年份未注明',rounds:'两次笔试、技术一面',kind:'多轮流程与题目回顾',url:'https://www.nowcoder.com/discuss/492275194971668480',qa:[
+ {question:'比较 C++ 引用、指针和智能指针；解释共享所有权和弱引用的意义。',answer:null},{question:'共享所有权如何与 RAII 配合？多线程环境下需要考虑哪些问题？',answer:'候选人说明自己当时不了解 RAII 和多线程实现；曾提出加锁，面试官讨论了原子操作。'},{question:'比较常见排序算法的复杂度、稳定性，以及 Top-K 问题的处理方式。',answer:null},{question:'说明前后不同的渲染阶段、透明物体处理、延迟渲染及 PBR 的基本概念。',answer:null}],note:'原帖记录3月17日及3月24日笔试，5月12日技术面约75分钟；候选人没有公开完整答复。'},
+ {company:'4399',role:'技术美术（渲染方向）',roles:['技术美术'],recruit:'校招',batch:'2023届春招',date:'2023-03-09',published:'2024-10-24 编辑',rounds:'笔试、技术一面、HR面',kind:'多轮流程与题目回顾',url:'https://www.nowcoder.com/discuss/469134743590666240',qa:[
+ {question:'介绍技术美术的职责和 GPU 渲染流程，说明模型空间至世界空间的变换。',answer:null},{question:'比较前向与延迟渲染、视锥剔除、PBR 贴图和法线贴图。',answer:null},{question:'用已有项目说明卡通渲染效果、光照模型和 DCC 工具使用。',answer:null},{question:'介绍程序化纹理制作、Unity URP 与引擎优化的经验。',answer:null}],note:'原帖记载3月1日笔试、3月9日技术面约30分钟、3月17日HR面约20分钟；未公开的回答和实习细节不推断。'}
+].map((r,i)=>({...r,id:'v204-candidate-'+i,source:'公开个人回忆（题意概括）',checked:'2026-12-11',types:['面试']}));
+const v204OriginalRecords=v30QRecords;
+v30QRecords=function(){let old=v204OriginalRecords(),urls=new Set(old.map(x=>x.url.split('?')[0]));return [...old,...v204CandidateRecords.filter(x=>!urls.has(x.url))]};
+const v204LabStudy={
+ move:['先用默认值完成一段相同方向的跑跳。','只调整加速度或制动，对比启动和停步的位置。','比较惯性与操作响应；说明哪种参数更适合精准平台动作。'],
+ impact:['默认设置攻击同一目标数次。','只开关命中停顿，重复相同动作，再比较镜头反馈。','记录命中前后反馈、控制恢复时机；不要只给“更爽”作为结论。'],
+ 'enemy-ai':['保持同一场景，观察敌人在未感知、感知与追击状态的切换。','改动感知距离或丢失目标恢复条件，再沿同一路线试玩。','比较状态变化时机与玩家可利用的空隙。'],
+ blockout:['用默认入口到目标走一次主路。','新建一条支路或回环，并添加可辨识地标。','走两条路线核对门锁、可达性和实际耗时。'],
+ 'system-graph':['运行原有资源与事件链，记录初始库存。','创建一条消耗或延时反馈并连接节点。','按相同周期运行，说明循环是否能持续、何时失衡。'],
+ 'numeric-arena':['记录默认角色属性及固定种子对局结果。','只改变一个成长或技能参数。','运行多局比较胜率和资源，区分单局运气与稳定趋势。'],
+ 'character-form':['先保存默认剪影和正面造型。','用比例和主形改变职业辨识，再检查侧面。','在缩小显示时比较两种剪影是否仍能读出功能。'],
+ economy:['运行默认生产、加工、交易，记录库存。','只改变一种产出或回收节拍，推进相同天数。','观察库存、供需和价格；区分短期变化与长期失衡。'],
+ 'level-pacing':['按默认路线完成一次试玩。','改变一个遭遇或休息区间，不改变其他区段。','同路线复测各区段用时和失败点，判断节奏是否改善。'],
+ 'quest-network':['先接取默认任务并记录目标链。','添加一个条件或互斥分支，尝试不同接取顺序。','检验重复交互、未满足前置及完成奖励。'],
+ 'event-script':['运行默认 Actor 和事件规则。','编辑变量、条件或状态迁移，通过单步追踪运行。','检查事件顺序、未满足条件和同一事件重复触发。'],
+ 'animation-state':['以相同方向启动、转身和停步。','改变状态过渡时间或混合参数。','比较姿态突变、输入响应与停步连续性。'],
+ 'particle-material':['保存一个默认发射器效果。','只改变粒子寿命、混合或发射率。','检查画面用途和存活数量，避免以无意义高密度换视觉信息。'],
+ 'lighting-studio':['在同一镜头下观察主光和阴影。','改变单个光源位置或颜色，保持曝光口径。','比较视觉焦点、暗部可辨识与阴影成本。'],
+ 'shader-studio':['观察默认材质在固定光源下的表现。','只调整粗糙度或金属度，再切换渲染通道。','说明高光分布变化由哪项输入造成。'],
+ 'client-runtime':['操控原型记录默认移动和碰撞。','改变组件或时间步参数，保持输入路径。','看日志确认更新、碰撞、渲染顺序和稳定性。'],
+ 'multiplayer-server':['在默认延迟下轮换控制两个客户端。','提高延迟或丢包，保持同一移动序列。','比较权威状态、预测和插值的差异。'],
+ 'modular-assets':['用默认规格组装一个转角。','变更枢轴或模块尺寸，复用相同实例。','检查接缝、重叠、预算和替换是否可行。'],
+ 'ui-prototype':['先在玩家模式完成默认导航任务。','重新布置一个入口或改变组件状态。','切换设备复测可达性、返回和信息层级。'],
+ 'studio-production':['运行默认工作室排期直至首个里程碑。','变更一个工作包或人员分配。','观察依赖阻塞、成本和交付日期，写出调整理由。'],
+ 'scene-composition':['保留默认镜头，观察前中后景。','拖动主要体块并调整机位或焦距。','比较视觉焦点、遮挡和空间深度。'],
+ 'character-style':['保存默认色彩方案。','调整主辅色或明度，头部与造型不变。','切换灰度和小尺寸，检查层次与角色辨识。'],
+ 'scene-atmosphere':['走一次默认场景，记下第一个叙事线索。','调整灯光氛围或移动一个关键道具。','沿原路线复测线索发现顺序、情绪和可读性。'],
+ 'character-topology':['观察默认肘膝弯折。','调整局部环线密度或权重过渡。','比较伸展与压缩处的网格形变和边长异常。'],
+ 'character-asset':['观察默认角色材质与UV图集。','调整纹素密度、贴图尺寸或LOD。','检查接缝、材质与几何成本，保留可交付配置。'],
+ 'prop-optimization':['查看默认道具的显示和碰撞代理。','更换一档LOD或减少独立材质。','比较远近表现、复用和预算，再确认碰撞不变。'],
+ 'terrain-sculpt':['从入口步测默认地形。','在阻塞坡段进行平滑或局部雕刻。','沿相同路线复测坡度与可达性，查看高度图。'],
+ 'foliage-world':['巡查默认植被与主路。','修改密度或局部手工布置，保留动线。','核查碰撞、远景LOD、分区加载及预算。'],
+ 'rig-controls':['播放默认姿态并观察关节转向。','切换FK与IK或拖动目标。','比较末端可达性、弯曲方向、极限姿势。'],
+ 'skin-weights':['选择肘部顶点，播放默认弯曲。','重新分配相邻骨骼权重。','在弯曲和扭转姿态中核对归一化、夹角和接缝。'],
+ 'animation-curves':['播放默认运动，找出接触时间。','修改一段关键帧切线或接触区间。','复测速度曲线和脚滑，检查起止姿态。'],
+ 'vfx-timing':['观察预警、命中和消散的默认时间。','调整某层时间窗，保持技能逻辑不变。','验证提示是否先于生效，并比较并发预算。'],
+ 'space-lighting':['巡查默认研究站并找地标。','改一盏灯或时段色光。','复走路径，比较明暗过渡、地标辨识与灯光预算。'],
+ 'asset-pipeline':['加载默认资产列表，选一条违规记录。','修正命名或规格，观察依赖。','复查已通过资源、有效版本与场景预算。'],
+ 'usability-lab':['在默认方案完成任务并记录失败点。','改一个入口、信息层级或视觉状态。','使用同任务试测另一版，比较首步、时间和恢复。'],
+ 'client-loading':['走过默认场景切换，记等待与内存峰值。','调整预载或缓存引用，尝试再次切换。','查看异步队列、释放、故障重试和用户等待。'],
+ 'server-session':['让多个客户端进入同一房间并完成流程。','使一个本地客户端断线，执行正常恢复。','查看会话、奖励回执及状态是否一致。'],
+ 'engine-raster':['固定相机，观察默认渲染的深度和剔除。','改动一个几何、剔除或深度设置。','比较遮挡、Overdraw与耗时。'],
+ 'pcg-tool':['生成默认种子地图并从入口试玩。','调整一项规则或局部修补地图。','批量生成并检查可达、质量约束及种子复现。'],
+ 'qa-reproduction':['在默认教学版本重现一个功能异常。','写出边界用例、操作步骤和预期，再切换修订版。','执行相同步骤，确认修复和至少一个相邻功能回归。'],
+ 'qa-performance':['按默认设备走完三信标。','换一档画质或设备模型，保持测试路线。','比较帧时间、内存峰值及输入/安全区兼容情况。'],
+ 'audio-effects':['试听同一事件的默认效果。','修改包络、裁剪或层叠，再绑定回原事件。','比较可辨识度、响度和触发同步；导出音频。'],
+ 'spatial-audio':['沿地图固定路线移动侦听器。','改变衰减距离、遮挡或音乐状态。','比较声像、音量和状态音乐切换。'],
+ 'cinematic-storyboard':['播放默认三维镜头顺序。','改变一个镜头焦距、机位或时长。','检查关键动作有无被遮挡、轴线与衔接。'],
+ 'cinematic-delivery':['播放默认过场，记录逻辑结束状态。','移动音画或字幕时间点，并尝试跳过。','检查正常完成和跳过后视听与控制权一致。'],
+ 'telemetry-funnel':['完成一次信标任务，查看实际事件。','调整埋点或导入带缺失/重复的合成样本。','先对齐定义，再比较去重后的漏斗和留存。'],
+ 'ab-experiment':['分别体验两个默认信标版本。','设定主指标和护栏，运行相同随机化条件。','比较分群和区间，检查样本偏差而非只看均值。'],
+ 'dialogue-branch':['完成默认对白，记下选择对应结局。','修改节点条件、变量或一个选项。','从初始状态重新遍历所有可达分支，查看版面和逻辑。'],
+ 'narrative-beats':['探索默认港口并记录人物目标。','移动一段节拍或改变一条世界规则。','复走原路线，检查线索前置、后果和制作范围。'],
+ 'liveops-calendar':['试玩默认活动并查看周计划。','修改一个时限、门槛或奖励条件。','核查分群可达性、QA时间与值班负载。'],
+ 'publishing-launch':['试玩默认光路并截取实际画面。','修改一项商店素材或渠道预算。','观察模拟漏斗，复核素材真实性和上线风险。'],
+ 'system-release':['在默认版本完成一次信标维修。','编辑一项规则或配置，构造重试场景。','对照客户端与权威状态及验收条件。'],
+ 'quest-handoff':['分别试玩双路线任务。','编辑一条对白或Actor绑定，并检查存档恢复。','核对目标日志、标记、奖励以及任务完成条件。'],
+ 'data-toolchain':['驾驶默认能量艇并记录配置版本。','按约定修改模板和实例参数，再校验本地JSON。','验证兼容热更新与回退，检查输入、输出和QA证据。'],
+ 'release-review':['试玩基线和候选版本同一分拣场景。','评审一个缺陷工单、范围和人员容量。','修订后复测并核对发布门槛与回退证据。']
+};
+const v204PreviousLabInit=gcl149ExperimentsInit;
+gcl149ExperimentsInit=function(pref){v204PreviousLabInit(pref);let r=gcl150Mode(pref),d=document.querySelector('.v203-lab-first'),steps=v204LabStudy[r?.id];if(!d||!steps)return;let ol=d.querySelector('ol');ol.innerHTML=steps.map(x=>'<li>'+esc(x)+'</li>').join('');d.querySelector('summary').textContent='入门任务（可展开） · '+v203LabMeta(r).time};

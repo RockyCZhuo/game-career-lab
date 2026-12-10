@@ -607,6 +607,7 @@ const manualTopics28=[
 function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['experiments','互动实验'],['interview/mock','模拟题库与就业实战']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="gcl145-home-first"><h2>第一次使用</h2><div class="manual-home-actions"><a class="btn btn-secondary" href="#manual/start">查看手册 ↗</a><a class="btn gcl145-home-link" href="#trial">职业分流测试 ↗</a></div></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
 function manualVersions28(){
  let extra=[
+  ["V204","2026-12-11","53个原生实验按需加载；55个实验补充独立入门任务；核对网龙、FunPlus与4399的公开技术岗位面经。",[]],
   ["V203","2026-12-11","新手三条入口、12题快速探索、CRA工具起步任务、实验筛选、招聘检索优先与自学起步推荐。",[]],
   ["V202","2026-12-11","复核课时术语和公式的岗位上下文、添加实操示范、改进移动端目录与长文阅读。",[]],
   ["V201","2026-12-10","新增版本变更评审与交付验收实验场：分拣基线/候选实玩、变更范围及工时、缺陷修订、回归、风险台账、跨岗证据、发布与回退；完成全部规划的岗位综合实验。",[]],
