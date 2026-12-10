@@ -40,7 +40,8 @@ const gcl150Approved=[
  {id:'engine-raster',role:'引擎/工具开发',name:'引擎渲染管线与性能诊断实验场',mount:e180Mount,description:'真实 CPU 光栅器、可编辑三维几何与相机，观察坐标变换、裁剪、深度、背面剔除、Overdraw及实际计算耗时。'},
  {id:'pcg-tool',role:'引擎/工具开发',name:'程序化内容生成与约束验证实验场',mount:p181Mount,description:'用种子生成房间或洞穴，手工修补地图、诊断可达性与质量约束，实际走图采集并批量验证。'},
  {id:'qa-reproduction',role:'QA测试',name:'游戏功能测试与缺陷复现实验场',mount:q182Mount,description:'试玩原创冷链回收游戏，记录操作并重放，设计边界用例和断言，带证据登记缺陷，比较三个教学构建的修复与回归。'},
- {id:'qa-performance',role:'QA测试',name:'游戏性能与兼容性专项测试实验场',mount:q183Mount,description:'实际巡检三信标，调整设备模型、画质与输入绑定，诊断帧时间、内存峰值和安全区，按风险执行设备矩阵和 A/B 验收。'}
+ {id:'qa-performance',role:'QA测试',name:'游戏性能与兼容性专项测试实验场',mount:q183Mount,description:'实际巡检三信标，调整设备模型、画质与输入绑定，诊断帧时间、内存峰值和安全区，按风险执行设备矩阵和 A/B 验收。'},
+ {id:'audio-effects',role:'游戏音频',name:'互动音效设计与声音编辑实验场',mount:a186Mount,description:'合成原创四类声效，实际波形剪辑、淡化、试听和 WAV 导出；操控维修港触发事件、自定义绑定并执行可选听辨测试。'}
 ];
 const gcl150URL=id=>'#experiments/'+id;
 function gcl149ExperimentsPage(){return '<section class="page-heading"><div class="eyebrow">GAME CAREER LAB · INTERACTIVE EXPERIMENTS</div><h1>互动实验</h1><p>可实时操作、自由调整参数的岗位实验场。</p></section><div id="gcl149-experiments"></div>'}
