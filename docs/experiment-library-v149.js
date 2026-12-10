@@ -34,7 +34,8 @@ const gcl150Approved=[
  {id:'vfx-timing',role:'特效',name:'技能特效时序与可读性实验场',mount:v174Mount,description:'编辑多层效果时序、形状、材质和粒子；实时巡航验证预警与检测窗、并发预算、实例复用和打断回收。'},
  {id:'space-lighting',role:'灯光',name:'空间布光与时段氛围实验场',mount:l175Mount,description:'原创研究站第一人称巡查，布置点光与聚光，调整时段色光、遮挡、曝光及雾，检查地标可读性和灯光预算。'},
  {id:'asset-pipeline',role:'技术美术',name:'资源导入管线与性能预算实验场',mount:a176Mount,description:'批量审核原创模拟资产的命名、规格与依赖，预览修复、保留有效版本、实际三维代理场景和预算诊断。'},
- {id:'usability-lab',role:'游戏UI/UX',name:'游戏界面可用性与用户体验测试实验场',mount:q177Mount,description:'编辑两套原创游戏界面的信息结构、视觉和状态，进行双轮试测，记录实际任务、首步、错误、时间、恢复和对比度。'}
+ {id:'usability-lab',role:'游戏UI/UX',name:'游戏界面可用性与用户体验测试实验场',mount:q177Mount,description:'编辑两套原创游戏界面的信息结构、视觉和状态，进行双轮试测，记录实际任务、首步、错误、时间、恢复和对比度。'},
+ {id:'client-loading',role:'客户端开发',name:'客户端资源加载与场景切换实验场',mount:r178Mount,description:'实际操控机器人跨四区域，编辑模拟异步加载队列、资源依赖、预载、缓存引用、故障重试与释放，诊断等待和内存。'}
 ];
 const gcl150URL=id=>'#experiments/'+id;
 function gcl149ExperimentsPage(){return '<section class="page-heading"><div class="eyebrow">GAME CAREER LAB · INTERACTIVE EXPERIMENTS</div><h1>互动实验</h1><p>可实时操作、自由调整参数的岗位实验场。</p></section><div id="gcl149-experiments"></div>'}
