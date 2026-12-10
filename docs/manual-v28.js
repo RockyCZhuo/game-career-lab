@@ -8,7 +8,7 @@ const manualTopics28=[
     "steps": [
       [
         "先做一次职业分流测试",
-        "从首页「第一次使用」进入。56 道情境题，每题可以选 1–3 项；不熟悉的工作可以选不确定。测试按兴趣、工作偏好和问题处理方式推荐五个岗位，并解释哪些回答影响了推荐。结果是探索方向，不是能力证明。",
+        "从首页可选择12题快速探索，也可在「第一次使用」进入完整版。56 道情境题，每题可以选 1–3 项；不熟悉的工作可以选不确定。测试按兴趣、工作偏好和问题处理方式推荐五个岗位，并解释哪些回答影响了推荐。结果是探索方向，不是能力证明。",
         "#trial",
         "开始职业分流测试"
       ],
@@ -607,6 +607,8 @@ const manualTopics28=[
 function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['experiments','互动实验'],['interview/mock','模拟题库与就业实战']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="gcl145-home-first"><h2>第一次使用</h2><div class="manual-home-actions"><a class="btn btn-secondary" href="#manual/start">查看手册 ↗</a><a class="btn gcl145-home-link" href="#trial">职业分流测试 ↗</a></div></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
 function manualVersions28(){
  let extra=[
+  ["V203","2026-12-11","新手三条入口、12题快速探索、CRA工具起步任务、实验筛选、招聘检索优先与自学起步推荐。",[]],
+  ["V202","2026-12-11","复核课时术语和公式的岗位上下文、添加实操示范、改进移动端目录与长文阅读。",[]],
   ["V201","2026-12-10","新增版本变更评审与交付验收实验场：分拣基线/候选实玩、变更范围及工时、缺陷修订、回归、风险台账、跨岗证据、发布与回退；完成全部规划的岗位综合实验。",[]],
   ["V200","2026-12-10","新增配置数据、工具链与热更新实验场：数据驱动航行试玩、组件模板与实例编辑、拖动与批量预览、JSON 校验、版本兼容热更新、回退和 QA 交付。",[]],
   ["V199","2026-12-10","新增任务对白、脚本联调与版本验收实验场：双路线任务试玩、中英文文本、事件绑定、场景读档、异常复测、交付与 CSV/JSON；统一游戏感与打击感的场地、试玩控制、参数、诊断、操作要点和 A/B 对照布局。",[]],
