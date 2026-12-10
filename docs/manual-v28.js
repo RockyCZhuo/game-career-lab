@@ -317,6 +317,12 @@ const manualTopics28=[
         "资源导入管线与性能预算实验场"
       ],
       [
+        "游戏界面可用性与用户体验测试",
+        "编辑 A/B 的入口、视觉、适配及提交状态，按相同任务进行双轮试测；对照实际操作、首步、错误与时长，并导出数据。",
+        "#experiments/usability-lab",
+        "游戏界面可用性与用户体验测试实验场"
+      ],
+      [
         "保存可解释的结果",
         "尽量保持测试环境一致，先记录默认方案 A，再修改一个变量形成 B。实验结果是简化教学模型，不是正式引擎工程或具体商业游戏内部数据；可将支持的 JSON、CSV 或实验报告导出到本地。",
         "#experiments",
@@ -481,6 +487,7 @@ const manualTopics28=[
 function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['experiments','互动实验'],['interview/mock','模拟题库与就业实战']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="gcl145-home-first"><h2>第一次使用</h2><div class="manual-home-actions"><a class="btn btn-secondary" href="#manual/start">查看手册 ↗</a><a class="btn gcl145-home-link" href="#trial">职业分流测试 ↗</a></div></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
 function manualVersions28(){
  let extra=[
+  ["V177","2026-12-10","新增游戏界面可用性与用户体验测试实验场：双方案编辑、盲测任务、行为记录、状态与适配审查。",[]],
   ["V176","2026-12-10","新增资源导入管线与性能预算实验场：源资产校验、依赖、批处理预览、有效版本保护和三维预算。",[]],
   ["V175","2026-12-10","新增空间布光与时段氛围实验场：第一人称巡查、灯位与遮挡、晨夜应急状态、可读性热图与照明预算。",[]],
   ["V174","2026-12-10","新增技能特效时序与可读性实验场：效果层时间轴、判定对齐、实时巡航、对象池及并发预算；修正绑定及蒙皮低帧率预览时钟。",[]],
