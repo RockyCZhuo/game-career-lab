@@ -1,0 +1,34 @@
+{
+  "version": "V205",
+  "date": "2026-12-11",
+  "scope": "面向首次入行学生的课程、职业探索、CRA、互动实验、招聘和资料检索体验",
+  "lessonQuality": {
+    "automatedUniqueLessonRows": 1660,
+    "titleTermsMatchedAfter": 1660,
+    "formulaRowsBefore": 364,
+    "formulaRowsAfter": 78,
+    "method": "按岗位、课时标题和主题匹配；删除由宽泛词汇误触发的公式。此项是逻辑和覆盖率检查，不表示逐篇专业原文复核。",
+    "workedExamples": ["项目管理：三点估时", "系统策划：多时间尺度库存与反馈", "角色原画：体块与重心", "客户端开发：数据容器与对象生命周期", "关卡策划：主路、支路和回环"]
+  },
+  "studentJourney": {
+    "firstVisit": ["12题快速探索", "选择目标岗位进入课程", "招聘与CRA求职准备"],
+    "fullTrialRetained": 56,
+    "roleScope": 27,
+    "mobileTestViewport": "390×844",
+    "coursePractice": "保留独立课后作业、文件和模板；不恢复已删除的学习记录或作品项目汇总。互动实验仍独立于课程。"
+  },
+  "experiments": {
+    "catalog": 55,
+    "guidedTasks": 55,
+    "nativeMounts": 53,
+    "deferredScripts": 104,
+    "deferredUncompressedBytes": 1379791,
+    "notes": "浏览器逐个验证55条目录链接；53个原生实验按需加载通过。体积指初次页面不再预加载的脚本原始大小，不是网络节省的实际压缩字节，也不能直接换算加载耗时。"
+  },
+  "publicCandidateResearch": [
+    {"company": "网龙网络", "role": "游戏引擎开发", "event": "2023届春招", "source": "https://www.nowcoder.com/discuss/491916091225128960"},
+    {"company": "FunPlus 趣加", "role": "游戏引擎开发", "event": "2023届春招", "source": "https://www.nowcoder.com/discuss/492275194971668480"},
+    {"company": "4399", "role": "技术美术（渲染方向）", "event": "2023届春招", "source": "https://www.nowcoder.com/discuss/469134743590666240"}
+  ],
+  "limitations": ["缺少直接岗位面经的方向仍明确标记，不能用模拟题或相邻岗位面试填充成真题。", "外部链接和实时招聘状态继续以原来源为准。", "后续逐课时内容深度复审仍需核对教材和开发者来源，不把自动匹配当作专业结论。"]
+}
