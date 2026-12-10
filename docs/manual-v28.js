@@ -299,6 +299,12 @@ const manualTopics28=[
         "动画关键帧与运动曲线实验场"
       ],
       [
+        "技能特效时序与可读性",
+        "拖动预警、爆发及消散层，比较视觉和检测窗；进入巡航模式验证通行、并发、实例复用和回收，导出方案。",
+        "#experiments/vfx-timing",
+        "技能特效时序与可读性实验场"
+      ],
+      [
         "保存可解释的结果",
         "尽量保持测试环境一致，先记录默认方案 A，再修改一个变量形成 B。实验结果是简化教学模型，不是正式引擎工程或具体商业游戏内部数据；可将支持的 JSON、CSV 或实验报告导出到本地。",
         "#experiments",
@@ -463,6 +469,7 @@ const manualTopics28=[
 function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['experiments','互动实验'],['interview/mock','模拟题库与就业实战']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="gcl145-home-first"><h2>第一次使用</h2><div class="manual-home-actions"><a class="btn btn-secondary" href="#manual/start">查看手册 ↗</a><a class="btn gcl145-home-link" href="#trial">职业分流测试 ↗</a></div></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
 function manualVersions28(){
  let extra=[
+  ["V174","2026-12-10","新增技能特效时序与可读性实验场：效果层时间轴、判定对齐、实时巡航、对象池及并发预算；修正绑定及蒙皮低帧率预览时钟。",[]],
   ["V173","2026-12-10","新增动画关键帧与运动曲线实验场：多轨关键帧、切线插值、脚滑、时序标记与逐帧数据导出。",[]],
   ["V172","2026-12-10","新增蒙皮权重与角色变形实验场：顶点涂绘、三骨蒙皮、归一化、关节变形回归和网格导出。",[]],
   ["V171","2026-12-10","新增骨骼绑定与 FK/IK 控制器实验场：关节控制、骨长、目标空间、限位、动作回归、Rig 和姿态导出。",[]],
