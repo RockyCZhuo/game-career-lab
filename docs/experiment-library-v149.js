@@ -46,7 +46,8 @@ const gcl150Approved=[
  {id:'cinematic-storyboard',role:'CG/过场动画',name:'实时分镜与镜头预演实验场',mount:c189Mount,description:'原创实时三维过场，拖动镜头顺序和时长，设定机位起止、FOV、焦点及道具遮挡，验收关键动作、轴线、取景与节奏。'},
  {id:'cinematic-delivery',role:'CG/过场动画',name:'过场演出与音画联调实验场',mount:d190Mount,description:'原创三维供电演出、姿态/逻辑/音频/字幕/切镜多轨编辑、灯光与真实画布监看；验证正常与跳过后的控制权和逻辑状态。'},
  {id:'telemetry-funnel',role:'游戏数据分析',name:'游戏埋点与漏斗分析实验场',mount:d192Mount,description:'原创信标任务实时产生本地事件，编辑埋点方案与合成样本，质检、去重、受限SQL、注册漏斗和次日留存；以A/B及导出数据验证。'},
- {id:'ab-experiment',role:'游戏数据分析',name:'A/B 实验与用户分群分析实验场',mount:a193Mount,description:'实际试玩两版信标校准；设计随机化、样本量、主指标与护栏，运行固定种子虚拟实验、审查偏向分配、区间及分群留存与渠道。'}
+ {id:'ab-experiment',role:'游戏数据分析',name:'A/B 实验与用户分群分析实验场',mount:a193Mount,description:'实际试玩两版信标校准；设计随机化、样本量、主指标与护栏，运行固定种子虚拟实验、审查偏向分配、区间及分群留存与渠道。'},
+ {id:'dialogue-branch',role:'剧情/文案策划',name:'分支对白与叙事后果实验场',mount:n194Mount,description:'原创视觉小说可实时选择、回退并体验多结局；自由编辑双语对白、节点、条件与变量、拖拽分支图，审查可达性与文本版面并导出。'}
 ];
 const gcl150URL=id=>'#experiments/'+id;
 function gcl149ExperimentsPage(){return '<section class="page-heading"><div class="eyebrow">GAME CAREER LAB · INTERACTIVE EXPERIMENTS</div><h1>互动实验</h1><p>可实时操作、自由调整参数的岗位实验场。</p></section><div id="gcl149-experiments"></div>'}

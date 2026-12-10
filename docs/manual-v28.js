@@ -395,6 +395,12 @@ const manualTopics28=[
         "A/B 实验与用户分群分析实验场"
       ],
       [
+        "分支对白与叙事后果",
+        "试玩雾港的三种结局，修改节点、条件、变量和双语文本，拖拽分支图并审查断链与可达状态，再检查版面，导出文本表与故事工程。",
+        "#experiments/dialogue-branch",
+        "分支对白与叙事后果实验场"
+      ],
+      [
         "保存可解释的结果",
         "尽量保持测试环境一致，先记录默认方案 A，再修改一个变量形成 B。实验结果是简化教学模型，不是正式引擎工程或具体商业游戏内部数据；可将支持的 JSON、CSV 或实验报告导出到本地。",
         "#experiments",
@@ -559,6 +565,7 @@ const manualTopics28=[
 function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['experiments','互动实验'],['interview/mock','模拟题库与就业实战']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="gcl145-home-first"><h2>第一次使用</h2><div class="manual-home-actions"><a class="btn btn-secondary" href="#manual/start">查看手册 ↗</a><a class="btn gcl145-home-link" href="#trial">职业分流测试 ↗</a></div></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
 function manualVersions28(){
  let extra=[
+  ["V194","2026-12-10","新增分支对白与叙事后果实验场：原创三结局故事、双语文本与编辑分支、条件/事实、有限状态审查、真实版面与时长预算、JSON/CSV。",[]],
   ["V193","2026-12-10","新增 A/B 实验与用户分群分析实验场：两版真实校准试玩、随机分配/选择偏差模型、预注册、样本量、差值区间、护栏、队列留存与渠道分析；CSV/JSON。",[]],
   ["V192","2026-12-10","新增游戏埋点与漏斗分析实验场：真实本地试玩事件、模拟缺失/重复上报、合成数据、质检、SELECT 查询、转化/次日留存、CSV/JSON。",[]],
   ["V191","2026-12-10","新增过场演出与音画联调实验场：多轨姿态、逻辑、音效、字幕、切镜灯光、渲染预算及正常/跳过控制恢复；JSON/CSV/PNG。",[]],
