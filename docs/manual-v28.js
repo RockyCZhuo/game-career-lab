@@ -371,6 +371,12 @@ const manualTopics28=[
         "空间音频与互动音乐混音实验场"
       ],
       [
+        "实时分镜与镜头预演",
+        "播放会合、交接、反应和解锁四个节拍，在时间线调整镜头、时长与动作范围，编辑机位和焦点及道具，复查主体、轴线、连续性和总时长，导出交付。",
+        "#experiments/cinematic-storyboard",
+        "实时分镜与镜头预演实验场"
+      ],
+      [
         "保存可解释的结果",
         "尽量保持测试环境一致，先记录默认方案 A，再修改一个变量形成 B。实验结果是简化教学模型，不是正式引擎工程或具体商业游戏内部数据；可将支持的 JSON、CSV 或实验报告导出到本地。",
         "#experiments",
@@ -535,6 +541,7 @@ const manualTopics28=[
 function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['experiments','互动实验'],['interview/mock','模拟题库与就业实战']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="gcl145-home-first"><h2>第一次使用</h2><div class="manual-home-actions"><a class="btn btn-secondary" href="#manual/start">查看手册 ↗</a><a class="btn gcl145-home-link" href="#trial">职业分流测试 ↗</a></div></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
 function manualVersions28(){
  let extra=[
+  ["V189","2026-12-10","新增实时分镜与镜头预演实验场：原创四个3D叙事节拍、镜头轨拖拽和裁切、关键帧机位、FOV、轴线与遮挡审查，导出分镜表和实际帧。",[]],
   ["V188","2026-12-10","新增空间音频与互动音乐混音实验场：原创巡航、声源编辑、距离与朝向、遮挡低通、Bus和压低、实时状态音乐与 WAV/JSON。",[]],
   ["V187","2026-12-10","游戏感与打击感实验场突出试玩视野：画面置顶加宽，参数侧栏、诊断下置，新增全宽试玩，精简并后置操作要点。",[]],
   ["V186","2026-12-10","新增互动音效设计与声音编辑实验场：原创合成音色、真实 PCM 波形与裁切、淡化、事件触发联调、听辨记录和 WAV/JSON 导出。",[]],
