@@ -31,7 +31,8 @@ const gcl150Approved=[
  {id:'rig-controls',role:'绑定',name:'骨骼绑定与 FK / IK 控制器实验场',mount:r171Mount,description:'驱动原创机器人骨骼，拖动FK关节、IK目标和Root，编辑骨长、弯曲方向、坐标空间及限位，播放姿态回归并导出Rig。'},
  {id:'skin-weights',role:'绑定',name:'蒙皮权重与角色变形实验场',mount:w172Mount,description:'逐顶点涂绘三骨权重，实时查看 WebGL 蒙皮、弯曲与扭转，诊断归一化、边长异常及极限姿态，导出权重和网格。'},
  {id:'animation-curves',role:'动画',name:'动画关键帧与运动曲线实验场',mount:a173Mount,description:'编辑原创机器人多轨关键帧、Hermite切线、接触区间和时序标记，播放姿态、诊断速度与脚滑，导出逐帧数据。'},
- {id:'vfx-timing',role:'特效',name:'技能特效时序与可读性实验场',mount:v174Mount,description:'编辑多层效果时序、形状、材质和粒子；实时巡航验证预警与检测窗、并发预算、实例复用和打断回收。'}
+ {id:'vfx-timing',role:'特效',name:'技能特效时序与可读性实验场',mount:v174Mount,description:'编辑多层效果时序、形状、材质和粒子；实时巡航验证预警与检测窗、并发预算、实例复用和打断回收。'},
+ {id:'space-lighting',role:'灯光',name:'空间布光与时段氛围实验场',mount:l175Mount,description:'原创研究站第一人称巡查，布置点光与聚光，调整时段色光、遮挡、曝光及雾，检查地标可读性和灯光预算。'}
 ];
 const gcl150URL=id=>'#experiments/'+id;
 function gcl149ExperimentsPage(){return '<section class="page-heading"><div class="eyebrow">GAME CAREER LAB · INTERACTIVE EXPERIMENTS</div><h1>互动实验</h1><p>可实时操作、自由调整参数的岗位实验场。</p></section><div id="gcl149-experiments"></div>'}
