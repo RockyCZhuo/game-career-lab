@@ -76,7 +76,7 @@ const manualTopics28=[
       ],
       [
         "实践作业",
-        "每课明确产出和操作要求。按照作业使用实际软件制作文档、表格、白盒、资产或代码，保存源文件，完成自检与修订。课程中心不承担作品项目管理，也不需要登记完成记录。",
+        "先看本课所需材料和知识讲解中的原创示范，再打开实践作业，按步骤使用实际软件制作。岗位专项各课均提供可编辑CSV：用Excel或其他表格软件填写规则、资源规格与实测记录，按验收标准检查。流程图、模型、工程和代码仍须保存独立的可编辑源文件。将文件留在本地，供后续课程复用；无需在网站登记完成情况。",
         "#courses",
         "查看实践作业"
       ],
@@ -607,6 +607,7 @@ const manualTopics28=[
 function manualHome28(){let groups=[['岗位与招聘',[['roles','职业路径'],['jd','招聘JD'],['genres','游戏类型']]],['课程与实践',[['courses','课程中心'],['experiments','互动实验'],['interview/mock','模拟题库与就业实战']]],['自学与求职',[['engines','引擎手册'],['resources','课外自学'],['interview','求职真题'],['cra','CRA评估']]]];return '<section class="hero manual-home-hero"><div><div class="eyebrow">GAME CAREER LAB</div><h1>游戏行业就业教研中心</h1><div class="gcl145-home-first"><h2>第一次使用</h2><div class="manual-home-actions"><a class="btn btn-secondary" href="#manual/start">查看手册 ↗</a><a class="btn gcl145-home-link" href="#trial">职业分流测试 ↗</a></div></div></div></section>'+groups.map(([n,items])=>'<section class="home-nav-section manual-home-section"><h2>'+esc(n)+'</h2><div class="manual-home-grid">'+items.map(([id,name])=>'<a class="card" href="#'+id+'"><h3>'+esc(name)+'</h3><span>↗</span></a>').join('')+'</div></section>').join('')+'<section class="manual-home-footer"><a href="#reports">网站使用手册 ↗</a></section>'}
 function manualVersions28(){
  let extra=[
+  ["V221","2026-12-12","深化最后60个岗位专项课：虚拟玩法与试玩迭代、角色交付、技术美术工具、客户端回归、离线服务端联调以及引擎工具发布。27个岗位的专项首课增加可编辑练习表。",[]],
   ["V220","2026-12-12","16岗位第十专项模块64课深化：虚拟游戏反馈、关卡验收、工具复现、原画设定与制作案例、模型引擎交付、动画与特效、性能诊断、离线服务模拟及过场成片。",[]],
   ["V219","2026-12-12","16岗位第九专项模块64课深化：虚拟技能数值、美术接入、原画三视与交接、PBR及性能、控制与动画回归、特效接口、本地同步、运行环境、程序化生成和过场输出。",[]],
   ["V218","2026-12-12","22岗位第八专项模块88课，强化系统与数值交付、原型回归、角色与场景细节、烘焙/LOD、灯光与特效性能、引擎动画、异步加载、只读资产工具、声音演示和可复现分析。",[]],
