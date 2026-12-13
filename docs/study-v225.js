@@ -14,7 +14,7 @@ function material(n,standalone=false){
  q('button',data).onclick=()=>v40Download(path224.zip(pack(g)),'雾港-'+pad(g+1)+'-'+names[g]+'.zip');return data
 }
 const arc=[
- ['读出一次选择','把画面里能确定的事记下来，再画出下一步的选择。',0,1,1,4],
+ ['读出一次选择','把画面里能确定的事记下来，再画出下一步的选择。',0,1,1,1],
  ['写出动作规则','从动词、条件到失败情形，交出一张能照着测试的表。',1,0,1,5],
  ['做出能运行的样件','先用纸走一局，再到数字场景验证输入、重开与移动。',1,1,0,13],
  ['比较两版参数','锁定一个变量，分别检查时序、技能、数值和反馈。',0,4,0,25],
@@ -104,7 +104,19 @@ function back(el,t,s,m,l){
  const duplicate=prereq.cloneNode(true);q('.v202-practice-guide',el)?.prepend(duplicate)
  }
  for(let a of all('.p224-back a,.plan225 a',el)){
- if(a.hash===origin)continue;
+ if(a.hash===origin){
+ a.addEventListener('click',e=>{
+ if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||e.button)return;
+ e.preventDefault();
+ const step=[...el.querySelectorAll('.week225 a')].indexOf(a),practice=step===2||step===3;
+ a.closest('details').open=false;
+ q('[data-gcl-tab="'+(practice?2:0)+'"]',el)?.click();
+ let target=step===3?q('.gcl-artifacts',el):q(practice?'.v202-practice-guide':'.gcl51-knowledge-note',el);
+ if(step===3&&target)target.open=true;
+ requestAnimationFrame(()=>target?.scrollIntoView({block:'center'}))
+ });
+ continue
+ }
  a.addEventListener('click',e=>{
  if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||e.button)return;
  trip={origin,tab:tab(),target:a.hash,label:subtitle(t,s,m,l),parent:trip?.target===origin?trip:null}
